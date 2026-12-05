@@ -1,15 +1,22 @@
-# pezzotto.ai launcher catalog
+# simdam launcher catalog
 
-The catalog of open-source applications installed by the
-[pezzotto.ai launcher](https://github.com/pezzottoai/launcher), including the open-source
-knock-offs of closed-source apps curated at [pezzotto.ai](https://pezzotto.ai). Each application is one JSON file in
-`apps/`; topics live in `topics.json`. CI validates every file and publishes the merged
-`index.json` together with its minisign signature, which is what the launcher downloads:
+**Fork of [pezzotto.ai launcher-catalog](https://github.com/pezzottoai/launcher-catalog), by Marco Montanari.**
 
-```
-https://raw.githubusercontent.com/pezzottoai/launcher-catalog/main/index.json
-https://raw.githubusercontent.com/pezzottoai/launcher-catalog/main/index.json.minisig
-```
+The catalog of open-source applications installed by
+[simdam launcher](https://github.com/SimDamDev/simdam-launcher). Some of them imitate a
+closed-source original; for those, the grade comes from [pezzotto.ai](https://pezzotto.ai).
+Each application is one JSON file in `apps/`; topics live in `topics.json`. CI validates every
+file and publishes the merged `index.json` together with its minisign signature, which is what
+the launcher downloads.
+
+Why a fork: the pezzotto.ai catalog has not changed since 30 October 2026, and its pinned
+versions fall behind upstream (PhotoCraft v0.17.0 against v0.23.1, for example). This fork
+keeps them current.
+
+Work happens on a private Forgejo instance. This GitHub repository is a push mirror of it.
+
+**Current state:** `index.json` is still the pezzotto.ai index, signed with the pezzotto.ai
+key (`keys/pezzotto-launcher-catalog.pub`). Our own key and an updated index come next.
 
 ## Inclusion rules
 
@@ -72,8 +79,8 @@ directory of a `download` installer.
 
 ### Knock-offs and `pezzotto`
 
-An app that imitates a closed-source original is a pezzotto, and the stall at
-[pezzotto.ai](https://pezzotto.ai) is where it gets graded. `scripts/pezzotto_sync.py` copies
+An app that imitates a closed-source original is graded by
+[pezzotto.ai](https://pezzotto.ai) (in Italian slang, a *pezzotto* is a knock-off). `scripts/pezzotto_sync.py` copies
 that verdict into the manifest, matching the site's `catalog/clones.json` to the apps here by
 source repository:
 
@@ -91,7 +98,7 @@ source repository:
 }
 ```
 
-The launcher shows all of it: what the app is a knock-off of, the grade (A: fools you at arm's
+The launcher shows all of it, under an `IMITATION` badge: what the app imitates, the grade (A: fools you at arm's
 length, B: from three metres, C: from across the street, D: you'd have to be told), whether
 anyone at the stall actually ran it (`verified`: `run`) or graded it from docs and screenshots
 (`desk`), and what the original has that the clone lacks. The block is never edited by hand:
@@ -111,7 +118,7 @@ is pinned, the script adds
 ```
 
 and CI refuses a certified app that loses a pin. The launcher shows the pin in the app details,
-and in strict mode (`--strict` or `PEZZOTTO_LAUNCHER_STRICT=1`) it installs only pinned
+and in strict mode (`--strict` or `SIMDAM_LAUNCHER_STRICT=1`) it installs only pinned
 downloads. The weekly CI run reports pins that fell behind upstream; refresh them with
 `scripts/pin.py` (one app: `scripts/pin.py <id>`) and open a pull request.
 

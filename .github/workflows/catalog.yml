@@ -38,10 +38,13 @@ jobs:
             echo "index.json unchanged, keeping its signature"
           else
             if [ -z "$CATALOG_SIGNING_KEY" ]; then
-              echo "::error::CATALOG_SIGNING_KEY secret is not set; refusing to publish an unsigned index.json"
-              exit 1
+              # simdam fork: no signing key on this repository yet. Keep the published
+              # index.json and its signature, never publish an unsigned rebuild.
+              echo "::warning::CATALOG_SIGNING_KEY is not set: keeping the published index.json and its signature"
+              git checkout -- index.json
+            else
+              python scripts/sign_index.py sign index.json
             fi
-            python scripts/sign_index.py sign index.json
           fi
       - name: Verify the signature (reference minisign tool and our own verifier)
         if: github.event_name != 'pull_request'
