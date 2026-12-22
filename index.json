@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated": "2026-11-02T12:03:20Z",
+ "generated": "2026-12-22T20:57:29Z",
  "topics": [
   {
    "id": "graphics",
@@ -269,7 +269,7 @@
      "cask": true
     }
    ],
-   "icon": "https://dl.flathub.org/media/org/audacityteam/Audacity/0ad4a24524b6c06220649dc83a08ae81/icons/128x128/org.audacityteam.Audacity.png",
+   "icon": "https://dl.flathub.org/media/org/audacityteam/Audacity/328ca25127053f930b25b91e8fac12d9/icons/128x128/org.audacityteam.Audacity.png",
    "description": "Audacity is the world's most popular audio editing and recording app.\n\nYou can use Audacity to:\n• Record live audio\n• Convert tapes and records into digital recordings or CDs\n• Edit WAV, AIFF, FLAC, MP2, MP3 or Ogg Vorbis sound files\n• Cut, copy, splice or mix sounds together\n• Change the speed or pitch of a recording\n• Apply a wide range of other effects to audio recordings\n• and much more!"
   },
   {
@@ -308,7 +308,7 @@
      "cask": true
     }
    ],
-   "icon": "https://dl.flathub.org/media/org/blender/Blender/c6b07403115901571923d99f1b725b0e/icons/128x128/org.blender.Blender.png",
+   "icon": "https://dl.flathub.org/media/org/blender/Blender/01beb69fc29f78483cfd73d724fc8fc8/icons/128x128/org.blender.Blender.png",
    "description": "Blender is the free and open source 3D creation suite. It supports the entirety of the 3D pipeline — modeling, rigging, animation, simulation, rendering, compositing, motion tracking, and video editing.\n\nBlender is a public project, made by hundreds of people from around the world; by studios and individual artists, professionals and hobbyists, scientists, students, VFX experts, animators, game artists, modders, and the list goes on."
   },
   {
@@ -1258,7 +1258,7 @@
      "cask": true
     }
    ],
-   "icon": "https://dl.flathub.org/media/org/freecad/FreeCAD/147bb7390e51b88c0e4e7c461019b230/icons/128x128/org.freecad.FreeCAD.png",
+   "icon": "https://dl.flathub.org/media/org/freecad/FreeCAD/e16359a6a848d0bc5634370d5bbfa19a/icons/128x128/org.freecad.FreeCAD.png",
    "description": "FreeCAD is an open-source parametric 3D modeler built to help you design real-world objects of any size. With parametric modeling, you can easily modify your designs by adjusting parameters in the model history. FreeCAD is suitable for a wide range of uses, from product design and mechanical engineering to architecture and 3D printing.\n\nThe software allows you to create constrained 2D sketches, which can be used as the basis for more complex 3D models. It includes tools to adjust dimensions, extract design details, and produce production-ready technical drawings. FreeCAD is available on Windows, Mac, and Linux, and supports various file formats like STEP, IGES, STL, SVG, DXF, OBJ, IFC, and more, making it easy to fit into existing workflows. It also supports customization through Python scripting for those who want to automate tasks or develop custom features.\n\nFreeCAD offers several specialized workbenches, including tools for Finite Element Analysis (FEA), Building Information Modeling (BIM), CAM / CNC and robot movement simulation. You can expand its capabilities with add-ons, plugins, and macros created by the FreeCAD community, which can be installed directly from the application. This flexibility makes it a practical choice for both professionals and hobbyists."
   },
   {
@@ -1296,7 +1296,7 @@
      "cask": true
     }
    ],
-   "icon": "https://dl.flathub.org/media/org/gimp/GIMP/95e6d7d59d33a0f9364535dbe023d807/icons/128x128/org.gimp.GIMP.png",
+   "icon": "https://dl.flathub.org/media/org/gimp/GIMP/800933a572869e1c8daee367dc2287cb/icons/128x128/org.gimp.GIMP.png",
    "description": "GIMP is an acronym for GNU Image Manipulation Program. It is Community-driven Free Software for high-end image creation and manipulation.\n\nIt has many capabilities. It can be used as a paint program, an expert quality photo retouching program, image composition, an online batch processing system, a mass production image renderer, an image format converter, etc.\n\nGIMP is expandable and extensible. It is designed to be augmented with plug-ins and extensions to do just about anything. The advanced scripting interface allows everything from the simplest task to the most complex image manipulation procedures to be easily scripted. GIMP is available for Linux, Microsoft Windows and macOS."
   },
   {
@@ -1511,7 +1511,7 @@
      "cask": true
     }
    ],
-   "icon": "https://dl.flathub.org/media/org/openstreetmap/josm/dbfdd586e270080b7e44f79fad5a44c5/icons/128x128/org.openstreetmap.josm.png",
+   "icon": "https://dl.flathub.org/media/org/openstreetmap/josm/be4e5fdc2e1cc363c95488c618c54f8e/icons/128x128/org.openstreetmap.josm.png",
    "description": "JOSM is an extensible off-line editor for ​OpenStreetMap (OSM) written in ​Java.\n\nIt supports loading stand-alone GPX tracks and GPX track data from the OSM database as well as loading and editing existing nodes, ways, metadata tags and relations from the OSM database."
   },
   {
@@ -1606,7 +1606,7 @@
      "cask": true
     }
    ],
-   "icon": "https://dl.flathub.org/media/org/kde/krita/1348962dcc0842250c4ce6876acc36cc/icons/128x128/org.kde.krita.png"
+   "icon": "https://dl.flathub.org/media/org/kde/krita/fd8997858cedcfabc3b4278d54d5cb47/icons/128x128/org.kde.krita.png"
   },
   {
    "schema_version": 1,
@@ -1644,7 +1644,7 @@
      "cask": true
     }
    ],
-   "icon": "https://dl.flathub.org/media/org/libreoffice/LibreOffice/9370129a4d8977ebb5548950a58df1b1/icons/128x128/org.libreoffice.LibreOffice.png",
+   "icon": "https://dl.flathub.org/media/org/libreoffice/LibreOffice/3769c6be26c9f9197365491234c3694d/icons/128x128/org.libreoffice.LibreOffice.png",
    "description": "LibreOffice is a powerful office suite. Its clean interface and feature-rich tools help you unleash your creativity and enhance your productivity. LibreOffice includes several applications that make it the most powerful Free and Open Source office suite on the market: Writer (word processing), Calc (spreadsheets), Impress (presentations), Draw (vector graphics and flowcharts), Base (databases), and Math (formula editing).\n\nLibreOffice supports opening and saving into a wide variety of formats, so you can easily share documents with users of other popular office suites without worrying about compatibility."
   },
   {
@@ -2103,7 +2103,7 @@
      "cask": true
     }
    ],
-   "icon": "https://dl.flathub.org/media/org/qgis/qgis.desktop/0b22c32a5d57577b03b2a659adee9b8f/icons/128x128/org.qgis.qgis.desktop.png",
+   "icon": "https://dl.flathub.org/media/org/qgis/qgis/bf273de928837960d028ef411154ec9d/icons/128x128/org.qgis.qgis.png",
    "description": "QGIS is a user friendly Open Source Geographic Information System (GIS) licensed under the GNU General Public License. QGIS is an official project of the Open Source Geospatial Foundation (OSGeo). It runs on Linux, Unix, Mac OSX, Windows and Android and supports numerous vector, raster, and database formats and functionalities."
   },
   {
@@ -2420,7 +2420,7 @@
      "cask": true
     }
    ],
-   "icon": "https://dl.flathub.org/media/org/stellarium/Stellarium/01c258ca3cbae8af957718005c6779ac/icons/128x128/org.stellarium.Stellarium.png",
+   "icon": "https://dl.flathub.org/media/org/stellarium/Stellarium/66fc4724e8e6e302e4759a465838d714/icons/128x128/org.stellarium.Stellarium.png",
    "description": "Stellarium renders 3D photo-realistic skies in real time with OpenGL. It displays stars, constellations, planets and nebulae, and has many other features including multiple panoramic landscapes, fog, light pollution simulation and a built-in scripting engine.\n\nStellarium comes with a star catalogue of about 600 thousand stars and it is possible to download extra catalogues with up to 220 million stars.\n\nStellarium has multiple sky cultures - see the constellations from the traditions of Polynesian, Inuit, Navajo, Korean, Greek and Chinese astronomers, as well as the traditional Western or official modern constellations.\n\nIt is also possible to visit other planets in the solar system - see what the sky looked like to the Apollo astronauts, or what the rings of Saturn looks like from Titan."
   },
   {
@@ -2601,7 +2601,7 @@
      "cask": true
     }
    ],
-   "icon": "https://dl.flathub.org/media/org/videolan/VLC/0e71024f872bdd57a2907a775cca0e6c/icons/128x128/org.videolan.VLC.png",
+   "icon": "https://dl.flathub.org/media/org/videolan/VLC/c1c97dde88a22efc4a61b9737d318570/icons/128x128/org.videolan.VLC.png",
    "description": "VLC is a free and open source cross-platform multimedia player and framework that plays most multimedia files as well as DVDs, Audio CDs, VCDs, and various streaming protocols."
   },
   {
@@ -2660,7 +2660,7 @@
      "cask": true
     }
    ],
-   "icon": "https://dl.flathub.org/media/com/vscodium/codium/3914e24c34d81b8def2d0e58deaefefd/icons/128x128/com.vscodium.codium.png",
+   "icon": "https://dl.flathub.org/media/com/vscodium/codium/e0a5c354f394516c7d99300ed5e4fd4a/icons/128x128/com.vscodium.codium.png",
    "description": "VSCodium combines the simplicity of a code editor with what developers need for the core edit-build-debug cycle.\n\nThis is the telemetry-less version of Visual Studio Code, packaged into a Flatpak.\n\nThis repackaging is not supported by Microsoft.\n\nNote: To use certain features in this flatpak version, please see Readme file."
   },
   {
@@ -2845,7 +2845,7 @@
      "cask": true
     }
    ],
-   "icon": "https://dl.flathub.org/media/org/zotero/Zotero/37fb6fc6ab034fd683cd59f4c4e7049e/icons/128x128/org.zotero.Zotero.png"
+   "icon": "https://dl.flathub.org/media/org/zotero/Zotero/4464da57ad34c8c6d440cf3177c5e801/icons/128x128/org.zotero.Zotero.png"
   }
  ]
 }
