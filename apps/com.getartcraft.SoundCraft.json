@@ -22,7 +22,7 @@
   ],
   "certified": {
     "level": "pinned",
-    "date": "2026-10-30"
+    "date": "2026-12-22"
   },
   "installers": [
     {
@@ -32,9 +32,9 @@
       ],
       "kind": "download",
       "format": "appimage",
-      "url": "https://github.com/storytold/soundcraft/releases/download/v0.14.0/soundcraft-0.14.0-linux-x86_64.AppImage",
-      "sha256": "e1f2eee16c6da59db23c0724e97992029bdc3a19a8e64704753d398db7832387",
-      "version": "v0.14.0",
+      "url": "https://github.com/storytold/soundcraft/releases/download/v0.21.0/soundcraft-0.21.0-linux-x86_64.AppImage",
+      "sha256": "26844a28fb90a0491b9d170a9d42c102f75be2d23341309b667a1fd45cef6210",
+      "version": "v0.21.0",
       "github": {
         "repo": "storytold/soundcraft",
         "asset": "^soundcraft-[0-9][0-9A-Za-z.+-]*-linux-x86_64\\.AppImage$"
@@ -47,9 +47,9 @@
       ],
       "kind": "download",
       "format": "appimage",
-      "url": "https://github.com/storytold/soundcraft/releases/download/v0.14.0/soundcraft-0.14.0-linux-aarch64.AppImage",
-      "sha256": "498826a8315e46c4862f049d705ecc7c849fcb155db5cd0d5048cb2bbdc58049",
-      "version": "v0.14.0",
+      "url": "https://github.com/storytold/soundcraft/releases/download/v0.21.0/soundcraft-0.21.0-linux-aarch64.AppImage",
+      "sha256": "c5e4c85578287d2045c875e07064917cf22bfd87c341d52400317e1eba598aa9",
+      "version": "v0.21.0",
       "github": {
         "repo": "storytold/soundcraft",
         "asset": "^soundcraft-[0-9][0-9A-Za-z.+-]*-linux-aarch64\\.AppImage$"
@@ -62,9 +62,9 @@
       ],
       "kind": "download",
       "format": "archive",
-      "url": "https://github.com/storytold/soundcraft/releases/download/v0.14.0/soundcraft-0.14.0-windows-x64-portable.zip",
-      "sha256": "c54601aaf20c55e2a7e30fad20f08ca56d0b8913f0182f15665413c89fe88904",
-      "version": "v0.14.0",
+      "url": "https://github.com/storytold/soundcraft/releases/download/v0.21.0/soundcraft-0.21.0-windows-x64-portable.zip",
+      "sha256": "52d35b6977e48404110b3a70f5b817191543d51906da609e12940d0abd89ae90",
+      "version": "v0.21.0",
       "github": {
         "repo": "storytold/soundcraft",
         "asset": "^soundcraft-[0-9][0-9A-Za-z.+-]*-windows-x64-portable\\.zip$"
@@ -78,9 +78,9 @@
       ],
       "kind": "download",
       "format": "archive",
-      "url": "https://github.com/storytold/soundcraft/releases/download/v0.14.0/soundcraft-0.14.0-windows-arm64-portable.zip",
-      "sha256": "d13cde794d930052239f407643f143f5a11524c276e5444927b81783cae2ca7a",
-      "version": "v0.14.0",
+      "url": "https://github.com/storytold/soundcraft/releases/download/v0.21.0/soundcraft-0.21.0-windows-arm64-portable.zip",
+      "sha256": "6c0e6886adcbc5a850fc38db9eca0b1ad5ed502e92dc3092c2e0ecd991ceadb4",
+      "version": "v0.21.0",
       "github": {
         "repo": "storytold/soundcraft",
         "asset": "^soundcraft-[0-9][0-9A-Za-z.+-]*-windows-arm64-portable\\.zip$"
@@ -94,9 +94,9 @@
       ],
       "kind": "download",
       "format": "installer",
-      "url": "https://github.com/storytold/soundcraft/releases/download/v0.14.0/soundcraft-0.14.0-windows-x64.msi",
-      "sha256": "a37cb70fb7c93c61391e2e7cb0898e9984ccaac2cc9b693bbdee15bcdbdfc51b",
-      "version": "v0.14.0",
+      "url": "https://github.com/storytold/soundcraft/releases/download/v0.21.0/soundcraft-0.21.0-windows-x64.msi",
+      "sha256": "fa874765eec18bdb23ae71312e465bc4216fe7391daab25445352769f3a0dddb",
+      "version": "v0.21.0",
       "github": {
         "repo": "storytold/soundcraft",
         "asset": "^soundcraft-[0-9][0-9A-Za-z.+-]*-windows-x64\\.msi$"
@@ -106,9 +106,9 @@
       "platform": "macos",
       "kind": "download",
       "format": "installer",
-      "url": "https://github.com/storytold/soundcraft/releases/download/v0.14.0/soundcraft-0.14.0-macos-universal.dmg",
-      "sha256": "9377e164670ecb76a4610868ac24f7804415d82cf0016c27f24cc3cc5baa41df",
-      "version": "v0.14.0",
+      "url": "https://github.com/storytold/soundcraft/releases/download/v0.21.0/soundcraft-0.21.0-macos-universal.dmg",
+      "sha256": "68699f641ca74ff05217257b116444a672d4a9d44759788eb71d68554bbce752",
+      "version": "v0.21.0",
       "github": {
         "repo": "storytold/soundcraft",
         "asset": "^soundcraft-[0-9][0-9A-Za-z.+-]*-macos-universal\\.dmg$"

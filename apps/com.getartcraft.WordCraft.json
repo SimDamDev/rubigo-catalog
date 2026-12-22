@@ -50,7 +50,7 @@
   },
   "certified": {
     "level": "pinned",
-    "date": "2026-10-30"
+    "date": "2026-12-22"
   },
   "installers": [
     {
@@ -60,9 +60,9 @@
       ],
       "kind": "download",
       "format": "appimage",
-      "url": "https://github.com/storytold/wordcraft/releases/download/v0.12.0/wordcraft-0.12.0-linux-x86_64.AppImage",
-      "sha256": "d0730024db6c969e79ebaa9cc9abcdfbb198ea9b29c9bd0a2a04f9834e7656cb",
-      "version": "v0.12.0",
+      "url": "https://github.com/storytold/wordcraft/releases/download/v0.21.0/wordcraft-0.21.0-linux-x86_64.AppImage",
+      "sha256": "caeeab2eb38eb289b556670c565f792bad98ffe587dba045f7a7c281e107f863",
+      "version": "v0.21.0",
       "github": {
         "repo": "storytold/wordcraft",
         "asset": "^wordcraft-[0-9][0-9A-Za-z.+-]*-linux-x86_64\\.AppImage$"
@@ -75,9 +75,9 @@
       ],
       "kind": "download",
       "format": "appimage",
-      "url": "https://github.com/storytold/wordcraft/releases/download/v0.12.0/wordcraft-0.12.0-linux-aarch64.AppImage",
-      "sha256": "4b01993f624eddfc90fab8a75ca93b9d3c22427597f0338044d11ba7efb61cc5",
-      "version": "v0.12.0",
+      "url": "https://github.com/storytold/wordcraft/releases/download/v0.21.0/wordcraft-0.21.0-linux-aarch64.AppImage",
+      "sha256": "d8df0903a28a71ac8260f712908998e56fa4bd04879fdb6e0ab09e63e6ddea80",
+      "version": "v0.21.0",
       "github": {
         "repo": "storytold/wordcraft",
         "asset": "^wordcraft-[0-9][0-9A-Za-z.+-]*-linux-aarch64\\.AppImage$"
@@ -90,9 +90,9 @@
       ],
       "kind": "download",
       "format": "archive",
-      "url": "https://github.com/storytold/wordcraft/releases/download/v0.12.0/wordcraft-0.12.0-windows-x64-portable.zip",
-      "sha256": "60d2da7dce7ee219300e50968297df63730f9407f8b5daf01da9109f0a64e67e",
-      "version": "v0.12.0",
+      "url": "https://github.com/storytold/wordcraft/releases/download/v0.21.0/wordcraft-0.21.0-windows-x64-portable.zip",
+      "sha256": "84a967c288c661a6ed08575501e33608cc975da788725a1a3fce170a714b66e0",
+      "version": "v0.21.0",
       "github": {
         "repo": "storytold/wordcraft",
         "asset": "^wordcraft-[0-9][0-9A-Za-z.+-]*-windows-x64-portable\\.zip$"
@@ -106,9 +106,9 @@
       ],
       "kind": "download",
       "format": "archive",
-      "url": "https://github.com/storytold/wordcraft/releases/download/v0.12.0/wordcraft-0.12.0-windows-arm64-portable.zip",
-      "sha256": "b573433b970a8bc0745283e3cd1e0c2e3eca41e11fd1d9651100a4730c593fde",
-      "version": "v0.12.0",
+      "url": "https://github.com/storytold/wordcraft/releases/download/v0.21.0/wordcraft-0.21.0-windows-arm64-portable.zip",
+      "sha256": "e1266bb4ba3bc5060a4b6549864ecbd7f756ee950c4ff51b5bc042d8daa26ff7",
+      "version": "v0.21.0",
       "github": {
         "repo": "storytold/wordcraft",
         "asset": "^wordcraft-[0-9][0-9A-Za-z.+-]*-windows-arm64-portable\\.zip$"
@@ -122,9 +122,9 @@
       ],
       "kind": "download",
       "format": "installer",
-      "url": "https://github.com/storytold/wordcraft/releases/download/v0.12.0/wordcraft-0.12.0-windows-x64.msi",
-      "sha256": "034271e22d7a6a78bb1dfee827df48dbcd9d86526be0890c694e58172eef3aac",
-      "version": "v0.12.0",
+      "url": "https://github.com/storytold/wordcraft/releases/download/v0.21.0/wordcraft-0.21.0-windows-x64.msi",
+      "sha256": "7736487f2704b2ca9e6e30d48e6173a59c70d49c5e60fbbdbf9b34e2e400ed51",
+      "version": "v0.21.0",
       "github": {
         "repo": "storytold/wordcraft",
         "asset": "^wordcraft-[0-9][0-9A-Za-z.+-]*-windows-x64\\.msi$"
@@ -134,9 +134,9 @@
       "platform": "macos",
       "kind": "download",
       "format": "installer",
-      "url": "https://github.com/storytold/wordcraft/releases/download/v0.12.0/wordcraft-0.12.0-macos-universal.dmg",
-      "sha256": "2444eb9ca2755f4655c55e97d9de63876f338a1588ab35e912ac76f38cea7709",
-      "version": "v0.12.0",
+      "url": "https://github.com/storytold/wordcraft/releases/download/v0.21.0/wordcraft-0.21.0-macos-universal.dmg",
+      "sha256": "e08639baa1e45eed3341e4a91bab37e76b5cfbc259dd856bf2881a0264823cfa",
+      "version": "v0.21.0",
       "github": {
         "repo": "storytold/wordcraft",
         "asset": "^wordcraft-[0-9][0-9A-Za-z.+-]*-macos-universal\\.dmg$"

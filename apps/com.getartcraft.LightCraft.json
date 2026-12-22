@@ -43,7 +43,7 @@
   },
   "certified": {
     "level": "pinned",
-    "date": "2026-10-30"
+    "date": "2026-12-22"
   },
   "installers": [
     {
@@ -53,9 +53,9 @@
       ],
       "kind": "download",
       "format": "appimage",
-      "url": "https://github.com/storytold/lightcraft/releases/download/v0.15.0/lightcraft-0.15.0-linux-x86_64.AppImage",
-      "sha256": "851f1c1554fda928fe433e9cbe0e139a393231565561c2e5152b720bb059813b",
-      "version": "v0.15.0",
+      "url": "https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-0.23.0-linux-x86_64.AppImage",
+      "sha256": "3ff667803365f92868a20ca3ae9f71fbb3de51c36f677cf62eea96bfde123606",
+      "version": "v0.23.0",
       "github": {
         "repo": "storytold/lightcraft",
         "asset": "^lightcraft-[0-9][0-9A-Za-z.+-]*-linux-x86_64\\.AppImage$"
@@ -68,9 +68,9 @@
       ],
       "kind": "download",
       "format": "appimage",
-      "url": "https://github.com/storytold/lightcraft/releases/download/v0.15.0/lightcraft-0.15.0-linux-aarch64.AppImage",
-      "sha256": "17b54138c11b47815580e19ea5128f41a81e33d98b7c97c29a8108b9fc8a2919",
-      "version": "v0.15.0",
+      "url": "https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-0.23.0-linux-aarch64.AppImage",
+      "sha256": "feb453d6b30111f259e9192d5a1789e77b41b0e33aba4ffc04f73533b8c4e84d",
+      "version": "v0.23.0",
       "github": {
         "repo": "storytold/lightcraft",
         "asset": "^lightcraft-[0-9][0-9A-Za-z.+-]*-linux-aarch64\\.AppImage$"
@@ -83,9 +83,9 @@
       ],
       "kind": "download",
       "format": "archive",
-      "url": "https://github.com/storytold/lightcraft/releases/download/v0.15.0/lightcraft-0.15.0-windows-x64-portable.zip",
-      "sha256": "94e70e9818bd0d108d661716d682e98aec8cdf0d3f3fb2560b2e6816f6779a11",
-      "version": "v0.15.0",
+      "url": "https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-0.23.0-windows-x64-portable.zip",
+      "sha256": "e2098447cfe78dbbf4e0a52e73ea63f75eaa543b93ee5a3571cbbb0373965fe6",
+      "version": "v0.23.0",
       "github": {
         "repo": "storytold/lightcraft",
         "asset": "^lightcraft-[0-9][0-9A-Za-z.+-]*-windows-x64-portable\\.zip$"
@@ -99,9 +99,9 @@
       ],
       "kind": "download",
       "format": "archive",
-      "url": "https://github.com/storytold/lightcraft/releases/download/v0.15.0/lightcraft-0.15.0-windows-arm64-portable.zip",
-      "sha256": "ca69d9b66c1077f81a69bb18fb15a4c0c19c7727f8a89d8d670d04e8b96d3d93",
-      "version": "v0.15.0",
+      "url": "https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-0.23.0-windows-arm64-portable.zip",
+      "sha256": "443ba684c7325e8cd5368388a2545aa9b9c207c256c8fba358edcb97bc946d00",
+      "version": "v0.23.0",
       "github": {
         "repo": "storytold/lightcraft",
         "asset": "^lightcraft-[0-9][0-9A-Za-z.+-]*-windows-arm64-portable\\.zip$"
@@ -115,9 +115,9 @@
       ],
       "kind": "download",
       "format": "installer",
-      "url": "https://github.com/storytold/lightcraft/releases/download/v0.15.0/lightcraft-0.15.0-windows-x64.msi",
-      "sha256": "fc0956fd18e338d9ed24977e03f93be4d91d0a54d02956f95ee9deb229cbe154",
-      "version": "v0.15.0",
+      "url": "https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-0.23.0-windows-x64.msi",
+      "sha256": "267cc12d5d7f6249bd26d47d7a6425d8b1b2d09fd5a152c11d8b06aac686e0da",
+      "version": "v0.23.0",
       "github": {
         "repo": "storytold/lightcraft",
         "asset": "^lightcraft-[0-9][0-9A-Za-z.+-]*-windows-x64\\.msi$"
@@ -127,9 +127,9 @@
       "platform": "macos",
       "kind": "download",
       "format": "installer",
-      "url": "https://github.com/storytold/lightcraft/releases/download/v0.15.0/lightcraft-0.15.0-macos-universal.dmg",
-      "sha256": "175c1e68187d91cf90033a93015fb4cb450455755b78f41e394a9ea09e77cde9",
-      "version": "v0.15.0",
+      "url": "https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-0.23.0-macos-universal.dmg",
+      "sha256": "02b3d91b4cdc409cf423a0443906f275ee26993ee2705254f303dd2a001b5dc1",
+      "version": "v0.23.0",
       "github": {
         "repo": "storytold/lightcraft",
         "asset": "^lightcraft-[0-9][0-9A-Za-z.+-]*-macos-universal\\.dmg$"

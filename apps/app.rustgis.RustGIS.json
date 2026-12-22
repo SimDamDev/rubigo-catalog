@@ -53,7 +53,7 @@
   },
   "certified": {
     "level": "pinned",
-    "date": "2026-10-30"
+    "date": "2026-12-22"
   },
   "installers": [
     {
@@ -63,9 +63,9 @@
       ],
       "kind": "download",
       "format": "appimage",
-      "url": "https://github.com/opengeos/RustGIS/releases/download/v0.4.0/RustGIS-0.4.0-linux-x86_64.AppImage",
-      "sha256": "70e80502188c39849ed015811e87f5e438df9a63cb6a1b8e64512e672b3c82fc",
-      "version": "v0.4.0",
+      "url": "https://github.com/opengeos/RustGIS/releases/download/v0.12.0/RustGIS-0.12.0-linux-x86_64.AppImage",
+      "sha256": "b38f9d9c14cf50bdd02af643b4b33b2858c9e7f0860ef091e903194c117d4b07",
+      "version": "v0.12.0",
       "github": {
         "repo": "opengeos/RustGIS",
         "asset": "^RustGIS-[0-9.]+-linux-x86_64\\.AppImage$"
@@ -78,9 +78,9 @@
       ],
       "kind": "download",
       "format": "appimage",
-      "url": "https://github.com/opengeos/RustGIS/releases/download/v0.4.0/RustGIS-0.4.0-linux-aarch64.AppImage",
-      "sha256": "8f87c2bf8ce23f41a80721ec43c69bc5ac3ac3561e3cd42bba7ea9806ce7f94b",
-      "version": "v0.4.0",
+      "url": "https://github.com/opengeos/RustGIS/releases/download/v0.12.0/RustGIS-0.12.0-linux-aarch64.AppImage",
+      "sha256": "7b0a6e8b35b6ee83d9144b47e03b4f71dd8677dced586445beadd5c5d75511dd",
+      "version": "v0.12.0",
       "github": {
         "repo": "opengeos/RustGIS",
         "asset": "^RustGIS-[0-9.]+-linux-aarch64\\.AppImage$"
@@ -93,9 +93,9 @@
       ],
       "kind": "download",
       "format": "archive",
-      "url": "https://github.com/opengeos/RustGIS/releases/download/v0.4.0/RustGIS-0.4.0-windows-x86_64-portable.zip",
-      "sha256": "ca0a339a41cf4a7ebd2dd0b7e0eb6ff183ce88375ca5447ef391c6991e8fda0c",
-      "version": "v0.4.0",
+      "url": "https://github.com/opengeos/RustGIS/releases/download/v0.12.0/RustGIS-0.12.0-windows-x86_64-portable.zip",
+      "sha256": "dfd39a38cfeba5504576ecd2f3e4d340280cb7e16a1e39025d3beb85349f83d2",
+      "version": "v0.12.0",
       "github": {
         "repo": "opengeos/RustGIS",
         "asset": "^RustGIS-[0-9.]+-windows-x86_64-portable\\.zip$"
@@ -109,9 +109,9 @@
       ],
       "kind": "download",
       "format": "installer",
-      "url": "https://github.com/opengeos/RustGIS/releases/download/v0.4.0/RustGIS-0.4.0-windows-x86_64.msi",
-      "sha256": "286283a14a119c43f646caab99e57b9b0b1c4dcea4fca369b681bccc04ff70b9",
-      "version": "v0.4.0",
+      "url": "https://github.com/opengeos/RustGIS/releases/download/v0.12.0/RustGIS-0.12.0-windows-x86_64.msi",
+      "sha256": "7bd6fd483202e4ef3174c520fcaa27bd5e5ab1021372889a9a7a8a04b565bcc6",
+      "version": "v0.12.0",
       "github": {
         "repo": "opengeos/RustGIS",
         "asset": "^RustGIS-[0-9.]+-windows-x86_64\\.msi$"
@@ -135,9 +135,9 @@
       ],
       "kind": "download",
       "format": "installer",
-      "url": "https://github.com/opengeos/RustGIS/releases/download/v0.4.0/RustGIS-0.4.0-macos-aarch64.dmg",
-      "sha256": "5031ab7951fcb5550bbb323fdce1fe5234115448e86e471b82e1595014974cab",
-      "version": "v0.4.0",
+      "url": "https://github.com/opengeos/RustGIS/releases/download/v0.12.0/RustGIS-0.12.0-macos-aarch64.dmg",
+      "sha256": "c457f3f75236c543ff71f38e6f98d19eede7e13a7bcdf5f51c4789a742a7a3df",
+      "version": "v0.12.0",
       "github": {
         "repo": "opengeos/RustGIS",
         "asset": "^RustGIS-[0-9.]+-macos-aarch64\\.dmg$"
@@ -150,9 +150,9 @@
       ],
       "kind": "download",
       "format": "installer",
-      "url": "https://github.com/opengeos/RustGIS/releases/download/v0.4.0/RustGIS-0.4.0-macos-x86_64.dmg",
-      "sha256": "35a28d3ec827b4f07d69b10e17889838bfac41fc3c09ec083260f15acad920ad",
-      "version": "v0.4.0",
+      "url": "https://github.com/opengeos/RustGIS/releases/download/v0.12.0/RustGIS-0.12.0-macos-x86_64.dmg",
+      "sha256": "fae50d396c29d9dd53357d11c2a57cfa029cc954b64a07846a9e7cd0fbdefbfd",
+      "version": "v0.12.0",
       "github": {
         "repo": "opengeos/RustGIS",
         "asset": "^RustGIS-[0-9.]+-macos-x86_64\\.dmg$"

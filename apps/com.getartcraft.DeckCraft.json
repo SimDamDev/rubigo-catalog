@@ -49,7 +49,7 @@
   },
   "certified": {
     "level": "pinned",
-    "date": "2026-10-30"
+    "date": "2026-12-22"
   },
   "installers": [
     {
@@ -59,9 +59,9 @@
       ],
       "kind": "download",
       "format": "appimage",
-      "url": "https://github.com/storytold/deckcraft/releases/download/v0.12.0/deckcraft-0.12.0-linux-x86_64.AppImage",
-      "sha256": "296d3e6afc51667a863cb189c2c3972fee6b9c6416484cbe09b0de7f3876ea3a",
-      "version": "v0.12.0",
+      "url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-x86_64.AppImage",
+      "sha256": "55343fb3b2dcb1ffca35623b0f8321cdee59639edfad2c66a30bfba960058ed0",
+      "version": "v0.20.0",
       "github": {
         "repo": "storytold/deckcraft",
         "asset": "^deckcraft-[0-9][0-9A-Za-z.+-]*-linux-x86_64\\.AppImage$"
@@ -74,9 +74,9 @@
       ],
       "kind": "download",
       "format": "appimage",
-      "url": "https://github.com/storytold/deckcraft/releases/download/v0.12.0/deckcraft-0.12.0-linux-aarch64.AppImage",
-      "sha256": "7d24a225a515d969952500543fe91367a9560f488fb327c86b42f3ef690cb61c",
-      "version": "v0.12.0",
+      "url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-aarch64.AppImage",
+      "sha256": "c56caa0b4f183a27f5efa0168a446faacb47867f5cb153ae709fdbdc2e771f46",
+      "version": "v0.20.0",
       "github": {
         "repo": "storytold/deckcraft",
         "asset": "^deckcraft-[0-9][0-9A-Za-z.+-]*-linux-aarch64\\.AppImage$"
@@ -89,9 +89,9 @@
       ],
       "kind": "download",
       "format": "archive",
-      "url": "https://github.com/storytold/deckcraft/releases/download/v0.12.0/deckcraft-0.12.0-windows-x64-portable.zip",
-      "sha256": "3cffd4abee0b7f330ae406bc6fd33a74e3b7b5e7919ebc5d20faa77cef5b3bea",
-      "version": "v0.12.0",
+      "url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-windows-x64-portable.zip",
+      "sha256": "742230a2cc80460cac8346d91454e80bdde6b3d722055a517cf61ab8aa9e14b5",
+      "version": "v0.20.0",
       "github": {
         "repo": "storytold/deckcraft",
         "asset": "^deckcraft-[0-9][0-9A-Za-z.+-]*-windows-x64-portable\\.zip$"
@@ -105,9 +105,9 @@
       ],
       "kind": "download",
       "format": "archive",
-      "url": "https://github.com/storytold/deckcraft/releases/download/v0.12.0/deckcraft-0.12.0-windows-arm64-portable.zip",
-      "sha256": "d30dcb9375d9f32e1a251768f5cf21117714f71912572514b8245f31ce940110",
-      "version": "v0.12.0",
+      "url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-windows-arm64-portable.zip",
+      "sha256": "a4f4c7eeb41f7ea4262458579832d9f480efdaf8f53e1b30f8f2f3fd73411479",
+      "version": "v0.20.0",
       "github": {
         "repo": "storytold/deckcraft",
         "asset": "^deckcraft-[0-9][0-9A-Za-z.+-]*-windows-arm64-portable\\.zip$"
@@ -121,9 +121,9 @@
       ],
       "kind": "download",
       "format": "installer",
-      "url": "https://github.com/storytold/deckcraft/releases/download/v0.12.0/deckcraft-0.12.0-windows-x64.msi",
-      "sha256": "3bd12f8a0e351d2b4ec86378da2b5ba4082bfa9b37e52e43ef9e40e7ca2fc313",
-      "version": "v0.12.0",
+      "url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-windows-x64.msi",
+      "sha256": "4b0d6145aa062b7ad6343b4602b2cdfb3c35be062d22e39ff17f346062a84c56",
+      "version": "v0.20.0",
       "github": {
         "repo": "storytold/deckcraft",
         "asset": "^deckcraft-[0-9][0-9A-Za-z.+-]*-windows-x64\\.msi$"
@@ -133,9 +133,9 @@
       "platform": "macos",
       "kind": "download",
       "format": "installer",
-      "url": "https://github.com/storytold/deckcraft/releases/download/v0.12.0/deckcraft-0.12.0-macos-universal.dmg",
-      "sha256": "feb7e54543c136b349479746b60779cc5bf3e5d8b3d15838156ed16005d253d5",
-      "version": "v0.12.0",
+      "url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-macos-universal.dmg",
+      "sha256": "e820ee8f0d4cf938de1e759607a45e6361111c938eca1491c796d5825d6ead86",
+      "version": "v0.20.0",
       "github": {
         "repo": "storytold/deckcraft",
         "asset": "^deckcraft-[0-9][0-9A-Za-z.+-]*-macos-universal\\.dmg$"

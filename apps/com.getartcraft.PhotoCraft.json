@@ -47,7 +47,7 @@
   },
   "certified": {
     "level": "pinned",
-    "date": "2026-10-30"
+    "date": "2026-12-22"
   },
   "installers": [
     {
@@ -57,9 +57,9 @@
       ],
       "kind": "download",
       "format": "appimage",
-      "url": "https://github.com/storytold/photocraft/releases/download/v0.17.0/photocraft-0.17.0-linux-x86_64.AppImage",
-      "sha256": "ce77299f243534ac1d248aa81c9a9fd278ae407c024cb931e03931eb70be54af",
-      "version": "v0.17.0",
+      "url": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-linux-x86_64.AppImage",
+      "sha256": "997155e6c0eeec84b90011f5d2e409414d730b9e62dc17b203ffb18edcb899fa",
+      "version": "v0.24.6",
       "github": {
         "repo": "storytold/photocraft",
         "asset": "^photocraft-[0-9][0-9A-Za-z.+-]*-linux-x86_64\\.AppImage$"
@@ -72,9 +72,9 @@
       ],
       "kind": "download",
       "format": "appimage",
-      "url": "https://github.com/storytold/photocraft/releases/download/v0.17.0/photocraft-0.17.0-linux-aarch64.AppImage",
-      "sha256": "8f6f34dba1a68802a154139172d80e6a310759a78a75f02d39d5b26ccf3384eb",
-      "version": "v0.17.0",
+      "url": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-linux-aarch64.AppImage",
+      "sha256": "8a06033d0af3b3415565b05b4faa531b386301dc3454eb9b68e73825f921f840",
+      "version": "v0.24.6",
       "github": {
         "repo": "storytold/photocraft",
         "asset": "^photocraft-[0-9][0-9A-Za-z.+-]*-linux-aarch64\\.AppImage$"
@@ -87,9 +87,9 @@
       ],
       "kind": "download",
       "format": "archive",
-      "url": "https://github.com/storytold/photocraft/releases/download/v0.17.0/photocraft-0.17.0-windows-x64-portable.zip",
-      "sha256": "3453777af0a0b376bfea0d1ccf42bedcbe1c324e1836b50d6227b9e1d64a20ab",
-      "version": "v0.17.0",
+      "url": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-windows-x64-portable.zip",
+      "sha256": "1ea07afe59fc0e750f3d6bc529fce1834fe36f7985e214e160e84cbe6300b5eb",
+      "version": "v0.24.6",
       "github": {
         "repo": "storytold/photocraft",
         "asset": "^photocraft-[0-9][0-9A-Za-z.+-]*-windows-x64-portable\\.zip$"
@@ -103,9 +103,9 @@
       ],
       "kind": "download",
       "format": "archive",
-      "url": "https://github.com/storytold/photocraft/releases/download/v0.17.0/photocraft-0.17.0-windows-arm64-portable.zip",
-      "sha256": "fe0f621702ee723d51d771f245aed2de2e5111349bce524afc04a66efa1c2627",
-      "version": "v0.17.0",
+      "url": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-windows-arm64-portable.zip",
+      "sha256": "4097142edec8c9ac410a45528dcce4f19daaa99efde74b0f4d66ce4d2c6618cd",
+      "version": "v0.24.6",
       "github": {
         "repo": "storytold/photocraft",
         "asset": "^photocraft-[0-9][0-9A-Za-z.+-]*-windows-arm64-portable\\.zip$"
@@ -119,9 +119,9 @@
       ],
       "kind": "download",
       "format": "installer",
-      "url": "https://github.com/storytold/photocraft/releases/download/v0.17.0/photocraft-0.17.0-windows-x64.msi",
-      "sha256": "e309e48d26049f7f2ec65401c5da1899922456bdb7eb312be154c9f1490415e0",
-      "version": "v0.17.0",
+      "url": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-windows-x64.msi",
+      "sha256": "9a0b652b1088ef3a6f1b3fcea9db8c91bb4d6c5fa9e8a688c9e87dcbd150653d",
+      "version": "v0.24.6",
       "github": {
         "repo": "storytold/photocraft",
         "asset": "^photocraft-[0-9][0-9A-Za-z.+-]*-windows-x64\\.msi$"
@@ -131,9 +131,9 @@
       "platform": "macos",
       "kind": "download",
       "format": "installer",
-      "url": "https://github.com/storytold/photocraft/releases/download/v0.17.0/photocraft-0.17.0-macos-universal.dmg",
-      "sha256": "6e0903172a7440ce4e71002f5585ba4eff588fa3fc99b78cd9811180cabd5b80",
-      "version": "v0.17.0",
+      "url": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-macos-universal.dmg",
+      "sha256": "27374a348493300059273cac4b8f62ddc2d732b946b90bec42820eb6f80f2117",
+      "version": "v0.24.6",
       "github": {
         "repo": "storytold/photocraft",
         "asset": "^photocraft-[0-9][0-9A-Za-z.+-]*-macos-universal\\.dmg$"
