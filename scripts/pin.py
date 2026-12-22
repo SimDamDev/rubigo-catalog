@@ -38,7 +38,7 @@ def ordered(d, order):
 
 
 def request(url, accept="application/vnd.github+json"):
-    headers = {"User-Agent": "simdam-launcher-catalog", "Accept": accept}
+    headers = {"User-Agent": "rubigo-catalog", "Accept": accept}
     if url.startswith("https://api.github.com/") and os.environ.get("GITHUB_TOKEN"):
         headers["Authorization"] = "Bearer " + os.environ["GITHUB_TOKEN"]
     return urllib.request.urlopen(urllib.request.Request(url, headers=headers), timeout=60)

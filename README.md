@@ -1,9 +1,9 @@
-# simdam launcher catalog
+# Rubigo catalog
 
 **Fork of [pezzotto.ai launcher-catalog](https://github.com/pezzottoai/launcher-catalog), by Marco Montanari.**
 
 The catalog of open-source applications installed by
-[simdam launcher](https://github.com/SimDamDev/simdam-launcher). Some of them imitate a
+[Rubigo](https://github.com/SimDamDev/rubigo). Some of them imitate a
 closed-source original; for those, the grade comes from [pezzotto.ai](https://pezzotto.ai).
 Each application is one JSON file in `apps/`; topics live in `topics.json`. CI validates every
 file and publishes the merged `index.json` together with its minisign signature, which is what
@@ -14,9 +14,6 @@ versions fall behind upstream (PhotoCraft v0.17.0 against v0.23.1, for example).
 keeps them current.
 
 Work happens on a private Forgejo instance. This GitHub repository is a push mirror of it.
-
-**Current state:** `index.json` is still the pezzotto.ai index, signed with the pezzotto.ai
-key (`keys/pezzotto-launcher-catalog.pub`). Our own key and an updated index come next.
 
 ## Inclusion rules
 
@@ -118,28 +115,27 @@ is pinned, the script adds
 ```
 
 and CI refuses a certified app that loses a pin. The launcher shows the pin in the app details,
-and in strict mode (`--strict` or `SIMDAM_LAUNCHER_STRICT=1`) it installs only pinned
+and in strict mode (`--strict` or `RUBIGO_STRICT=1`) it installs only pinned
 downloads. The weekly CI run reports pins that fell behind upstream; refresh them with
 `scripts/pin.py` (one app: `scripts/pin.py <id>`) and open a pull request.
 
 ## Signed index
 
-CI signs `index.json` with the catalog key and publishes `index.json.minisig` beside it. The
+The forge signs `index.json` with the catalog key and publishes `index.json.minisig` beside it. The
 launcher embeds the public key and refuses an index whose signature is missing or does not
 verify, so a mirror, a proxy or a hijacked DNS entry cannot feed it a different catalog. The
 signature is standard [minisign](https://jedisct1.github.io/minisign/):
 
 ```sh
-minisign -Vm index.json -p keys/pezzotto-launcher-catalog.pub
+minisign -Vm index.json -p keys/rubigo-catalog.pub
 # or, with no tools beyond Python:
-python scripts/sign_index.py verify --pub keys/pezzotto-launcher-catalog.pub index.json
+python scripts/sign_index.py verify --pub keys/rubigo-catalog.pub index.json
 ```
 
-Public key: [`keys/pezzotto-launcher-catalog.pub`](keys/pezzotto-launcher-catalog.pub). The
-private key is an Ed25519 key in PEM form (`openssl genpkey -algorithm ed25519`), stored only in
-the `CATALOG_SIGNING_KEY` repository secret. To rotate it: generate a new key, run
-`scripts/sign_index.py pubkey --key new.pem > keys/pezzotto-launcher-catalog.pub`, update the
-secret, and ship a launcher release with the new `CATALOG_PUBLIC_KEY`.
+Public key: [`keys/rubigo-catalog.pub`](keys/rubigo-catalog.pub). The private key is an Ed25519
+key, stored only in the maintainer's password vault and in the `CATALOG_SIGNING_KEY` secret of
+the forge; GitHub never has it, it only verifies. To rotate it: generate a new key, replace the
+public key file and the secret, and ship a Rubigo release with the new `CATALOG_PUBLIC_KEY`.
 
 ## Adding an application
 

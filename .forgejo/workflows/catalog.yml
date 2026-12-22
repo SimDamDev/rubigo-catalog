@@ -1,0 +1,89 @@
+# Checks the manifests on every pull request; on main, rebuilds, signs and publishes index.json.
+# The signing key lives only in the CATALOG_SIGNING_KEY secret of the forge (simdam/rubigo#6).
+# It is given to one step, of a job that runs on main only. No third-party action is used.
+# GitHub is a push mirror: it publishes what is signed here and only verifies it.
+name: catalog
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+concurrency:
+  group: catalog-${{ github.ref }}
+
+env:
+  GIT_TERMINAL_PROMPT: "0"
+  PYTHONUNBUFFERED: "1"
+
+jobs:
+  check:
+    if: github.event_name == 'pull_request'
+    runs-on: rubigo
+    timeout-minutes: 10
+    steps:
+      - name: Clone
+        env:
+          JETON_JOB: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -eu
+          export GIT_CONFIG_COUNT=2 GIT_CONFIG_KEY_0=http.extraheader GIT_CONFIG_KEY_1=http.proactiveAuth GIT_CONFIG_VALUE_1=none
+          GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$JETON_JOB" | base64 -w0)"
+          export GIT_CONFIG_VALUE_0
+          git clone --quiet "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY.git" repo
+          cd repo
+          git fetch --quiet origin "$GITHUB_SHA"
+          git checkout --quiet --detach "$GITHUB_SHA"
+      - name: Validate the manifests and build the index
+        run: cd repo && python scripts/build_index.py --enrich
+
+  publish:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: rubigo
+    timeout-minutes: 10
+    steps:
+      - name: Clone
+        env:
+          JETON_JOB: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -eu
+          export GIT_CONFIG_COUNT=2 GIT_CONFIG_KEY_0=http.extraheader GIT_CONFIG_KEY_1=http.proactiveAuth GIT_CONFIG_VALUE_1=none
+          GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$JETON_JOB" | base64 -w0)"
+          export GIT_CONFIG_VALUE_0
+          git clone --quiet "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY.git" repo
+          cd repo
+          git checkout --quiet --detach "$GITHUB_SHA"
+      - name: Validate the manifests and build the index
+        run: cd repo && python scripts/build_index.py --enrich
+      - name: Sign index.json
+        env:
+          CATALOG_SIGNING_KEY: ${{ secrets.CATALOG_SIGNING_KEY }}
+        run: |
+          set -eu
+          cd repo
+          if python scripts/sign_index.py verify --pub keys/rubigo-catalog.pub index.json; then
+            echo "index.json already carries a valid signature, keeping it"
+          else
+            python scripts/sign_index.py sign index.json
+          fi
+      - name: Verify with the reference minisign tool and with our own verifier
+        run: |
+          set -eu
+          cd repo
+          minisign -Vm index.json -p keys/rubigo-catalog.pub
+          python scripts/sign_index.py verify --pub keys/rubigo-catalog.pub index.json
+      - name: Publish index.json and its signature
+        env:
+          JETON_JOB: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -eu
+          cd repo
+          git add index.json index.json.minisig
+          if git diff --cached --quiet; then echo "nothing to publish"; exit 0; fi
+          git -c user.name="rubigo-catalog robot" -c user.email="noreply@users.noreply.github.com" \
+            commit --quiet -m "Rebuild and sign index.json"
+          export GIT_CONFIG_COUNT=2 GIT_CONFIG_KEY_0=http.extraheader GIT_CONFIG_KEY_1=http.proactiveAuth GIT_CONFIG_VALUE_1=none
+          GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$JETON_JOB" | base64 -w0)"
+          export GIT_CONFIG_VALUE_0
+          # Refused when main moved meanwhile: the run of the newer commit publishes instead.
+          git push --quiet origin HEAD:refs/heads/main

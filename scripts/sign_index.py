@@ -6,7 +6,7 @@ not verify, so a mirror, a CDN or a hijacked DNS entry cannot feed it a differen
 Signatures are standard minisign (https://jedisct1.github.io/minisign/), so anyone can
 check them with the minisign tool as well:
 
-  minisign -Vm index.json -p keys/pezzotto-launcher-catalog.pub
+  minisign -Vm index.json -p keys/rubigo-catalog.pub
 
 Usage:
   scripts/sign_index.py pubkey  --key KEY.pem                 # print the minisign public key file
@@ -235,12 +235,12 @@ def main():
     sub.required = True
     p = sub.add_parser("pubkey")
     p.add_argument("--key")
-    p.add_argument("--comment", default="simdam launcher catalog signing key")
+    p.add_argument("--comment", default="Rubigo catalog signing key")
     p.set_defaults(fn=pubkey)
     p = sub.add_parser("sign")
     p.add_argument("--key")
     p.add_argument("--out")
-    p.add_argument("--comment", default="simdam launcher catalog")
+    p.add_argument("--comment", default="Rubigo catalog")
     p.add_argument("file", nargs="?", default="index.json")
     p.set_defaults(fn=sign)
     p = sub.add_parser("verify")

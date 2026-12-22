@@ -44,7 +44,7 @@ def repo_key(url):
 
 def load_clones(source):
     if source.startswith(("http://", "https://")):
-        req = urllib.request.Request(source, headers={"User-Agent": "simdam-launcher-catalog"})
+        req = urllib.request.Request(source, headers={"User-Agent": "rubigo-catalog"})
         with urllib.request.urlopen(req, timeout=30) as r:
             return json.load(r)
     return json.loads(pathlib.Path(source).read_text(encoding="utf-8"))
