@@ -1,64 +1,29 @@
+# This repository is a push mirror. index.json is built and signed on the forge; here we only
+# check: the signature, the manifests against the live sources, and the pins behind upstream.
 name: catalog
 on:
   push:
     branches: [main]
-  pull_request:
   schedule:
     - cron: "17 4 * * 1"   # weekly: catch packages renamed or removed upstream, and pins behind upstream
   workflow_dispatch:
 permissions:
-  contents: write
+  contents: read
 jobs:
-  validate:
+  verify:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
-          python-version: "3.12"
-      - run: pip install jsonschema
-      - name: Validate (schema + remote ids) and build index.json
+          persist-credentials: false
+      - name: Verify the signature
+        run: python3 scripts/sign_index.py verify --pub keys/rubigo-catalog.pub index.json
+      - run: python3 -m pip install jsonschema==4.23.0
+      - name: Validate the manifests (schema + remote ids)
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python scripts/build_index.py --check-remote --enrich
+        run: python3 scripts/build_index.py --check --check-remote
       - name: Report pins behind the latest upstream release
-        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python scripts/pin.py --check || echo "::warning::pins are behind upstream; run scripts/pin.py and open a pull request"
-      - name: Report manifests out of step with the pezzotto.ai stall
-        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
-        run: python scripts/pezzotto_sync.py --check || echo "::warning::the stall changed its verdict; run scripts/pezzotto_sync.py and open a pull request"
-      - name: Sign index.json
-        if: github.event_name != 'pull_request'
-        env:
-          CATALOG_SIGNING_KEY: ${{ secrets.CATALOG_SIGNING_KEY }}
-        run: |
-          if git diff --quiet index.json && [ -f index.json.minisig ]; then
-            echo "index.json unchanged, keeping its signature"
-          else
-            if [ -z "$CATALOG_SIGNING_KEY" ]; then
-              # simdam fork: no signing key on this repository yet. Keep the published
-              # index.json and its signature, never publish an unsigned rebuild.
-              echo "::warning::CATALOG_SIGNING_KEY is not set: keeping the published index.json and its signature"
-              git checkout -- index.json
-            else
-              python scripts/sign_index.py sign index.json
-            fi
-          fi
-      - name: Verify the signature (reference minisign tool and our own verifier)
-        if: github.event_name != 'pull_request'
-        run: |
-          sudo apt-get update -q && sudo apt-get install -y -q minisign
-          minisign -Vm index.json -p keys/pezzotto-launcher-catalog.pub
-          python scripts/sign_index.py verify --pub keys/pezzotto-launcher-catalog.pub index.json
-      - name: Publish index.json and its signature
-        if: github.event_name != 'pull_request'
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add index.json index.json.minisig
-          if ! git diff --cached --quiet; then
-            git commit -m "Rebuild and sign index.json"
-            git push
-          fi
+        run: python3 scripts/pin.py --check || echo "::warning::pins are behind upstream"
