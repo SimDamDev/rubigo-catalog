@@ -49,7 +49,7 @@
   },
   "certified": {
     "level": "pinned",
-    "date": "2026-10-30"
+    "date": "2026-12-22"
   },
   "installers": [
     {
@@ -59,9 +59,9 @@
       ],
       "kind": "download",
       "format": "appimage",
-      "url": "https://github.com/storytold/gridcraft/releases/download/v0.13.0/gridcraft-0.13.0-linux-x86_64.AppImage",
-      "sha256": "2a87c3794cb2a7d0242a51c7695883b8beae51a7c5fac589a7d58dde1958b385",
-      "version": "v0.13.0",
+      "url": "https://github.com/storytold/gridcraft/releases/download/v0.20.0/gridcraft-0.20.0-linux-x86_64.AppImage",
+      "sha256": "1dbbf8f11a7a3af6dff2b7d094107a26e2ff2a5014d5fb9a9553707c0f1d2235",
+      "version": "v0.20.0",
       "github": {
         "repo": "storytold/gridcraft",
         "asset": "^gridcraft-[0-9][0-9A-Za-z.+-]*-linux-x86_64\\.AppImage$"
@@ -74,9 +74,9 @@
       ],
       "kind": "download",
       "format": "appimage",
-      "url": "https://github.com/storytold/gridcraft/releases/download/v0.13.0/gridcraft-0.13.0-linux-aarch64.AppImage",
-      "sha256": "33f3d28a237bea204203ef0576f835facfa7e10910ce502886bf8f5b434cbb7b",
-      "version": "v0.13.0",
+      "url": "https://github.com/storytold/gridcraft/releases/download/v0.20.0/gridcraft-0.20.0-linux-aarch64.AppImage",
+      "sha256": "28444fb0f0ab3bc6e511abf53e15d38f442c53f1f77c740ea2d7c012deec34af",
+      "version": "v0.20.0",
       "github": {
         "repo": "storytold/gridcraft",
         "asset": "^gridcraft-[0-9][0-9A-Za-z.+-]*-linux-aarch64\\.AppImage$"
@@ -89,9 +89,9 @@
       ],
       "kind": "download",
       "format": "archive",
-      "url": "https://github.com/storytold/gridcraft/releases/download/v0.13.0/gridcraft-0.13.0-windows-x64-portable.zip",
-      "sha256": "ff184e31ceb9284cbbb6c7ade71ac968d930c0dab1ca9de1147a1358a83bd8fd",
-      "version": "v0.13.0",
+      "url": "https://github.com/storytold/gridcraft/releases/download/v0.20.0/gridcraft-0.20.0-windows-x64-portable.zip",
+      "sha256": "947fc02b71b3b9a7ee69fa4e3f3c769427349f2e2da588a2c06bf471021563ca",
+      "version": "v0.20.0",
       "github": {
         "repo": "storytold/gridcraft",
         "asset": "^gridcraft-[0-9][0-9A-Za-z.+-]*-windows-x64-portable\\.zip$"
@@ -105,9 +105,9 @@
       ],
       "kind": "download",
       "format": "archive",
-      "url": "https://github.com/storytold/gridcraft/releases/download/v0.13.0/gridcraft-0.13.0-windows-arm64-portable.zip",
-      "sha256": "dfad485e8eef819a649c39f0ba0223c5315a9194ed8bbed113ae02547a0341df",
-      "version": "v0.13.0",
+      "url": "https://github.com/storytold/gridcraft/releases/download/v0.20.0/gridcraft-0.20.0-windows-arm64-portable.zip",
+      "sha256": "d938a30165695ae4a632c2bc0cc3ca5e39e43b0e63089879ce097d6415619855",
+      "version": "v0.20.0",
       "github": {
         "repo": "storytold/gridcraft",
         "asset": "^gridcraft-[0-9][0-9A-Za-z.+-]*-windows-arm64-portable\\.zip$"
@@ -121,9 +121,9 @@
       ],
       "kind": "download",
       "format": "installer",
-      "url": "https://github.com/storytold/gridcraft/releases/download/v0.13.0/gridcraft-0.13.0-windows-x64.msi",
-      "sha256": "48acede0009eaf15ddced187c2143043d87e8e882d1ee0eb1e52e9ac7ecab1b2",
-      "version": "v0.13.0",
+      "url": "https://github.com/storytold/gridcraft/releases/download/v0.20.0/gridcraft-0.20.0-windows-x64.msi",
+      "sha256": "1c257edf62fad88e4bf0a737e22a635230b9181cb4452725c0aeb69c4e7e388d",
+      "version": "v0.20.0",
       "github": {
         "repo": "storytold/gridcraft",
         "asset": "^gridcraft-[0-9][0-9A-Za-z.+-]*-windows-x64\\.msi$"
@@ -133,9 +133,9 @@
       "platform": "macos",
       "kind": "download",
       "format": "installer",
-      "url": "https://github.com/storytold/gridcraft/releases/download/v0.13.0/gridcraft-0.13.0-macos-universal.dmg",
-      "sha256": "67b6a023b465edf85ef5a309d49a6b00a085e3ea3dc9dddc0060996b38515168",
-      "version": "v0.13.0",
+      "url": "https://github.com/storytold/gridcraft/releases/download/v0.20.0/gridcraft-0.20.0-macos-universal.dmg",
+      "sha256": "219bb77ca8dcd1a32d05db241c3ffef5dcfa263740c53dbdd44a235e4c59a098",
+      "version": "v0.20.0",
       "github": {
         "repo": "storytold/gridcraft",
         "asset": "^gridcraft-[0-9][0-9A-Za-z.+-]*-macos-universal\\.dmg$"

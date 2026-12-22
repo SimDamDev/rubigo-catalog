@@ -50,7 +50,7 @@
   },
   "certified": {
     "level": "pinned",
-    "date": "2026-10-30"
+    "date": "2026-12-22"
   },
   "installers": [
     {
@@ -60,9 +60,9 @@
       ],
       "kind": "download",
       "format": "appimage",
-      "url": "https://github.com/storytold/designcraft/releases/download/v0.14.0/designcraft-0.14.0-linux-x86_64.AppImage",
-      "sha256": "c7b9a4b760e4c94b05fde4cd1c266823a736bc3fa507150cff0dc1920edfc28e",
-      "version": "v0.14.0",
+      "url": "https://github.com/storytold/designcraft/releases/download/v0.23.0/designcraft-0.23.0-linux-x86_64.AppImage",
+      "sha256": "b654d12d032decf5a33d5ed9a06dd8843bf966318c1c712d74fc5b55cbd80d26",
+      "version": "v0.23.0",
       "github": {
         "repo": "storytold/designcraft",
         "asset": "^designcraft-[0-9][0-9A-Za-z.+-]*-linux-x86_64\\.AppImage$"
@@ -75,9 +75,9 @@
       ],
       "kind": "download",
       "format": "appimage",
-      "url": "https://github.com/storytold/designcraft/releases/download/v0.14.0/designcraft-0.14.0-linux-aarch64.AppImage",
-      "sha256": "aa342edb6543487290e81a63d61fd3c31fc038875f77e2c786d84419cb45d045",
-      "version": "v0.14.0",
+      "url": "https://github.com/storytold/designcraft/releases/download/v0.23.0/designcraft-0.23.0-linux-aarch64.AppImage",
+      "sha256": "babe958b40677412472bba0bb2171d231bbc7d5ff4681c5d31032e666deadc48",
+      "version": "v0.23.0",
       "github": {
         "repo": "storytold/designcraft",
         "asset": "^designcraft-[0-9][0-9A-Za-z.+-]*-linux-aarch64\\.AppImage$"
@@ -90,9 +90,9 @@
       ],
       "kind": "download",
       "format": "archive",
-      "url": "https://github.com/storytold/designcraft/releases/download/v0.14.0/designcraft-0.14.0-windows-x64-portable.zip",
-      "sha256": "4e06b9f60fa98326902994cc76945f1cd0c331b64f66b2a685b05da5db120eed",
-      "version": "v0.14.0",
+      "url": "https://github.com/storytold/designcraft/releases/download/v0.23.0/designcraft-0.23.0-windows-x64-portable.zip",
+      "sha256": "e03b9799bfb778c29c17e7fa39c3763095597701bc243fd988bfda85900a0f47",
+      "version": "v0.23.0",
       "github": {
         "repo": "storytold/designcraft",
         "asset": "^designcraft-[0-9][0-9A-Za-z.+-]*-windows-x64-portable\\.zip$"
@@ -106,9 +106,9 @@
       ],
       "kind": "download",
       "format": "archive",
-      "url": "https://github.com/storytold/designcraft/releases/download/v0.14.0/designcraft-0.14.0-windows-arm64-portable.zip",
-      "sha256": "da3cfc290be9a35adc849c5eae634e93285524adf8f197d5e8d107c9531d3ea6",
-      "version": "v0.14.0",
+      "url": "https://github.com/storytold/designcraft/releases/download/v0.23.0/designcraft-0.23.0-windows-arm64-portable.zip",
+      "sha256": "ad6470e9e3d35bf55ab3f0e5b17f9cb631ef3885b40b7274517811b0e7a2adf0",
+      "version": "v0.23.0",
       "github": {
         "repo": "storytold/designcraft",
         "asset": "^designcraft-[0-9][0-9A-Za-z.+-]*-windows-arm64-portable\\.zip$"
@@ -122,9 +122,9 @@
       ],
       "kind": "download",
       "format": "installer",
-      "url": "https://github.com/storytold/designcraft/releases/download/v0.14.0/designcraft-0.14.0-windows-x64.msi",
-      "sha256": "d55165f6adada74a5129b824132bbb516803cb1d04ad6d8b9e65f6d0b1cfd2f1",
-      "version": "v0.14.0",
+      "url": "https://github.com/storytold/designcraft/releases/download/v0.23.0/designcraft-0.23.0-windows-x64.msi",
+      "sha256": "566a9769d2fe9df6b763240d0b618a961f293245331d195cc0a7a5674e930591",
+      "version": "v0.23.0",
       "github": {
         "repo": "storytold/designcraft",
         "asset": "^designcraft-[0-9][0-9A-Za-z.+-]*-windows-x64\\.msi$"
@@ -134,9 +134,9 @@
       "platform": "macos",
       "kind": "download",
       "format": "installer",
-      "url": "https://github.com/storytold/designcraft/releases/download/v0.14.0/designcraft-0.14.0-macos-universal.dmg",
-      "sha256": "9392fb563de06da2eca48791a40f812f721103697362015659b3ff7577e7b081",
-      "version": "v0.14.0",
+      "url": "https://github.com/storytold/designcraft/releases/download/v0.23.0/designcraft-0.23.0-macos-universal.dmg",
+      "sha256": "6a9480ac3f2366fb10fc6c6adfa3df12ffe99981cd3c44d817b0a47e52bd2a75",
+      "version": "v0.23.0",
       "github": {
         "repo": "storytold/designcraft",
         "asset": "^designcraft-[0-9][0-9A-Za-z.+-]*-macos-universal\\.dmg$"

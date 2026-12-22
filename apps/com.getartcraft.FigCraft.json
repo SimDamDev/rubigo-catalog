@@ -23,7 +23,7 @@
   ],
   "certified": {
     "level": "pinned",
-    "date": "2026-10-30"
+    "date": "2026-12-22"
   },
   "installers": [
     {
@@ -33,9 +33,9 @@
       ],
       "kind": "download",
       "format": "appimage",
-      "url": "https://github.com/storytold/figcraft/releases/download/v0.12.1/figcraft-0.12.1-linux-x86_64.AppImage",
-      "sha256": "c52be046d7bea73790f3584ffca6ec7935df229adce8f8e483b03242ee2aab1f",
-      "version": "v0.12.1",
+      "url": "https://github.com/storytold/figcraft/releases/download/v0.21.0/figcraft-0.21.0-linux-x86_64.AppImage",
+      "sha256": "cbba42e6f9173c68e76dbbfbc1ea08e0be9736191b876353ae39e96e0e441e27",
+      "version": "v0.21.0",
       "github": {
         "repo": "storytold/figcraft",
         "asset": "^figcraft-[0-9][0-9A-Za-z.+-]*-linux-x86_64\\.AppImage$"
@@ -48,9 +48,9 @@
       ],
       "kind": "download",
       "format": "appimage",
-      "url": "https://github.com/storytold/figcraft/releases/download/v0.12.1/figcraft-0.12.1-linux-aarch64.AppImage",
-      "sha256": "376bfefe6e596775287ca29df1e437d43891d954559a5b6ed372e60cf28ffa60",
-      "version": "v0.12.1",
+      "url": "https://github.com/storytold/figcraft/releases/download/v0.21.0/figcraft-0.21.0-linux-aarch64.AppImage",
+      "sha256": "e8bac0bab653cc81373a27d200c069a3577abee1a5b68d05b86f3e9f5dfe5d84",
+      "version": "v0.21.0",
       "github": {
         "repo": "storytold/figcraft",
         "asset": "^figcraft-[0-9][0-9A-Za-z.+-]*-linux-aarch64\\.AppImage$"
@@ -63,9 +63,9 @@
       ],
       "kind": "download",
       "format": "archive",
-      "url": "https://github.com/storytold/figcraft/releases/download/v0.12.1/figcraft-0.12.1-windows-x64-portable.zip",
-      "sha256": "d6a8c2f0e7a4ad1f82493ebc6acfbc9cf9c296dac14787fbfb2878d012a8670d",
-      "version": "v0.12.1",
+      "url": "https://github.com/storytold/figcraft/releases/download/v0.21.0/figcraft-0.21.0-windows-x64-portable.zip",
+      "sha256": "a0ba90562c0c6da8fed9af85f46ecf089701b22d29655f084de6756af457b109",
+      "version": "v0.21.0",
       "github": {
         "repo": "storytold/figcraft",
         "asset": "^figcraft-[0-9][0-9A-Za-z.+-]*-windows-x64-portable\\.zip$"
@@ -79,9 +79,9 @@
       ],
       "kind": "download",
       "format": "archive",
-      "url": "https://github.com/storytold/figcraft/releases/download/v0.12.1/figcraft-0.12.1-windows-arm64-portable.zip",
-      "sha256": "d4f317d68c9887e38e048c974ecc65679345186f28689b19c3b3d161c157326e",
-      "version": "v0.12.1",
+      "url": "https://github.com/storytold/figcraft/releases/download/v0.21.0/figcraft-0.21.0-windows-arm64-portable.zip",
+      "sha256": "a8750976bcbec70f668fe59d2e666ce3a68b09e589c1ee3d655f72ce1f3afcd9",
+      "version": "v0.21.0",
       "github": {
         "repo": "storytold/figcraft",
         "asset": "^figcraft-[0-9][0-9A-Za-z.+-]*-windows-arm64-portable\\.zip$"
@@ -95,9 +95,9 @@
       ],
       "kind": "download",
       "format": "installer",
-      "url": "https://github.com/storytold/figcraft/releases/download/v0.12.1/figcraft-0.12.1-windows-x64.msi",
-      "sha256": "0538b5044b215a19df8fa880607f104f4653b4c0cbc850de1e69eca856f5f8f1",
-      "version": "v0.12.1",
+      "url": "https://github.com/storytold/figcraft/releases/download/v0.21.0/figcraft-0.21.0-windows-x64.msi",
+      "sha256": "7bf1e0b98f3bf5708c5dfaef585af6339636428575d1255351f296e03ea04db3",
+      "version": "v0.21.0",
       "github": {
         "repo": "storytold/figcraft",
         "asset": "^figcraft-[0-9][0-9A-Za-z.+-]*-windows-x64\\.msi$"
@@ -107,9 +107,9 @@
       "platform": "macos",
       "kind": "download",
       "format": "installer",
-      "url": "https://github.com/storytold/figcraft/releases/download/v0.12.1/figcraft-0.12.1-macos-universal.dmg",
-      "sha256": "e843212fb1b4c6ed565bcf954dce7ac5ca6038daa430f58e232e628045e841f9",
-      "version": "v0.12.1",
+      "url": "https://github.com/storytold/figcraft/releases/download/v0.21.0/figcraft-0.21.0-macos-universal.dmg",
+      "sha256": "54dc8c49ae2e1231790d39db819ff59cfec293ee71fae25098b61b2ff1ee4fd4",
+      "version": "v0.21.0",
       "github": {
         "repo": "storytold/figcraft",
         "asset": "^figcraft-[0-9][0-9A-Za-z.+-]*-macos-universal\\.dmg$"
