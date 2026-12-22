@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated": "2026-12-22T20:57:29Z",
+ "generated": "2026-12-22T22:41:45Z",
  "topics": [
   {
    "id": "graphics",
@@ -87,7 +87,7 @@
    ],
    "certified": {
     "level": "pinned",
-    "date": "2026-10-30"
+    "date": "2026-12-22"
    },
    "installers": [
     {
@@ -97,9 +97,9 @@
      ],
      "kind": "download",
      "format": "installer",
-     "url": "https://github.com/storytold/artcraft/releases/download/artcraft-v0.41.0/ArtCraft_0.41.0_x64-setup.exe",
-     "sha256": "cb15da474ae36a7a7f930a6e9916be2794e7cc84c3340b531c38eabc82f4363e",
-     "version": "artcraft-v0.41.0",
+     "url": "https://github.com/storytold/artcraft/releases/download/artcraft-v0.41.1/ArtCraft_0.41.1_x64-setup.exe",
+     "sha256": "fb80cad705a182fdd7bbc17bb2bd34f1bd74561c539d97e69ba6143b616ab038",
+     "version": "artcraft-v0.41.1",
      "github": {
       "repo": "storytold/artcraft",
       "asset": "^ArtCraft_[0-9.]+_x64-setup\\.exe$"
@@ -109,9 +109,9 @@
      "platform": "macos",
      "kind": "download",
      "format": "installer",
-     "url": "https://github.com/storytold/artcraft/releases/download/artcraft-v0.41.0/ArtCraft_0.41.0_universal.dmg",
-     "sha256": "3cf1df2e56345e603c5d0180e5b563dd5eca25d9e3c3959d9554012f510916c1",
-     "version": "artcraft-v0.41.0",
+     "url": "https://github.com/storytold/artcraft/releases/download/artcraft-v0.41.1/ArtCraft_0.41.1_universal.dmg",
+     "sha256": "89009b8983d88919481ac936e2ada0409dff0e0fc73f487cce3e7324699866a6",
+     "version": "artcraft-v0.41.1",
      "github": {
       "repo": "storytold/artcraft",
       "asset": "^ArtCraft_[0-9.]+_universal\\.dmg$"
@@ -140,7 +140,7 @@
    ],
    "certified": {
     "level": "pinned",
-    "date": "2026-10-30"
+    "date": "2026-12-22"
    },
    "installers": [
     {
@@ -150,9 +150,9 @@
      ],
      "kind": "download",
      "format": "appimage",
-     "url": "https://github.com/storytold/craft-launcher/releases/download/v0.10.0/artcraft-launcher-0.10.0-linux-x86_64.AppImage",
-     "sha256": "2c7f3f9c73dd944531df073ea6e800cff5ba9d533d00ff1f0015470ef17412ad",
-     "version": "v0.10.0",
+     "url": "https://github.com/storytold/craft-launcher/releases/download/v0.21.1/artcraft-launcher-0.21.1-linux-x86_64.AppImage",
+     "sha256": "a16262f3e4c67d86accc8cedb8b3eb5b4f73a9ce3ef088466668ccbc5785daab",
+     "version": "v0.21.1",
      "github": {
       "repo": "storytold/craft-launcher",
       "asset": "^artcraft-launcher-[0-9][0-9A-Za-z.+-]*-linux-x86_64\\.AppImage$"
@@ -165,9 +165,9 @@
      ],
      "kind": "download",
      "format": "appimage",
-     "url": "https://github.com/storytold/craft-launcher/releases/download/v0.10.0/artcraft-launcher-0.10.0-linux-aarch64.AppImage",
-     "sha256": "03f41265b68f22cefa7fbb7de2e3c635fd2a15592c846c466af99acce3666cb1",
-     "version": "v0.10.0",
+     "url": "https://github.com/storytold/craft-launcher/releases/download/v0.21.1/artcraft-launcher-0.21.1-linux-aarch64.AppImage",
+     "sha256": "d76d87640388b9c1e87435213ad808c035901547887981aa70faf2bfc6a2a422",
+     "version": "v0.21.1",
      "github": {
       "repo": "storytold/craft-launcher",
       "asset": "^artcraft-launcher-[0-9][0-9A-Za-z.+-]*-linux-aarch64\\.AppImage$"
@@ -180,9 +180,9 @@
      ],
      "kind": "download",
      "format": "archive",
-     "url": "https://github.com/storytold/craft-launcher/releases/download/v0.10.0/artcraft-launcher-0.10.0-windows-x64-portable.zip",
-     "sha256": "935772606b8b181d926f77fb466b855610f0933ca2157758d94ed742e9233fd7",
-     "version": "v0.10.0",
+     "url": "https://github.com/storytold/craft-launcher/releases/download/v0.21.1/artcraft-launcher-0.21.1-windows-x64-portable.zip",
+     "sha256": "fce68d394950a1974157e790065cb7551ae673eb1e3c005a25bae2ff30941d7e",
+     "version": "v0.21.1",
      "github": {
       "repo": "storytold/craft-launcher",
       "asset": "^artcraft-launcher-[0-9][0-9A-Za-z.+-]*-windows-x64-portable\\.zip$"
@@ -196,9 +196,9 @@
      ],
      "kind": "download",
      "format": "archive",
-     "url": "https://github.com/storytold/craft-launcher/releases/download/v0.10.0/artcraft-launcher-0.10.0-windows-arm64-portable.zip",
-     "sha256": "0c38d2a419d9c61f2aa8cd4defb993522111412bba2e806b88801e11316d8dd5",
-     "version": "v0.10.0",
+     "url": "https://github.com/storytold/craft-launcher/releases/download/v0.21.1/artcraft-launcher-0.21.1-windows-arm64-portable.zip",
+     "sha256": "833cf61b8da6b803142172e76c60cb43c39bbfaed2bd2f322c71368df0d9f36c",
+     "version": "v0.21.1",
      "github": {
       "repo": "storytold/craft-launcher",
       "asset": "^artcraft-launcher-[0-9][0-9A-Za-z.+-]*-windows-arm64-portable\\.zip$"
@@ -212,9 +212,9 @@
      ],
      "kind": "download",
      "format": "installer",
-     "url": "https://github.com/storytold/craft-launcher/releases/download/v0.10.0/artcraft-launcher-0.10.0-windows-x64.msi",
-     "sha256": "48b2353becdfc42728b0492bc4f838aa4d63508a1a022aaff22438bdefde73f6",
-     "version": "v0.10.0",
+     "url": "https://github.com/storytold/craft-launcher/releases/download/v0.21.1/artcraft-launcher-0.21.1-windows-x64.msi",
+     "sha256": "8712e188b4ddbe1ca01c8a5555ca824dc6a53638b1fd7d372a838adcb5fa3ac6",
+     "version": "v0.21.1",
      "github": {
       "repo": "storytold/craft-launcher",
       "asset": "^artcraft-launcher-[0-9][0-9A-Za-z.+-]*-windows-x64\\.msi$"
@@ -224,9 +224,9 @@
      "platform": "macos",
      "kind": "download",
      "format": "installer",
-     "url": "https://github.com/storytold/craft-launcher/releases/download/v0.10.0/artcraft-launcher-0.10.0-macos-universal.dmg",
-     "sha256": "f05856049eb098140dfa303587e65b9c6db2e44f096adcfe44d870d780961aae",
-     "version": "v0.10.0",
+     "url": "https://github.com/storytold/craft-launcher/releases/download/v0.21.1/artcraft-launcher-0.21.1-macos-universal.dmg",
+     "sha256": "30a5c41cf992256277824f146da0efa2d98535b005d65f6f77d6d6a167bf11ea",
+     "version": "v0.21.1",
      "github": {
       "repo": "storytold/craft-launcher",
       "asset": "^artcraft-launcher-[0-9][0-9A-Za-z.+-]*-macos-universal\\.dmg$"
@@ -334,7 +334,7 @@
    ],
    "certified": {
     "level": "pinned",
-    "date": "2026-10-30"
+    "date": "2026-12-22"
    },
    "installers": [
     {
@@ -344,9 +344,9 @@
      ],
      "kind": "download",
      "format": "appimage",
-     "url": "https://github.com/storytold/cadcraft/releases/download/v0.14.0/cadcraft-0.14.0-linux-x86_64.AppImage",
-     "sha256": "d054e5769ee18134698d0773476871cadd89491a91523c3eb258a82626bb99e7",
-     "version": "v0.14.0",
+     "url": "https://github.com/storytold/cadcraft/releases/download/v0.22.1/cadcraft-0.22.1-linux-x86_64.AppImage",
+     "sha256": "29bb67253e8ca5e07b608455a26ea62a92d6a3ef1dfa00711d3669ee6b4ac8fb",
+     "version": "v0.22.1",
      "github": {
       "repo": "storytold/cadcraft",
       "asset": "^cadcraft-[0-9][0-9A-Za-z.+-]*-linux-x86_64\\.AppImage$"
@@ -359,9 +359,9 @@
      ],
      "kind": "download",
      "format": "appimage",
-     "url": "https://github.com/storytold/cadcraft/releases/download/v0.14.0/cadcraft-0.14.0-linux-aarch64.AppImage",
-     "sha256": "1c09e2f8db7bbe6b709d0a5eca607e753fcb266b54e8fa83b7e7c03f9ac94bfc",
-     "version": "v0.14.0",
+     "url": "https://github.com/storytold/cadcraft/releases/download/v0.22.1/cadcraft-0.22.1-linux-aarch64.AppImage",
+     "sha256": "310128cc6eb73720737c11b66a87ea66ddfa3d60369fd1e58f82a66c4be04b07",
+     "version": "v0.22.1",
      "github": {
       "repo": "storytold/cadcraft",
       "asset": "^cadcraft-[0-9][0-9A-Za-z.+-]*-linux-aarch64\\.AppImage$"
@@ -374,9 +374,9 @@
      ],
      "kind": "download",
      "format": "archive",
-     "url": "https://github.com/storytold/cadcraft/releases/download/v0.14.0/cadcraft-0.14.0-windows-x64-portable.zip",
-     "sha256": "f6f2b874358f3062dfbaf354b706be334c6a7a3eff49c38861c79c8a8efbea7c",
-     "version": "v0.14.0",
+     "url": "https://github.com/storytold/cadcraft/releases/download/v0.22.1/cadcraft-0.22.1-windows-x64-portable.zip",
+     "sha256": "feb51315b88eb119a99de760734ce3dc9a10c611a5fbf7670eaeefaf6fa28bdf",
+     "version": "v0.22.1",
      "github": {
       "repo": "storytold/cadcraft",
       "asset": "^cadcraft-[0-9][0-9A-Za-z.+-]*-windows-x64-portable\\.zip$"
@@ -390,9 +390,9 @@
      ],
      "kind": "download",
      "format": "archive",
-     "url": "https://github.com/storytold/cadcraft/releases/download/v0.14.0/cadcraft-0.14.0-windows-arm64-portable.zip",
-     "sha256": "f2e97d1e42dc9ce521ec3ca9ed38e0a04ca730b07634ffb61e3e1ebca98821d2",
-     "version": "v0.14.0",
+     "url": "https://github.com/storytold/cadcraft/releases/download/v0.22.1/cadcraft-0.22.1-windows-arm64-portable.zip",
+     "sha256": "8d54bfa7f3bf00410ea240326a70a14be22e1ff4ae0c8dfc3ad6b862d5654428",
+     "version": "v0.22.1",
      "github": {
       "repo": "storytold/cadcraft",
       "asset": "^cadcraft-[0-9][0-9A-Za-z.+-]*-windows-arm64-portable\\.zip$"
@@ -406,9 +406,9 @@
      ],
      "kind": "download",
      "format": "installer",
-     "url": "https://github.com/storytold/cadcraft/releases/download/v0.14.0/cadcraft-0.14.0-windows-x64.msi",
-     "sha256": "881567e17ee4481d3fc195e5003592ac9045fe88d4887c7bf5eb105e045eb193",
-     "version": "v0.14.0",
+     "url": "https://github.com/storytold/cadcraft/releases/download/v0.22.1/cadcraft-0.22.1-windows-x64.msi",
+     "sha256": "6ceb264dd7d4161b9a0771c3a7e3fc20be126f97b14da967dccde00d6ea04746",
+     "version": "v0.22.1",
      "github": {
       "repo": "storytold/cadcraft",
       "asset": "^cadcraft-[0-9][0-9A-Za-z.+-]*-windows-x64\\.msi$"
@@ -418,9 +418,9 @@
      "platform": "macos",
      "kind": "download",
      "format": "installer",
-     "url": "https://github.com/storytold/cadcraft/releases/download/v0.14.0/cadcraft-0.14.0-macos-universal.dmg",
-     "sha256": "05aae1cc33745c0cd4171e74e05971d625b29884bb49e007031a42ae1adc02d2",
-     "version": "v0.14.0",
+     "url": "https://github.com/storytold/cadcraft/releases/download/v0.22.1/cadcraft-0.22.1-macos-universal.dmg",
+     "sha256": "eeea2d3e6ca219570e6656661748d8bea122ac07d62076bd07cc61c76c0ca2bf",
+     "version": "v0.22.1",
      "github": {
       "repo": "storytold/cadcraft",
       "asset": "^cadcraft-[0-9][0-9A-Za-z.+-]*-macos-universal\\.dmg$"
@@ -483,7 +483,7 @@
    },
    "certified": {
     "level": "pinned",
-    "date": "2026-11-02"
+    "date": "2026-12-22"
    },
    "installers": [
     {
@@ -493,9 +493,9 @@
      ],
      "kind": "download",
      "format": "appimage",
-     "url": "https://github.com/sirmmo/chord/releases/download/v0.45.0/Chord-0.45.0-linux-x86_64.AppImage",
-     "sha256": "0f5a349059bce7a0deb52d32ee4fa4337b1c1181712c46d2cf0f6e9b80b4c28f",
-     "version": "v0.45.0",
+     "url": "https://github.com/chord-browser/chord/releases/download/v0.47.3/Chord-0.47.3-linux-x86_64.AppImage",
+     "sha256": "917c7bab4b25fa74bb9274c124c033138e769c9808adec7e01e4315eaa8986a2",
+     "version": "v0.47.3",
      "github": {
       "repo": "sirmmo/chord",
       "asset": "^Chord-[0-9.]+-linux-x86_64\\.AppImage$"
@@ -508,9 +508,9 @@
      ],
      "kind": "download",
      "format": "installer",
-     "url": "https://github.com/sirmmo/chord/releases/download/v0.45.0/Chord-0.45.0-win-x64-setup.exe",
-     "sha256": "2a8add660f119d6ba5048fb19fec378d6627d5ae65e7ec88b3d2c13ad4543280",
-     "version": "v0.45.0",
+     "url": "https://github.com/chord-browser/chord/releases/download/v0.47.3/Chord-0.47.3-win-x64-setup.exe",
+     "sha256": "8d3838444e753bf522668fa865427150f6c7e493cc103a0699f767974cebb9cb",
+     "version": "v0.47.3",
      "github": {
       "repo": "sirmmo/chord",
       "asset": "^Chord-[0-9.]+-win-x64-setup\\.exe$"
@@ -520,9 +520,9 @@
      "platform": "macos",
      "kind": "download",
      "format": "installer",
-     "url": "https://github.com/sirmmo/chord/releases/download/v0.45.0/Chord-0.45.0-mac-universal.dmg",
-     "sha256": "4773f1657337f091bb19f37a4fa8ba095ddab311d72fe5f3b2c03f7526bd8f00",
-     "version": "v0.45.0",
+     "url": "https://github.com/chord-browser/chord/releases/download/v0.47.3/Chord-0.47.3-mac-universal.dmg",
+     "sha256": "c066fada71d7fdf7ba52748b6392fdbe1964ba7d090495544dd4e06abafbdb24",
+     "version": "v0.47.3",
      "github": {
       "repo": "sirmmo/chord",
       "asset": "^Chord-[0-9.]+-mac-universal\\.dmg$"
@@ -580,7 +580,7 @@
    },
    "certified": {
     "level": "pinned",
-    "date": "2026-10-30"
+    "date": "2026-12-22"
    },
    "installers": [
     {
@@ -590,9 +590,9 @@
      ],
      "kind": "download",
      "format": "appimage",
-     "url": "https://github.com/storytold/deckcraft/releases/download/v0.12.0/deckcraft-0.12.0-linux-x86_64.AppImage",
-     "sha256": "296d3e6afc51667a863cb189c2c3972fee6b9c6416484cbe09b0de7f3876ea3a",
-     "version": "v0.12.0",
+     "url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-x86_64.AppImage",
+     "sha256": "55343fb3b2dcb1ffca35623b0f8321cdee59639edfad2c66a30bfba960058ed0",
+     "version": "v0.20.0",
      "github": {
       "repo": "storytold/deckcraft",
       "asset": "^deckcraft-[0-9][0-9A-Za-z.+-]*-linux-x86_64\\.AppImage$"
@@ -605,9 +605,9 @@
      ],
      "kind": "download",
      "format": "appimage",
-     "url": "https://github.com/storytold/deckcraft/releases/download/v0.12.0/deckcraft-0.12.0-linux-aarch64.AppImage",
-     "sha256": "7d24a225a515d969952500543fe91367a9560f488fb327c86b42f3ef690cb61c",
-     "version": "v0.12.0",
+     "url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-aarch64.AppImage",
+     "sha256": "c56caa0b4f183a27f5efa0168a446faacb47867f5cb153ae709fdbdc2e771f46",
+     "version": "v0.20.0",
      "github": {
       "repo": "storytold/deckcraft",
       "asset": "^deckcraft-[0-9][0-9A-Za-z.+-]*-linux-aarch64\\.AppImage$"
@@ -620,9 +620,9 @@
      ],
      "kind": "download",
      "format": "archive",
-     "url": "https://github.com/storytold/deckcraft/releases/download/v0.12.0/deckcraft-0.12.0-windows-x64-portable.zip",
-     "sha256": "3cffd4abee0b7f330ae406bc6fd33a74e3b7b5e7919ebc5d20faa77cef5b3bea",
-     "version": "v0.12.0",
+     "url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-windows-x64-portable.zip",
+     "sha256": "742230a2cc80460cac8346d91454e80bdde6b3d722055a517cf61ab8aa9e14b5",
+     "version": "v0.20.0",
      "github": {
       "repo": "storytold/deckcraft",
       "asset": "^deckcraft-[0-9][0-9A-Za-z.+-]*-windows-x64-portable\\.zip$"
@@ -636,9 +636,9 @@
      ],
      "kind": "download",
      "format": "archive",
-     "url": "https://github.com/storytold/deckcraft/releases/download/v0.12.0/deckcraft-0.12.0-windows-arm64-portable.zip",
-     "sha256": "d30dcb9375d9f32e1a251768f5cf21117714f71912572514b8245f31ce940110",
-     "version": "v0.12.0",
+     "url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-windows-arm64-portable.zip",
+     "sha256": "a4f4c7eeb41f7ea4262458579832d9f480efdaf8f53e1b30f8f2f3fd73411479",
+     "version": "v0.20.0",
      "github": {
       "repo": "storytold/deckcraft",
       "asset": "^deckcraft-[0-9][0-9A-Za-z.+-]*-windows-arm64-portable\\.zip$"
@@ -652,9 +652,9 @@
      ],
      "kind": "download",
      "format": "installer",
-     "url": "https://github.com/storytold/deckcraft/releases/download/v0.12.0/deckcraft-0.12.0-windows-x64.msi",
-     "sha256": "3bd12f8a0e351d2b4ec86378da2b5ba4082bfa9b37e52e43ef9e40e7ca2fc313",
-     "version": "v0.12.0",
+     "url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-windows-x64.msi",
+     "sha256": "4b0d6145aa062b7ad6343b4602b2cdfb3c35be062d22e39ff17f346062a84c56",
+     "version": "v0.20.0",
      "github": {
       "repo": "storytold/deckcraft",
       "asset": "^deckcraft-[0-9][0-9A-Za-z.+-]*-windows-x64\\.msi$"
@@ -664,9 +664,9 @@
      "platform": "macos",
      "kind": "download",
      "format": "installer",
-     "url": "https://github.com/storytold/deckcraft/releases/download/v0.12.0/deckcraft-0.12.0-macos-universal.dmg",
-     "sha256": "feb7e54543c136b349479746b60779cc5bf3e5d8b3d15838156ed16005d253d5",
-     "version": "v0.12.0",
+     "url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-macos-universal.dmg",
+     "sha256": "e820ee8f0d4cf938de1e759607a45e6361111c938eca1491c796d5825d6ead86",
+     "version": "v0.20.0",
      "github": {
       "repo": "storytold/deckcraft",
       "asset": "^deckcraft-[0-9][0-9A-Za-z.+-]*-macos-universal\\.dmg$"
@@ -725,7 +725,7 @@
    },
    "certified": {
     "level": "pinned",
-    "date": "2026-10-30"
+    "date": "2026-12-22"
    },
    "installers": [
     {
@@ -735,9 +735,9 @@
      ],
      "kind": "download",
      "format": "appimage",
-     "url": "https://github.com/storytold/designcraft/releases/download/v0.14.0/designcraft-0.14.0-linux-x86_64.AppImage",
-     "sha256": "c7b9a4b760e4c94b05fde4cd1c266823a736bc3fa507150cff0dc1920edfc28e",
-     "version": "v0.14.0",
+     "url": "https://github.com/storytold/designcraft/releases/download/v0.23.0/designcraft-0.23.0-linux-x86_64.AppImage",
+     "sha256": "b654d12d032decf5a33d5ed9a06dd8843bf966318c1c712d74fc5b55cbd80d26",
+     "version": "v0.23.0",
      "github": {
       "repo": "storytold/designcraft",
       "asset": "^designcraft-[0-9][0-9A-Za-z.+-]*-linux-x86_64\\.AppImage$"
@@ -750,9 +750,9 @@
      ],
      "kind": "download",
      "format": "appimage",
-     "url": "https://github.com/storytold/designcraft/releases/download/v0.14.0/designcraft-0.14.0-linux-aarch64.AppImage",
-     "sha256": "aa342edb6543487290e81a63d61fd3c31fc038875f77e2c786d84419cb45d045",
-     "version": "v0.14.0",
+     "url": "https://github.com/storytold/designcraft/releases/download/v0.23.0/designcraft-0.23.0-linux-aarch64.AppImage",
+     "sha256": "babe958b40677412472bba0bb2171d231bbc7d5ff4681c5d31032e666deadc48",
+     "version": "v0.23.0",
      "github": {
       "repo": "storytold/designcraft",
       "asset": "^designcraft-[0-9][0-9A-Za-z.+-]*-linux-aarch64\\.AppImage$"
@@ -765,9 +765,9 @@
      ],
      "kind": "download",
      "format": "archive",
-     "url": "https://github.com/storytold/designcraft/releases/download/v0.14.0/designcraft-0.14.0-windows-x64-portable.zip",
-     "sha256": "4e06b9f60fa98326902994cc76945f1cd0c331b64f66b2a685b05da5db120eed",
-     "version": "v0.14.0",
+     "url": "https://github.com/storytold/designcraft/releases/download/v0.23.0/designcraft-0.23.0-windows-x64-portable.zip",
+     "sha256": "e03b9799bfb778c29c17e7fa39c3763095597701bc243fd988bfda85900a0f47",
+     "version": "v0.23.0",
      "github": {
       "repo": "storytold/designcraft",
       "asset": "^designcraft-[0-9][0-9A-Za-z.+-]*-windows-x64-portable\\.zip$"
@@ -781,9 +781,9 @@
      ],
      "kind": "download",
      "format": "archive",
-     "url": "https://github.com/storytold/designcraft/releases/download/v0.14.0/designcraft-0.14.0-windows-arm64-portable.zip",
-     "sha256": "da3cfc290be9a35adc849c5eae634e93285524adf8f197d5e8d107c9531d3ea6",
-     "version": "v0.14.0",
+     "url": "https://github.com/storytold/designcraft/releases/download/v0.23.0/designcraft-0.23.0-windows-arm64-portable.zip",
+     "sha256": "ad6470e9e3d35bf55ab3f0e5b17f9cb631ef3885b40b7274517811b0e7a2adf0",
+     "version": "v0.23.0",
      "github": {
       "repo": "storytold/designcraft",
       "asset": "^designcraft-[0-9][0-9A-Za-z.+-]*-windows-arm64-portable\\.zip$"
@@ -797,9 +797,9 @@
      ],
      "kind": "download",
      "format": "installer",
-     "url": "https://github.com/storytold/designcraft/releases/download/v0.14.0/designcraft-0.14.0-windows-x64.msi",
-     "sha256": "d55165f6adada74a5129b824132bbb516803cb1d04ad6d8b9e65f6d0b1cfd2f1",
-     "version": "v0.14.0",
+     "url": "https://github.com/storytold/designcraft/releases/download/v0.23.0/designcraft-0.23.0-windows-x64.msi",
+     "sha256": "566a9769d2fe9df6b763240d0b618a961f293245331d195cc0a7a5674e930591",
+     "version": "v0.23.0",
      "github": {
       "repo": "storytold/designcraft",
       "asset": "^designcraft-[0-9][0-9A-Za-z.+-]*-windows-x64\\.msi$"
@@ -809,9 +809,9 @@
      "platform": "macos",
      "kind": "download",
      "format": "installer",
-     "url": "https://github.com/storytold/designcraft/releases/download/v0.14.0/designcraft-0.14.0-macos-universal.dmg",
-     "sha256": "9392fb563de06da2eca48791a40f812f721103697362015659b3ff7577e7b081",
-     "version": "v0.14.0",
+     "url": "https://github.com/storytold/designcraft/releases/download/v0.23.0/designcraft-0.23.0-macos-universal.dmg",
+     "sha256": "6a9480ac3f2366fb10fc6c6adfa3df12ffe99981cd3c44d817b0a47e52bd2a75",
+     "version": "v0.23.0",
      "github": {
       "repo": "storytold/designcraft",
       "asset": "^designcraft-[0-9][0-9A-Za-z.+-]*-macos-universal\\.dmg$"
@@ -868,7 +868,7 @@
    },
    "certified": {
     "level": "pinned",
-    "date": "2026-10-30"
+    "date": "2026-12-22"
    },
    "installers": [
     {
@@ -878,9 +878,9 @@
      ],
      "kind": "download",
      "format": "appimage",
-     "url": "https://github.com/storytold/effectcraft/releases/download/v0.18.0/effectcraft-0.18.0-linux-x86_64.AppImage",
-     "sha256": "071f8eb42be63a7862117d399f96d7ed4cc5b90ac1d06b6bab99370d0cd4ada3",
-     "version": "v0.18.0",
+     "url": "https://github.com/storytold/effectcraft/releases/download/v0.27.0/effectcraft-0.27.0-linux-x86_64.AppImage",
+     "sha256": "6a33f392fc74c7f7fe9c6c9436f6773c602bfcfd1f9d97411da2a594a61eb017",
+     "version": "v0.27.0",
      "github": {
       "repo": "storytold/effectcraft",
       "asset": "^effectcraft-[0-9][0-9A-Za-z.+-]*-linux-x86_64\\.AppImage$"
@@ -893,9 +893,9 @@
      ],
      "kind": "download",
      "format": "appimage",
-     "url": "https://github.com/storytold/effectcraft/releases/download/v0.18.0/effectcraft-0.18.0-linux-aarch64.AppImage",
-     "sha256": "bee3a7f8d720869df9f9276b3df2f8e7f54e8b9e961ab296665f24a7078b6d48",
-     "version": "v0.18.0",
+     "url": "https://github.com/storytold/effectcraft/releases/download/v0.27.0/effectcraft-0.27.0-linux-aarch64.AppImage",
+     "sha256": "7006f8ba368ee18ff4b9831d8fed34c04c027096b87dc62151d19ce7f6ed36ec",
+     "version": "v0.27.0",
      "github": {
       "repo": "storytold/effectcraft",
       "asset": "^effectcraft-[0-9][0-9A-Za-z.+-]*-linux-aarch64\\.AppImage$"
@@ -908,9 +908,9 @@
      ],
      "kind": "download",
      "format": "archive",
-     "url": "https://github.com/storytold/effectcraft/releases/download/v0.18.0/effectcraft-0.18.0-windows-x64-portable.zip",
-     "sha256": "142d7c76400658edc192625464deadedc83e9bc11635d72c31660cb557881e91",
-     "version": "v0.18.0",
+     "url": "https://github.com/storytold/effectcraft/releases/download/v0.27.0/effectcraft-0.27.0-windows-x64-portable.zip",
+     "sha256": "304bb6a717a4776baaa6aebe8356d669fae64ba3e029f831bec70584c08bcb23",
+     "version": "v0.27.0",
      "github": {
       "repo": "storytold/effectcraft",
       "asset": "^effectcraft-[0-9][0-9A-Za-z.+-]*-windows-x64-portable\\.zip$"
@@ -924,9 +924,9 @@
      ],
      "kind": "download",
      "format": "archive",
-     "url": "https://github.com/storytold/effectcraft/releases/download/v0.18.0/effectcraft-0.18.0-windows-arm64-portable.zip",
-     "sha256": "1a57e8eaf828b8fd3afd9114697da09bc111bb025ac594add11f3496db187e09",
-     "version": "v0.18.0",
+     "url": "https://github.com/storytold/effectcraft/releases/download/v0.27.0/effectcraft-0.27.0-windows-arm64-portable.zip",
+     "sha256": "888bed2ac19c6301531060c3c8d4c932f97a7f34e7bfb7b5f90729a723397a8b",
+     "version": "v0.27.0",
      "github": {
       "repo": "storytold/effectcraft",
       "asset": "^effectcraft-[0-9][0-9A-Za-z.+-]*-windows-arm64-portable\\.zip$"
@@ -940,9 +940,9 @@
      ],
      "kind": "download",
      "format": "installer",
-     "url": "https://github.com/storytold/effectcraft/releases/download/v0.18.0/effectcraft-0.18.0-windows-x64.msi",
-     "sha256": "dc9905b586734960078d749a7c6c27b055d3bf31d76c1e44d3af961c6340735f",
-     "version": "v0.18.0",
+     "url": "https://github.com/storytold/effectcraft/releases/download/v0.27.0/effectcraft-0.27.0-windows-x64.msi",
+     "sha256": "c2da3e6471d160174b0fde68d3b9418d72fd255c386f9811e08c91f696912ccc",
+     "version": "v0.27.0",
      "github": {
       "repo": "storytold/effectcraft",
       "asset": "^effectcraft-[0-9][0-9A-Za-z.+-]*-windows-x64\\.msi$"
@@ -952,9 +952,9 @@
      "platform": "macos",
      "kind": "download",
      "format": "installer",
-     "url": "https://github.com/storytold/effectcraft/releases/download/v0.18.0/effectcraft-0.18.0-macos-universal.dmg",
-     "sha256": "79a0c24a644018eb39b722eddb5a15a34280c86856171f6a6415a3541b182004",
-     "version": "v0.18.0",
+     "url": "https://github.com/storytold/effectcraft/releases/download/v0.27.0/effectcraft-0.27.0-macos-universal.dmg",
+     "sha256": "1ff04409250ba20bdab792b2c903bf5bb1d34f97554950980e000dd1f54ed40c",
+     "version": "v0.27.0",
      "github": {
       "repo": "storytold/effectcraft",
       "asset": "^effectcraft-[0-9][0-9A-Za-z.+-]*-macos-universal\\.dmg$"
@@ -986,7 +986,7 @@
    ],
    "certified": {
     "level": "pinned",
-    "date": "2026-10-30"
+    "date": "2026-12-22"
    },
    "installers": [
     {
@@ -996,9 +996,9 @@
      ],
      "kind": "download",
      "format": "appimage",
-     "url": "https://github.com/storytold/figcraft/releases/download/v0.12.1/figcraft-0.12.1-linux-x86_64.AppImage",
-     "sha256": "c52be046d7bea73790f3584ffca6ec7935df229adce8f8e483b03242ee2aab1f",
-     "version": "v0.12.1",
+     "url": "https://github.com/storytold/figcraft/releases/download/v0.21.0/figcraft-0.21.0-linux-x86_64.AppImage",
+     "sha256": "cbba42e6f9173c68e76dbbfbc1ea08e0be9736191b876353ae39e96e0e441e27",
+     "version": "v0.21.0",
      "github": {
       "repo": "storytold/figcraft",
       "asset": "^figcraft-[0-9][0-9A-Za-z.+-]*-linux-x86_64\\.AppImage$"
@@ -1011,9 +1011,9 @@
      ],
      "kind": "download",
      "format": "appimage",
-     "url": "https://github.com/storytold/figcraft/releases/download/v0.12.1/figcraft-0.12.1-linux-aarch64.AppImage",
-     "sha256": "376bfefe6e596775287ca29df1e437d43891d954559a5b6ed372e60cf28ffa60",
-     "version": "v0.12.1",
+     "url": "https://github.com/storytold/figcraft/releases/download/v0.21.0/figcraft-0.21.0-linux-aarch64.AppImage",
+     "sha256": "e8bac0bab653cc81373a27d200c069a3577abee1a5b68d05b86f3e9f5dfe5d84",
+     "version": "v0.21.0",
      "github": {
       "repo": "storytold/figcraft",
       "asset": "^figcraft-[0-9][0-9A-Za-z.+-]*-linux-aarch64\\.AppImage$"
@@ -1026,9 +1026,9 @@
      ],
      "kind": "download",
      "format": "archive",
-     "url": "https://github.com/storytold/figcraft/releases/download/v0.12.1/figcraft-0.12.1-windows-x64-portable.zip",
-     "sha256": "d6a8c2f0e7a4ad1f82493ebc6acfbc9cf9c296dac14787fbfb2878d012a8670d",
-     "version": "v0.12.1",
+     "url": "https://github.com/storytold/figcraft/releases/download/v0.21.0/figcraft-0.21.0-windows-x64-portable.zip",
+     "sha256": "a0ba90562c0c6da8fed9af85f46ecf089701b22d29655f084de6756af457b109",
+     "version": "v0.21.0",
      "github": {
       "repo": "storytold/figcraft",
       "asset": "^figcraft-[0-9][0-9A-Za-z.+-]*-windows-x64-portable\\.zip$"
@@ -1042,9 +1042,9 @@
      ],
      "kind": "download",
      "format": "archive",
-     "url": "https://github.com/storytold/figcraft/releases/download/v0.12.1/figcraft-0.12.1-windows-arm64-portable.zip",
-     "sha256": "d4f317d68c9887e38e048c974ecc65679345186f28689b19c3b3d161c157326e",
-     "version": "v0.12.1",
+     "url": "https://github.com/storytold/figcraft/releases/download/v0.21.0/figcraft-0.21.0-windows-arm64-portable.zip",
+     "sha256": "a8750976bcbec70f668fe59d2e666ce3a68b09e589c1ee3d655f72ce1f3afcd9",
+     "version": "v0.21.0",
      "github": {
       "repo": "storytold/figcraft",
       "asset": "^figcraft-[0-9][0-9A-Za-z.+-]*-windows-arm64-portable\\.zip$"
@@ -1058,9 +1058,9 @@
      ],
      "kind": "download",
      "format": "installer",
-     "url": "https://github.com/storytold/figcraft/releases/download/v0.12.1/figcraft-0.12.1-windows-x64.msi",
-     "sha256": "0538b5044b215a19df8fa880607f104f4653b4c0cbc850de1e69eca856f5f8f1",
-     "version": "v0.12.1",
+     "url": "https://github.com/storytold/figcraft/releases/download/v0.21.0/figcraft-0.21.0-windows-x64.msi",
+     "sha256": "7bf1e0b98f3bf5708c5dfaef585af6339636428575d1255351f296e03ea04db3",
+     "version": "v0.21.0",
      "github": {
       "repo": "storytold/figcraft",
       "asset": "^figcraft-[0-9][0-9A-Za-z.+-]*-windows-x64\\.msi$"
@@ -1070,9 +1070,9 @@
      "platform": "macos",
      "kind": "download",
      "format": "installer",
-     "url": "https://github.com/storytold/figcraft/releases/download/v0.12.1/figcraft-0.12.1-macos-universal.dmg",
-     "sha256": "e843212fb1b4c6ed565bcf954dce7ac5ca6038daa430f58e232e628045e841f9",
-     "version": "v0.12.1",
+     "url": "https://github.com/storytold/figcraft/releases/download/v0.21.0/figcraft-0.21.0-macos-universal.dmg",
+     "sha256": "54dc8c49ae2e1231790d39db819ff59cfec293ee71fae25098b61b2ff1ee4fd4",
+     "version": "v0.21.0",
      "github": {
       "repo": "storytold/figcraft",
       "asset": "^figcraft-[0-9][0-9A-Za-z.+-]*-macos-universal\\.dmg$"
@@ -1129,7 +1129,7 @@
    },
    "certified": {
     "level": "pinned",
-    "date": "2026-10-30"
+    "date": "2026-12-22"
    },
    "installers": [
     {
@@ -1139,9 +1139,9 @@
      ],
      "kind": "download",
      "format": "appimage",
-     "url": "https://github.com/storytold/filmcraft/releases/download/v0.14.0/filmcraft-0.14.0-linux-x86_64.AppImage",
-     "sha256": "133b8b88db6dee3fa47dd39fc1c9dd9228283806a37b951587cc6365aec9a3d3",
-     "version": "v0.14.0",
+     "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-linux-x86_64.AppImage",
+     "sha256": "02e4ac0b63d67caaa941bdebac69408639dcd248995f1a19d525b6bbc90c91c8",
+     "version": "v0.21.1",
      "github": {
       "repo": "storytold/filmcraft",
       "asset": "^filmcraft-[0-9][0-9A-Za-z.+-]*-linux-x86_64\\.AppImage$"
@@ -1154,9 +1154,9 @@
      ],
      "kind": "download",
      "format": "appimage",
-     "url": "https://github.com/storytold/filmcraft/releases/download/v0.14.0/filmcraft-0.14.0-linux-aarch64.AppImage",
-     "sha256": "b6e447df17efb3ade880d412a0c3855177320dc4b8cee90d395d343c9fb442c4",
-     "version": "v0.14.0",
+     "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-linux-aarch64.AppImage",
+     "sha256": "3d96acd64d25f8d61690eb72398c55a79d947ef41a67c35d121d1bec9eea71f0",
+     "version": "v0.21.1",
      "github": {
       "repo": "storytold/filmcraft",
       "asset": "^filmcraft-[0-9][0-9A-Za-z.+-]*-linux-aarch64\\.AppImage$"
@@ -1169,9 +1169,9 @@
      ],
      "kind": "download",
      "format": "archive",
-     "url": "https://github.com/storytold/filmcraft/releases/download/v0.14.0/filmcraft-0.14.0-windows-x64-portable.zip",
-     "sha256": "7e0889e62399a19a0540cc4e8932d55c9b2710aebec2c392f0fcd7840eaf835e",
-     "version": "v0.14.0",
+     "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-windows-x64-portable.zip",
+     "sha256": "f30e9b77f48a443ad7a226b2a61e7eae12cb72a7cfa242213a768f46f6a14890",
+     "version": "v0.21.1",
      "github": {
       "repo": "storytold/filmcraft",
       "asset": "^filmcraft-[0-9][0-9A-Za-z.+-]*-windows-x64-portable\\.zip$"
@@ -1185,9 +1185,9 @@
      ],
      "kind": "download",
      "format": "archive",
-     "url": "https://github.com/storytold/filmcraft/releases/download/v0.14.0/filmcraft-0.14.0-windows-arm64-portable.zip",
-     "sha256": "ac8e670c53cc7304b561b818b50018a2d853e4bdf2a83e8620d3ce0c8da4c3ca",
-     "version": "v0.14.0",
+     "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-windows-arm64-portable.zip",
+     "sha256": "2b9a8466bf4b1710b3a3729a2426036050f550fac41f2a0481790a37a314484d",
+     "version": "v0.21.1",
      "github": {
       "repo": "storytold/filmcraft",
       "asset": "^filmcraft-[0-9][0-9A-Za-z.+-]*-windows-arm64-portable\\.zip$"
@@ -1201,9 +1201,9 @@
      ],
      "kind": "download",
      "format": "installer",
-     "url": "https://github.com/storytold/filmcraft/releases/download/v0.14.0/filmcraft-0.14.0-windows-x64.msi",
-     "sha256": "47767e1f3e97c2a706c960335d887639ad7fb28eeef145ad921ed790ba3625e1",
-     "version": "v0.14.0",
+     "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-windows-x64.msi",
+     "sha256": "a20b6717396d9cac5393b099df5d7d8067358a57dfed77cbbc69edc7eff36f67",
+     "version": "v0.21.1",
      "github": {
       "repo": "storytold/filmcraft",
       "asset": "^filmcraft-[0-9][0-9A-Za-z.+-]*-windows-x64\\.msi$"
@@ -1213,9 +1213,9 @@
      "platform": "macos",
      "kind": "download",
      "format": "installer",
-     "url": "https://github.com/storytold/filmcraft/releases/download/v0.14.0/filmcraft-0.14.0-macos-universal.dmg",
-     "sha256": "9f87564f83f55d9dea32ceeb73aa3cb74b15aec05347dd3e163fd0a6abef6b27",
-     "version": "v0.14.0",
+     "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-macos-universal.dmg",
+     "sha256": "9863884af2e4cb3ef357d5ddd373f62c624d62f8fec9f31d09a136b243d533c3",
+     "version": "v0.21.1",
      "github": {
       "repo": "storytold/filmcraft",
       "asset": "^filmcraft-[0-9][0-9A-Za-z.+-]*-macos-universal\\.dmg$"
@@ -1349,7 +1349,7 @@
    },
    "certified": {
     "level": "pinned",
-    "date": "2026-10-30"
+    "date": "2026-12-22"
    },
    "installers": [
     {
@@ -1359,9 +1359,9 @@
      ],
      "kind": "download",
      "format": "appimage",
-     "url": "https://github.com/storytold/gridcraft/releases/download/v0.13.0/gridcraft-0.13.0-linux-x86_64.AppImage",
-     "sha256": "2a87c3794cb2a7d0242a51c7695883b8beae51a7c5fac589a7d58dde1958b385",
-     "version": "v0.13.0",
+     "url": "https://github.com/storytold/gridcraft/releases/download/v0.20.0/gridcraft-0.20.0-linux-x86_64.AppImage",
+     "sha256": "1dbbf8f11a7a3af6dff2b7d094107a26e2ff2a5014d5fb9a9553707c0f1d2235",
+     "version": "v0.20.0",
      "github": {
       "repo": "storytold/gridcraft",
       "asset": "^gridcraft-[0-9][0-9A-Za-z.+-]*-linux-x86_64\\.AppImage$"
@@ -1374,9 +1374,9 @@
      ],
      "kind": "download",
      "format": "appimage",
-     "url": "https://github.com/storytold/gridcraft/releases/download/v0.13.0/gridcraft-0.13.0-linux-aarch64.AppImage",
-     "sha256": "33f3d28a237bea204203ef0576f835facfa7e10910ce502886bf8f5b434cbb7b",
-     "version": "v0.13.0",
+     "url": "https://github.com/storytold/gridcraft/releases/download/v0.20.0/gridcraft-0.20.0-linux-aarch64.AppImage",
+     "sha256": "28444fb0f0ab3bc6e511abf53e15d38f442c53f1f77c740ea2d7c012deec34af",
+     "version": "v0.20.0",
      "github": {
       "repo": "storytold/gridcraft",
       "asset": "^gridcraft-[0-9][0-9A-Za-z.+-]*-linux-aarch64\\.AppImage$"
@@ -1389,9 +1389,9 @@
      ],
      "kind": "download",
      "format": "archive",
-     "url": "https://github.com/storytold/gridcraft/releases/download/v0.13.0/gridcraft-0.13.0-windows-x64-portable.zip",
-     "sha256": "ff184e31ceb9284cbbb6c7ade71ac968d930c0dab1ca9de1147a1358a83bd8fd",
-     "version": "v0.13.0",
+     "url": "https://github.com/storytold/gridcraft/releases/download/v0.20.0/gridcraft-0.20.0-windows-x64-portable.zip",
+     "sha256": "947fc02b71b3b9a7ee69fa4e3f3c769427349f2e2da588a2c06bf471021563ca",
+     "version": "v0.20.0",
      "github": {
       "repo": "storytold/gridcraft",
       "asset": "^gridcraft-[0-9][0-9A-Za-z.+-]*-windows-x64-portable\\.zip$"
@@ -1405,9 +1405,9 @@
      ],
      "kind": "download",
      "format": "archive",
-     "url": "https://github.com/storytold/gridcraft/releases/download/v0.13.0/gridcraft-0.13.0-windows-arm64-portable.zip",
-     "sha256": "dfad485e8eef819a649c39f0ba0223c5315a9194ed8bbed113ae02547a0341df",
-     "version": "v0.13.0",
+     "url": "https://github.com/storytold/gridcraft/releases/download/v0.20.0/gridcraft-0.20.0-windows-arm64-portable.zip",
+     "sha256": "d938a30165695ae4a632c2bc0cc3ca5e39e43b0e63089879ce097d6415619855",
+     "version": "v0.20.0",
      "github": {
       "repo": "storytold/gridcraft",
       "asset": "^gridcraft-[0-9][0-9A-Za-z.+-]*-windows-arm64-portable\\.zip$"
@@ -1421,9 +1421,9 @@
      ],
      "kind": "download",
      "format": "installer",
-     "url": "https://github.com/storytold/gridcraft/releases/download/v0.13.0/gridcraft-0.13.0-windows-x64.msi",
-     "sha256": "48acede0009eaf15ddced187c2143043d87e8e882d1ee0eb1e52e9ac7ecab1b2",
-     "version": "v0.13.0",
+     "url": "https://github.com/storytold/gridcraft/releases/download/v0.20.0/gridcraft-0.20.0-windows-x64.msi",
+     "sha256": "1c257edf62fad88e4bf0a737e22a635230b9181cb4452725c0aeb69c4e7e388d",
+     "version": "v0.20.0",
      "github": {
       "repo": "storytold/gridcraft",
       "asset": "^gridcraft-[0-9][0-9A-Za-z.+-]*-windows-x64\\.msi$"
@@ -1433,9 +1433,9 @@
      "platform": "macos",
      "kind": "download",
      "format": "installer",
-     "url": "https://github.com/storytold/gridcraft/releases/download/v0.13.0/gridcraft-0.13.0-macos-universal.dmg",
-     "sha256": "67b6a023b465edf85ef5a309d49a6b00a085e3ea3dc9dddc0060996b38515168",
-     "version": "v0.13.0",
+     "url": "https://github.com/storytold/gridcraft/releases/download/v0.20.0/gridcraft-0.20.0-macos-universal.dmg",
+     "sha256": "219bb77ca8dcd1a32d05db241c3ffef5dcfa263740c53dbdd44a235e4c59a098",
+     "version": "v0.20.0",
      "github": {
       "repo": "storytold/gridcraft",
       "asset": "^gridcraft-[0-9][0-9A-Za-z.+-]*-macos-universal\\.dmg$"
@@ -1691,7 +1691,7 @@
    },
    "certified": {
     "level": "pinned",
-    "date": "2026-10-30"
+    "date": "2026-12-22"
    },
    "installers": [
     {
@@ -1701,9 +1701,9 @@
      ],
      "kind": "download",
      "format": "appimage",
-     "url": "https://github.com/storytold/lightcraft/releases/download/v0.15.0/lightcraft-0.15.0-linux-x86_64.AppImage",
-     "sha256": "851f1c1554fda928fe433e9cbe0e139a393231565561c2e5152b720bb059813b",
-     "version": "v0.15.0",
+     "url": "https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-0.23.0-linux-x86_64.AppImage",
+     "sha256": "3ff667803365f92868a20ca3ae9f71fbb3de51c36f677cf62eea96bfde123606",
+     "version": "v0.23.0",
      "github": {
       "repo": "storytold/lightcraft",
       "asset": "^lightcraft-[0-9][0-9A-Za-z.+-]*-linux-x86_64\\.AppImage$"
@@ -1716,9 +1716,9 @@
      ],
      "kind": "download",
      "format": "appimage",
-     "url": "https://github.com/storytold/lightcraft/releases/download/v0.15.0/lightcraft-0.15.0-linux-aarch64.AppImage",
-     "sha256": "17b54138c11b47815580e19ea5128f41a81e33d98b7c97c29a8108b9fc8a2919",
-     "version": "v0.15.0",
+     "url": "https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-0.23.0-linux-aarch64.AppImage",
+     "sha256": "feb453d6b30111f259e9192d5a1789e77b41b0e33aba4ffc04f73533b8c4e84d",
+     "version": "v0.23.0",
      "github": {
       "repo": "storytold/lightcraft",
       "asset": "^lightcraft-[0-9][0-9A-Za-z.+-]*-linux-aarch64\\.AppImage$"
@@ -1731,9 +1731,9 @@
      ],
      "kind": "download",
      "format": "archive",
-     "url": "https://github.com/storytold/lightcraft/releases/download/v0.15.0/lightcraft-0.15.0-windows-x64-portable.zip",
-     "sha256": "94e70e9818bd0d108d661716d682e98aec8cdf0d3f3fb2560b2e6816f6779a11",
-     "version": "v0.15.0",
+     "url": "https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-0.23.0-windows-x64-portable.zip",
+     "sha256": "e2098447cfe78dbbf4e0a52e73ea63f75eaa543b93ee5a3571cbbb0373965fe6",
+     "version": "v0.23.0",
      "github": {
       "repo": "storytold/lightcraft",
       "asset": "^lightcraft-[0-9][0-9A-Za-z.+-]*-windows-x64-portable\\.zip$"
@@ -1747,9 +1747,9 @@
      ],
      "kind": "download",
      "format": "archive",
-     "url": "https://github.com/storytold/lightcraft/releases/download/v0.15.0/lightcraft-0.15.0-windows-arm64-portable.zip",
-     "sha256": "ca69d9b66c1077f81a69bb18fb15a4c0c19c7727f8a89d8d670d04e8b96d3d93",
-     "version": "v0.15.0",
+     "url": "https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-0.23.0-windows-arm64-portable.zip",
+     "sha256": "443ba684c7325e8cd5368388a2545aa9b9c207c256c8fba358edcb97bc946d00",
+     "version": "v0.23.0",
      "github": {
       "repo": "storytold/lightcraft",
       "asset": "^lightcraft-[0-9][0-9A-Za-z.+-]*-windows-arm64-portable\\.zip$"
@@ -1763,9 +1763,9 @@
      ],
      "kind": "download",
      "format": "installer",
-     "url": "https://github.com/storytold/lightcraft/releases/download/v0.15.0/lightcraft-0.15.0-windows-x64.msi",
-     "sha256": "fc0956fd18e338d9ed24977e03f93be4d91d0a54d02956f95ee9deb229cbe154",
-     "version": "v0.15.0",
+     "url": "https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-0.23.0-windows-x64.msi",
+     "sha256": "267cc12d5d7f6249bd26d47d7a6425d8b1b2d09fd5a152c11d8b06aac686e0da",
+     "version": "v0.23.0",
      "github": {
       "repo": "storytold/lightcraft",
       "asset": "^lightcraft-[0-9][0-9A-Za-z.+-]*-windows-x64\\.msi$"
@@ -1775,9 +1775,9 @@
      "platform": "macos",
      "kind": "download",
      "format": "installer",
-     "url": "https://github.com/storytold/lightcraft/releases/download/v0.15.0/lightcraft-0.15.0-macos-universal.dmg",
-     "sha256": "175c1e68187d91cf90033a93015fb4cb450455755b78f41e394a9ea09e77cde9",
-     "version": "v0.15.0",
+     "url": "https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-0.23.0-macos-universal.dmg",
+     "sha256": "02b3d91b4cdc409cf423a0443906f275ee26993ee2705254f303dd2a001b5dc1",
+     "version": "v0.23.0",
      "github": {
       "repo": "storytold/lightcraft",
       "asset": "^lightcraft-[0-9][0-9A-Za-z.+-]*-macos-universal\\.dmg$"
@@ -1830,7 +1830,7 @@
    },
    "certified": {
     "level": "pinned",
-    "date": "2026-10-30"
+    "date": "2026-12-22"
    },
    "installers": [
     {
@@ -1840,9 +1840,9 @@
      ],
      "kind": "download",
      "format": "appimage",
-     "url": "https://github.com/storytold/pdfcraft/releases/download/v0.15.0/pdfcraft-0.15.0-linux-x86_64.AppImage",
-     "sha256": "7d7771a62a9c81e35b1de286ad38110c85a59a040c12b961f024ee972338d2fe",
-     "version": "v0.15.0",
+     "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-x86_64.AppImage",
+     "sha256": "8d92fda7d2f6d0c61cb753f025454197a5f4b6d0fe90fa6ce887fd2a0a7a5459",
+     "version": "v0.23.2",
      "github": {
       "repo": "storytold/pdfcraft",
       "asset": "^pdfcraft-[0-9][0-9A-Za-z.+-]*-linux-x86_64\\.AppImage$"
@@ -1855,9 +1855,9 @@
      ],
      "kind": "download",
      "format": "appimage",
-     "url": "https://github.com/storytold/pdfcraft/releases/download/v0.15.0/pdfcraft-0.15.0-linux-aarch64.AppImage",
-     "sha256": "c43010378f9180887644eaa5ad8cc9ff9168714e0a108f49e62a2c1b7be012a0",
-     "version": "v0.15.0",
+     "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.AppImage",
+     "sha256": "65cd30ba0e635cbeffb3a212e2012aa53e76d6a35bc71bbddd7dfc134a45d1e6",
+     "version": "v0.23.2",
      "github": {
       "repo": "storytold/pdfcraft",
       "asset": "^pdfcraft-[0-9][0-9A-Za-z.+-]*-linux-aarch64\\.AppImage$"
@@ -1870,9 +1870,9 @@
      ],
      "kind": "download",
      "format": "archive",
-     "url": "https://github.com/storytold/pdfcraft/releases/download/v0.15.0/pdfcraft-0.15.0-windows-x64-portable.zip",
-     "sha256": "92df7bef0b4c1eb7a59d0410716903e69fe4d2c4ea0074c6b53780096c3e20f9",
-     "version": "v0.15.0",
+     "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-windows-x64-portable.zip",
+     "sha256": "8ff837be2c27953da6e22eea943915e491352eb0c7e70440850d88712ab17f4d",
+     "version": "v0.23.2",
      "github": {
       "repo": "storytold/pdfcraft",
       "asset": "^pdfcraft-[0-9][0-9A-Za-z.+-]*-windows-x64-portable\\.zip$"
@@ -1886,9 +1886,9 @@
      ],
      "kind": "download",
      "format": "archive",
-     "url": "https://github.com/storytold/pdfcraft/releases/download/v0.15.0/pdfcraft-0.15.0-windows-arm64-portable.zip",
-     "sha256": "12207c2a822c92a80b126835c57e57ed2270ae2944db471f0a19bdb70e2cfa8d",
-     "version": "v0.15.0",
+     "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-windows-arm64-portable.zip",
+     "sha256": "2f9ee816657e644263559555e1b60e68d211f1792ff44b9733aadda7d9430162",
+     "version": "v0.23.2",
      "github": {
       "repo": "storytold/pdfcraft",
       "asset": "^pdfcraft-[0-9][0-9A-Za-z.+-]*-windows-arm64-portable\\.zip$"
@@ -1902,9 +1902,9 @@
      ],
      "kind": "download",
      "format": "installer",
-     "url": "https://github.com/storytold/pdfcraft/releases/download/v0.15.0/pdfcraft-0.15.0-windows-x64.msi",
-     "sha256": "de7ad1ca86f6527ec357deba0182e8c596b7895e9638b1ca3b61f0adbc3e5d62",
-     "version": "v0.15.0",
+     "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-windows-x64.msi",
+     "sha256": "3cef8bbf778e67c9f923d23ab8d63ca394c1fc2314bdb51a83d9248154b62512",
+     "version": "v0.23.2",
      "github": {
       "repo": "storytold/pdfcraft",
       "asset": "^pdfcraft-[0-9][0-9A-Za-z.+-]*-windows-x64\\.msi$"
@@ -1914,9 +1914,9 @@
      "platform": "macos",
      "kind": "download",
      "format": "installer",
-     "url": "https://github.com/storytold/pdfcraft/releases/download/v0.15.0/pdfcraft-0.15.0-macos-universal.dmg",
-     "sha256": "c124fc2ed512765943fb2e8e764bc14c079dc5b7d7a5439ccdb3401df78fd472",
-     "version": "v0.15.0",
+     "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-macos-universal.dmg",
+     "sha256": "26aefff5acf556411ba715586a4e299290466a6e45c9950c98b2806b977ac564",
+     "version": "v0.23.2",
      "github": {
       "repo": "storytold/pdfcraft",
       "asset": "^pdfcraft-[0-9][0-9A-Za-z.+-]*-macos-universal\\.dmg$"
@@ -1972,7 +1972,7 @@
    },
    "certified": {
     "level": "pinned",
-    "date": "2026-10-30"
+    "date": "2026-12-22"
    },
    "installers": [
     {
@@ -1982,9 +1982,9 @@
      ],
      "kind": "download",
      "format": "appimage",
-     "url": "https://github.com/storytold/photocraft/releases/download/v0.17.0/photocraft-0.17.0-linux-x86_64.AppImage",
-     "sha256": "ce77299f243534ac1d248aa81c9a9fd278ae407c024cb931e03931eb70be54af",
-     "version": "v0.17.0",
+     "url": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-linux-x86_64.AppImage",
+     "sha256": "997155e6c0eeec84b90011f5d2e409414d730b9e62dc17b203ffb18edcb899fa",
+     "version": "v0.24.6",
      "github": {
       "repo": "storytold/photocraft",
       "asset": "^photocraft-[0-9][0-9A-Za-z.+-]*-linux-x86_64\\.AppImage$"
@@ -1997,9 +1997,9 @@
      ],
      "kind": "download",
      "format": "appimage",
-     "url": "https://github.com/storytold/photocraft/releases/download/v0.17.0/photocraft-0.17.0-linux-aarch64.AppImage",
-     "sha256": "8f6f34dba1a68802a154139172d80e6a310759a78a75f02d39d5b26ccf3384eb",
-     "version": "v0.17.0",
+     "url": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-linux-aarch64.AppImage",
+     "sha256": "8a06033d0af3b3415565b05b4faa531b386301dc3454eb9b68e73825f921f840",
+     "version": "v0.24.6",
      "github": {
       "repo": "storytold/photocraft",
       "asset": "^photocraft-[0-9][0-9A-Za-z.+-]*-linux-aarch64\\.AppImage$"
@@ -2012,9 +2012,9 @@
      ],
      "kind": "download",
      "format": "archive",
-     "url": "https://github.com/storytold/photocraft/releases/download/v0.17.0/photocraft-0.17.0-windows-x64-portable.zip",
-     "sha256": "3453777af0a0b376bfea0d1ccf42bedcbe1c324e1836b50d6227b9e1d64a20ab",
-     "version": "v0.17.0",
+     "url": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-windows-x64-portable.zip",
+     "sha256": "1ea07afe59fc0e750f3d6bc529fce1834fe36f7985e214e160e84cbe6300b5eb",
+     "version": "v0.24.6",
      "github": {
       "repo": "storytold/photocraft",
       "asset": "^photocraft-[0-9][0-9A-Za-z.+-]*-windows-x64-portable\\.zip$"
@@ -2028,9 +2028,9 @@
      ],
      "kind": "download",
      "format": "archive",
-     "url": "https://github.com/storytold/photocraft/releases/download/v0.17.0/photocraft-0.17.0-windows-arm64-portable.zip",
-     "sha256": "fe0f621702ee723d51d771f245aed2de2e5111349bce524afc04a66efa1c2627",
-     "version": "v0.17.0",
+     "url": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-windows-arm64-portable.zip",
+     "sha256": "4097142edec8c9ac410a45528dcce4f19daaa99efde74b0f4d66ce4d2c6618cd",
+     "version": "v0.24.6",
      "github": {
       "repo": "storytold/photocraft",
       "asset": "^photocraft-[0-9][0-9A-Za-z.+-]*-windows-arm64-portable\\.zip$"
@@ -2044,9 +2044,9 @@
      ],
      "kind": "download",
      "format": "installer",
-     "url": "https://github.com/storytold/photocraft/releases/download/v0.17.0/photocraft-0.17.0-windows-x64.msi",
-     "sha256": "e309e48d26049f7f2ec65401c5da1899922456bdb7eb312be154c9f1490415e0",
-     "version": "v0.17.0",
+     "url": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-windows-x64.msi",
+     "sha256": "9a0b652b1088ef3a6f1b3fcea9db8c91bb4d6c5fa9e8a688c9e87dcbd150653d",
+     "version": "v0.24.6",
      "github": {
       "repo": "storytold/photocraft",
       "asset": "^photocraft-[0-9][0-9A-Za-z.+-]*-windows-x64\\.msi$"
@@ -2056,9 +2056,9 @@
      "platform": "macos",
      "kind": "download",
      "format": "installer",
-     "url": "https://github.com/storytold/photocraft/releases/download/v0.17.0/photocraft-0.17.0-macos-universal.dmg",
-     "sha256": "6e0903172a7440ce4e71002f5585ba4eff588fa3fc99b78cd9811180cabd5b80",
-     "version": "v0.17.0",
+     "url": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-macos-universal.dmg",
+     "sha256": "27374a348493300059273cac4b8f62ddc2d732b946b90bec42820eb6f80f2117",
+     "version": "v0.24.6",
      "github": {
       "repo": "storytold/photocraft",
       "asset": "^photocraft-[0-9][0-9A-Za-z.+-]*-macos-universal\\.dmg$"
@@ -2160,7 +2160,7 @@
    },
    "certified": {
     "level": "pinned",
-    "date": "2026-10-30"
+    "date": "2026-12-22"
    },
    "installers": [
     {
@@ -2170,9 +2170,9 @@
      ],
      "kind": "download",
      "format": "appimage",
-     "url": "https://github.com/opengeos/RustGIS/releases/download/v0.4.0/RustGIS-0.4.0-linux-x86_64.AppImage",
-     "sha256": "70e80502188c39849ed015811e87f5e438df9a63cb6a1b8e64512e672b3c82fc",
-     "version": "v0.4.0",
+     "url": "https://github.com/opengeos/RustGIS/releases/download/v0.12.0/RustGIS-0.12.0-linux-x86_64.AppImage",
+     "sha256": "b38f9d9c14cf50bdd02af643b4b33b2858c9e7f0860ef091e903194c117d4b07",
+     "version": "v0.12.0",
      "github": {
       "repo": "opengeos/RustGIS",
       "asset": "^RustGIS-[0-9.]+-linux-x86_64\\.AppImage$"
@@ -2185,9 +2185,9 @@
      ],
      "kind": "download",
      "format": "appimage",
-     "url": "https://github.com/opengeos/RustGIS/releases/download/v0.4.0/RustGIS-0.4.0-linux-aarch64.AppImage",
-     "sha256": "8f87c2bf8ce23f41a80721ec43c69bc5ac3ac3561e3cd42bba7ea9806ce7f94b",
-     "version": "v0.4.0",
+     "url": "https://github.com/opengeos/RustGIS/releases/download/v0.12.0/RustGIS-0.12.0-linux-aarch64.AppImage",
+     "sha256": "7b0a6e8b35b6ee83d9144b47e03b4f71dd8677dced586445beadd5c5d75511dd",
+     "version": "v0.12.0",
      "github": {
       "repo": "opengeos/RustGIS",
       "asset": "^RustGIS-[0-9.]+-linux-aarch64\\.AppImage$"
@@ -2200,9 +2200,9 @@
      ],
      "kind": "download",
      "format": "archive",
-     "url": "https://github.com/opengeos/RustGIS/releases/download/v0.4.0/RustGIS-0.4.0-windows-x86_64-portable.zip",
-     "sha256": "ca0a339a41cf4a7ebd2dd0b7e0eb6ff183ce88375ca5447ef391c6991e8fda0c",
-     "version": "v0.4.0",
+     "url": "https://github.com/opengeos/RustGIS/releases/download/v0.12.0/RustGIS-0.12.0-windows-x86_64-portable.zip",
+     "sha256": "dfd39a38cfeba5504576ecd2f3e4d340280cb7e16a1e39025d3beb85349f83d2",
+     "version": "v0.12.0",
      "github": {
       "repo": "opengeos/RustGIS",
       "asset": "^RustGIS-[0-9.]+-windows-x86_64-portable\\.zip$"
@@ -2216,9 +2216,9 @@
      ],
      "kind": "download",
      "format": "installer",
-     "url": "https://github.com/opengeos/RustGIS/releases/download/v0.4.0/RustGIS-0.4.0-windows-x86_64.msi",
-     "sha256": "286283a14a119c43f646caab99e57b9b0b1c4dcea4fca369b681bccc04ff70b9",
-     "version": "v0.4.0",
+     "url": "https://github.com/opengeos/RustGIS/releases/download/v0.12.0/RustGIS-0.12.0-windows-x86_64.msi",
+     "sha256": "7bd6fd483202e4ef3174c520fcaa27bd5e5ab1021372889a9a7a8a04b565bcc6",
+     "version": "v0.12.0",
      "github": {
       "repo": "opengeos/RustGIS",
       "asset": "^RustGIS-[0-9.]+-windows-x86_64\\.msi$"
@@ -2242,9 +2242,9 @@
      ],
      "kind": "download",
      "format": "installer",
-     "url": "https://github.com/opengeos/RustGIS/releases/download/v0.4.0/RustGIS-0.4.0-macos-aarch64.dmg",
-     "sha256": "5031ab7951fcb5550bbb323fdce1fe5234115448e86e471b82e1595014974cab",
-     "version": "v0.4.0",
+     "url": "https://github.com/opengeos/RustGIS/releases/download/v0.12.0/RustGIS-0.12.0-macos-aarch64.dmg",
+     "sha256": "c457f3f75236c543ff71f38e6f98d19eede7e13a7bcdf5f51c4789a742a7a3df",
+     "version": "v0.12.0",
      "github": {
       "repo": "opengeos/RustGIS",
       "asset": "^RustGIS-[0-9.]+-macos-aarch64\\.dmg$"
@@ -2257,9 +2257,9 @@
      ],
      "kind": "download",
      "format": "installer",
-     "url": "https://github.com/opengeos/RustGIS/releases/download/v0.4.0/RustGIS-0.4.0-macos-x86_64.dmg",
-     "sha256": "35a28d3ec827b4f07d69b10e17889838bfac41fc3c09ec083260f15acad920ad",
-     "version": "v0.4.0",
+     "url": "https://github.com/opengeos/RustGIS/releases/download/v0.12.0/RustGIS-0.12.0-macos-x86_64.dmg",
+     "sha256": "fae50d396c29d9dd53357d11c2a57cfa029cc954b64a07846a9e7cd0fbdefbfd",
+     "version": "v0.12.0",
      "github": {
       "repo": "opengeos/RustGIS",
       "asset": "^RustGIS-[0-9.]+-macos-x86_64\\.dmg$"
@@ -2290,7 +2290,7 @@
    ],
    "certified": {
     "level": "pinned",
-    "date": "2026-10-30"
+    "date": "2026-12-22"
    },
    "installers": [
     {
@@ -2300,9 +2300,9 @@
      ],
      "kind": "download",
      "format": "appimage",
-     "url": "https://github.com/storytold/soundcraft/releases/download/v0.14.0/soundcraft-0.14.0-linux-x86_64.AppImage",
-     "sha256": "e1f2eee16c6da59db23c0724e97992029bdc3a19a8e64704753d398db7832387",
-     "version": "v0.14.0",
+     "url": "https://github.com/storytold/soundcraft/releases/download/v0.21.0/soundcraft-0.21.0-linux-x86_64.AppImage",
+     "sha256": "26844a28fb90a0491b9d170a9d42c102f75be2d23341309b667a1fd45cef6210",
+     "version": "v0.21.0",
      "github": {
       "repo": "storytold/soundcraft",
       "asset": "^soundcraft-[0-9][0-9A-Za-z.+-]*-linux-x86_64\\.AppImage$"
@@ -2315,9 +2315,9 @@
      ],
      "kind": "download",
      "format": "appimage",
-     "url": "https://github.com/storytold/soundcraft/releases/download/v0.14.0/soundcraft-0.14.0-linux-aarch64.AppImage",
-     "sha256": "498826a8315e46c4862f049d705ecc7c849fcb155db5cd0d5048cb2bbdc58049",
-     "version": "v0.14.0",
+     "url": "https://github.com/storytold/soundcraft/releases/download/v0.21.0/soundcraft-0.21.0-linux-aarch64.AppImage",
+     "sha256": "c5e4c85578287d2045c875e07064917cf22bfd87c341d52400317e1eba598aa9",
+     "version": "v0.21.0",
      "github": {
       "repo": "storytold/soundcraft",
       "asset": "^soundcraft-[0-9][0-9A-Za-z.+-]*-linux-aarch64\\.AppImage$"
@@ -2330,9 +2330,9 @@
      ],
      "kind": "download",
      "format": "archive",
-     "url": "https://github.com/storytold/soundcraft/releases/download/v0.14.0/soundcraft-0.14.0-windows-x64-portable.zip",
-     "sha256": "c54601aaf20c55e2a7e30fad20f08ca56d0b8913f0182f15665413c89fe88904",
-     "version": "v0.14.0",
+     "url": "https://github.com/storytold/soundcraft/releases/download/v0.21.0/soundcraft-0.21.0-windows-x64-portable.zip",
+     "sha256": "52d35b6977e48404110b3a70f5b817191543d51906da609e12940d0abd89ae90",
+     "version": "v0.21.0",
      "github": {
       "repo": "storytold/soundcraft",
       "asset": "^soundcraft-[0-9][0-9A-Za-z.+-]*-windows-x64-portable\\.zip$"
@@ -2346,9 +2346,9 @@
      ],
      "kind": "download",
      "format": "archive",
-     "url": "https://github.com/storytold/soundcraft/releases/download/v0.14.0/soundcraft-0.14.0-windows-arm64-portable.zip",
-     "sha256": "d13cde794d930052239f407643f143f5a11524c276e5444927b81783cae2ca7a",
-     "version": "v0.14.0",
+     "url": "https://github.com/storytold/soundcraft/releases/download/v0.21.0/soundcraft-0.21.0-windows-arm64-portable.zip",
+     "sha256": "6c0e6886adcbc5a850fc38db9eca0b1ad5ed502e92dc3092c2e0ecd991ceadb4",
+     "version": "v0.21.0",
      "github": {
       "repo": "storytold/soundcraft",
       "asset": "^soundcraft-[0-9][0-9A-Za-z.+-]*-windows-arm64-portable\\.zip$"
@@ -2362,9 +2362,9 @@
      ],
      "kind": "download",
      "format": "installer",
-     "url": "https://github.com/storytold/soundcraft/releases/download/v0.14.0/soundcraft-0.14.0-windows-x64.msi",
-     "sha256": "a37cb70fb7c93c61391e2e7cb0898e9984ccaac2cc9b693bbdee15bcdbdfc51b",
-     "version": "v0.14.0",
+     "url": "https://github.com/storytold/soundcraft/releases/download/v0.21.0/soundcraft-0.21.0-windows-x64.msi",
+     "sha256": "fa874765eec18bdb23ae71312e465bc4216fe7391daab25445352769f3a0dddb",
+     "version": "v0.21.0",
      "github": {
       "repo": "storytold/soundcraft",
       "asset": "^soundcraft-[0-9][0-9A-Za-z.+-]*-windows-x64\\.msi$"
@@ -2374,9 +2374,9 @@
      "platform": "macos",
      "kind": "download",
      "format": "installer",
-     "url": "https://github.com/storytold/soundcraft/releases/download/v0.14.0/soundcraft-0.14.0-macos-universal.dmg",
-     "sha256": "9377e164670ecb76a4610868ac24f7804415d82cf0016c27f24cc3cc5baa41df",
-     "version": "v0.14.0",
+     "url": "https://github.com/storytold/soundcraft/releases/download/v0.21.0/soundcraft-0.21.0-macos-universal.dmg",
+     "sha256": "68699f641ca74ff05217257b116444a672d4a9d44759788eb71d68554bbce752",
+     "version": "v0.21.0",
      "github": {
       "repo": "storytold/soundcraft",
       "asset": "^soundcraft-[0-9][0-9A-Za-z.+-]*-macos-universal\\.dmg$"
@@ -2472,7 +2472,7 @@
    },
    "certified": {
     "level": "pinned",
-    "date": "2026-10-30"
+    "date": "2026-12-22"
    },
    "installers": [
     {
@@ -2482,9 +2482,9 @@
      ],
      "kind": "download",
      "format": "appimage",
-     "url": "https://github.com/storytold/vectorcraft/releases/download/v0.18.0/vectorcraft-0.18.0-linux-x86_64.AppImage",
-     "sha256": "9e0d487fc71b122e96f19b136d3acdb385eaa409f6d4a8034557f23562f2108a",
-     "version": "v0.18.0",
+     "url": "https://github.com/storytold/vectorcraft/releases/download/v0.27.0/vectorcraft-0.27.0-linux-x86_64.AppImage",
+     "sha256": "1f99cde635864649b166400591ef5a98af1617a879666b5a85f359b090fc5f25",
+     "version": "v0.27.0",
      "github": {
       "repo": "storytold/vectorcraft",
       "asset": "^vectorcraft-[0-9][0-9A-Za-z.+-]*-linux-x86_64\\.AppImage$"
@@ -2497,9 +2497,9 @@
      ],
      "kind": "download",
      "format": "appimage",
-     "url": "https://github.com/storytold/vectorcraft/releases/download/v0.18.0/vectorcraft-0.18.0-linux-aarch64.AppImage",
-     "sha256": "4312917dc0704d8967d1c3d37fc3854d5ae135631c17bb4ccb811ac1373ab2df",
-     "version": "v0.18.0",
+     "url": "https://github.com/storytold/vectorcraft/releases/download/v0.27.0/vectorcraft-0.27.0-linux-aarch64.AppImage",
+     "sha256": "2c0b291e2a383297cfddca3b6db10f19ba1466b3106a49f825319fd6232eeec9",
+     "version": "v0.27.0",
      "github": {
       "repo": "storytold/vectorcraft",
       "asset": "^vectorcraft-[0-9][0-9A-Za-z.+-]*-linux-aarch64\\.AppImage$"
@@ -2512,9 +2512,9 @@
      ],
      "kind": "download",
      "format": "archive",
-     "url": "https://github.com/storytold/vectorcraft/releases/download/v0.18.0/vectorcraft-0.18.0-windows-x64-portable.zip",
-     "sha256": "136f8615765414792df628b0e94d4c955d912d21d6848226930f7bb856a2e677",
-     "version": "v0.18.0",
+     "url": "https://github.com/storytold/vectorcraft/releases/download/v0.27.0/vectorcraft-0.27.0-windows-x64-portable.zip",
+     "sha256": "266fddfe5984af7d2d67183237dae39714e0439e0dcc752afadce85b6728f1e3",
+     "version": "v0.27.0",
      "github": {
       "repo": "storytold/vectorcraft",
       "asset": "^vectorcraft-[0-9][0-9A-Za-z.+-]*-windows-x64-portable\\.zip$"
@@ -2528,9 +2528,9 @@
      ],
      "kind": "download",
      "format": "archive",
-     "url": "https://github.com/storytold/vectorcraft/releases/download/v0.18.0/vectorcraft-0.18.0-windows-arm64-portable.zip",
-     "sha256": "3e5dbaf68273a1574bf0dd759c25c57696597659dbd40c4806183e2e0abeec63",
-     "version": "v0.18.0",
+     "url": "https://github.com/storytold/vectorcraft/releases/download/v0.27.0/vectorcraft-0.27.0-windows-arm64-portable.zip",
+     "sha256": "64127c3a87cf5d1305d20902a9268528304e01a88df22773f2bca3f588752033",
+     "version": "v0.27.0",
      "github": {
       "repo": "storytold/vectorcraft",
       "asset": "^vectorcraft-[0-9][0-9A-Za-z.+-]*-windows-arm64-portable\\.zip$"
@@ -2544,9 +2544,9 @@
      ],
      "kind": "download",
      "format": "installer",
-     "url": "https://github.com/storytold/vectorcraft/releases/download/v0.18.0/vectorcraft-0.18.0-windows-x64.msi",
-     "sha256": "62267017a2aa30629a1112731e6e44a84bf5f9d13ee23c54a8ca18425bcc7e20",
-     "version": "v0.18.0",
+     "url": "https://github.com/storytold/vectorcraft/releases/download/v0.27.0/vectorcraft-0.27.0-windows-x64.msi",
+     "sha256": "f95ae3787170aeffcdf2ecd8a204b68719fb14cb7e20461ac8eb8b988f6c2bc2",
+     "version": "v0.27.0",
      "github": {
       "repo": "storytold/vectorcraft",
       "asset": "^vectorcraft-[0-9][0-9A-Za-z.+-]*-windows-x64\\.msi$"
@@ -2556,9 +2556,9 @@
      "platform": "macos",
      "kind": "download",
      "format": "installer",
-     "url": "https://github.com/storytold/vectorcraft/releases/download/v0.18.0/vectorcraft-0.18.0-macos-universal.dmg",
-     "sha256": "6e873fb39eaeb2e8ec5ea82bad366707d6ee4f3080b6157a625c52ef74633874",
-     "version": "v0.18.0",
+     "url": "https://github.com/storytold/vectorcraft/releases/download/v0.27.0/vectorcraft-0.27.0-macos-universal.dmg",
+     "sha256": "7a6e45b3fe405626eedc7410525520034ab9d38d00c7cbfc7d8f9a8445737f52",
+     "version": "v0.27.0",
      "github": {
       "repo": "storytold/vectorcraft",
       "asset": "^vectorcraft-[0-9][0-9A-Za-z.+-]*-macos-universal\\.dmg$"
@@ -2714,7 +2714,7 @@
    },
    "certified": {
     "level": "pinned",
-    "date": "2026-10-30"
+    "date": "2026-12-22"
    },
    "installers": [
     {
@@ -2724,9 +2724,9 @@
      ],
      "kind": "download",
      "format": "appimage",
-     "url": "https://github.com/storytold/wordcraft/releases/download/v0.12.0/wordcraft-0.12.0-linux-x86_64.AppImage",
-     "sha256": "d0730024db6c969e79ebaa9cc9abcdfbb198ea9b29c9bd0a2a04f9834e7656cb",
-     "version": "v0.12.0",
+     "url": "https://github.com/storytold/wordcraft/releases/download/v0.21.0/wordcraft-0.21.0-linux-x86_64.AppImage",
+     "sha256": "caeeab2eb38eb289b556670c565f792bad98ffe587dba045f7a7c281e107f863",
+     "version": "v0.21.0",
      "github": {
       "repo": "storytold/wordcraft",
       "asset": "^wordcraft-[0-9][0-9A-Za-z.+-]*-linux-x86_64\\.AppImage$"
@@ -2739,9 +2739,9 @@
      ],
      "kind": "download",
      "format": "appimage",
-     "url": "https://github.com/storytold/wordcraft/releases/download/v0.12.0/wordcraft-0.12.0-linux-aarch64.AppImage",
-     "sha256": "4b01993f624eddfc90fab8a75ca93b9d3c22427597f0338044d11ba7efb61cc5",
-     "version": "v0.12.0",
+     "url": "https://github.com/storytold/wordcraft/releases/download/v0.21.0/wordcraft-0.21.0-linux-aarch64.AppImage",
+     "sha256": "d8df0903a28a71ac8260f712908998e56fa4bd04879fdb6e0ab09e63e6ddea80",
+     "version": "v0.21.0",
      "github": {
       "repo": "storytold/wordcraft",
       "asset": "^wordcraft-[0-9][0-9A-Za-z.+-]*-linux-aarch64\\.AppImage$"
@@ -2754,9 +2754,9 @@
      ],
      "kind": "download",
      "format": "archive",
-     "url": "https://github.com/storytold/wordcraft/releases/download/v0.12.0/wordcraft-0.12.0-windows-x64-portable.zip",
-     "sha256": "60d2da7dce7ee219300e50968297df63730f9407f8b5daf01da9109f0a64e67e",
-     "version": "v0.12.0",
+     "url": "https://github.com/storytold/wordcraft/releases/download/v0.21.0/wordcraft-0.21.0-windows-x64-portable.zip",
+     "sha256": "84a967c288c661a6ed08575501e33608cc975da788725a1a3fce170a714b66e0",
+     "version": "v0.21.0",
      "github": {
       "repo": "storytold/wordcraft",
       "asset": "^wordcraft-[0-9][0-9A-Za-z.+-]*-windows-x64-portable\\.zip$"
@@ -2770,9 +2770,9 @@
      ],
      "kind": "download",
      "format": "archive",
-     "url": "https://github.com/storytold/wordcraft/releases/download/v0.12.0/wordcraft-0.12.0-windows-arm64-portable.zip",
-     "sha256": "b573433b970a8bc0745283e3cd1e0c2e3eca41e11fd1d9651100a4730c593fde",
-     "version": "v0.12.0",
+     "url": "https://github.com/storytold/wordcraft/releases/download/v0.21.0/wordcraft-0.21.0-windows-arm64-portable.zip",
+     "sha256": "e1266bb4ba3bc5060a4b6549864ecbd7f756ee950c4ff51b5bc042d8daa26ff7",
+     "version": "v0.21.0",
      "github": {
       "repo": "storytold/wordcraft",
       "asset": "^wordcraft-[0-9][0-9A-Za-z.+-]*-windows-arm64-portable\\.zip$"
@@ -2786,9 +2786,9 @@
      ],
      "kind": "download",
      "format": "installer",
-     "url": "https://github.com/storytold/wordcraft/releases/download/v0.12.0/wordcraft-0.12.0-windows-x64.msi",
-     "sha256": "034271e22d7a6a78bb1dfee827df48dbcd9d86526be0890c694e58172eef3aac",
-     "version": "v0.12.0",
+     "url": "https://github.com/storytold/wordcraft/releases/download/v0.21.0/wordcraft-0.21.0-windows-x64.msi",
+     "sha256": "7736487f2704b2ca9e6e30d48e6173a59c70d49c5e60fbbdbf9b34e2e400ed51",
+     "version": "v0.21.0",
      "github": {
       "repo": "storytold/wordcraft",
       "asset": "^wordcraft-[0-9][0-9A-Za-z.+-]*-windows-x64\\.msi$"
@@ -2798,9 +2798,9 @@
      "platform": "macos",
      "kind": "download",
      "format": "installer",
-     "url": "https://github.com/storytold/wordcraft/releases/download/v0.12.0/wordcraft-0.12.0-macos-universal.dmg",
-     "sha256": "2444eb9ca2755f4655c55e97d9de63876f338a1588ab35e912ac76f38cea7709",
-     "version": "v0.12.0",
+     "url": "https://github.com/storytold/wordcraft/releases/download/v0.21.0/wordcraft-0.21.0-macos-universal.dmg",
+     "sha256": "e08639baa1e45eed3341e4a91bab37e76b5cfbc259dd856bf2881a0264823cfa",
+     "version": "v0.21.0",
      "github": {
       "repo": "storytold/wordcraft",
       "asset": "^wordcraft-[0-9][0-9A-Za-z.+-]*-macos-universal\\.dmg$"
