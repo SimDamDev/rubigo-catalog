@@ -117,6 +117,27 @@ def remote_checks(app):
     return errs
 
 
+def notes_checks(notes, app_ids):
+    """notes.json comes from other people's releases: check it before it is signed."""
+    errs = []
+    for app_id, entries in notes.items():
+        if app_id not in app_ids:
+            errs.append(f"unknown app '{app_id}'")
+        if not 1 <= len(entries) <= 3:
+            errs.append(f"{app_id}: 1 to 3 releases expected")
+        for e in entries:
+            where = f"{app_id} {e.get('version')}"
+            if set(e) - {"version", "date", "notes", "truncated", "url"} or not e.get("version"):
+                errs.append(f"{where}: bad fields")
+            if not re.fullmatch(r"\d{4}-\d\d-\d\d", e.get("date", "")):
+                errs.append(f"{where}: bad date")
+            if not 0 < len(e.get("notes", "")) <= 1300:
+                errs.append(f"{where}: notes empty or too long")
+            if "url" in e and not e["url"].startswith("https://"):
+                errs.append(f"{where}: url must be https")
+    return errs
+
+
 class _HtmlText(html.parser.HTMLParser):
     """AppStream descriptions are a small HTML subset: <p>, <ul>/<ol>, <li>, <em>, <code>."""
 
@@ -190,8 +211,16 @@ def main():
             enrich(app)
         apps.append(app)
 
+    notes_file = ROOT / "notes.json"
+    notes = load(notes_file) if notes_file.exists() else {}
+    for e in notes_checks(notes, {a["id"] for a in apps}):
+        print(f"notes.json: {e}", file=sys.stderr)
+        failed = True
     if failed:
         sys.exit(1)
+    for app in apps:
+        if app["id"] in notes:
+            app["releases"] = notes[app["id"]]
     apps.sort(key=lambda a: a["name"].lower())
     print(f"{len(apps)} apps OK")
     if not args.check:

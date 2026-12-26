@@ -1,0 +1,61 @@
+{
+  "$schema": "../schema/app.schema.json",
+  "schema_version": 1,
+  "id": "com.tailremote.TailRemote",
+  "name": "TailRemote",
+  "summary": "See and control this computer from any web browser",
+  "description": "TailRemote is a remote desktop host of about 0.5 MB. Install it on the computer you want to reach, then open its link in a browser on another computer, a tablet or a phone. The picture goes directly between the two, over Tailscale or your local network.\n\nIt also works with Headscale, NetBird, ZeroTier and WireGuard in LAN / VPN mode. Anyone you give the access link to can control the computer: keep it private.",
+  "developer": "Lewis Orton",
+  "license": "AGPL-3.0-only",
+  "homepage": "https://tailremote.com",
+  "source_code": "https://github.com/LewisOrton/tailremote",
+  "icon": "https://raw.githubusercontent.com/LewisOrton/tailremote/main/docs/assets/logo.png",
+  "topics": [
+    "internet",
+    "utilities"
+  ],
+  "tags": [
+    "remote desktop",
+    "tailscale",
+    "headscale",
+    "webrtc",
+    "screen sharing"
+  ],
+  "certified": {
+    "level": "pinned",
+    "date": "2026-12-26"
+  },
+  "installers": [
+    {
+      "platform": "windows",
+      "arch": [
+        "x86_64"
+      ],
+      "kind": "download",
+      "format": "archive",
+      "url": "https://github.com/LewisOrton/tailremote/releases/download/v2.5.0/TailRemote-2.5.0-windows-x64.zip",
+      "sha256": "cae8de1ccee9ae942b6e8afbb7ccf5254681bc0fcaa1e451b923489a1ac6e8d5",
+      "version": "v2.5.0",
+      "github": {
+        "repo": "LewisOrton/tailremote",
+        "asset": "^TailRemote-[0-9.]+-windows-x64\\.zip$"
+      },
+      "exec": "TailRemote.exe"
+    },
+    {
+      "platform": "macos",
+      "arch": [
+        "aarch64"
+      ],
+      "kind": "download",
+      "format": "installer",
+      "url": "https://github.com/LewisOrton/tailremote/releases/download/v2.5.0/TailRemote-2.5.0-arm64.dmg",
+      "sha256": "e780b849468e54363d3a807a5ef2b40660500294c6c65d3647f81fbfb2846d69",
+      "version": "v2.5.0",
+      "github": {
+        "repo": "LewisOrton/tailremote",
+        "asset": "^TailRemote-[0-9.]+-arm64\\.dmg$"
+      }
+    }
+  ]
+}

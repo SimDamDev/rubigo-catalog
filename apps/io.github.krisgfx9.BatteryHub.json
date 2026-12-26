@@ -1,0 +1,46 @@
+{
+  "$schema": "../schema/app.schema.json",
+  "schema_version": 1,
+  "id": "io.github.krisgfx9.BatteryHub",
+  "name": "BatteryHub",
+  "summary": "Battery levels of your wireless devices on the Windows taskbar",
+  "description": "BatteryHub shows the battery of wireless mice, headsets, keyboards and controllers right on the taskbar, without the software of each brand. It knows devices from Logitech, Razer, SteelSeries, Corsair, HyperX, PlayStation, Xbox and others, plus any Bluetooth device whose level Windows can read.\n\nIt was called Wireless Battery before version 1.1.0.",
+  "developer": "krisgfx9",
+  "license": "GPL-3.0-only",
+  "homepage": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor",
+  "source_code": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor",
+  "icon": "https://raw.githubusercontent.com/krisgfx9/Wireless-Device-Battery-Monitor/main/msix/Assets/Square150x150Logo.png",
+  "topics": [
+    "utilities"
+  ],
+  "tags": [
+    "battery",
+    "mouse",
+    "headset",
+    "controller",
+    "taskbar",
+    "tray"
+  ],
+  "certified": {
+    "level": "pinned",
+    "date": "2026-12-26"
+  },
+  "installers": [
+    {
+      "platform": "windows",
+      "arch": [
+        "x86_64"
+      ],
+      "kind": "download",
+      "format": "archive",
+      "url": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor/releases/download/v1.1.5/BatteryHub-1.1.5-portable.zip",
+      "sha256": "91e13f4748e7a8c2daece8ebd939fbecfe3c0b7d81e00a6213a8a2309d4e6b49",
+      "version": "v1.1.5",
+      "github": {
+        "repo": "krisgfx9/Wireless-Device-Battery-Monitor",
+        "asset": "^BatteryHub-[0-9.]+-portable\\.zip$"
+      },
+      "exec": "BatteryHub.exe"
+    }
+  ]
+}

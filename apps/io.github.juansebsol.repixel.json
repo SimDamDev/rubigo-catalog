@@ -1,0 +1,108 @@
+{
+  "$schema": "../schema/app.schema.json",
+  "schema_version": 1,
+  "id": "io.github.juansebsol.repixel",
+  "name": "RePixel",
+  "summary": "Enlarge and restore photos with AI, on your own computer",
+  "description": "RePixel enlarges photos, web images, artwork and text, restores faces, removes dust and scratches, and colorizes old pictures. Everything runs locally: no account and no cloud.\n\nThe AI models are downloaded the first time you use them. On Windows, most of them need a graphics card; 4 GB of video memory is recommended. The Linux version is a preview.",
+  "developer": "juansebsol",
+  "license": "MIT OR Apache-2.0",
+  "homepage": "https://github.com/juansebsol/re-pixel",
+  "source_code": "https://github.com/juansebsol/re-pixel",
+  "icon": "https://raw.githubusercontent.com/juansebsol/re-pixel/main/assets/app-icon/hicolor/512x512/apps/io.github.juansebsol.repixel.png",
+  "topics": [
+    "graphics"
+  ],
+  "tags": [
+    "upscaler",
+    "photo",
+    "restore",
+    "ai",
+    "enlarge"
+  ],
+  "certified": {
+    "level": "pinned",
+    "date": "2026-12-26"
+  },
+  "installers": [
+    {
+      "platform": "windows",
+      "arch": [
+        "x86_64"
+      ],
+      "kind": "download",
+      "format": "archive",
+      "url": "https://github.com/juansebsol/re-pixel/releases/download/v0.5.0/RePixel-0.5.0-windows-x64-portable.zip",
+      "sha256": "6254fd51cac685e3ab39ce795acf9134652c2db0946295725071034cab654fd6",
+      "version": "v0.5.0",
+      "github": {
+        "repo": "juansebsol/re-pixel",
+        "asset": "^RePixel-[0-9.]+-windows-x64-portable\\.zip$"
+      },
+      "exec": "repixel.exe"
+    },
+    {
+      "platform": "windows",
+      "arch": [
+        "aarch64"
+      ],
+      "kind": "download",
+      "format": "archive",
+      "url": "https://github.com/juansebsol/re-pixel/releases/download/v0.5.0/RePixel-0.5.0-windows-arm64-portable.zip",
+      "sha256": "1de51ddd55906a2f6a8f0a4b7d1201da439e41e7334f82a8486b9d7364d4958f",
+      "version": "v0.5.0",
+      "github": {
+        "repo": "juansebsol/re-pixel",
+        "asset": "^RePixel-[0-9.]+-windows-arm64-portable\\.zip$"
+      },
+      "exec": "repixel.exe"
+    },
+    {
+      "platform": "linux",
+      "arch": [
+        "x86_64"
+      ],
+      "kind": "download",
+      "format": "archive",
+      "url": "https://github.com/juansebsol/re-pixel/releases/download/v0.5.0/RePixel-0.5.0-linux-x86_64.tar.gz",
+      "sha256": "33799373ddea1bf75e57137c090a80b6e09d4b2d10e48db72af428e6b0bc57d4",
+      "version": "v0.5.0",
+      "github": {
+        "repo": "juansebsol/re-pixel",
+        "asset": "^RePixel-[0-9.]+-linux-x86_64\\.tar\\.gz$"
+      },
+      "exec": "bin/repixel"
+    },
+    {
+      "platform": "linux",
+      "arch": [
+        "aarch64"
+      ],
+      "kind": "download",
+      "format": "archive",
+      "url": "https://github.com/juansebsol/re-pixel/releases/download/v0.5.0/RePixel-0.5.0-linux-aarch64.tar.gz",
+      "sha256": "a0254ed0a78e64c350d06ed47d83a32a2e9fd405f7d038ef046553eaded4b489",
+      "version": "v0.5.0",
+      "github": {
+        "repo": "juansebsol/re-pixel",
+        "asset": "^RePixel-[0-9.]+-linux-aarch64\\.tar\\.gz$"
+      },
+      "exec": "bin/repixel"
+    },
+    {
+      "platform": "macos",
+      "arch": [
+        "aarch64"
+      ],
+      "kind": "download",
+      "format": "installer",
+      "url": "https://github.com/juansebsol/re-pixel/releases/download/v0.5.0/RePixel-0.5.0-arm64.dmg",
+      "sha256": "7bb8cdd1e575c79620450098e32686b3905b004d0fc117b308ea5ebee1163320",
+      "version": "v0.5.0",
+      "github": {
+        "repo": "juansebsol/re-pixel",
+        "asset": "^RePixel-[0-9.]+-arm64\\.dmg$"
+      }
+    }
+  ]
+}
