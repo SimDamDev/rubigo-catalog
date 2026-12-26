@@ -1,0 +1,28 @@
+{
+  "$schema": "../schema/app.schema.json",
+  "schema_version": 1,
+  "id": "org.7-zip.7-Zip",
+  "name": "7-Zip",
+  "summary": "Open and create compressed archives",
+  "description": "7-Zip opens ZIP, RAR, 7z, TAR, ISO and many other archives, and creates 7z and ZIP archives, with optional AES-256 encryption.",
+  "developer": "Igor Pavlov",
+  "license": "LGPL-2.1-or-later",
+  "homepage": "https://7-zip.org/",
+  "source_code": "https://github.com/ip7z/7zip",
+  "topics": [
+    "utilities"
+  ],
+  "tags": [
+    "archive",
+    "zip",
+    "rar",
+    "compression"
+  ],
+  "installers": [
+    {
+      "platform": "windows",
+      "kind": "winget",
+      "package": "7zip.7zip"
+    }
+  ]
+}

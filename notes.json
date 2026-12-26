@@ -1,4 +1,25 @@
 {
+ "app.agenthud.AgentHUD": [
+  {
+   "version": "v0.7.22",
+   "date": "2026-12-26",
+   "notes": "Changes\n• Keep long Settings menus at the position you scrolled to while the HUD refreshes. The API page now explains when another balance or quota takes priority on a saved icon.\n• Keep the balance visible on API cards with no spending data. Hide empty period and metric controls while preserving readings from longer periods.\n• Count a short quota cycle that crosses midnight only once in each weekly column on the Usage page.\n• Match the main folder of a DeepSeek Harness 0.4 workspace when starting a session, including Windows paths with different capitalization or separators.\n• Exclude calls to other vendors’ models from the value of a single-vendor subscription. Those calls still count toward the client’s total usage.\n中文更新说明\n• 设置中的长菜单在后台刷新时会保留滚动位置。若某个图标已被额度或其他余额占用，API 设置会提示改选图标。\n• API 余额卡片在没有消费数据时只显示余额，隐藏空白的周期和指标控件。如果最近一天没有消费，仍可查看有数据的较长周期。\n• 用量页按周展示额度时，同一周内跨过午夜的短周期只计一次。\n• 在 DeepSeek Harness 0.4 的工作区主目录启动会话时，会话会归入对应工作区。Windows 路径大小写和分隔符不同也能匹配。\n• 计算单一厂商的订阅价值时，排除其他厂商的模型调用。这些调用仍计入客户端总用量。\nDownloads and compatibility\n• macOS 14 or later — Choose the arm64 DMG for Apple Silicon or the x86_64 DMG for Intel. Both are signed and notarized.",
+   "truncated": true,
+   "url": "https://github.com/jazzenchen/agent-hud-open/releases/tag/v0.7.22"
+  },
+  {
+   "version": "v0.7.21",
+   "date": "2026-12-25",
+   "notes": "Compatibility\nRequires Agent HUD for iPhone 1.7.2 or later for iPhone and Apple Watch sync. Update the iPhone app before updating the Mac. Older iPhone versions cannot read this release's data.\nGet the iPhone app.\nRequires an Apple Silicon Mac running macOS 14 or later.\nChanges\n• Add Russian localization across Agent HUD and the browser extension, add localized READMEs for all 11 supported languages, and fix an out-of-bounds lookup in the extra localization catalog.\n• Price plans on the Usage page by the plan value rules: mark partial ranges with ≥, leave out relay and coding-plan calls, and credit cross-client usage such as Grok CLI under SuperGrok.\n• Add an autoReleaseMinutes setting for idle takeover hand-back, Workbench settings, a quiet session ownership indicator, and workspace timeline updates.\n• Let dropped account engines exit cleanly on EOF before killing them, preventing leftover .claude.json.tmp.* files on macOS.\n• Move license validation and support links from Lemon Squeezy to Agent HUD's own license service.",
+   "url": "https://github.com/jazzenchen/agent-hud-open/releases/tag/v0.7.21"
+  },
+  {
+   "version": "v0.7.20",
+   "date": "2026-12-25",
+   "notes": "Compatibility\nRequires Agent HUD for iPhone 1.7.2 or later for iPhone and Apple Watch sync. Update the iPhone app before updating the Mac. Older iPhone versions cannot read this release's data.\nGet the iPhone app.\nRequires an Apple Silicon Mac running macOS 14 or later.\nChanges\n• Fix the Settings window layout on Windows where window caption buttons shifted left and the setup tour squeezed the content column.\n• Keep Statistics window glass and transparency intact when no background picture is chosen, and blend the picture cleanly when glass is on.\n• Make Settings toggles, segments, colour-blind mode and setup tour steps respond immediately without waiting on background collection.",
+   "url": "https://github.com/jazzenchen/agent-hud-open/releases/tag/v0.7.20"
+  }
+ ],
  "app.rustgis.RustGIS": [
   {
    "version": "v0.12.0",
@@ -20,6 +41,51 @@
    "notes": "RustGIS v0.10.0 puts you in charge of the AI Assistant and of the map's text. The chat pane now picks the AI, account and agent model, connects a coding agent with its approvals in view, gives every agent one set of access levels, runs several commands in one call and undoes a reply. Labels keep off other layers' points, lines and fills by an obstacle weight, and long point and polygon labels go on two lines. Layouts gain mosaic sheets with a key map and numbered detail maps, treemaps, rotation for every element, halos and far finer legends, and QGIS print layouts now import with their legends, grids, tables and atlases. Shaded Relief adds presets and coloured light, rasters take a tone curve, points can be drawn as a heat map, and Parquet tables open by web address a range at a time.",
    "truncated": true,
    "url": "https://github.com/opengeos/RustGIS/releases/tag/v0.10.0"
+  }
+ ],
+ "codes.t3.T3Code": [
+  {
+   "version": "v0.1.18",
+   "date": "2026-12-26",
+   "notes": "v0.1.18 · 2398 changes from 262 contributors\n• T3 Code Wrapped 2026. View your year across connected computers with usage totals, top models, and a shareable card.\n• Built-in GitHub Copilot. Sign in from T3 Code to run Copilot natively with fork, rewind, plan limits, and usage history.\n• Keep running in tray (beta). Close the desktop window on Windows or Linux without stopping local agents or remote sessions.\n• Chat file link dialog. Open file links in a dialog with inline editing instead of covering your diff, terminal, or browser panel.\n• Copy file to clipboard. Right-click local or remote files on desktop to paste them directly into Finder, Explorer, or Slack.\n• Secrets in the composer. Use /secret or the attach menu to pass masked values or 1Password references without pasting keys into chat.\n• On-demand MCP servers. Agents start T3 Code MCP command servers only on first use, cutting idle memory across open sessions.\nWhat's Changed\n• fix(web): keep raised and lowered numbers in EPUB chapter titles\n• fix(scenarios): keep repeated before-and-after captures in proof tables\n• fix(server): keep task list checkboxes in Word attachment text",
+   "truncated": true,
+   "url": "https://github.com/pingdotgg/t3code/releases/tag/v0.1.18"
+  },
+  {
+   "version": "v0.1.17",
+   "date": "2026-12-19",
+   "notes": "v0.1.17 · 2562 changes from 240 contributors\n• Voice notes. Record audio in the composer for supported models to hear directly.\n• Terminal browser links. Open pages launched by terminal commands in the thread’s Browser, including on remote machines.\n• GitHub account selection. Choose GitHub accounts by owner or repository for T3 Code and agent commands.\n• Broadcast mode (beta). Mask sensitive information while sharing your screen.\n• Pasted API keys. Review multiple detected API keys as chips and secure them together before sending.\n• Move No project threads. Continue a No project thread and its files on another machine.\n• Fork from the composer. Use /fork to start a thread from the last completed agent reply.\nWhat's Changed\n• fix(mobile): a new scheduled task can move back after its environment disconnects\n• fix(web): a right-to-left archived thread title reads right to left\n• fix(web): a right-to-left thread title reads right to left in the link picker\n• fix(server): project import finds Pi sessions in the global settings sessionDir\n• fix(clients): find composer model mentions by catalog ID\n• fix(server): t3 update repoints a Windows shim that names the T3 home through a junction",
+   "truncated": true,
+   "url": "https://github.com/pingdotgg/t3code/releases/tag/v0.1.17"
+  },
+  {
+   "version": "v0.1.16",
+   "date": "2026-12-12",
+   "notes": "v0.1.16 · 1360 changes from 143 contributors\n• Thread groups (beta). Group related threads across projects and machines, and pin groups in the sidebar.\n• Thread windows (beta). Pop a thread into its own desktop window with files, diffs, and a terminal.\n• Subagents panel. Watch subagents, inspect their relationships, and open their conversations from the right panel.\n• Terminal search. Find text directly in the integrated terminal.\n• Quote file selections. Select lines in the Files viewer and quote them directly in your message.\n• Larger attachments. Attach files up to 2 GiB to local servers or servers reached directly over Tailscale.\n• Easier dictation. Start dictation with fewer setup steps and record beyond the previous five-minute limit.\nWhat's Changed\n• fix(pi): a steer sent while Pi is thinking no longer folds the answer it finished first\n• fix(web): sidebar issue badge shows the whole issue key\n• fix(ci): nightly release summary no longer sends half an emoji\n• perf(web): scrolling a long chat no longer restyles every element for unused highlights\n• perf(server): streaming thread shell refreshes no longer reread every finished tool",
+   "truncated": true,
+   "url": "https://github.com/pingdotgg/t3code/releases/tag/v0.1.16"
+  }
+ ],
+ "com.bitwarden.desktop": [
+  {
+   "version": "v2026.11.2",
+   "date": "2026-12-17",
+   "notes": "What's Changed\n• Fix Item View bug\n🐛 Bug fixes\n• [PM-49156] [PM-48499] Cherry-pick cipher decrypt fixes to hotfix-rc-desktop\n⚙️ Maintenance\n• Cherry-pick desktop version bump to 2026.11.2 to hotfix-rc-desktop\n• [BTE-110] Pack the Windows offline installer ZIP in the desktop hotfix",
+   "url": "https://github.com/bitwarden/clients/releases/tag/desktop-v2026.11.2"
+  },
+  {
+   "version": "v2026.11.1",
+   "date": "2026-12-10",
+   "notes": "Overview\n• Improved security of the desktop app\n• Fixed direct import from Chrome 157 on Windows\n• Added Arbalete browser integration on macOS\n• Fixed vault data saving errors on Windows when another app locks the folder\n• Fixed browser integration on Linux when Edge isn't installed\n• Fixed tray icon display on some Linux desktops\n• Improved vault icon loading and Shared Folders filter performance\n• Fixed endless loading spinner and item details not refreshing\n• Turned off auto-start by default for Mac App Store builds\n• Various under-the-hood improvements and minor bug fixes\n💙 Community Highlight\n• [PM-44471] Do not await no-password unlock migrations\n• [PM-46258] [Importer] Preserve displaced values on duplicate KeePass2 XML String keys\n• [PM-46507] fix(generator): prefix digit-leading Fastmail email prefixes with n_ and drop leading www_\n• [PM-46540] fix: Read Sticky Password username from Realname\n• [PM-46804] Add Arbalete browser integration on mac\n:shipit: Feature Development\n• [PM-39460] Delay migration based on new request_permission_to_migrate_to_v2 sdk api\n• Add a login capability to the automation driver\n• [PM-45459] Add 1Password SSO import to desktop and extension",
+   "truncated": true,
+   "url": "https://github.com/bitwarden/clients/releases/tag/desktop-v2026.11.1"
+  },
+  {
+   "version": "v2026.11.0",
+   "date": "2026-11-19",
+   "notes": "Overview\n• Updated the look and feel of the desktop app\n• Various under-the-hood improvements and minor bug fixes\n• Synchronized unlock for web, browser, and desktop\n⚠️ Renamed Desktop download files\nStarting with this release, every Desktop download file starts with a license prefix: bit for the commercial build and oss for the open-source build.\nAll release files now follow the pattern {license}-{file}, where {license} is bit (commercial) or oss (open source). The rest of each file name is unchanged. This applies to every file on this release, including the Windows installers, .appx and .nsis.7z packages, macOS .dmg and .zip, Linux .AppImage, .deb, .rpm, .snap and .tar.gz, and the latest*.yml files.\nDo I need to do anything?\n• Scripts, Dockerfiles or CI pipelines that download a file directly from GitHub releases: update the file name. For example, .../download/desktop-v2026.11.0/commercial-Bitwarden-Installer-2026.11.0.exe is now .../download/desktop-v2026.11.0/bit-Bitwarden-Installer-2026.11.0.exe. Older releases keep their original names, so if you pin a version, update the name together with the version number.",
+   "truncated": true,
+   "url": "https://github.com/bitwarden/clients/releases/tag/desktop-v2026.11.0"
   }
  ],
  "com.getartcraft.ArtCraftLauncher": [
@@ -397,6 +463,69 @@
    "url": "https://github.com/VSCodium/vscodium/releases/tag/1.140.06880"
   }
  ],
+ "dev.senseiissei.caruspex": [
+  {
+   "version": "v0.34.1",
+   "date": "2026-12-26",
+   "notes": "Deutsch\nEine kleine Version, die zwei Fehler bei der Verbindung behebt. Beide sind an echten Autos aufgefallen.\nBehoben\n• Manche Bluetooth-Adapter können Bluetooth LE und klassisches Bluetooth. Riss die Verbindung über Bluetooth LE beim Einrichten ab, gab Caruspex auf. Jetzt versucht es danach klassisches Bluetooth\n• Ältere Autos mit ISO 9141-2: Wer eigene Werte aus einer Torque-Liste las, bekam danach manchmal gar keine Werte mehr, auch nicht die normalen. Caruspex stellt den Adapter jetzt wieder richtig zurück\nEnglish\nA small version that fixes two connection faults. Both showed up on real cars.\nFixed\n• Some Bluetooth adapters have Bluetooth LE and classic Bluetooth. When the Bluetooth LE link dropped during the setup, Caruspex gave up. Now it tries classic Bluetooth after that\n• Older cars with ISO 9141-2: after reading own values from a Torque list, sometimes no values came at all any more, not even the normal ones. Caruspex now sets the adapter back the right way",
+   "url": "https://github.com/SenseiIssei/Caruspex/releases/tag/v0.34.1"
+  },
+  {
+   "version": "v0.34.0",
+   "date": "2026-12-26",
+   "notes": "Deutsch\nAutos ohne lesbare Fahrgestellnummer bekommen jetzt auch einen Platz in der Garage, die Verbindung kommt nach einer Pause von selbst zurück, und Caruspex sieht ruhiger aus. Neu ist Hebräisch als 19. Sprache.\nNeu\n• Garage: Autos, die keine Fahrgestellnummer melden, lassen sich anlegen und werden beim nächsten Verbinden wiedererkannt, zum Beispiel an der Seriennummer des Motorsteuergeräts. Ist sich Caruspex nicht sicher, fragt es. Einen Adapter kannst du fest einem Auto zuordnen. Bisherige Garagen werden übernommen\n• Hebräisch, mit Anzeige von rechts nach links\n• Eigene Werte aus Torque-Listen: Viele Formeln, die Caruspex bisher ablehnte, gehen jetzt, zum Beispiel LOOKUP, BARO(), val{Name}, Mittelwerte und Summen über die Zeit\n• Eigene Werte auch bei älteren Autos vor CAN, etwa der Tankinhalt bei einem Ford von 1999. Die Kennungen dafür stehen auf einer festen Liste, andere lehnt Caruspex ab\n• Importierte Werte bleiben nach einem Neustart da und lassen sich einzeln oder alle zusammen entfernen\nVerbindung\n• Bluetooth und WLAN: Reißt die Verbindung ab, versucht Caruspex es weiter, nach den ersten vier Versuchen jede Minute. Ein Knopf beendet das",
+   "truncated": true,
+   "url": "https://github.com/SenseiIssei/Caruspex/releases/tag/v0.34.0"
+  },
+  {
+   "version": "v0.33.1",
+   "date": "2026-12-26",
+   "notes": "Deutsch\nEine kleine Version, die einen Absturz behebt.\nBehoben\n• Windows: Auf manchen PCs mit Windows 10 beendete sich Caruspex beim Start oder bei der Adaptersuche. Schuld war eine Programmbibliothek, die nach CAN-Sticks am USB sucht. Caruspex nimmt jetzt wieder deren vorige Version\nStartet 0.33.0 bei dir nicht, lade 0.33.1 von der Release-Seite und installiere es darüber. Deine Garage und die Einstellungen bleiben erhalten.\nEnglish\nA small version that fixes a crash.\nFixed\n• Windows: On some PCs with Windows 10, Caruspex closed at the start or while looking for adapters. The cause was a library that looks for CAN sticks on USB. Caruspex uses its previous version again\nIf 0.33.0 does not start for you, download 0.33.1 from the release page and install it over the old one. Your garage and settings stay.",
+   "url": "https://github.com/SenseiIssei/Caruspex/releases/tag/v0.33.1"
+  }
+ ],
+ "email.hyperbox.Hyperbox": [
+  {
+   "version": "v0.1.81",
+   "date": "2026-12-26",
+   "notes": "What's Changed\n• IMAP: fall back when a server refuses UID SEARCH keys\n• fix(windows): restore notification sender identity and toast activation\n• Compose: the text uses the full width\n• fix(imap): cap SEARCH_BATCH at 16 to stay under 32 sub-query limit\n• Add Antigravity (agy CLI) as AI backend and MCP agent\n• Drafts: Delete discards the draft, never the thread; a delete has an Undo\n• Reader: make the thread subject selectable and copyable\n• MCP: include the sender signature in drafts from create_draft\n• Stop the previous thread's scroll when a new thread opens\n• Fix macOS Edit shortcuts in the thread list, preview and signature editor\n• Stop the macOS trackpad glide when system momentum ends\n• Release the mailbox and reader stretch when macOS momentum starts\n• Windows: open attachments with ShellExecuteW, SHOpenWithDialog, and native paths\n• Fix Outlook sync that stops at one removed message Graph refuses\n• IMAP: go on when a server always refuses the Message-ID search as busy\n• Use the system trackpad scroll distance on macOS",
+   "url": "https://github.com/daedlock/hyperbox/releases/tag/v0.1.81"
+  },
+  {
+   "version": "v0.1.80",
+   "date": "2026-12-25",
+   "notes": "What's Changed\n• Fix Esc in the lists of Settings\n• Linux: reload D-Bus service files and refresh icon cache on registration\n• Fix the second taskbar icon after each Windows update\n• Fix an archive that is lost when the server refuses SELECT\n• Fix Outlook mail that loses its sender, subject and date\n• Linux: system monitors show hyperbox, not AppRun\n• Fix a bulk archive or delete that is lost when Hyperbox quits\n• Fix Remove account, which does not say which drafts are only on this computer\n• Fix Discard on a draft card that can discard another draft\n• Fix a forward that keeps the files of the other message after Undo of \"Reply moved\"\n• Fix a mail write that fails while the calendar writes\n• Fix AI tasks that take the user's CLAUDE.md along\n• Fix an account that stops when only SMTP refuses the sign-in\n• Fix an agent search that misses mail behind the mail of a closed account\n• Fix a message that disappears when an IMAP line cannot be read\n• Calendar: let a new all-day event span several days\n• Import and export: accounts, sign-ins and settings in one file\n• Auth: scope macOS Keychain vault entries by HYPERBOX_HOME\n• Fix a forward that leaves without the original message",
+   "url": "https://github.com/daedlock/hyperbox/releases/tag/v0.1.80"
+  },
+  {
+   "version": "v0.1.79",
+   "date": "2026-12-24",
+   "notes": "What's Changed\n• README: link the website and its comparison pages\n• Thread pane: on the right or at the bottom, open or closed, with a full view\n• Contributor role: tell a contributor once where to claim it in Discord\n• Pane motion part by part, reply in the pane, Full view and Close in the toolbar\n• The pane moves as the sidebar does; no jump under the list's header; a quick reply stays in view\n• The command palette keeps its list while it fades out\n• View original: source, parts, authentication and delivery path",
+   "url": "https://github.com/daedlock/hyperbox/releases/tag/v0.1.79"
+  }
+ ],
+ "fr.handbrake.ghb": [
+  {
+   "version": "1.12.0",
+   "date": "2026-12-20",
+   "notes": "Upgrade Notice\nBefore updating HandBrake, please make sure there are no pending encodes in the queue, and be sure to make a backup of any custom presets and app preferences you have, as they may not be compatible with newer versions.\nWindows users, please make sure to install Microsoft .NET Desktop Runtime version 10.0\nDownload available from Microsoft:\n• For x64 (AMD or Intel CPUs)\n• For Arm64 (Qualcomm or other)\nVideo\n• Fixed setting FFV1 sample aspect ratio (SAR) in bitstream\n• Fixed potential overflows and out-of-bounds reads for high bit depths in NLMeans video filter\n• Improved memory management and certain calculations in NLMeans video filter\n• Improved frame rate adjustment dropping algorithm to be more deterministic\n• Improved Intel QSV video encoding/decoding support\n• Disabled x265 MCSTF filter by default, can be re-enabled with the mcstf=1 option\n• Added Nvidia NVENC H.264 10-bit (High10) hardware accelerated encoder (Blackwell GPUs)\n• Added AV1 NVENC 2160p 4K preset\n• Added Intel QSV VP9 hardware accelerated video encoder\n• Added VP9 QSV 1080p30 preset\n• Added AMD VCN hardware decoding (experimental)\n• Added stereo 3D and spherical video mapping metadata passthru",
+   "truncated": true,
+   "url": "https://github.com/HandBrake/HandBrake/releases/tag/1.12.0"
+  },
+  {
+   "version": "1.11.2",
+   "date": "2026-06-07",
+   "notes": "Upgrade Notice\nBefore updating HandBrake, please make sure there are no pending encodes in the queue, and be sure to make a backup of any custom presets and app preferences you have, as they may not be compatible with newer versions.\nWindows users, please make sure to install Microsoft .NET Desktop Runtime version 10.0\nDownload available from Microsoft:\n• For x64 (AMD or Intel CPUs)\n• For Arm64 (Qualcomm or other)\nVideo\n• Fixed a crash that happened when doing a 2-pass lossless x265 encode\n• Fixed a memory leak that happened when doing a 2-pass MPEG-4/MPEG-2/VP9/FFV1 encode\nAudio\n• Updated the list of supported dithers and encoders combinations\n• Fixed the Core Audio AAC encoder 7.1 channel layout\nSubtitles\n• Fixed the VobSub palette creation in the MP4 container\nBuild system\n• Improved build system compatibility with older build tools\nThird-party libraries\n• Updated libraries\n• FFmpeg 8.0.2 (decoding and filters)\n• SVT-AV1 4.1.0 (AV1 video encoding)\nLinux\n• Added WebM MIME type to the list of the supported formats\nMac\n• Improved handling of unsupported presets\n• Updated Sparkle automatic update library\nWindows\n• Improved handling of unsupported presets",
+   "truncated": true,
+   "url": "https://github.com/HandBrake/HandBrake/releases/tag/1.11.2"
+  },
+  {
+   "version": "1.11.1",
+   "date": "2026-03-22",
+   "notes": "Upgrade Notice\nBefore updating HandBrake, please make sure there are no pending encodes in the queue, and be sure to make a backup of any custom presets and app preferences you have, as they may not be compatible with newer versions.\nWindows users, please make sure to install Microsoft .NET Desktop Runtime version 10.0\nDownload available from Microsoft:\n• For x64 (AMD or Intel CPUs)\n• For Arm64 (Qualcomm or other)\nAudio\n• Fixed a crash that could happen when scanning a PCM track in a DVD-Video or Blu-ray\nThird-party libraries\n• Updated libraries\n• Jansson 2.15.0 (JSON architecture)\n• zlib 1.3.2 (general)\nWindows\n• Removed dependency on having Microsoft .NET 8 Desktop Runtime installed\n• Fixed the file type selection in the save panel\n• Fixed a number of issues that impacted screen reader tools ability to read combo box controls",
+   "url": "https://github.com/HandBrake/HandBrake/releases/tag/1.11.1"
+  }
+ ],
  "io.github.frame_rust.Manager": [
   {
    "version": "v3.4.0",
@@ -464,6 +593,69 @@
    "notes": "New devices\n59+ new devices and receivers, among them the Logitech G PRO X 2 LIGHTSPEED, G522 and ASTRO A20 X, Razer Kraken V3 Pro, Sony PULSE 3D and WF-C510, JBL Quantum 910, Thunderobot ML903, ROCCAT Kone XP Air, SteelSeries Prime Mini, Glorious Model I 2, CHERRY MX-LP 2.1, MCHOSE G98 V2, AULA F99 MAX, 8BitDo Retro 87 and Ultimate 3 for Xbox, GameSir Nova Vision / T3XS / Cyclone 3 / N3S, Moto Buds and many more.\nNew features\n• Left-click a device to open its battery history, with a button back to the dashboard\n• Default battery alert level for all devices (now 20 %), and \"Clear all battery history\"\n• Tidier menu: one \"Battery style\" choice, \"Position on the taskbar\" and \"Warn when...\" groups; the menu stays open while you tick options\n• App volumes mixer, keyboard shortcuts (mute, deafen, switch output or input device)\n• Headset controls through HeadsetControl (opt-in) and disconnect of idle Bluetooth controllers (opt-in)\n• \"Pause while the PC is idle\" polling option, so the screen can turn off\n• Brand colours in every style, each earbud and the case drawn with its own icon on the taskbar\n• Hover card shows time since the last charge and awake time",
    "truncated": true,
    "url": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor/releases/tag/v1.1.3"
+  }
+ ],
+ "io.github.ramazankara.nightjar": [
+  {
+   "version": "v8.1.5",
+   "date": "2026-12-26",
+   "notes": "Nightjar can now fill the gaps between pictures right on your device, so a 60 fps stream can look smoother on a 120 Hz screen. Linux gets quicker, more even playback on variable refresh rate screens, and Android’s menus finally make a sound.\nThank you!\n• @luchoarielramirez reported that H.264 was missing on older Radeon cards and Remote Input couldn’t connect.\n• With Native decoders on Windows, streams can start sooner and avoid a green flash at startup. Thanks to Don (@donny110, Rubylight #376). Welcome, and thank you for your first two contributions!\n• @ZeroFox5866 asked for game search in split screen. Thanks to karsyboy (@karsyboy, Rubylight #369).\n• You can now aim without mouse acceleration on a Mac. Thanks to Lenny (@lennybakkalian, Rubylight #371).\n• @BalHaise tried a second device to help us find the missing Android sounds. @Nicodark284 sent the error that kept older LG TVs from starting.\n• @Crazycat7546 measured growing delay on Fire TV. Recordings from @VirtualGIT20 led us to extra work in the statistics overlay, and @MarcAlmirallBertran shared timing data we used to check Linux playback.",
+   "truncated": true,
+   "url": "https://github.com/RamazanKara/nightjar/releases/tag/v8.1.5"
+  },
+  {
+   "version": "v8.1.3",
+   "date": "2026-12-25",
+   "notes": "The smoothest Nightjar yet on Android: Balanced gives you wonderfully even motion from the first start, and the new Ultra low latency is there when every millisecond counts. And your next streaming PC can run Linux: Rubylight 8.1.3 makes it happen.\nThank you!\n• Lenny (@lennybakkalian) wrote the setting that keeps the mouse wheel vertical on a Mac while Shift is held (Rubylight #368). A first contribution. Welcome!\n• Karan Misra (@kidoman) brought PyroWave's Metal decoder to Nightjar for Mac (Rubylight #301, #314). Now it is the default on Apple silicon.\n• harleybong (@harleybong) measured Nightjar's decoder switches on the Exynos 1380 and found the one that helps.\n• @VirtualGIT20 looked closely at the TV app and sent the photos that made the focus frame easy to fix.\n• @what9000, @Dur-K (Rubylight #291) and @malcommoniz compared frame pacing on their own devices, over and over, and helped Balanced become as good as it is.\n• And one player had just switched from Moonlight and asked about a weak subwoofer. That question led us to the missing bass.",
+   "truncated": true,
+   "url": "https://github.com/RamazanKara/nightjar/releases/tag/v8.1.3"
+  },
+  {
+   "version": "v8.1.2",
+   "date": "2026-12-24",
+   "notes": "The performance overlay is much smaller, and you choose its size. On Android, Smoothest video repeats fewer pictures on a busy Wi-Fi, and split screen keeps every controller, bitrate and place. For games in the background, update your PC to Rubylight 8.1.2 too.\nWhat's new\n• A game in the background while somebody uses the PC (Rubylight #335): With Rubylight 8.1.2 on the PC and the switch turned on there, your game runs in a Windows session of its own. The PC keeps its screen and its sound for the person in front of it.\n• A smaller overlay, as large as you like: It is much smaller on Windows, Mac and Linux and a little smaller on phones and tablets. Overlay size changes it, and at 100% Overlay opacity nothing of the game shines through. On computers the Control Center is smaller too.\n• Alt+Tab here or on the PC, while you play: Ctrl+Alt+Shift+G, or System keys in the Control Center, switches where Alt+Tab, the Windows key and similar go. The choice holds until you switch again or the stream starts anew. On Android it needs a physical keyboard, and only some Android versions and devices hand these keys to an app.",
+   "truncated": true,
+   "url": "https://github.com/RamazanKara/nightjar/releases/tag/v8.1.2"
+  }
+ ],
+ "link.playnite.Playnite": [
+  {
+   "version": "10.68",
+   "date": "2026-12-24",
+   "notes": "New:\n• Plugins failing to load because of Smart App Control are now reported with specific error message mentioning SAC\n• Folder scan dialog allows to rename entries before importing them\nFixed:\n• Updated web view dependency\nSDK:\n• protobuf-net.dll is no longer stripped when using Toolbox to package plugins",
+   "url": "https://github.com/JosefNemec/Playnite/releases/tag/10.68"
+  },
+  {
+   "version": "10.67",
+   "date": "2026-12-09",
+   "notes": "Fixed:\n• Automatic backup doesn't automatically create backup folder if it doesn't exist\n• Playnite incorrectly regaining input focus even when in background during display settings change\n• Emulation database lookup failing on Turkish locale (by @irfankarabacak)\n• Updated Eden emulator profile (by @Lucide)\n• DOSBox-X emulator profile startup not working (by @jesper-soderlind)\n• Possible crash related to plugin web view use\nSDK:\n• Added IsDisposed property to IWebView",
+   "url": "https://github.com/JosefNemec/Playnite/releases/tag/10.67"
+  },
+  {
+   "version": "10.66",
+   "date": "2026-11-29",
+   "notes": "Fixed:\n• Fixed UI not scaling properly on secondary displays in some cases\n• Random selection dialog doesn't show correct install status\nNOTE: This update will reset all saved window positions and sizes in Desktop mode.",
+   "url": "https://github.com/JosefNemec/Playnite/releases/tag/10.66"
+  }
+ ],
+ "org.7-zip.7-Zip": [
+  {
+   "version": "26.06",
+   "date": "2026-11-07",
+   "notes": "• Improved support for split files created by \"split\" utility in Linux.\n• Some bugs and vulnerabilities were fixed.",
+   "url": "https://github.com/ip7z/7zip/releases/tag/26.06"
+  },
+  {
+   "version": "26.05",
+   "date": "2026-10-21",
+   "notes": "• Improved code for unpacking Z archives and Mach-O files.\n• Some bugs and vulnerabilities were fixed.",
+   "url": "https://github.com/ip7z/7zip/releases/tag/26.05"
+  },
+  {
+   "version": "26.04",
+   "date": "2026-10-06",
+   "notes": "• Some bugs and vulnerabilities were fixed.",
+   "url": "https://github.com/ip7z/7zip/releases/tag/26.04"
   }
  ],
  "org.audacityteam.Audacity": [
@@ -610,6 +802,27 @@
    "url": "https://github.com/keepassxreboot/keepassxc/releases/tag/2.7.11"
   }
  ],
+ "org.prismlauncher.PrismLauncher": [
+  {
+   "version": "12.0.0",
+   "date": "2026-12-01",
+   "notes": "Hello there! This release - focusing on quality-of-life improvements - is our third major release of 2026, more than we've had in any other year!\nIt might not be quite so ground-breaking as 10.0.0, but we do have some long-awaited features - such as support for an instance template folder and the ability to lock updates for individual mods!\nYou can now get this version on our downloads page, or using the update button inside the launcher if available!\nAdded\n• feat(launch): add pre-load command\n• feat: add configurable world tools to instance toolbar\n• Add Modrinth meta header dependent_on\n• Add action to lock mod updates\n• Add checkbox to disable profiler on next launch\n• Add confirm dialog for updating modpack by @TheKodeToad in #6079, #6317 and #6118\n• Add conflict prompt to the Install Loader dialog by @frapank and @Trial97 in #5758\n• Add enabled mod count to mod window title. Fixes #5955\n• Add native library toggle for SDL\n• Add option for template folder that gets copied to newly created instances\n• Add option to disable the cat\n• Add option whether to count instance in total playtime\n• Add restart button to instance window",
+   "truncated": true,
+   "url": "https://github.com/PrismLauncher/PrismLauncher/releases/tag/12.0.0"
+  },
+  {
+   "version": "11.1.1",
+   "date": "2026-09-28",
+   "notes": "We're back!\nThis is a hotfix release for a security vulnerability that appeared in 11.1.0.  We'll disclose more information about this in the upcoming week. Special thanks to @OpenNerdz for reporting it!\nChangelog\nYou can find a full list of changes here:\nFixed\n• Prevent path traversal in CurseForge modpack overrides",
+   "url": "https://github.com/PrismLauncher/PrismLauncher/releases/tag/11.1.1"
+  },
+  {
+   "version": "11.1.0",
+   "date": "2026-09-03",
+   "notes": "Greetings! This release includes a fairly small update - the main change being some extra safety with a warning for embedded mods when manually importing Modrinth or CurseForge modpacks.\nSome issues with excessive disk activity should also be fixed now - you might find this especially reduces freezing when closing the launcher settings or launching an instance.\nAdded\n• Add warning for untrusted mods in imported modpacks\nFixed\n• Added missing tab stops and/or fixed their order\n• Avoid excessive config writes (less freezing especially on HDD!) by @TheKodeToad and @Octol1ttle in #5858, #5945 and #5913\n• Cache resource hard link count\n• Fix existing instance shortcuts not being detected\n• Fix hard to read menu bar colors on MacOS\n• Fix instance shortcuts breaking when the instance is renamed by @Vishrut2403 and @TheKodeToad in #5816, #5930 and #5887\n• Prevent renaming instance folder while instance is running\n• fix: crash when trying to install a disabled modloader",
+   "url": "https://github.com/PrismLauncher/PrismLauncher/releases/tag/11.1.0"
+  }
+ ],
  "org.stellarium.Stellarium": [
   {
    "version": "v26.3",
@@ -631,6 +844,29 @@
    "notes": "Glad to announce the release of Stellarium 26.1 for all platforms. This is our first release in 2026 with exciting features and many\nbug fixes.\nThe major changes of this version:\n• Added two new sky cultures\n• Added Time Navigator plugin\n• Many improvements for support Windows/arm64\n• Many significant improvements in sky cultures support\n• Many improvements in plugins\n• Many improvements in Core and GUI\n• Many updates in sky cultures\nThanks to all the developers, testers, and users who made this release possible with your contributions and feedback.\nWhat's Changed\nFull list of changes:\n• Added support to non-standard regions in list of sky cultures\n• Added Chinese (Xianglin Star Chart) and Manchu sky cultures\n• Added ability to change the density of grid lines\n• Added ability to disabling show an OAG angular limits\n• Added FOV-dependent Moon enlargement\n• Added Time Navigator plugin\n• Added \"Planetary Events\" feature for Time Navigator plugin\n• Added missing full stops in narration\n• Added Mongolian and Hieroglyph fallback fonts (Windows)\n• Added improvements for ASCOM telescopes\n• Added support of new time step: Metonic cycle",
    "truncated": true,
    "url": "https://github.com/Stellarium/stellarium/releases/tag/v26.1"
+  }
+ ],
+ "tech.zseven.OPStudio": [
+  {
+   "version": "v0.11.0",
+   "date": "2026-12-24",
+   "notes": "Draw a part in millimeters, check it in 3D, and cut a video on the motion timeline.\n• CAD. Start with a sketch or an editable sample. Snap dimensions to drawing features, change a linked flat part and measure the result in 3D. Export outlines as DXF, plot a scaled PDF or save a solid as STL.\n• Video editing. Import a clip, split it at the playhead, trim either end and move the pieces independently. Mute a single segment or adjust its volume.\n• 3D performance. Orbiting and moving parts in scenes with directional color captures now reuse mesh data and blend neighboring views on the GPU. Picking skips parts outside the pointer ray. Existing scenes work without conversion.\n• Reliability. Fixed a stack overflow in the desktop design variants worker and a direct capture size error on meshes with strands.\n中文\n从毫米图纸到三维预览，再到时间线剪辑，整个过程都可以在 OP Studio 里完成。\n• CAD 制图　从空白图纸或可编辑的零件示例开始。标注可以吸附到几何特征，修改平板件尺寸后，在联动的 3D 预览中复核孔距。支持导出 DXF 轮廓、按比例输出 PDF 和导出 STL 实体。\n• 视频剪辑　导入视频后，在播放头处分割，拖动两端修剪，或移动片段重新排列。每段都可以单独静音、调整音量。\n• 3D 性能　带多角度采样色的场景可以复用网格，由 GPU 混合相邻视角的颜色。旋转视角、移动部件时减少重复上传，点选时跳过射线碰不到的部件。旧工程可以直接打开。\n• 稳定性　修复了桌面端生成多套设计方案时可能发生的栈溢出，以及直接导出带毛发的模型时尺寸不匹配的问题。",
+   "truncated": true,
+   "url": "https://github.com/ZSeven-W/op-studio/releases/tag/v0.11.0"
+  },
+  {
+   "version": "v0.10.2",
+   "date": "2026-12-24",
+   "notes": "A public relay session can now stay open beyond an hour. Keep the owner connected and update everyone in the session to use the new behavior. Account authentication still applies, and a disconnected owner ends the route.\n• Share comments while collaborating, reply in the same thread and hide the comment layer when you need a clear view.\n• Add notes to elements and jump between the two ends of a prototype connection.\n• Use spring presets on the motion timeline. Generated motion now takes the layout into account.\n• Keep using a verified collaboration policy and relay bootstrap when their old refresh deadlines pass. The client continues to check signatures and reject older generations.\n• Open pen.dev page documents, keep context menus inside the window and see the app icon and version in the Windows executable.\n中文\n公共中继会话现在可以持续超过一小时。建议所有协作者一起升级。会话仍需账号验证，发起人断开连接后，本次中继通道会结束。\n• 协作时可以共享画布评论、回复同一条讨论，也可以临时隐藏评论。\n• 支持给元素添加备注，在原型连线的起点和终点之间跳转。\n• 动效时间轴新增弹簧预设，生成动效时会考虑当前布局。\n• 已验签的协作策略和中继配置超过原刷新期限后仍可使用。客户端继续检查签名并拒绝旧版本配置。\n• 支持打开 pen.dev 页面文档。右键菜单会保持在窗口内，Windows 可执行文件补充了应用图标和版本信息。\nWeb Docker Image\n• Image: ghcr.io/zseven-w/op-studio-web:v0.10.2",
+   "truncated": true,
+   "url": "https://github.com/ZSeven-W/op-studio/releases/tag/v0.10.2"
+  },
+  {
+   "version": "v0.10.1",
+   "date": "2026-12-22",
+   "notes": "This update to Cloudspire · 云阙 lets a whole team, including its AI assistants, work in the same design. It also adds skeletal animation to the 3D Stage and makes very large documents much faster to edit.\nShared sessions\n• Edit almost everything together — 3D models, animations, transitions, recordings, text styles, effects, images, variables, themes and the design guide now sync between members.\n• AI works alongside people — The built-in assistant and MCP tools can change a shared design with the same rights as the member who runs them. Viewers' assistants can read but not edit.\n• Overlapping edits settle themselves — When two people edit different parts of a 3D model or different animation settings, both changes are kept. If they change the same setting, the later value stands.\n• Large edits get through — Changes above 4 MB, such as detailed sculpts or big textures, can now be shared.\nPages, components, prototype interactions, comments and slide generators cannot be changed during a session yet. For the full experience, everyone in a session should update to v0.10.1.\nNew controls\n• Timeline — Turn on reduced motion, and rename, mute, move, trim or delete recordings.",
+   "truncated": true,
+   "url": "https://github.com/ZSeven-W/op-studio/releases/tag/v0.10.1"
   }
  ]
 }

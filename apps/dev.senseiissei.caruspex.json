@@ -1,0 +1,75 @@
+{
+  "$schema": "../schema/app.schema.json",
+  "schema_version": 1,
+  "id": "dev.senseiissei.caruspex",
+  "name": "Caruspex",
+  "summary": "Read and clear your car's fault codes",
+  "description": "Caruspex is a car diagnostic app. With a cheap ELM327 or another common adapter, it reads and clears fault codes, shows live data, checks emission readiness and explains in plain words what a code means. A built-in demo car lets you try it without an adapter.\n\nThe project is young and says that only a few real cars have been tested so far. Its files are not signed yet, so the system may show a warning.",
+  "developer": "SenseiIssei",
+  "license": "MIT",
+  "homepage": "https://senseiissei.github.io/Caruspex/",
+  "source_code": "https://github.com/SenseiIssei/Caruspex",
+  "icon": "https://raw.githubusercontent.com/SenseiIssei/Caruspex/main/app/src-tauri/icons/icon.png",
+  "topics": [
+    "utilities"
+  ],
+  "tags": [
+    "car",
+    "obd",
+    "obd2",
+    "elm327",
+    "diagnostics",
+    "fault codes"
+  ],
+  "certified": {
+    "level": "pinned",
+    "date": "2026-12-26"
+  },
+  "installers": [
+    {
+      "platform": "windows",
+      "arch": [
+        "x86_64"
+      ],
+      "kind": "download",
+      "format": "installer",
+      "url": "https://github.com/SenseiIssei/Caruspex/releases/download/v0.34.1/Caruspex-0.34.1-windows-x64-setup.exe",
+      "sha256": "9ffdf245e4409ecb21d9810177bbec1300df03aabd586b3e4656fb4691ee231f",
+      "version": "v0.34.1",
+      "github": {
+        "repo": "SenseiIssei/Caruspex",
+        "asset": "^Caruspex-[0-9.]+-windows-x64-setup\\.exe$"
+      }
+    },
+    {
+      "platform": "linux",
+      "arch": [
+        "x86_64"
+      ],
+      "kind": "download",
+      "format": "appimage",
+      "url": "https://github.com/SenseiIssei/Caruspex/releases/download/v0.34.1/Caruspex-0.34.1-linux-x86_64.AppImage",
+      "sha256": "b9c0b72ee51035550aff4d08d6bb0610afadca0dceb53b62767c4049b73a3aa4",
+      "version": "v0.34.1",
+      "github": {
+        "repo": "SenseiIssei/Caruspex",
+        "asset": "^Caruspex-[0-9.]+-linux-x86_64\\.AppImage$"
+      }
+    },
+    {
+      "platform": "macos",
+      "arch": [
+        "aarch64"
+      ],
+      "kind": "download",
+      "format": "installer",
+      "url": "https://github.com/SenseiIssei/Caruspex/releases/download/v0.34.1/Caruspex-0.34.1-macos.dmg",
+      "sha256": "448f1970f171dbc35265343753d13d5666625874d05bc2200f69aaaa5eefca17",
+      "version": "v0.34.1",
+      "github": {
+        "repo": "SenseiIssei/Caruspex",
+        "asset": "^Caruspex-[0-9.]+-macos\\.dmg$"
+      }
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/app.schema.json",
+  "schema_version": 1,
+  "id": "link.playnite.Playnite",
+  "name": "Playnite",
+  "summary": "All your PC games in one library, whatever the store",
+  "description": "Playnite brings together the games of Steam, Epic, GOG, Ubisoft and other stores, plus emulated games, in a single library. It has a full-screen mode for controllers, themes and extensions.",
+  "developer": "Josef Nemec",
+  "license": "MIT",
+  "homepage": "https://playnite.link/",
+  "source_code": "https://github.com/JosefNemec/Playnite",
+  "icon": "https://raw.githubusercontent.com/JosefNemec/Playnite/master/source/Playnite.DesktopApp/Themes/Desktop/Default/Images/applogo.png",
+  "topics": [
+    "utilities"
+  ],
+  "tags": [
+    "games",
+    "library",
+    "steam",
+    "gog",
+    "epic"
+  ],
+  "installers": [
+    {
+      "platform": "windows",
+      "kind": "winget",
+      "package": "Playnite.Playnite"
+    }
+  ]
+}

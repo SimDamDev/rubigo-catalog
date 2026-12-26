@@ -1,0 +1,40 @@
+{
+  "$schema": "../schema/app.schema.json",
+  "schema_version": 1,
+  "id": "org.mozilla.thunderbird",
+  "name": "Thunderbird",
+  "summary": "Email, calendar and contacts in one application",
+  "description": "Thunderbird brings your email accounts, calendars, contacts and news feeds together. It has message filters, fast search, OpenPGP encryption and many add-ons.",
+  "developer": "Mozilla",
+  "license": "MPL-2.0",
+  "homepage": "https://www.thunderbird.net/",
+  "source_code": "https://github.com/thunderbird/thunderbird-desktop",
+  "topics": [
+    "internet",
+    "office"
+  ],
+  "tags": [
+    "email",
+    "calendar",
+    "contacts",
+    "rss"
+  ],
+  "installers": [
+    {
+      "platform": "linux",
+      "kind": "flatpak",
+      "ref": "org.mozilla.thunderbird"
+    },
+    {
+      "platform": "windows",
+      "kind": "winget",
+      "package": "Mozilla.Thunderbird"
+    },
+    {
+      "platform": "macos",
+      "kind": "homebrew",
+      "package": "thunderbird",
+      "cask": true
+    }
+  ]
+}

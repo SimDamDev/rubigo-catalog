@@ -1,0 +1,88 @@
+{
+  "$schema": "../schema/app.schema.json",
+  "schema_version": 1,
+  "id": "com.bitwarden.desktop",
+  "name": "Bitwarden",
+  "summary": "Password manager that syncs across your devices",
+  "description": "Bitwarden keeps your passwords, passkeys and notes in an encrypted vault, and syncs them across your computers and phones. It works with a Bitwarden account or with your own server, such as Vaultwarden.\n\nThis is the build the project makes from its GPL code only. On Windows it is the portable version.",
+  "developer": "Bitwarden Inc.",
+  "license": "GPL-3.0-only",
+  "homepage": "https://bitwarden.com",
+  "source_code": "https://github.com/bitwarden/clients",
+  "icon": "https://raw.githubusercontent.com/bitwarden/clients/main/apps/desktop/resources/dmg.iconset/icon_128x128@2x.png",
+  "topics": [
+    "security"
+  ],
+  "tags": [
+    "passwords",
+    "vault",
+    "passkeys",
+    "vaultwarden"
+  ],
+  "certified": {
+    "level": "pinned",
+    "date": "2026-12-26"
+  },
+  "installers": [
+    {
+      "platform": "windows",
+      "arch": [
+        "x86_64"
+      ],
+      "kind": "download",
+      "format": "binary",
+      "url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.2/oss-Bitwarden-Portable-2026.11.2.exe",
+      "sha256": "e56eb6ea764e02c39d186030febb3716447c07c149279c6f305144926cd9e7e1",
+      "version": "desktop-v2026.11.2",
+      "github": {
+        "repo": "bitwarden/clients",
+        "asset": "^oss-Bitwarden-Portable-[0-9.]+\\.exe$"
+      }
+    },
+    {
+      "platform": "linux",
+      "arch": [
+        "x86_64"
+      ],
+      "kind": "download",
+      "format": "appimage",
+      "url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.2/oss-Bitwarden-2026.11.2-x86_64.AppImage",
+      "sha256": "888d714bf05ce838e731cc22cdf90c0c68023a6e5617a0fcb75fe566a3aecf24",
+      "version": "desktop-v2026.11.2",
+      "github": {
+        "repo": "bitwarden/clients",
+        "asset": "^oss-Bitwarden-[0-9.]+-x86_64\\.AppImage$"
+      }
+    },
+    {
+      "platform": "macos",
+      "arch": [
+        "aarch64"
+      ],
+      "kind": "download",
+      "format": "installer",
+      "url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.2/oss-Bitwarden-2026.11.2-universal.dmg",
+      "sha256": "b82682c2b7a922d35eb67660dfbaf3792e828011e013296de868ca13a11c1aad",
+      "version": "desktop-v2026.11.2",
+      "github": {
+        "repo": "bitwarden/clients",
+        "asset": "^oss-Bitwarden-[0-9.]+-universal\\.dmg$"
+      }
+    },
+    {
+      "platform": "macos",
+      "arch": [
+        "x86_64"
+      ],
+      "kind": "download",
+      "format": "installer",
+      "url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.2/oss-Bitwarden-2026.11.2-universal.dmg",
+      "sha256": "b82682c2b7a922d35eb67660dfbaf3792e828011e013296de868ca13a11c1aad",
+      "version": "desktop-v2026.11.2",
+      "github": {
+        "repo": "bitwarden/clients",
+        "asset": "^oss-Bitwarden-[0-9.]+-universal\\.dmg$"
+      }
+    }
+  ]
+}

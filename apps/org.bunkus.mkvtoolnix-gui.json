@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/app.schema.json",
+  "schema_version": 1,
+  "id": "org.bunkus.mkvtoolnix-gui",
+  "name": "MKVToolNix",
+  "summary": "Create, split and edit MKV files",
+  "description": "MKVToolNix adds, removes or reorders the video, audio and subtitle tracks of MKV files, without converting them again. It can also split and join files, and edit chapters and tags.",
+  "developer": "Moritz Bunkus",
+  "license": "GPL-2.0-only",
+  "homepage": "https://mkvtoolnix.download/",
+  "source_code": "https://codeberg.org/mbunkus/mkvtoolnix",
+  "topics": [
+    "audio-video"
+  ],
+  "tags": [
+    "mkv",
+    "matroska",
+    "subtitles",
+    "mux"
+  ],
+  "installers": [
+    {
+      "platform": "linux",
+      "kind": "flatpak",
+      "ref": "org.bunkus.mkvtoolnix-gui"
+    },
+    {
+      "platform": "windows",
+      "kind": "winget",
+      "package": "MoritzBunkus.MKVToolNix"
+    },
+    {
+      "platform": "macos",
+      "kind": "homebrew",
+      "package": "mkvtoolnix-app",
+      "cask": true
+    }
+  ]
+}
