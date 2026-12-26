@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/app.schema.json",
+  "schema_version": 1,
+  "id": "org.prismlauncher.PrismLauncher",
+  "name": "Prism Launcher",
+  "summary": "Minecraft launcher with a separate instance for each modpack",
+  "description": "Prism Launcher keeps several Minecraft installations side by side, each with its own version, mods and settings. It installs mods and modpacks from Modrinth, CurseForge and others.\n\nYou need a Minecraft account.",
+  "developer": "Prism Launcher Contributors",
+  "license": "GPL-3.0-only",
+  "homepage": "https://prismlauncher.org",
+  "source_code": "https://github.com/PrismLauncher/PrismLauncher",
+  "topics": [
+    "utilities"
+  ],
+  "tags": [
+    "games",
+    "minecraft",
+    "mods",
+    "modpacks"
+  ],
+  "installers": [
+    {
+      "platform": "linux",
+      "kind": "flatpak",
+      "ref": "org.prismlauncher.PrismLauncher"
+    },
+    {
+      "platform": "windows",
+      "kind": "winget",
+      "package": "PrismLauncher.PrismLauncher"
+    },
+    {
+      "platform": "macos",
+      "kind": "homebrew",
+      "package": "prismlauncher",
+      "cask": true
+    }
+  ]
+}

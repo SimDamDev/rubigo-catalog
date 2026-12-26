@@ -66,6 +66,28 @@
    "url": "https://github.com/pingdotgg/t3code/releases/tag/v0.1.16"
   }
  ],
+ "com.bitwarden.desktop": [
+  {
+   "version": "v2026.11.2",
+   "date": "2026-12-17",
+   "notes": "What's Changed\n• Fix Item View bug\n🐛 Bug fixes\n• [PM-49156] [PM-48499] Cherry-pick cipher decrypt fixes to hotfix-rc-desktop\n⚙️ Maintenance\n• Cherry-pick desktop version bump to 2026.11.2 to hotfix-rc-desktop\n• [BTE-110] Pack the Windows offline installer ZIP in the desktop hotfix",
+   "url": "https://github.com/bitwarden/clients/releases/tag/desktop-v2026.11.2"
+  },
+  {
+   "version": "v2026.11.1",
+   "date": "2026-12-10",
+   "notes": "Overview\n• Improved security of the desktop app\n• Fixed direct import from Chrome 157 on Windows\n• Added Arbalete browser integration on macOS\n• Fixed vault data saving errors on Windows when another app locks the folder\n• Fixed browser integration on Linux when Edge isn't installed\n• Fixed tray icon display on some Linux desktops\n• Improved vault icon loading and Shared Folders filter performance\n• Fixed endless loading spinner and item details not refreshing\n• Turned off auto-start by default for Mac App Store builds\n• Various under-the-hood improvements and minor bug fixes\n💙 Community Highlight\n• [PM-44471] Do not await no-password unlock migrations\n• [PM-46258] [Importer] Preserve displaced values on duplicate KeePass2 XML String keys\n• [PM-46507] fix(generator): prefix digit-leading Fastmail email prefixes with n_ and drop leading www_\n• [PM-46540] fix: Read Sticky Password username from Realname\n• [PM-46804] Add Arbalete browser integration on mac\n:shipit: Feature Development\n• [PM-39460] Delay migration based on new request_permission_to_migrate_to_v2 sdk api\n• Add a login capability to the automation driver\n• [PM-45459] Add 1Password SSO import to desktop and extension",
+   "truncated": true,
+   "url": "https://github.com/bitwarden/clients/releases/tag/desktop-v2026.11.1"
+  },
+  {
+   "version": "v2026.11.0",
+   "date": "2026-11-19",
+   "notes": "Overview\n• Updated the look and feel of the desktop app\n• Various under-the-hood improvements and minor bug fixes\n• Synchronized unlock for web, browser, and desktop\n⚠️ Renamed Desktop download files\nStarting with this release, every Desktop download file starts with a license prefix: bit for the commercial build and oss for the open-source build.\nAll release files now follow the pattern {license}-{file}, where {license} is bit (commercial) or oss (open source). The rest of each file name is unchanged. This applies to every file on this release, including the Windows installers, .appx and .nsis.7z packages, macOS .dmg and .zip, Linux .AppImage, .deb, .rpm, .snap and .tar.gz, and the latest*.yml files.\nDo I need to do anything?\n• Scripts, Dockerfiles or CI pipelines that download a file directly from GitHub releases: update the file name. For example, .../download/desktop-v2026.11.0/commercial-Bitwarden-Installer-2026.11.0.exe is now .../download/desktop-v2026.11.0/bit-Bitwarden-Installer-2026.11.0.exe. Older releases keep their original names, so if you pin a version, update the name together with the version number.",
+   "truncated": true,
+   "url": "https://github.com/bitwarden/clients/releases/tag/desktop-v2026.11.0"
+  }
+ ],
  "com.getartcraft.ArtCraftLauncher": [
   {
    "version": "v0.21.1",
@@ -482,6 +504,28 @@
    "url": "https://github.com/daedlock/hyperbox/releases/tag/v0.1.79"
   }
  ],
+ "fr.handbrake.ghb": [
+  {
+   "version": "1.12.0",
+   "date": "2026-12-20",
+   "notes": "Upgrade Notice\nBefore updating HandBrake, please make sure there are no pending encodes in the queue, and be sure to make a backup of any custom presets and app preferences you have, as they may not be compatible with newer versions.\nWindows users, please make sure to install Microsoft .NET Desktop Runtime version 10.0\nDownload available from Microsoft:\n• For x64 (AMD or Intel CPUs)\n• For Arm64 (Qualcomm or other)\nVideo\n• Fixed setting FFV1 sample aspect ratio (SAR) in bitstream\n• Fixed potential overflows and out-of-bounds reads for high bit depths in NLMeans video filter\n• Improved memory management and certain calculations in NLMeans video filter\n• Improved frame rate adjustment dropping algorithm to be more deterministic\n• Improved Intel QSV video encoding/decoding support\n• Disabled x265 MCSTF filter by default, can be re-enabled with the mcstf=1 option\n• Added Nvidia NVENC H.264 10-bit (High10) hardware accelerated encoder (Blackwell GPUs)\n• Added AV1 NVENC 2160p 4K preset\n• Added Intel QSV VP9 hardware accelerated video encoder\n• Added VP9 QSV 1080p30 preset\n• Added AMD VCN hardware decoding (experimental)\n• Added stereo 3D and spherical video mapping metadata passthru",
+   "truncated": true,
+   "url": "https://github.com/HandBrake/HandBrake/releases/tag/1.12.0"
+  },
+  {
+   "version": "1.11.2",
+   "date": "2026-06-07",
+   "notes": "Upgrade Notice\nBefore updating HandBrake, please make sure there are no pending encodes in the queue, and be sure to make a backup of any custom presets and app preferences you have, as they may not be compatible with newer versions.\nWindows users, please make sure to install Microsoft .NET Desktop Runtime version 10.0\nDownload available from Microsoft:\n• For x64 (AMD or Intel CPUs)\n• For Arm64 (Qualcomm or other)\nVideo\n• Fixed a crash that happened when doing a 2-pass lossless x265 encode\n• Fixed a memory leak that happened when doing a 2-pass MPEG-4/MPEG-2/VP9/FFV1 encode\nAudio\n• Updated the list of supported dithers and encoders combinations\n• Fixed the Core Audio AAC encoder 7.1 channel layout\nSubtitles\n• Fixed the VobSub palette creation in the MP4 container\nBuild system\n• Improved build system compatibility with older build tools\nThird-party libraries\n• Updated libraries\n• FFmpeg 8.0.2 (decoding and filters)\n• SVT-AV1 4.1.0 (AV1 video encoding)\nLinux\n• Added WebM MIME type to the list of the supported formats\nMac\n• Improved handling of unsupported presets\n• Updated Sparkle automatic update library\nWindows\n• Improved handling of unsupported presets",
+   "truncated": true,
+   "url": "https://github.com/HandBrake/HandBrake/releases/tag/1.11.2"
+  },
+  {
+   "version": "1.11.1",
+   "date": "2026-03-22",
+   "notes": "Upgrade Notice\nBefore updating HandBrake, please make sure there are no pending encodes in the queue, and be sure to make a backup of any custom presets and app preferences you have, as they may not be compatible with newer versions.\nWindows users, please make sure to install Microsoft .NET Desktop Runtime version 10.0\nDownload available from Microsoft:\n• For x64 (AMD or Intel CPUs)\n• For Arm64 (Qualcomm or other)\nAudio\n• Fixed a crash that could happen when scanning a PCM track in a DVD-Video or Blu-ray\nThird-party libraries\n• Updated libraries\n• Jansson 2.15.0 (JSON architecture)\n• zlib 1.3.2 (general)\nWindows\n• Removed dependency on having Microsoft .NET 8 Desktop Runtime installed\n• Fixed the file type selection in the save panel\n• Fixed a number of issues that impacted screen reader tools ability to read combo box controls",
+   "url": "https://github.com/HandBrake/HandBrake/releases/tag/1.11.1"
+  }
+ ],
  "io.github.frame_rust.Manager": [
   {
    "version": "v3.4.0",
@@ -572,6 +616,46 @@
    "notes": "The performance overlay is much smaller, and you choose its size. On Android, Smoothest video repeats fewer pictures on a busy Wi-Fi, and split screen keeps every controller, bitrate and place. For games in the background, update your PC to Rubylight 8.1.2 too.\nWhat's new\n• A game in the background while somebody uses the PC (Rubylight #335): With Rubylight 8.1.2 on the PC and the switch turned on there, your game runs in a Windows session of its own. The PC keeps its screen and its sound for the person in front of it.\n• A smaller overlay, as large as you like: It is much smaller on Windows, Mac and Linux and a little smaller on phones and tablets. Overlay size changes it, and at 100% Overlay opacity nothing of the game shines through. On computers the Control Center is smaller too.\n• Alt+Tab here or on the PC, while you play: Ctrl+Alt+Shift+G, or System keys in the Control Center, switches where Alt+Tab, the Windows key and similar go. The choice holds until you switch again or the stream starts anew. On Android it needs a physical keyboard, and only some Android versions and devices hand these keys to an app.",
    "truncated": true,
    "url": "https://github.com/RamazanKara/nightjar/releases/tag/v8.1.2"
+  }
+ ],
+ "link.playnite.Playnite": [
+  {
+   "version": "10.68",
+   "date": "2026-12-24",
+   "notes": "New:\n• Plugins failing to load because of Smart App Control are now reported with specific error message mentioning SAC\n• Folder scan dialog allows to rename entries before importing them\nFixed:\n• Updated web view dependency\nSDK:\n• protobuf-net.dll is no longer stripped when using Toolbox to package plugins",
+   "url": "https://github.com/JosefNemec/Playnite/releases/tag/10.68"
+  },
+  {
+   "version": "10.67",
+   "date": "2026-12-09",
+   "notes": "Fixed:\n• Automatic backup doesn't automatically create backup folder if it doesn't exist\n• Playnite incorrectly regaining input focus even when in background during display settings change\n• Emulation database lookup failing on Turkish locale (by @irfankarabacak)\n• Updated Eden emulator profile (by @Lucide)\n• DOSBox-X emulator profile startup not working (by @jesper-soderlind)\n• Possible crash related to plugin web view use\nSDK:\n• Added IsDisposed property to IWebView",
+   "url": "https://github.com/JosefNemec/Playnite/releases/tag/10.67"
+  },
+  {
+   "version": "10.66",
+   "date": "2026-11-29",
+   "notes": "Fixed:\n• Fixed UI not scaling properly on secondary displays in some cases\n• Random selection dialog doesn't show correct install status\nNOTE: This update will reset all saved window positions and sizes in Desktop mode.",
+   "url": "https://github.com/JosefNemec/Playnite/releases/tag/10.66"
+  }
+ ],
+ "org.7-zip.7-Zip": [
+  {
+   "version": "26.06",
+   "date": "2026-11-07",
+   "notes": "• Improved support for split files created by \"split\" utility in Linux.\n• Some bugs and vulnerabilities were fixed.",
+   "url": "https://github.com/ip7z/7zip/releases/tag/26.06"
+  },
+  {
+   "version": "26.05",
+   "date": "2026-10-21",
+   "notes": "• Improved code for unpacking Z archives and Mach-O files.\n• Some bugs and vulnerabilities were fixed.",
+   "url": "https://github.com/ip7z/7zip/releases/tag/26.05"
+  },
+  {
+   "version": "26.04",
+   "date": "2026-10-06",
+   "notes": "• Some bugs and vulnerabilities were fixed.",
+   "url": "https://github.com/ip7z/7zip/releases/tag/26.04"
   }
  ],
  "org.audacityteam.Audacity": [
@@ -716,6 +800,27 @@
    "notes": "Note: The 2.7.11 macOS DMG and AppImage downloads have issues. Please download the 2.7.11-1 builds instead (also below).\nChanges\n• Add image, HTML, Markdown preview, and text editing support to inline attachment viewer [#12085, #12244, #12654]\n• Add database merge confirmation dialog [#10173]\n• Add option to auto-generate a password for new entries [#12593]\n• Add support for group sync in KeeShare [#11593]\n• Add {UUID} placeholder for use in references [#12511]\n• Add “Wait for Enter” search option [#12263]\n• Add keyboard shortcut to “Jump to Group” from search results [#12225]\n• Add predefined search for TOTP entries [#12199]\n• Add confirmation when closing database via ESC key [#11963]\n• Add support for escaping placeholder expressions [#11904]\n• Reduce tab indentation width in notes fields [#11919]\n• Cap default Argon2 parallelism when creating a new database [#11853]\n• Database lock after inactivity now enabled by default and set to 900 seconds [#12689, #12609]\n• Copying TOTP now opens setup dialog if none is configured for entry [#12584]\n• Make double click action configurable [#12322]\n• Remove unused “Last Accessed” from GUI [#12602]",
    "truncated": true,
    "url": "https://github.com/keepassxreboot/keepassxc/releases/tag/2.7.11"
+  }
+ ],
+ "org.prismlauncher.PrismLauncher": [
+  {
+   "version": "12.0.0",
+   "date": "2026-12-01",
+   "notes": "Hello there! This release - focusing on quality-of-life improvements - is our third major release of 2026, more than we've had in any other year!\nIt might not be quite so ground-breaking as 10.0.0, but we do have some long-awaited features - such as support for an instance template folder and the ability to lock updates for individual mods!\nYou can now get this version on our downloads page, or using the update button inside the launcher if available!\nAdded\n• feat(launch): add pre-load command\n• feat: add configurable world tools to instance toolbar\n• Add Modrinth meta header dependent_on\n• Add action to lock mod updates\n• Add checkbox to disable profiler on next launch\n• Add confirm dialog for updating modpack by @TheKodeToad in #6079, #6317 and #6118\n• Add conflict prompt to the Install Loader dialog by @frapank and @Trial97 in #5758\n• Add enabled mod count to mod window title. Fixes #5955\n• Add native library toggle for SDL\n• Add option for template folder that gets copied to newly created instances\n• Add option to disable the cat\n• Add option whether to count instance in total playtime\n• Add restart button to instance window",
+   "truncated": true,
+   "url": "https://github.com/PrismLauncher/PrismLauncher/releases/tag/12.0.0"
+  },
+  {
+   "version": "11.1.1",
+   "date": "2026-09-28",
+   "notes": "We're back!\nThis is a hotfix release for a security vulnerability that appeared in 11.1.0.  We'll disclose more information about this in the upcoming week. Special thanks to @OpenNerdz for reporting it!\nChangelog\nYou can find a full list of changes here:\nFixed\n• Prevent path traversal in CurseForge modpack overrides",
+   "url": "https://github.com/PrismLauncher/PrismLauncher/releases/tag/11.1.1"
+  },
+  {
+   "version": "11.1.0",
+   "date": "2026-09-03",
+   "notes": "Greetings! This release includes a fairly small update - the main change being some extra safety with a warning for embedded mods when manually importing Modrinth or CurseForge modpacks.\nSome issues with excessive disk activity should also be fixed now - you might find this especially reduces freezing when closing the launcher settings or launching an instance.\nAdded\n• Add warning for untrusted mods in imported modpacks\nFixed\n• Added missing tab stops and/or fixed their order\n• Avoid excessive config writes (less freezing especially on HDD!) by @TheKodeToad and @Octol1ttle in #5858, #5945 and #5913\n• Cache resource hard link count\n• Fix existing instance shortcuts not being detected\n• Fix hard to read menu bar colors on MacOS\n• Fix instance shortcuts breaking when the instance is renamed by @Vishrut2403 and @TheKodeToad in #5816, #5930 and #5887\n• Prevent renaming instance folder while instance is running\n• fix: crash when trying to install a disabled modloader",
+   "url": "https://github.com/PrismLauncher/PrismLauncher/releases/tag/11.1.0"
   }
  ],
  "org.stellarium.Stellarium": [

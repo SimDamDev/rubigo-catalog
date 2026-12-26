@@ -1,0 +1,40 @@
+{
+  "$schema": "../schema/app.schema.json",
+  "schema_version": 1,
+  "id": "fr.handbrake.ghb",
+  "name": "HandBrake",
+  "summary": "Convert videos to modern formats",
+  "description": "HandBrake converts video files and unprotected discs to MP4, MKV or WebM. It has presets for common devices, batch conversion, and can use the graphics card to go faster.",
+  "developer": "The HandBrake Team",
+  "license": "GPL-2.0-only",
+  "homepage": "https://handbrake.fr/",
+  "source_code": "https://github.com/HandBrake/HandBrake",
+  "topics": [
+    "audio-video"
+  ],
+  "tags": [
+    "video",
+    "converter",
+    "encoder",
+    "mkv",
+    "mp4"
+  ],
+  "installers": [
+    {
+      "platform": "linux",
+      "kind": "flatpak",
+      "ref": "fr.handbrake.ghb"
+    },
+    {
+      "platform": "windows",
+      "kind": "winget",
+      "package": "HandBrake.HandBrake"
+    },
+    {
+      "platform": "macos",
+      "kind": "homebrew",
+      "package": "handbrake-app",
+      "cask": true
+    }
+  ]
+}

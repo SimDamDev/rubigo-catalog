@@ -30,6 +30,8 @@ KEEP = 3
 MAX_CHARS = 1200
 MIN_CHARS = 40
 UNSTABLE = re.compile(r"nightly|weekly|alpha|beta|preview|canary|[-._]rc|[-._]dev", re.I)
+# A repository that releases several products: only its desktop app is in the catalog.
+OTHER_PRODUCT = re.compile(r"(web|browser|cli)-v", re.I)
 # Sections about the files or the people, not about what changed: skipped up to the next heading.
 SKIP = re.compile(r"^(downloads?|install(ation|ing|ers?)?|assets|checksums?|sha-?256.*|verif\w+.*|x86.*|arm.*|"
                   r"new contributors|contributors|full changelog|which (file|download).*)\b\W*$", re.I)
@@ -126,7 +128,8 @@ def from_github(repo, pinned):
             releases = json.load(r)
         for rel in releases:
             offered = offered or rel["tag_name"] == pinned
-            if not offered or rel["draft"] or rel["prerelease"] or UNSTABLE.search(rel["tag_name"]):
+            if not offered or rel["draft"] or rel["prerelease"] or UNSTABLE.search(rel["tag_name"]) \
+                    or OTHER_PRODUCT.match(rel["tag_name"]):
                 continue
             stable += 1
             if stable > KEEP:
@@ -135,7 +138,7 @@ def from_github(repo, pinned):
             first, _, rest = text.partition("\n")
             if first.lower().replace("-", " ").endswith(rel["tag_name"].lower().lstrip("v")) and len(first) < 40:
                 text = rest  # a title that only repeats the version
-            e = entry(rel["tag_name"], rel["published_at"][:10], text, rel["html_url"])
+            e = entry(rel["tag_name"].removeprefix("desktop-"), rel["published_at"][:10], text, rel["html_url"])
             if e:
                 found.append(e)
         if stable >= KEEP or len(releases) < 50:
