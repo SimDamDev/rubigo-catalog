@@ -33,7 +33,7 @@ UNSTABLE = re.compile(r"nightly|weekly|alpha|beta|preview|canary|[-._]rc|[-._]de
 # Sections about the files or the people, not about what changed: skipped up to the next heading.
 SKIP = re.compile(r"^(downloads?|install(ation|ing|ers?)?|assets|checksums?|sha-?256.*|verif\w+.*|x86.*|arm.*|"
                   r"new contributors|contributors|full changelog|which (file|download).*)\b\W*$", re.I)
-NOISE = re.compile(r"full changelog|^merge |^bump |^integration batch|installers are located|see the assets|download the \W*\.?(dmg|msi|deb|exe|zip|appimage)\b|^big thanks to @|^\W*$|"
+NOISE = re.compile(r"full changelog|^merge |^bump |^integration batch|installers are located|see the assets|download the \W*\.?(dmg|msi|deb|exe|zip|appimage)\b|^big thanks to @|^install: |^\W*$|"
                    r"^(ci|chore|test|tests|build|docs|refactor|style)(\([^)]*\))?!?:|^(\w+\()?nightly\)?:", re.I)
 
 

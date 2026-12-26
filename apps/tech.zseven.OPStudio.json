@@ -1,0 +1,122 @@
+{
+  "$schema": "../schema/app.schema.json",
+  "schema_version": 1,
+  "id": "tech.zseven.OPStudio",
+  "name": "OP Studio",
+  "summary": "Design interfaces, prototypes and editable 3D scenes",
+  "description": "OP Studio is a vector design editor for interfaces and interactive prototypes, with 3D scenes you can edit part by part and export to GLB. AI assistants can work on the canvas through its built-in MCP server.\n\nIt was called OpenPencil before.",
+  "developer": "ZSeven-W",
+  "license": "MIT",
+  "homepage": "https://op.zseven.tech",
+  "source_code": "https://github.com/ZSeven-W/op-studio",
+  "icon": "https://raw.githubusercontent.com/ZSeven-W/op-studio/main/crates/op-host-desktop/assets/icon.png",
+  "topics": [
+    "graphics",
+    "3d"
+  ],
+  "tags": [
+    "ui design",
+    "prototype",
+    "vector",
+    "mcp",
+    "openpencil"
+  ],
+  "certified": {
+    "level": "pinned",
+    "date": "2026-12-26"
+  },
+  "installers": [
+    {
+      "platform": "windows",
+      "arch": [
+        "x86_64"
+      ],
+      "kind": "download",
+      "format": "archive",
+      "url": "https://github.com/ZSeven-W/op-studio/releases/download/v0.11.0/openpencil-desktop-windows-x86_64.zip",
+      "sha256": "c93bd0f7b88f8952ec8a5bbdd5f5a7c9c7cbd0b4dc43a3b1ee9463c8325b2174",
+      "version": "v0.11.0",
+      "github": {
+        "repo": "ZSeven-W/op-studio",
+        "asset": "^openpencil-desktop-windows-x86_64\\.zip$"
+      },
+      "exec": "openpencil-desktop.exe"
+    },
+    {
+      "platform": "windows",
+      "arch": [
+        "aarch64"
+      ],
+      "kind": "download",
+      "format": "archive",
+      "url": "https://github.com/ZSeven-W/op-studio/releases/download/v0.11.0/openpencil-desktop-windows-aarch64.zip",
+      "sha256": "e8c288ef2bbf9616137e8be21d74984037fd23851ede07b0353d61cf3ff42e3e",
+      "version": "v0.11.0",
+      "github": {
+        "repo": "ZSeven-W/op-studio",
+        "asset": "^openpencil-desktop-windows-aarch64\\.zip$"
+      },
+      "exec": "openpencil-desktop.exe"
+    },
+    {
+      "platform": "linux",
+      "arch": [
+        "x86_64"
+      ],
+      "kind": "download",
+      "format": "appimage",
+      "url": "https://github.com/ZSeven-W/op-studio/releases/download/v0.11.0/OpenPencil-0.11.0-x64-linux.AppImage",
+      "sha256": "822a201f897789cfcd48cda5a564f6d6736b72ed247a19f9a8b4778bb2845ce1",
+      "version": "v0.11.0",
+      "github": {
+        "repo": "ZSeven-W/op-studio",
+        "asset": "^OpenPencil-[0-9.]+-x64-linux\\.AppImage$"
+      }
+    },
+    {
+      "platform": "linux",
+      "arch": [
+        "aarch64"
+      ],
+      "kind": "download",
+      "format": "appimage",
+      "url": "https://github.com/ZSeven-W/op-studio/releases/download/v0.11.0/OpenPencil-0.11.0-arm64-linux.AppImage",
+      "sha256": "fd0178f58b1aba0ab4adc88ba42cd0199bcbcc90ff591c5816356db7fecdc75b",
+      "version": "v0.11.0",
+      "github": {
+        "repo": "ZSeven-W/op-studio",
+        "asset": "^OpenPencil-[0-9.]+-arm64-linux\\.AppImage$"
+      }
+    },
+    {
+      "platform": "macos",
+      "arch": [
+        "aarch64"
+      ],
+      "kind": "download",
+      "format": "installer",
+      "url": "https://github.com/ZSeven-W/op-studio/releases/download/v0.11.0/OpenPencil-0.11.0-arm64-mac.dmg",
+      "sha256": "387e64a3c26c2900d49730e2ee577a67ea00a06c5585b04c57bef77abb4c17c7",
+      "version": "v0.11.0",
+      "github": {
+        "repo": "ZSeven-W/op-studio",
+        "asset": "^OpenPencil-[0-9.]+-arm64-mac\\.dmg$"
+      }
+    },
+    {
+      "platform": "macos",
+      "arch": [
+        "x86_64"
+      ],
+      "kind": "download",
+      "format": "installer",
+      "url": "https://github.com/ZSeven-W/op-studio/releases/download/v0.11.0/OpenPencil-0.11.0-x64-mac.dmg",
+      "sha256": "7096d3dceffc114c8a6be3d8366ad7fd4c922c362f55caec67045f18d6ad9b54",
+      "version": "v0.11.0",
+      "github": {
+        "repo": "ZSeven-W/op-studio",
+        "asset": "^OpenPencil-[0-9.]+-x64-mac\\.dmg$"
+      }
+    }
+  ]
+}

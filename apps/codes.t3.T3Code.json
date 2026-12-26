@@ -1,0 +1,94 @@
+{
+  "$schema": "../schema/app.schema.json",
+  "schema_version": 1,
+  "id": "codes.t3.T3Code",
+  "name": "T3 Code",
+  "summary": "Control Claude Code, Codex and other coding agents from one place",
+  "description": "T3 Code runs the coding agents installed on your computer and gives them one interface. Start a task at your desk, then follow it and approve the next step from your phone.\n\nIt works with Claude Code, Codex, OpenCode, GitHub Copilot and others. You need at least one of them, set up with its own account.",
+  "developer": "T3 Tools",
+  "license": "MIT",
+  "homepage": "https://t3.codes",
+  "source_code": "https://github.com/pingdotgg/t3code",
+  "icon": "https://raw.githubusercontent.com/pingdotgg/t3code/main/assets/prod/t3-black-web-icon-192x192.png",
+  "topics": [
+    "development"
+  ],
+  "tags": [
+    "ai",
+    "coding agent",
+    "claude code",
+    "codex",
+    "remote"
+  ],
+  "certified": {
+    "level": "pinned",
+    "date": "2026-12-26"
+  },
+  "installers": [
+    {
+      "platform": "windows",
+      "kind": "winget",
+      "package": "T3Tools.T3Code"
+    },
+    {
+      "platform": "linux",
+      "arch": [
+        "x86_64"
+      ],
+      "kind": "download",
+      "format": "appimage",
+      "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18/T3-Code-x86_64.AppImage",
+      "sha256": "763559cd32832d1b64bbe29feecfdacb300a4bc51b1a2794e177c458f1c1f68c",
+      "version": "v0.1.18",
+      "github": {
+        "repo": "pingdotgg/t3code",
+        "asset": "^T3-Code-x86_64\\.AppImage$"
+      }
+    },
+    {
+      "platform": "linux",
+      "arch": [
+        "aarch64"
+      ],
+      "kind": "download",
+      "format": "appimage",
+      "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18/T3-Code-arm64.AppImage",
+      "sha256": "e665236e114e9917ac4be5b6b85ee13cc889b50e05fa5e62dda6b0d0f36e4dea",
+      "version": "v0.1.18",
+      "github": {
+        "repo": "pingdotgg/t3code",
+        "asset": "^T3-Code-arm64\\.AppImage$"
+      }
+    },
+    {
+      "platform": "macos",
+      "arch": [
+        "aarch64"
+      ],
+      "kind": "download",
+      "format": "installer",
+      "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18/T3-Code-0.1.18-arm64.dmg",
+      "sha256": "aef1837580457409aa11b1d5ff4fdc140286e70f0287114512e75e7d8d242adf",
+      "version": "v0.1.18",
+      "github": {
+        "repo": "pingdotgg/t3code",
+        "asset": "^T3-Code-[0-9.]+-arm64\\.dmg$"
+      }
+    },
+    {
+      "platform": "macos",
+      "arch": [
+        "x86_64"
+      ],
+      "kind": "download",
+      "format": "installer",
+      "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18/T3-Code-0.1.18-x64.dmg",
+      "sha256": "4a06f0a46830f91c418a84604835e0c030ae1dbf0eb5253deaacae0bfe0969c3",
+      "version": "v0.1.18",
+      "github": {
+        "repo": "pingdotgg/t3code",
+        "asset": "^T3-Code-[0-9.]+-x64\\.dmg$"
+      }
+    }
+  ]
+}

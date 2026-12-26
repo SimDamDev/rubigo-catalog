@@ -1,0 +1,123 @@
+{
+  "$schema": "../schema/app.schema.json",
+  "schema_version": 1,
+  "id": "io.github.ramazankara.nightjar",
+  "name": "Nightjar",
+  "summary": "Play your PC games on another screen: laptop, handheld or TV",
+  "description": "Nightjar shows the games of your gaming PC on another device, with low latency, HDR and controller support. It is a Moonlight client: the gaming PC must run a host such as Sunshine or Apollo.\n\nThe project also publishes versions for Android, iPhone, Apple TV and LG TVs.",
+  "developer": "Ramazan Kara",
+  "license": "GPL-3.0-only",
+  "homepage": "https://rubylight.de/nightjar/",
+  "source_code": "https://github.com/RamazanKara/nightjar",
+  "icon": "https://raw.githubusercontent.com/RamazanKara/nightjar/main/fastlane/metadata/android/en-US/images/icon.png",
+  "topics": [
+    "audio-video",
+    "utilities"
+  ],
+  "tags": [
+    "game streaming",
+    "moonlight",
+    "sunshine",
+    "apollo",
+    "steam deck",
+    "remote play"
+  ],
+  "certified": {
+    "level": "pinned",
+    "date": "2026-12-26"
+  },
+  "installers": [
+    {
+      "platform": "windows",
+      "arch": [
+        "x86_64"
+      ],
+      "kind": "download",
+      "format": "archive",
+      "url": "https://github.com/RamazanKara/nightjar/releases/download/v8.1.5/nightjar-desktop-8.1.5-windows-x86_64.zip",
+      "sha256": "a805fd43732e0f65b2437114146fdc5d8c16bad38ef912d09d68a9fbc9fe4ece",
+      "version": "v8.1.5",
+      "github": {
+        "repo": "RamazanKara/nightjar",
+        "asset": "^nightjar-desktop-[0-9.]+-windows-x86_64\\.zip$"
+      },
+      "exec": "nightjar.exe"
+    },
+    {
+      "platform": "windows",
+      "arch": [
+        "aarch64"
+      ],
+      "kind": "download",
+      "format": "archive",
+      "url": "https://github.com/RamazanKara/nightjar/releases/download/v8.1.5/nightjar-desktop-8.1.5-windows-arm64.zip",
+      "sha256": "1970daf048ea1c89d64a4b5365ece6888163b8ef69e4f3f01aa05fc4d2ca6206",
+      "version": "v8.1.5",
+      "github": {
+        "repo": "RamazanKara/nightjar",
+        "asset": "^nightjar-desktop-[0-9.]+-windows-arm64\\.zip$"
+      },
+      "exec": "nightjar.exe"
+    },
+    {
+      "platform": "linux",
+      "arch": [
+        "x86_64"
+      ],
+      "kind": "download",
+      "format": "appimage",
+      "url": "https://github.com/RamazanKara/nightjar/releases/download/v8.1.5/nightjar-desktop-8.1.5-x86_64.AppImage",
+      "sha256": "7f52e8f9afb122c98a9e1f760e97d942095e739effd54e921c5a42e1b64524e6",
+      "version": "v8.1.5",
+      "github": {
+        "repo": "RamazanKara/nightjar",
+        "asset": "^nightjar-desktop-[0-9.]+-x86_64\\.AppImage$"
+      }
+    },
+    {
+      "platform": "linux",
+      "arch": [
+        "aarch64"
+      ],
+      "kind": "download",
+      "format": "appimage",
+      "url": "https://github.com/RamazanKara/nightjar/releases/download/v8.1.5/nightjar-desktop-8.1.5-aarch64.AppImage",
+      "sha256": "9e4277402a43b72b4352a964484110d0c5e2dbb7f386635fa44aa870e72dd267",
+      "version": "v8.1.5",
+      "github": {
+        "repo": "RamazanKara/nightjar",
+        "asset": "^nightjar-desktop-[0-9.]+-aarch64\\.AppImage$"
+      }
+    },
+    {
+      "platform": "macos",
+      "arch": [
+        "x86_64"
+      ],
+      "kind": "download",
+      "format": "installer",
+      "url": "https://github.com/RamazanKara/nightjar/releases/download/v8.1.5/nightjar-desktop-8.1.5-macos-universal.dmg",
+      "sha256": "080584de68d86e9f93e2f696d9c4a390e311fe42913612b1be063d7eaa8a2f1e",
+      "version": "v8.1.5",
+      "github": {
+        "repo": "RamazanKara/nightjar",
+        "asset": "^nightjar-desktop-[0-9.]+-macos-universal\\.dmg$"
+      }
+    },
+    {
+      "platform": "macos",
+      "arch": [
+        "aarch64"
+      ],
+      "kind": "download",
+      "format": "installer",
+      "url": "https://github.com/RamazanKara/nightjar/releases/download/v8.1.5/nightjar-desktop-8.1.5-macos-universal.dmg",
+      "sha256": "080584de68d86e9f93e2f696d9c4a390e311fe42913612b1be063d7eaa8a2f1e",
+      "version": "v8.1.5",
+      "github": {
+        "repo": "RamazanKara/nightjar",
+        "asset": "^nightjar-desktop-[0-9.]+-macos-universal\\.dmg$"
+      }
+    }
+  ]
+}
