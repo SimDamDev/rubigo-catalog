@@ -1,0 +1,46 @@
+{
+  "$schema": "../schema/app.schema.json",
+  "schema_version": 1,
+  "id": "io.github.frame_rust.Manager",
+  "name": "frame-rust",
+  "summary": "Live wallpapers for Windows, light on memory",
+  "description": "frame-rust plays videos, web pages, Live2D models, apps and Wallpaper Engine scenes behind your desktop icons. It reads your Wallpaper Engine subscriptions from Steam, and works without Wallpaper Engine for the rest. Wallpapers pause when a full-screen app covers them and on battery saver.\n\nIts experimental Linux version is not in this catalog yet.",
+  "developer": "aliumutidiz",
+  "license": "GPL-3.0-only",
+  "homepage": "https://github.com/aliumutidiz/frame-rust",
+  "source_code": "https://github.com/aliumutidiz/frame-rust",
+  "icon": "https://raw.githubusercontent.com/aliumutidiz/frame-rust/main/crates/ui/assets/logo.png",
+  "topics": [
+    "graphics",
+    "utilities"
+  ],
+  "tags": [
+    "wallpaper",
+    "live wallpaper",
+    "wallpaper engine",
+    "live2d",
+    "desktop"
+  ],
+  "certified": {
+    "level": "pinned",
+    "date": "2026-12-26"
+  },
+  "installers": [
+    {
+      "platform": "windows",
+      "arch": [
+        "x86_64"
+      ],
+      "kind": "download",
+      "format": "archive",
+      "url": "https://github.com/aliumutidiz/frame-rust/releases/download/v3.4.0/frame-rust-v3.4.0-win64-portable.zip",
+      "sha256": "108e8d62bded4f36f8cd1f63ae4605e6a51a82cc7c8dae9aca4669f95e1a1dba",
+      "version": "v3.4.0",
+      "github": {
+        "repo": "aliumutidiz/frame-rust",
+        "asset": "^frame-rust-v[0-9.]+-win64-portable\\.zip$"
+      },
+      "exec": "frame-rust.exe"
+    }
+  ]
+}

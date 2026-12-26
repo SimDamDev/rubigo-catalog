@@ -119,6 +119,13 @@ and in strict mode (`--strict` or `RUBIGO_STRICT=1`) it installs only pinned
 downloads. The weekly CI run reports pins that fell behind upstream; refresh them with
 `scripts/pin.py` (one app: `scripts/pin.py <id>`) and open a pull request.
 
+## Release notes
+
+`notes.json` holds the last 3 stable versions of each app: number, date, a plain-text excerpt and a
+link. `scripts/notes.py` collects them from GitHub releases, or from Flathub for the apps that have
+none there, and never goes past the version pinned here. `build_index.py` checks them and copies
+them into `index.json`, so the launcher shows them without asking GitHub. Run it after `pin.py`.
+
 ## Signed index
 
 The forge signs `index.json` with the catalog key and publishes `index.json.minisig` beside it. The
@@ -144,6 +151,7 @@ public key file and the secret, and ship a Rubigo release with the new `CATALOG_
    ```sh
    pip install jsonschema
    python scripts/pin.py <id>
+   python scripts/notes.py <id>
    python scripts/pezzotto_sync.py
    python scripts/build_index.py --check-remote --enrich
    ```
