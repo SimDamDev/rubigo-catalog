@@ -126,6 +126,15 @@ link. `scripts/notes.py` collects them from GitHub releases, or from Flathub for
 none there, and never goes past the version pinned here. `build_index.py` checks them and copies
 them into `index.json`, so the launcher shows them without asking GitHub. Run it after `pin.py`.
 
+## Known security flaws
+
+`advisories.json` holds the published flaws of the versions on offer. Every day the forge runs
+`scripts/advisories.py`, which reads the security advisories of each app's GitHub repository, and the
+NVD for the apps named in the script. A flaw is kept only when its affected range is readable and
+holds a version installed from here; the others are printed as "unclear", for a human to look at.
+The launcher shows the flaws above the description. No flaw listed does not mean an app is safe: the
+libraries inside the apps are not checked.
+
 ## Signed index
 
 The forge signs `index.json` with the catalog key and publishes `index.json.minisig` beside it. The
