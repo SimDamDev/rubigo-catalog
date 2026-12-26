@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated": "2026-12-26T21:11:17Z",
+ "generated": "2026-12-26T21:34:22Z",
  "topics": [
   {
    "id": "graphics",
@@ -2036,6 +2036,17 @@
    ],
    "icon": "https://dl.flathub.org/media/org/gimp/GIMP/800933a572869e1c8daee367dc2287cb/icons/128x128/org.gimp.GIMP.png",
    "description": "GIMP is an acronym for GNU Image Manipulation Program. It is Community-driven Free Software for high-end image creation and manipulation.\n\nIt has many capabilities. It can be used as a paint program, an expert quality photo retouching program, image composition, an online batch processing system, a mass production image renderer, an image format converter, etc.\n\nGIMP is expandable and extensible. It is designed to be augmented with plug-ins and extensions to do just about anything. The advanced scripting interface allows everything from the simplest task to the most complex image manipulation procedures to be easily scripted. GIMP is available for Linux, Microsoft Windows and macOS.",
+   "flaws": [
+    {
+     "id": "CVE-2026-78475",
+     "severity": "medium",
+     "date": "2026-08-24",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-78475",
+     "versions": [
+      "3.2.8"
+     ]
+    }
+   ],
    "releases": [
     {
      "version": "3.2.8",
@@ -4145,6 +4156,18 @@
    ],
    "icon": "https://dl.flathub.org/media/org/stellarium/Stellarium/66fc4724e8e6e302e4759a465838d714/icons/128x128/org.stellarium.Stellarium.png",
    "description": "Stellarium renders 3D photo-realistic skies in real time with OpenGL. It displays stars, constellations, planets and nebulae, and has many other features including multiple panoramic landscapes, fog, light pollution simulation and a built-in scripting engine.\n\nStellarium comes with a star catalogue of about 600 thousand stars and it is possible to download extra catalogues with up to 220 million stars.\n\nStellarium has multiple sky cultures - see the constellations from the traditions of Polynesian, Inuit, Navajo, Korean, Greek and Chinese astronomers, as well as the traditional Western or official modern constellations.\n\nIt is also possible to visit other planets in the solar system - see what the sky looked like to the Apollo astronauts, or what the rings of Saturn looks like from Titan.",
+   "flaws": [
+    {
+     "id": "GHSA-5cww-vmvx-p2w6",
+     "severity": "low",
+     "date": "2026-11-17",
+     "url": "https://github.com/Stellarium/stellarium/security/advisories/GHSA-5cww-vmvx-p2w6",
+     "versions": [
+      "26.3"
+     ],
+     "fixed": "26.3.320"
+    }
+   ],
    "releases": [
     {
      "version": "v26.3",
@@ -4166,6 +4189,127 @@
      "notes": "Glad to announce the release of Stellarium 26.1 for all platforms. This is our first release in 2026 with exciting features and many\nbug fixes.\nThe major changes of this version:\n• Added two new sky cultures\n• Added Time Navigator plugin\n• Many improvements for support Windows/arm64\n• Many significant improvements in sky cultures support\n• Many improvements in plugins\n• Many improvements in Core and GUI\n• Many updates in sky cultures\nThanks to all the developers, testers, and users who made this release possible with your contributions and feedback.\nWhat's Changed\nFull list of changes:\n• Added support to non-standard regions in list of sky cultures\n• Added Chinese (Xianglin Star Chart) and Manchu sky cultures\n• Added ability to change the density of grid lines\n• Added ability to disabling show an OAG angular limits\n• Added FOV-dependent Moon enlargement\n• Added Time Navigator plugin\n• Added \"Planetary Events\" feature for Time Navigator plugin\n• Added missing full stops in narration\n• Added Mongolian and Hieroglyph fallback fonts (Windows)\n• Added improvements for ASCOM telescopes\n• Added support of new time step: Metonic cycle",
      "truncated": true,
      "url": "https://github.com/Stellarium/stellarium/releases/tag/v26.1"
+    }
+   ]
+  },
+  {
+   "schema_version": 1,
+   "id": "org.sumatrapdfreader.SumatraPDF",
+   "name": "SumatraPDF",
+   "summary": "Small and fast PDF and ebook reader",
+   "description": "SumatraPDF opens PDF, EPUB, MOBI, CBZ, CBR, DjVu, XPS and CHM files. It is small, starts fast and exists as a portable program.",
+   "developer": "Krzysztof Kowalczyk",
+   "license": "GPL-3.0-only",
+   "homepage": "https://www.sumatrapdfreader.org/",
+   "source_code": "https://github.com/sumatrapdfreader/sumatrapdf",
+   "topics": [
+    "office",
+    "utilities"
+   ],
+   "tags": [
+    "pdf",
+    "ebook",
+    "epub",
+    "comics",
+    "reader"
+   ],
+   "installers": [
+    {
+     "platform": "windows",
+     "kind": "winget",
+     "package": "SumatraPDF.SumatraPDF"
+    }
+   ],
+   "flaws": [
+    {
+     "id": "GHSA-5wm7-225j-9qcj",
+     "severity": "high",
+     "date": "2026-10-27",
+     "url": "https://github.com/sumatrapdfreader/sumatrapdf/security/advisories/GHSA-5wm7-225j-9qcj",
+     "versions": [
+      "3.6.1"
+     ]
+    },
+    {
+     "id": "CVE-2026-107732",
+     "severity": "high",
+     "date": "2026-08-12",
+     "url": "https://github.com/sumatrapdfreader/sumatrapdf/security/advisories/GHSA-2wv2-qm2f-vmxh",
+     "versions": [
+      "3.6.1"
+     ]
+    },
+    {
+     "id": "CVE-2026-107735",
+     "severity": "high",
+     "date": "2026-07-30",
+     "url": "https://github.com/sumatrapdfreader/sumatrapdf/security/advisories/GHSA-crhm-w5qr-wjj4",
+     "versions": [
+      "3.6.1"
+     ]
+    },
+    {
+     "id": "CVE-2026-107802",
+     "severity": "high",
+     "date": "2026-07-28",
+     "url": "https://github.com/sumatrapdfreader/sumatrapdf/security/advisories/GHSA-xvxg-cwmx-hr7j",
+     "versions": [
+      "3.6.1"
+     ]
+    },
+    {
+     "id": "CVE-2026-107736",
+     "severity": "medium",
+     "date": "2026-09-16",
+     "url": "https://github.com/sumatrapdfreader/sumatrapdf/security/advisories/GHSA-px68-7vwv-mxpr",
+     "versions": [
+      "3.6.1"
+     ]
+    },
+    {
+     "id": "CVE-2026-107737",
+     "severity": "medium",
+     "date": "2026-07-29",
+     "url": "https://github.com/sumatrapdfreader/sumatrapdf/security/advisories/GHSA-8p34-f32f-7rmq",
+     "versions": [
+      "3.6.1"
+     ]
+    },
+    {
+     "id": "CVE-2026-115758",
+     "severity": "medium",
+     "date": "2026-07-29",
+     "url": "https://github.com/sumatrapdfreader/sumatrapdf/security/advisories/GHSA-mjwr-9w29-jp96",
+     "versions": [
+      "3.6.1"
+     ]
+    },
+    {
+     "id": "CVE-2026-107738",
+     "severity": "medium",
+     "date": "2026-07-29",
+     "url": "https://github.com/sumatrapdfreader/sumatrapdf/security/advisories/GHSA-33jg-vxm6-8mxx",
+     "versions": [
+      "3.6.1"
+     ]
+    },
+    {
+     "id": "CVE-2026-55586",
+     "severity": "medium",
+     "date": "2026-06-14",
+     "url": "https://github.com/sumatrapdfreader/sumatrapdf/security/advisories/GHSA-m423-rp8p-whj8",
+     "versions": [
+      "3.6.1"
+     ]
+    },
+    {
+     "id": "CVE-2026-107733",
+     "severity": "low",
+     "date": "2026-08-12",
+     "url": "https://github.com/sumatrapdfreader/sumatrapdf/security/advisories/GHSA-p2ph-2rvm-q37m",
+     "versions": [
+      "3.6.1"
+     ]
     }
    ]
   },
