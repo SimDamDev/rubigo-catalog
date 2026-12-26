@@ -138,6 +138,31 @@ def notes_checks(notes, app_ids):
     return errs
 
 
+def flaws_checks(flaws, app_ids):
+    """advisories.json quotes other people's reports: check it before it is signed."""
+    errs = []
+    for app_id, entries in flaws.items():
+        if app_id not in app_ids:
+            errs.append(f"unknown app '{app_id}'")
+        if not 1 <= len(entries) <= 20:
+            errs.append(f"{app_id}: 1 to 20 flaws expected")
+        for e in entries:
+            where = f"{app_id} {e.get('id')}"
+            if set(e) - {"id", "severity", "date", "url", "versions", "fixed"} or not e.get("versions"):
+                errs.append(f"{where}: bad fields")
+            if not re.fullmatch(r"(CVE|GHSA)-[0-9a-z-]+", e.get("id", "")):
+                errs.append(f"{where}: bad id")
+            if e.get("severity") not in ("critical", "high", "medium", "low"):
+                errs.append(f"{where}: bad severity")
+            if not re.fullmatch(r"\d{4}-\d\d-\d\d", e.get("date", "")):
+                errs.append(f"{where}: bad date")
+            if len(e.get("fixed", "")) > 40:
+                errs.append(f"{where}: fixed is too long")
+            if not e.get("url", "").startswith(("https://github.com/", "https://nvd.nist.gov/")):
+                errs.append(f"{where}: unexpected address")
+    return errs
+
+
 class _HtmlText(html.parser.HTMLParser):
     """AppStream descriptions are a small HTML subset: <p>, <ul>/<ol>, <li>, <em>, <code>."""
 
@@ -216,9 +241,16 @@ def main():
     for e in notes_checks(notes, {a["id"] for a in apps}):
         print(f"notes.json: {e}", file=sys.stderr)
         failed = True
+    flaws_file = ROOT / "advisories.json"
+    flaws = load(flaws_file) if flaws_file.exists() else {}
+    for e in flaws_checks(flaws, {a["id"] for a in apps}):
+        print(f"advisories.json: {e}", file=sys.stderr)
+        failed = True
     if failed:
         sys.exit(1)
     for app in apps:
+        if app["id"] in flaws:
+            app["flaws"] = flaws[app["id"]]
         if app["id"] in notes:
             app["releases"] = notes[app["id"]]
     apps.sort(key=lambda a: a["name"].lower())

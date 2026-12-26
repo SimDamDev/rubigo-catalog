@@ -1,0 +1,117 @@
+{
+ "org.gimp.GIMP": [
+  {
+   "id": "CVE-2026-78475",
+   "severity": "medium",
+   "date": "2026-08-24",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-78475",
+   "versions": [
+    "3.2.8"
+   ]
+  }
+ ],
+ "org.stellarium.Stellarium": [
+  {
+   "id": "GHSA-5cww-vmvx-p2w6",
+   "severity": "low",
+   "date": "2026-11-17",
+   "url": "https://github.com/Stellarium/stellarium/security/advisories/GHSA-5cww-vmvx-p2w6",
+   "versions": [
+    "26.3"
+   ],
+   "fixed": "26.3.320"
+  }
+ ],
+ "org.sumatrapdfreader.SumatraPDF": [
+  {
+   "id": "GHSA-5wm7-225j-9qcj",
+   "severity": "high",
+   "date": "2026-10-27",
+   "url": "https://github.com/sumatrapdfreader/sumatrapdf/security/advisories/GHSA-5wm7-225j-9qcj",
+   "versions": [
+    "3.6.1"
+   ]
+  },
+  {
+   "id": "CVE-2026-107732",
+   "severity": "high",
+   "date": "2026-08-12",
+   "url": "https://github.com/sumatrapdfreader/sumatrapdf/security/advisories/GHSA-2wv2-qm2f-vmxh",
+   "versions": [
+    "3.6.1"
+   ]
+  },
+  {
+   "id": "CVE-2026-107735",
+   "severity": "high",
+   "date": "2026-07-30",
+   "url": "https://github.com/sumatrapdfreader/sumatrapdf/security/advisories/GHSA-crhm-w5qr-wjj4",
+   "versions": [
+    "3.6.1"
+   ]
+  },
+  {
+   "id": "CVE-2026-107802",
+   "severity": "high",
+   "date": "2026-07-28",
+   "url": "https://github.com/sumatrapdfreader/sumatrapdf/security/advisories/GHSA-xvxg-cwmx-hr7j",
+   "versions": [
+    "3.6.1"
+   ]
+  },
+  {
+   "id": "CVE-2026-107736",
+   "severity": "medium",
+   "date": "2026-09-16",
+   "url": "https://github.com/sumatrapdfreader/sumatrapdf/security/advisories/GHSA-px68-7vwv-mxpr",
+   "versions": [
+    "3.6.1"
+   ]
+  },
+  {
+   "id": "CVE-2026-107737",
+   "severity": "medium",
+   "date": "2026-07-29",
+   "url": "https://github.com/sumatrapdfreader/sumatrapdf/security/advisories/GHSA-8p34-f32f-7rmq",
+   "versions": [
+    "3.6.1"
+   ]
+  },
+  {
+   "id": "CVE-2026-115758",
+   "severity": "medium",
+   "date": "2026-07-29",
+   "url": "https://github.com/sumatrapdfreader/sumatrapdf/security/advisories/GHSA-mjwr-9w29-jp96",
+   "versions": [
+    "3.6.1"
+   ]
+  },
+  {
+   "id": "CVE-2026-107738",
+   "severity": "medium",
+   "date": "2026-07-29",
+   "url": "https://github.com/sumatrapdfreader/sumatrapdf/security/advisories/GHSA-33jg-vxm6-8mxx",
+   "versions": [
+    "3.6.1"
+   ]
+  },
+  {
+   "id": "CVE-2026-55586",
+   "severity": "medium",
+   "date": "2026-06-14",
+   "url": "https://github.com/sumatrapdfreader/sumatrapdf/security/advisories/GHSA-m423-rp8p-whj8",
+   "versions": [
+    "3.6.1"
+   ]
+  },
+  {
+   "id": "CVE-2026-107733",
+   "severity": "low",
+   "date": "2026-08-12",
+   "url": "https://github.com/sumatrapdfreader/sumatrapdf/security/advisories/GHSA-p2ph-2rvm-q37m",
+   "versions": [
+    "3.6.1"
+   ]
+  }
+ ]
+}

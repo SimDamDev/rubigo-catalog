@@ -8,6 +8,8 @@ on:
   pull_request:
   push:
     branches: [main]
+  schedule:
+    - cron: "40 5 * * *"   # daily: security flaws published since the day before
 
 concurrency:
   group: catalog-${{ github.ref }}
@@ -35,12 +37,12 @@ jobs:
           git fetch --quiet origin "$GITHUB_SHA"
           git checkout --quiet --detach "$GITHUB_SHA"
       - name: Validate the manifests and build the index
-        run: cd repo && python scripts/build_index.py --enrich
+        run: cd repo && python scripts/test_advisories.py && python scripts/build_index.py --enrich
 
   publish:
-    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     runs-on: rubigo
-    timeout-minutes: 10
+    timeout-minutes: 25
     steps:
       - name: Clone
         env:
@@ -53,6 +55,9 @@ jobs:
           git clone --quiet "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY.git" repo
           cd repo
           git checkout --quiet --detach "$GITHUB_SHA"
+      - name: Look for new security flaws
+        if: github.event_name == 'schedule'
+        run: cd repo && python scripts/advisories.py
       - name: Validate the manifests and build the index
         run: cd repo && python scripts/build_index.py --enrich
       - name: Sign index.json
@@ -78,7 +83,7 @@ jobs:
         run: |
           set -eu
           cd repo
-          git add index.json index.json.minisig
+          git add advisories.json index.json index.json.minisig
           if git diff --cached --quiet; then echo "nothing to publish"; exit 0; fi
           git -c user.name="rubigo-catalog robot" -c user.email="noreply@users.noreply.github.com" \
             commit --quiet -m "Rebuild and sign index.json"

@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/app.schema.json",
+  "schema_version": 1,
+  "id": "org.sumatrapdfreader.SumatraPDF",
+  "name": "SumatraPDF",
+  "summary": "Small and fast PDF and ebook reader",
+  "description": "SumatraPDF opens PDF, EPUB, MOBI, CBZ, CBR, DjVu, XPS and CHM files. It is small, starts fast and exists as a portable program.",
+  "developer": "Krzysztof Kowalczyk",
+  "license": "GPL-3.0-only",
+  "homepage": "https://www.sumatrapdfreader.org/",
+  "source_code": "https://github.com/sumatrapdfreader/sumatrapdf",
+  "topics": [
+    "office",
+    "utilities"
+  ],
+  "tags": [
+    "pdf",
+    "ebook",
+    "epub",
+    "comics",
+    "reader"
+  ],
+  "installers": [
+    {
+      "platform": "windows",
+      "kind": "winget",
+      "package": "SumatraPDF.SumatraPDF"
+    }
+  ]
+}
