@@ -184,6 +184,26 @@ class _HtmlText(html.parser.HTMLParser):
         return "\n\n".join(p.strip() for p in paras if p.strip())
 
 
+def rubigo_checks(rel):
+    """Return the errors in rubigo.json: the release of the launcher itself (release.py)."""
+    errs = []
+    if set(rel) != {"version", "page", "files"}:
+        return ["needs version, page and files"]
+    if not re.fullmatch(r"\d+\.\d+\.\d+", rel["version"]):
+        errs.append(f"version {rel['version']!r} is not x.y.z")
+    base = "https://github.com/SimDamDev/rubigo/releases/"
+    if rel["page"] != f"{base}tag/v{rel['version']}":
+        errs.append("page is not the page of this version")
+    for f in rel["files"]:
+        if set(f) != {"platform", "arch", "url", "sha256"}:
+            errs.append(f"{f}: needs platform, arch, url and sha256")
+        elif not f["url"].startswith(f"{base}download/v{rel['version']}/"):
+            errs.append(f"{f['url']}: not a file of this version")
+        elif not re.fullmatch(r"[0-9a-f]{64}", f["sha256"]):
+            errs.append(f"{f['url']}: sha256 must be 64 lowercase hex digits")
+    return errs
+
+
 def enrich(app):
     """Fill icon/description from Flathub when the manifest has none (index.json only)."""
     if app.get("icon") and app.get("description"):
@@ -246,6 +266,11 @@ def main():
     for e in flaws_checks(flaws, {a["id"] for a in apps}):
         print(f"advisories.json: {e}", file=sys.stderr)
         failed = True
+    rubigo_file = ROOT / "rubigo.json"
+    rubigo = load(rubigo_file) if rubigo_file.exists() else None
+    for e in rubigo_checks(rubigo) if rubigo else []:
+        print(f"rubigo.json: {e}", file=sys.stderr)
+        failed = True
     if failed:
         sys.exit(1)
     for app in apps:
@@ -261,7 +286,7 @@ def main():
             old = load(out)
         except (OSError, ValueError):
             old = {}
-        if old.get("topics") == topics["topics"] and old.get("apps") == apps:
+        if (old.get("topics"), old.get("apps"), old.get("rubigo")) == (topics["topics"], apps, rubigo):
             print("index.json unchanged")
             return
         index = {
@@ -270,6 +295,8 @@ def main():
             "topics": topics["topics"],
             "apps": apps,
         }
+        if rubigo:
+            index["rubigo"] = rubigo
         out.write_text(json.dumps(index, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
         print("wrote index.json")
 

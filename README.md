@@ -135,6 +135,11 @@ holds a version installed from here; the others are printed as "unclear", for a 
 The launcher shows the flaws above the description. No flaw listed does not mean an app is safe: the
 libraries inside the apps are not checked.
 
+## Release of Rubigo
+
+`rubigo.json` names the release that installed copies of Rubigo update to. After a release is
+published and tried: `python scripts/release.py vX.Y.Z`, then a pull request.
+
 ## Signed index
 
 The forge signs `index.json` with the catalog key and publishes `index.json.minisig` beside it. The
