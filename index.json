@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated": "2026-12-22T22:41:45Z",
+ "generated": "2026-12-26T20:50:46Z",
  "topics": [
   {
    "id": "graphics",
@@ -232,6 +232,28 @@
       "asset": "^artcraft-launcher-[0-9][0-9A-Za-z.+-]*-macos-universal\\.dmg$"
      }
     }
+   ],
+   "releases": [
+    {
+     "version": "v0.21.1",
+     "date": "2026-12-22",
+     "notes": "Highlights\n• The launcher's themes are now called Modern and Classic. Choose Classic in Settings → Appearance → Themes for the earlier colors, card size and solid Update buttons.\n• Adjust card height, gaps, hover color, corners, and spacing. Compact cards keep just the icon, name, and buttons.\n• Import and export themes from the gallery. Customize keeps the save controls in reach on narrow windows and asks before you leave with unsaved changes. Save as new keeps built-in themes intact.\n• Moving an app keeps a running copy intact and checks that the destination belongs to no other app. If the disk cannot confirm the new folders were saved, the launcher keeps the old copy.\n• Nightly installs include the matching command-line tool. The launcher can also find tools inside macOS app bundles.\n• Classic cards have the size, spacing and lettering of the original card again, so more apps fit in a window, and the first row of buttons stays in view on short windows.\n• An empty Nightly page explains when a check failed and lets you retry. Download sizes appear when available, and an empty cache reads 0 B.",
+     "truncated": true,
+     "url": "https://github.com/storytold/craft-launcher/releases/tag/v0.21.1"
+    },
+    {
+     "version": "v0.21.0",
+     "date": "2026-12-14",
+     "notes": "What's Changed\n• fix(native): allow ASSETS.md in macOS and Linux nightly archives\n• feat(catalog): onboard NoteCraft as a community app\n• fix(i18n): update NoteCraft tagline translations to match catalog\n• fix(ui): combine download size and Last updated onto one card metadata row\n• feat(catalog): fetch hosted Developer Build nightly icons from launcher-catalog\n• Fix flatpak apps in mcp\n• Keep launcher controls accessible above sheets\n• fix(ci): run the Developer Build install tests only where Nightly installs are staged\n• Integrate the ArtCraft Launcher design system for visual review\n• Apply the design system palette to launcher surfaces and controls\n• Add responsive catalogue grids and app icon sizes\n• Use Figtree for launcher typography\n• Add publisher filters and keyboard app search\n• Browse craft.ing extension listings from ArtCraft Launcher\n• Preview ArtCraft Launcher with a local design state fixture\n• Organize desktop Settings into categories\n• Add tabbed app details and a scroll-aware header\n• Add a desktop font specimen grid\n• Add the design-system control glyphs\n• Clarify installed versions and restore catalog table dividers",
+     "truncated": true,
+     "url": "https://github.com/storytold/craft-launcher/releases/tag/v0.21.0"
+    },
+    {
+     "version": "v0.20.9",
+     "date": "2026-12-09",
+     "notes": "What's Changed\n• Release ArtCraft Launcher v0.20.9 with the nightly descriptor and FreeBSD package fixes",
+     "url": "https://github.com/storytold/craft-launcher/releases/tag/v0.20.9"
+    }
    ]
   },
   {
@@ -270,7 +292,98 @@
     }
    ],
    "icon": "https://dl.flathub.org/media/org/audacityteam/Audacity/328ca25127053f930b25b91e8fac12d9/icons/128x128/org.audacityteam.Audacity.png",
-   "description": "Audacity is the world's most popular audio editing and recording app.\n\nYou can use Audacity to:\n• Record live audio\n• Convert tapes and records into digital recordings or CDs\n• Edit WAV, AIFF, FLAC, MP2, MP3 or Ogg Vorbis sound files\n• Cut, copy, splice or mix sounds together\n• Change the speed or pitch of a recording\n• Apply a wide range of other effects to audio recordings\n• and much more!"
+   "description": "Audacity is the world's most popular audio editing and recording app.\n\nYou can use Audacity to:\n• Record live audio\n• Convert tapes and records into digital recordings or CDs\n• Edit WAV, AIFF, FLAC, MP2, MP3 or Ogg Vorbis sound files\n• Cut, copy, splice or mix sounds together\n• Change the speed or pitch of a recording\n• Apply a wide range of other effects to audio recordings\n• and much more!",
+   "releases": [
+    {
+     "version": "Audacity-4.0.2",
+     "date": "2026-11-02",
+     "notes": "While we work hard to add new features and bring back missing ones in the upcoming 4.1, this patch release fixes many crashes and project corruption issues.\n• Fixed project corruption when loading projects that contain empty clips.\n• Fixed duplicate .aup4 extensions and errors when replacing projects during Save As.\n• Fixed project corruption when copying between projects.\n• Fixed incorrect pitch and clip loss when moving clips across tracks with different sample rates.\n• Fixed a crash when opening projects with sample snapping enabled.\n• Fixed a crash when selecting Repeat Last Effect after closing a project.\n• Fixed a crash when the Split shortcut is not set.\n• Fixed missing metadata in certain file formats and incorrect title and artist fields.\n• Restored automatic saving during recording.\n• Restored trim, clear selection, and zoom shortcuts. Added PgUp and PgDown timeline scrolling.\n• Fixed NTSC frame snapping.\n• Fixed point labels linking to adjacent labels and guidelines during label stretching\n• Fixed context menu access on collapsed clips.\n• Improved playback latency from input meter display.\n• Improved the status bar layout in narrow windows.",
+     "truncated": true,
+     "url": "https://github.com/audacity/audacity/releases/tag/Audacity-4.0.2"
+    },
+    {
+     "version": "Audacity-4.0.1",
+     "date": "2026-09-30",
+     "notes": "Audacity 4.0.1 release notes\nMany of these fixes come from community contributors. Thank you all!\nFeatures\n• Export multiple: export each track, or each labelled region, to its own file\n• Portable Windows version that runs without installation\n• Restored missing Audacity 3 keyboard shortcuts\n• \"Open in file manager\" on the Cloud projects tab\n• Clickable carousel dots on the Welcome screen (#11247, by @danielmolinas)\n• Liquid Glass app icon on macOS (#11923, by @JoshBashed)\nAccessibility\n• The timeline and the track vertical rulers are now part of keyboard navigation\n• Opening the Effects panel focuses the \"Add effect\" button\n• Toast notifications are announced by screen readers and reachable by keyboard\nBug fixes\n• Fixed project corruption after a failed save\n• Fixed clips being messed up when converting .aup3 projects\n• Fixed opening projects and files with non-ASCII characters in their name or folder (#11973, #11976, #12004, #12057, by @jonata)\n• Fixed other non-ASCII text issues: presets with Unicode names, starting a new project, and the input device always being the system default on Windows\n• Fixed Audacity failing to launch with Windows Smart App Control enabled",
+     "truncated": true,
+     "url": "https://github.com/audacity/audacity/releases/tag/Audacity-4.0.1"
+    },
+    {
+     "version": "Audacity-4.0.0",
+     "date": "2026-09-03",
+     "notes": "Audacity 4.0\nAudacity 4 rebuilds the application interface on Qt and introduces many new quality-of-life improvements, including a new clip-editing model. Most Audacity 3 workflows remain available, but some controls have moved or changed.\nEditing clips\n• Clips can be selected directly. Click a clip header to select it, or Shift-click to select multiple clips.\n• Several clips can be edited together. Moving, trimming and time stretching apply to all selected clips.\n• Clips can be grouped. Groups remain together when moved, copied, pasted or duplicated.\n• Clips can be placed more freely. They can move between mono and stereo tracks. Moving a clip over another replaces the overlapped part instead of blocking the move.\n• Splitting has a dedicated tool. Press or hold S, then click the waveform or clip header. Split, split-cut, split-delete, split at silences and split to a new track are also available as commands.\n• Paste handles more cases automatically. Audacity can create a track when needed, adapt compatible channel layouts and paste audio files from the operating-system clipboard.",
+     "truncated": true,
+     "url": "https://github.com/audacity/audacity/releases/tag/Audacity-4.0.0"
+    }
+   ]
+  },
+  {
+   "schema_version": 1,
+   "id": "io.github.krisgfx9.BatteryHub",
+   "name": "BatteryHub",
+   "summary": "Battery levels of your wireless devices on the Windows taskbar",
+   "description": "BatteryHub shows the battery of wireless mice, headsets, keyboards and controllers right on the taskbar, without the software of each brand. It knows devices from Logitech, Razer, SteelSeries, Corsair, HyperX, PlayStation, Xbox and others, plus any Bluetooth device whose level Windows can read.\n\nIt was called Wireless Battery before version 1.1.0.",
+   "developer": "krisgfx9",
+   "license": "GPL-3.0-only",
+   "homepage": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor",
+   "source_code": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor",
+   "icon": "https://raw.githubusercontent.com/krisgfx9/Wireless-Device-Battery-Monitor/main/msix/Assets/Square150x150Logo.png",
+   "topics": [
+    "utilities"
+   ],
+   "tags": [
+    "battery",
+    "mouse",
+    "headset",
+    "controller",
+    "taskbar",
+    "tray"
+   ],
+   "certified": {
+    "level": "pinned",
+    "date": "2026-12-26"
+   },
+   "installers": [
+    {
+     "platform": "windows",
+     "arch": [
+      "x86_64"
+     ],
+     "kind": "download",
+     "format": "archive",
+     "url": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor/releases/download/v1.1.5/BatteryHub-1.1.5-portable.zip",
+     "sha256": "91e13f4748e7a8c2daece8ebd939fbecfe3c0b7d81e00a6213a8a2309d4e6b49",
+     "version": "v1.1.5",
+     "github": {
+      "repo": "krisgfx9/Wireless-Device-Battery-Monitor",
+      "asset": "^BatteryHub-[0-9.]+-portable\\.zip$"
+     },
+     "exec": "BatteryHub.exe"
+    }
+   ],
+   "releases": [
+    {
+     "version": "v1.1.5",
+     "date": "2026-12-23",
+     "notes": "A new look, a simpler menu, and battery support for hundreds more devices.\nNew look\n• Three styles: Classic, Pixel and Christmas, used on the taskbar and in the menu, dashboard and history\n• A much shorter right-click menu. Everything else moved to a new settings window\n• A Christmas tree and string lights, until 10 January\n• Prefer the smaller icons from 1.1.4? Settings > Look > Size on the taskbar > Small\nNew features\n• See your battery levels in the corner of your game (off by default)\n• Left and right earbuds shown separately, for earbuds that report both\n• Drag the battery strip to any spot on any taskbar\n• A Windows notification when a new version is out. BatteryHub checks once a day, and you can turn it off in Settings > Help and updates\n• The level bar under the percentage can be turned on or off (off by default)\n• Now Playing and the app volume mixer are staying in BatteryHub for now. Now Playing is off unless you turn it on",
+     "truncated": true,
+     "url": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor/releases/tag/v1.1.5"
+    },
+    {
+     "version": "v1.1.4",
+     "date": "2026-12-11",
+     "notes": "1.1.4 is 1.1.3 again, now signed and installable from the app's updater: everything below is new since 1.1.2.\nBatteryHub is now signed with our own code-signing certificate (Certum, publisher \"Kristijan Bimbiloski\"), so Windows names the publisher instead of \"Unknown publisher\".\nNew devices\n59+ new devices and receivers, among them the Logitech G PRO X 2 LIGHTSPEED, G522 and ASTRO A20 X, Razer Kraken V3 Pro, Sony PULSE 3D and WF-C510, JBL Quantum 910, Thunderobot ML903, ROCCAT Kone XP Air, SteelSeries Prime Mini, Glorious Model I 2, CHERRY MX-LP 2.1, MCHOSE G98 V2, AULA F99 MAX, 8BitDo Retro 87 and Ultimate 3 for Xbox, GameSir Nova Vision / T3XS / Cyclone 3 / N3S, Moto Buds and many more. Full list in the image below.\nNew features\n• Left-click a device to open its battery history, with a button back to the dashboard\n• Default battery alert level for all devices (now 20 %), and \"Clear all battery history\"\n• Tidier menu: one \"Battery style\" choice, \"Position on the taskbar\" and \"Warn when...\" groups; the menu stays open while you tick options\n• App volumes mixer, keyboard shortcuts (mute, deafen, switch output or input device)",
+     "truncated": true,
+     "url": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor/releases/tag/v1.1.4"
+    },
+    {
+     "version": "v1.1.3",
+     "date": "2026-12-10",
+     "notes": "New devices\n59+ new devices and receivers, among them the Logitech G PRO X 2 LIGHTSPEED, G522 and ASTRO A20 X, Razer Kraken V3 Pro, Sony PULSE 3D and WF-C510, JBL Quantum 910, Thunderobot ML903, ROCCAT Kone XP Air, SteelSeries Prime Mini, Glorious Model I 2, CHERRY MX-LP 2.1, MCHOSE G98 V2, AULA F99 MAX, 8BitDo Retro 87 and Ultimate 3 for Xbox, GameSir Nova Vision / T3XS / Cyclone 3 / N3S, Moto Buds and many more.\nNew features\n• Left-click a device to open its battery history, with a button back to the dashboard\n• Default battery alert level for all devices (now 20 %), and \"Clear all battery history\"\n• Tidier menu: one \"Battery style\" choice, \"Position on the taskbar\" and \"Warn when...\" groups; the menu stays open while you tick options\n• App volumes mixer, keyboard shortcuts (mute, deafen, switch output or input device)\n• Headset controls through HeadsetControl (opt-in) and disconnect of idle Bluetooth controllers (opt-in)\n• \"Pause while the PC is idle\" polling option, so the screen can turn off\n• Brand colours in every style, each earbud and the case drawn with its own icon on the taskbar\n• Hover card shows time since the last charge and awake time",
+     "truncated": true,
+     "url": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor/releases/tag/v1.1.3"
+    }
+   ]
   },
   {
    "schema_version": 1,
@@ -309,7 +422,24 @@
     }
    ],
    "icon": "https://dl.flathub.org/media/org/blender/Blender/01beb69fc29f78483cfd73d724fc8fc8/icons/128x128/org.blender.Blender.png",
-   "description": "Blender is the free and open source 3D creation suite. It supports the entirety of the 3D pipeline — modeling, rigging, animation, simulation, rendering, compositing, motion tracking, and video editing.\n\nBlender is a public project, made by hundreds of people from around the world; by studios and individual artists, professionals and hobbyists, scientists, students, VFX experts, animators, game artists, modders, and the list goes on."
+   "description": "Blender is the free and open source 3D creation suite. It supports the entirety of the 3D pipeline — modeling, rigging, animation, simulation, rendering, compositing, motion tracking, and video editing.\n\nBlender is a public project, made by hundreds of people from around the world; by studios and individual artists, professionals and hobbyists, scientists, students, VFX experts, animators, game artists, modders, and the list goes on.",
+   "releases": [
+    {
+     "version": "5.3",
+     "date": "2026-11-10",
+     "notes": "New features:\n• Asset Libraries can now be shared as extensions\n• Project Setup: Blender is now aware of a larger context than just the currently open blend file\n• Rendering: Support for 3D Gaussian Splats\nEnhancements:\n• Meshes with a Multires modifier now display textures in Sculpt Mode\n• Ripple Editing in the Video Sequencer\n• Material Lighting nodes in EEVEE\n• And much more!"
+    },
+    {
+     "version": "5.2",
+     "date": "2026-07-14",
+     "notes": "New features:\n• Support for Online Asset Libraries\n• Cycles: Texture Cache for reduced memory\n• Virtual Reality: Introducing Location Scouting\nEnhancements:\n• EEVEE: Screen Space Raytracing Overhaul\n• Geometry Nodes: New experimental physics system with an initial focus on hair and cloth\n• VSE: New \"Compositor\" effect, strip enhancements, scopes support HDR\n• And much more!"
+    },
+    {
+     "version": "5.1",
+     "date": "2026-03-17",
+     "notes": "New features:\n• Rendering: New Shader Raycast Node, improved Cycles rendering performance\n• Geometry Nodes: New nodes for Volume Grids, string handling and a Bone Info node\n• Virtual Reality: Arc teleportation ray drawing and functionality overhaul\nEnhancements:\n• Grease Pencil: New Fill Workflow\n• Compositor: New Mask To SDF node, various improvements to existing nodes\n• VSE: Blade tool now has a box gesture that allows for quick cuts\n• UI: Searching within Preferences, Quad View improvements\n• I/O: Support for the AVIF image format, USD, FBX and glTF improvements"
+    }
+   ]
   },
   {
    "schema_version": 1,
@@ -426,6 +556,28 @@
       "asset": "^cadcraft-[0-9][0-9A-Za-z.+-]*-macos-universal\\.dmg$"
      }
     }
+   ],
+   "releases": [
+    {
+     "version": "v0.22.1",
+     "date": "2026-12-17",
+     "notes": "What's Changed\n• Plot: JIS B4/B5/B6 and Japanese paper sizes (はがき・封筒・四六判)\n• Drawing locks and WHOHAS: say when a drawing is open elsewhere (part of #540)\n• FILLET/CHAMFER with polylines: picked side, two polylines, middle segments, closed polylines, arc segments\n• Dimension text below the line (\\X) and leader text at DIMSCALE\n• Offset: OFFSETGAPTYPE extends, fillets or chamfers polyline corner gaps\n• i18n: load the shared Construction Geometry label\n• cadcraft-cli: --version on every subcommand (RFC-0018)\n• Land #3288: SCALE Reference takes Points and Copy; grip Scale scales text height and thickness\n• Land #2355: REFEDIT edits an xref in place and writes it back to its file\n• blocks: REFEDIT edits xrefs in place and writes their drawing back; nested references, faded drawing and Edit Reference bar\n• Land #3504, #3506, #3526, #3513, #3586, #3612, #3615, #3624, #3571, #3584, #3587: TRIM/EXTRIM follow-ups, table paste follow-ups, text extents, palette and grip fixes\n• Linux: the window keeps answering while a file dialog is open\n• fix(render,table): wrap long TABLE cell text at column width\n• Layers palette: the current layer list scrolls to layers past the bottom of the screen",
+     "truncated": true,
+     "url": "https://github.com/storytold/cadcraft/releases/tag/v0.22.1"
+    },
+    {
+     "version": "v0.21.0",
+     "date": "2026-11-28",
+     "notes": "What's Changed\n• fix(fonts): one retained-point allowance per MTEXT layout and per stroke line\n• fix(engine): an atomic replacement keeps the old file's group, or drops the group bits\n• fix: bound or confine seven name, path and file inputs\n• Use craft-dxf from craft-libs for DXF tags\n• xtask: clippy passes on Windows again\n• Grips: hidden objects paint no grips and take no grip hits\n• Naming: use Additional Tools for the utility menu\n• Move CADCraft DWG bridge to craft-libs\n• DXF: write a MINSERT with the AcDbMInsertBlock marker\n• Release: CADCraft v0.21.0 on main\n• Add Polish localization\n• Selection and grips respect the layers frozen in the active viewport\n• Greek: commands, aliases and prompt keywords typed with the Greek layout, and 46 missing Greek rows\n• Use shared Base64 for file and control data\n• Route MCP protocol through shared libraries\n• Use shared raster image codecs\n• Use shared MTEXT escape decoding\n• Use shared MTEXT tokenizer for CAD text\n• Use the shared SHP to SHX compiler\n• Use shared codecs for preview and screenshots\n• Use shared SHX container reader\n• Use shared TrueType font embedding classification\n• Use shared SHX glyph interpreter",
+     "truncated": true,
+     "url": "https://github.com/storytold/cadcraft/releases/tag/v0.21.0"
+    },
+    {
+     "version": "v0.20.1",
+     "date": "2026-11-12",
+     "notes": "What's Changed\n• Release 0.20.1: repair Flatpak update checks and self-updates",
+     "url": "https://github.com/storytold/cadcraft/releases/tag/v0.20.1"
+    }
    ]
   },
   {
@@ -527,6 +679,28 @@
       "repo": "sirmmo/chord",
       "asset": "^Chord-[0-9.]+-mac-universal\\.dmg$"
      }
+    }
+   ],
+   "releases": [
+    {
+     "version": "v0.47.3",
+     "date": "2026-12-17",
+     "notes": "Fixed: signing in with Google\nIn 0.47.2, Google refused to sign you in (\"This browser or app may not be secure\").\nOn Google's sign-in pages Chord presents itself as Firefox. The fix in 0.47.2 brought back a page helper that makes Chord look like Chrome to bot checks, and on those pages it also ran: Google saw a \"Firefox\" with Chrome's features and refused it. On Google's sign-in pages the helper now stays out of the way when Chord presents itself as Firefox, and the page always sees the same identity as Google's servers.\nEverything else from 0.47.2 is unchanged: players for music and video in other tabs, call controls, passkeys and the ☰ menu on Windows and Linux.",
+     "url": "https://github.com/chord-browser/chord/releases/tag/v0.47.3"
+    },
+    {
+     "version": "v0.47.2",
+     "date": "2026-12-17",
+     "notes": "Fixed: page features that stopped working in 0.46.0\nSince 0.46.0, the helpers Chord puts into pages failed to start in every tab (\"n is not defined\" in the page's console). As a result:\n• Music and video playing in another tab no longer showed as a player in the sidebar or in the mini-player at the top.\n• Call controls (mute, camera, leave) for tabs with a call disappeared.\n• Chord's own passkeys did not answer sites.\n• The Global Privacy Control signal was not sent.\n• Google sign-in did not get its matching identity.\nThey all work again. The smoke test that every build must pass now fails if any of these helpers does not start.\nWindows and Linux: the menu is back in reach (was planned for 0.47.1)\nWindows and Linux windows have no menu bar, because Chord draws its own title bar.\n• A ☰ button now sits at the top of the sidebar, and at the top of the icon rail. It opens:\n• Downloads, History, Bookmarks and Settings;\n• Collapse to Tab Icons or Hide Sidebar Completely;\n• every menu: File, Edit, View, Tabs, Spaces and Help.\n• Right-click the hide/show sidebar button to choose between a column of tab icons and hiding the sidebar completely.",
+     "truncated": true,
+     "url": "https://github.com/chord-browser/chord/releases/tag/v0.47.2"
+    },
+    {
+     "version": "v0.47.0",
+     "date": "2026-12-17",
+     "notes": "Fixed\n• Settings showed two titles and two lists of pages, and only the first list worked. A stale copy of the old header was left at the top of the page. Settings now has a single, grouped list, and every page in it opens.\nNew\n• Claude chats as tabs. Right-click a space → New Live Folder → Claude: my chats, a tab each.\n• Every claude.ai chat becomes a tab: starred ones first, then the newest.\n• A fixed New chat tab sits on top. A chat you start there becomes a tab of its own, and a fresh New chat takes the top again.\n• The folder uses the space's own claude.ai login.\n• Experimental: claude.ai's chat list is the one its own page reads, not a published API.\n• VS Code server folders as tabs. New Live Folder → VS Code server: a tab for each folder on a code-server, openvscode-server, code serve-web or Remote Tunnel. For example:\nWhen the server runs on this computer, ~/src/* lists every folder inside ~/src.\n• Tabs and history across computers (Settings → Sync → Between computers).\n• Type d  in the command bar to see the tabs open on your other computers. The latest few also show at the top of the command bar.",
+     "truncated": true,
+     "url": "https://github.com/chord-browser/chord/releases/tag/v0.47.0"
     }
    ]
   },
@@ -671,6 +845,27 @@
       "repo": "storytold/deckcraft",
       "asset": "^deckcraft-[0-9][0-9A-Za-z.+-]*-macos-universal\\.dmg$"
      }
+    }
+   ],
+   "releases": [
+    {
+     "version": "v0.20.0",
+     "date": "2026-11-28",
+     "notes": "What's Changed\n• Use the shared nightly launcher template\n• Switch on supervised nightlies on the nightly-signer branch\n• DeckCraft: move to craft-libs next (minimal port)\n• text: a tab stop past the right margin sits at it\n• show: an audio icon with Hide During Show stays hidden while it plays\n• Fix chart legend ignores per-point colours (c:dPt) on pie charts\n• Fix line chart legend key is a filled square instead of the series line\n• text: a hanging indent is the first tab stop\n• Parity checklist: headless counts (RFC-0052)\n• Nightly signing pin, macOS docs layout, and profile_root reopen fix",
+     "url": "https://github.com/storytold/deckcraft/releases/tag/v0.20.0"
+    },
+    {
+     "version": "v0.19.1",
+     "date": "2026-11-25",
+     "notes": "What's Changed\n• Video: decode H.264, HEVC, VP9 and AV1 with craft-video\n• Decrease Font Size steps down one size at a time from any size\n• Pictures in a placeholder show the layout placeholder's fill\n• Charts: legend entries keep their own text size, weight and colour\n• fix(pptx): bound the chartEx writer's caches and series\n• Chart render: budget category-by-series cells\n• PPTX: evaluate a custom geometry's guide lists once per coordinate space\n• Metafile: read WMF, EMF and EMF+ with craft-metafile\n• Automation roots: compare names exactly and refuse COM¹ to LPT³\n• PPTX: keep inherited group backing on transparent pictures\n• Delete a whole grapheme cluster with the forward Delete key\n• pptx: infer paragraph builds when bldP does not disable them\n• PPTX: report missing slide relationships and refuse over-limit lists\n• engine: shape.merge refuses a shape inside a group\n• engine: a shape copied from a group pastes where it was drawn\n• engine: edit.duplicate copies a shape inside a group into its group\n• engine: arrange.ungroup frees a group nested in another group\n• Fix pPTX bar chart: series-level\n• PPTX: preserve empty imported master text styles",
+     "truncated": true,
+     "url": "https://github.com/storytold/deckcraft/releases/tag/v0.19.1"
+    },
+    {
+     "version": "v0.18.1",
+     "date": "2026-11-12",
+     "notes": "What's Changed\n• Release 0.18.1: repair Flatpak update checks and self-updates",
+     "url": "https://github.com/storytold/deckcraft/releases/tag/v0.18.1"
     }
    ]
   },
@@ -817,6 +1012,29 @@
       "asset": "^designcraft-[0-9][0-9A-Za-z.+-]*-macos-universal\\.dmg$"
      }
     }
+   ],
+   "releases": [
+    {
+     "version": "v0.23.0",
+     "date": "2026-12-20",
+     "notes": "DesignCraft is the Craft App Suite's page-layout app. This release collects the work merged since v0.22.0: 728 pull requests from 79 contributors.\nEach item links to the pull requests behind it.\nText and typography\n• World-Ready paragraph composers\n• Arabic letters join\n• Mixed-direction lines are ordered\n• Hyphenation for eleven Indian languages\n• Mojikumi Set menu with four built-in sets\n• Q and H units in ruler menus with Show CJK Features\n• Ruby can adjust the leading of its line\n• Frame grids: grid-aligned paragraphs set lines on grid rows\n• Footnotes can use custom marks\n• Symbols or emoji, each with a character style\n• Several tables of contents per document\n• TOC settings can be saved as styles\n• Find and Change fields have a picker\n• Inserts breaks, spaces, wildcards and capture groups\n• Keyboard shortcuts for leading and indent\n• Alt+Up and Alt+Down change leading\n• Indent to Here: Cmd+\\ or Ctrl+\\, changeable\n• The view keeps the caret line visible while typing\n• Show Hidden Characters draws marks for hidden characters\n• Left-to-right and right-to-left marks show as arrows\n• Optical kerning matches values of other layout apps\n• Faster composition\n• Long clusters",
+     "truncated": true,
+     "url": "https://github.com/storytold/designcraft/releases/tag/v0.23.0"
+    },
+    {
+     "version": "v0.22.0",
+     "date": "2026-11-28",
+     "notes": "What's Changed\n• revert: restore scheduled release.yml dry-run on main\n• packaging(linux): support co-installable nightly packages\n• Use the shared nightly launcher template\n• Damage: editing an anchored text frame's story repaints the view\n• Switch on supervised nightlies on the nightly-signer branch\n• Text Frame Options: open with the Columns field focused\n• Links: Relink to Folder asks for a folder, not a file\n• Hide character marks with hidden frames and layers\n• Effects dialog: colour chips for the shadow colour; room for a unit in the panel's Distance and Size\n• Text selection: invert what lies under the highlight\n• CMYK view: keep image plates cached; convert large images only in view\n• Story Editor: View › Story Editor › Show/Hide Paragraph Break Marks\n• [fix] Web relink of images\n• View: link badge on pictures placed from a file, as in InDesign\n• [added feature] Definable default Save format\n• A hyperlink destination the document cannot mean is refused\n• Fix default stroke weight and style for Pencil and drawing tools\n• 2880: keep bottom-aligned text anchored when resizing or fitting from top\n• Anchored objects: allow text frames in anchored.insert",
+     "truncated": true,
+     "url": "https://github.com/storytold/designcraft/releases/tag/v0.22.0"
+    },
+    {
+     "version": "v0.21.1",
+     "date": "2026-11-23",
+     "notes": "Highlights\n• Place: place several images at once with a loaded place cursor (with thumbnails and a count), drop images straight in, and make a contact sheet with File › Place Contact Sheet…. Images come in at the resolution stored in the file.\n• Text and layout: Alpha Channel text wrap follows a transparent image's visible pixels, vertical justification is much more accurate in shaped and grid-aligned frames, and object styles can set paragraph styles and Text Frame General Options.\n• Tables: diagonal lines in cells (Cell Options › Diagonal Lines) and Table › Go to Row….\n• Faster editing: opening, preflight and recovery saves run in the background, and edits recompose only what changed, repaint only what moved and stop re-rendering every page thumbnail.\n• Safer files: Save refuses to write a document that wouldn't reopen, PDF links allow only web and mail addresses, and many importers now refuse oversized or malformed input instead of exhausting memory.",
+     "truncated": true,
+     "url": "https://github.com/storytold/designcraft/releases/tag/v0.21.1"
+    }
    ]
   },
   {
@@ -960,6 +1178,29 @@
       "asset": "^effectcraft-[0-9][0-9A-Za-z.+-]*-macos-universal\\.dmg$"
      }
     }
+   ],
+   "releases": [
+    {
+     "version": "v0.27.0",
+     "date": "2026-12-20",
+     "notes": "Highlights\nEffectCraft 0.27.0 is a large release — 1,904 commits since 0.26.0 — focused on export reliability, MPEG and nested-composition correctness, Roto Brush and GPU performance, 3D workflows, and After Effects project interchange.\n• Exports you can trust: nested composition overrides are preserved when exporting a timeline, strict exports are protected from unreadable movie and vector pictures, export folder locks are released when a job finishes, and render logs are created with safe permissions that honor shared-folder group access without ever becoming group- or world-writable by accident.\n• MPEG, fixed properly: MPEG picture timing is restored, saved edits survive footage recovery, playable tracks are preserved with omissions reported on fallback, and analysis, waveform, and frame caches stay tied to the saved footage clock. MP4 export also trims the last AAC packet to the selected audio span.",
+     "truncated": true,
+     "url": "https://github.com/storytold/effectcraft/releases/tag/v0.27.0"
+    },
+    {
+     "version": "v0.26.0",
+     "date": "2026-11-29",
+     "notes": "Highlights\n• More reliable shutdown, GPU recovery, and export cleanup, including fixes for crashes while preview frames are rendering.\n• Smoother long-GOP playback by retaining shared video decoders across frames already in flight.\n• Better preservation of layer property targets and frozen Object Matte data when duplicating or importing projects.\n• Lower memory use for CLI footage caching and scaled text rendering.\nWhat's Changed\n• OCIO config: a mismatched closing bracket ends a flow collection; multiline flows parse in linear time\n• Roto Brush: keep frozen mattes in a session without their model\n• Import: EDL source timecodes land on each file's own time\n• Lottie: read the closed flag older Bodymovin files keep outside the path\n• Text animators: a later animator's Opacity can show characters an earlier one hid\n• Lottie: warn when embedded glyphs (chars) are not imported\n• Import: BT.2020 PQ and HLG video gets the Rec. 2100 profile\n• G2: --save runs on one project take turns, so no edit is lost\n• Export: H.264, HEVC and AV1 tag the frames' own colour\n• Viewer: the Rotation tool turns a child around its own anchor\n• Puppet: a click where the deformed layer is empty creates nothing",
+     "truncated": true,
+     "url": "https://github.com/storytold/effectcraft/releases/tag/v0.26.0"
+    },
+    {
+     "version": "v0.25.1",
+     "date": "2026-11-23",
+     "notes": "Highlights\n• After Effects compatibility: .aep import is twice as fast and handles huge or hostile files without stalling, keeps effects it can't map as placeholders, and imports text animator Stroke Opacity and Source Text expressions. Dozens of effect parameters now take After Effects' ranges, and Ball Grid gets every CC Ball Action control.\n• Media: video and audio decoding moved to the shared Craft media libraries, with many import fixes (ProRes alpha, MOV timecode and audio edits, Matroska aspect and duration, MXF, AVI and FLAC).\n• Caching rebuilt: footage is decoded once, all caches share one memory budget, and idle caching is on. Closing a project frees its memory.\n• Editing: the Graph Editor follows the theme and draws curves through every keyframe, number fields accept arithmetic (960/2), Effect Controls can be locked to a layer, the Composition viewer has a 1 | 2 | 4 views switch, and reversed layers play their audio backwards.\n• Fixes: file dialogs that can't open are errors instead of crashes, Warp Stabilizer and 3D Camera Tracker analyses survive offline footage and older projects, and LUT and OCIO files are re-read when they change on disk.",
+     "truncated": true,
+     "url": "https://github.com/storytold/effectcraft/releases/tag/v0.25.1"
+    }
    ]
   },
   {
@@ -1077,6 +1318,29 @@
       "repo": "storytold/figcraft",
       "asset": "^figcraft-[0-9][0-9A-Za-z.+-]*-macos-universal\\.dmg$"
      }
+    }
+   ],
+   "releases": [
+    {
+     "version": "v0.21.0",
+     "date": "2026-12-16",
+     "notes": "What's Changed\n• M1: a Cmd/Ctrl-marquee selects the layers wholly inside it, at the highest level\n• M4: flattening drops per-side stroke weights a vector can't draw\n• M12: \"+\" handles beside a selected mind map node add a child\n• M5: Lock/Unlock keeps the selection, so the same shortcut unlocks it again\n• M8: in vector edit mode a cut piece's outline is closed along the edge its fill closes\n• fix(figcraft): log filesystem and thread errors that were silently dropped\n• fix(collab): redact tokens in Debug output\n• fix(collab-net): mask invite token in Debug and log dropped setup errors\n• fix(engine): log dropped errors in canvas tools\n• packaging(macos): guard cross-arch CLI execution and enforce exact lipo archs\n• M3: variables drag to a new place in the Local variables table, into the group they land in\n• M1: the gap just above a layers panel row drops above it, so layers can leave a group\n• Gap 6: plugins show their own icon and tile colour\n• M12: boards have 30 shapes with text: queue, file, folder, multiple documents, shield, summing junction and or\n• M8: keep the vector edit transform box rotated after release",
+     "truncated": true,
+     "url": "https://github.com/storytold/figcraft/releases/tag/v0.21.0"
+    },
+    {
+     "version": "v0.20.0",
+     "date": "2026-12-06",
+     "notes": "What's Changed\n• M3, #2345: a variant property is one row, its values edited in an Edit property window\n• deps: align craft-libs to 9949e08\n• M3, #2345: boolean, text, instance swap and slot properties get the Edit property window\n• Release FigCraft 0.19.0\n• M8: implement_design gives sync_mappings the project's mapping file\n• MCP, #2534: list_commands {brief} lists commands without their parameter docs\n• docs, #2541: say iPadOS Safari hasn't been tried with the web build\n• ci,packaging: enable automated nightly schedule and Stage 2 signer dispatch\n• M3: text and instance swap property defaults follow the main, and the main follows them\n• M8, #2734: an edit inside a layer with outline shadows redraws the edited layer only\n• M4, #2766: a line's end is trimmed as far as the stroke gets wide\n• deps: take reviewed browser codec, locale and font optimizations\n• Update shared libraries to preserve native image metadata\n• Keep uncommon browser formats on desktop within the WASM budget\n• Italian: the 328 UI strings, 96 command labels and 3 menu wordings it lacked\n• M3: a pass-through frame's drop shadows blend with the backdrop",
+     "truncated": true,
+     "url": "https://github.com/storytold/figcraft/releases/tag/v0.20.0"
+    },
+    {
+     "version": "v0.19.0",
+     "date": "2026-11-30",
+     "notes": "FigCraft 0.19.0 improves design editing, rendering, collaboration, and agent access, and includes a browser build alongside the desktop packages.\n• Improved text, fill, stroke, shadow, corner, and image rendering, including transparent-pixel selection and text superscript/subscript.\n• More capable variables and components, including DTCG design-token import/export and page-background color bindings.\n• Collaboration improvements for large documents, delta snapshots, secure network connections, and server-kept files.\n• Expanded prototype, board, code-export, and agent workflows, with authenticated access to the open app through the ArtCraft Launcher.\n• Import retry handling, stricter CLI export validation, translation updates, and packaging fixes.\nBrowser format support: Sketch import, Penpot import/export, camera-raw development, and less-common image formats require the desktop app. Convert those documents to .figcraft and images to PNG, JPEG, or WebP on desktop. Existing image bytes and stored dimensions in native documents are preserved when saved in the browser. The desktop format set is unchanged.",
+     "truncated": true,
+     "url": "https://github.com/storytold/figcraft/releases/tag/v0.19.0"
     }
    ]
   },
@@ -1221,6 +1485,95 @@
       "asset": "^filmcraft-[0-9][0-9A-Za-z.+-]*-macos-universal\\.dmg$"
      }
     }
+   ],
+   "releases": [
+    {
+     "version": "v0.21.1",
+     "date": "2026-12-07",
+     "notes": "A patch release on top of v0.21.0 with one fix.\nFixed\n• Media goes offline when a project file is copied away from it. Since v0.21.0, a project file copied to another folder without its media, such as a template duplicated for each video, opened with every clip offline. Projects now also save where each media and proxy file was, and fall back to that location when the path relative to the project finds nothing. Settings ▸ Media ▸ Find media chooses which location is tried first (relative to the project, by default). Fix\nProjects saved with v0.21.1 still open in v0.21.0; older builds ignore the saved locations.\nWhat's Changed\n• Release: FilmCraft v0.21.1 (hotfix for #5568)\n• engine: a project file copied away from its media still finds it",
+     "url": "https://github.com/storytold/filmcraft/releases/tag/v0.21.1"
+    },
+    {
+     "version": "v0.21.0",
+     "date": "2026-11-28",
+     "notes": "What's Changed\n• Containers, MP3 encoder and video decoders come from craft-libs\n• Captions and exact time formats come from craft-libs\n• engine: Project Manager treats a dangling link as a taken name and follows no links in the preview tree\n• engine: remove a graphics template only through one library entry\n• tts-text: dedupe and cap dictionary pronunciations, budget the expanded phonemes\n• engine: bind ingest jobs, Scene Edit Detection and voice-over takes to the project they started in\n• engine: apply the stored-path policy in narration edits, Edit Original / Reveal and Update Metadata\n• media: apply still/animated decode limits before allocating\n• interchange: bound diagnostic, AAF property, XML DTD and OMF reference work\n• media: stabilize odd-sized YCbCr TIFF oracle fixtures\n• export: APV 4:4:4 profiles carry full-resolution chroma\n• codecs: resampled audio does not depend on where a read starts\n• CI (Windows): clippy and tests of the crates with Windows-only code\n• export: say which encoder ran, and when hardware encoding fell back to software\n• interchange: use shared EDL parser and writer\n• Updates: take the craft-libs crates from craft-libs main at 47b6bbad",
+     "truncated": true,
+     "url": "https://github.com/storytold/filmcraft/releases/tag/v0.21.0"
+    },
+    {
+     "version": "v0.20.1",
+     "date": "2026-11-12",
+     "notes": "What's Changed\n• render: refuse mixer graphs whose latency or compensation delays are absurd\n• audio-dsp: validate stored remix plans so pieces cannot stack on one output\n• export: OpenEXR ZIP/ZIPS reuses the deflate hash tables across a frame's chunks\n• engine, ui: default screenshot, session log and voice-over folders go in a private temp folder\n• Updates: take craft-update from craft-libs main at 6e03f65bf\n• codecs: bound the search for a random-access sample and honour cancellation in it\n• Fix Flatpak updates and bump to 0.20.1\n• audio: bound project-driven buffer sizes before allocating\n• codecs: evict interior GOP cache frames when both ends are protected\n• Audio codecs and Ogg come from craft-libs",
+     "url": "https://github.com/storytold/filmcraft/releases/tag/v0.20.1"
+    }
+   ]
+  },
+  {
+   "schema_version": 1,
+   "id": "io.github.frame_rust.Manager",
+   "name": "frame-rust",
+   "summary": "Live wallpapers for Windows, light on memory",
+   "description": "frame-rust plays videos, web pages, Live2D models, apps and Wallpaper Engine scenes behind your desktop icons. It reads your Wallpaper Engine subscriptions from Steam, and works without Wallpaper Engine for the rest. Wallpapers pause when a full-screen app covers them and on battery saver.\n\nIts experimental Linux version is not in this catalog yet.",
+   "developer": "aliumutidiz",
+   "license": "GPL-3.0-only",
+   "homepage": "https://github.com/aliumutidiz/frame-rust",
+   "source_code": "https://github.com/aliumutidiz/frame-rust",
+   "icon": "https://raw.githubusercontent.com/aliumutidiz/frame-rust/main/crates/ui/assets/logo.png",
+   "topics": [
+    "graphics",
+    "utilities"
+   ],
+   "tags": [
+    "wallpaper",
+    "live wallpaper",
+    "wallpaper engine",
+    "live2d",
+    "desktop"
+   ],
+   "certified": {
+    "level": "pinned",
+    "date": "2026-12-26"
+   },
+   "installers": [
+    {
+     "platform": "windows",
+     "arch": [
+      "x86_64"
+     ],
+     "kind": "download",
+     "format": "archive",
+     "url": "https://github.com/aliumutidiz/frame-rust/releases/download/v3.4.0/frame-rust-v3.4.0-win64-portable.zip",
+     "sha256": "108e8d62bded4f36f8cd1f63ae4605e6a51a82cc7c8dae9aca4669f95e1a1dba",
+     "version": "v3.4.0",
+     "github": {
+      "repo": "aliumutidiz/frame-rust",
+      "asset": "^frame-rust-v[0-9.]+-win64-portable\\.zip$"
+     },
+     "exec": "frame-rust.exe"
+    }
+   ],
+   "releases": [
+    {
+     "version": "v3.4.0",
+     "date": "2026-12-26",
+     "notes": "Smooth transitions, scenes much closer to Wallpaper Engine, playlists on the library page, and a long list of fixes.\n• Wallpapers fade into each other\n• Scenes with parallax, see-through effects and blend modes look closer to Wallpaper Engine\n• Playlists open from the library, which can now sort by date\n• Energy Saver on Windows 11 now pauses wallpapers\n• A large library opens faster\nNew\n• Smooth transition: the next wallpaper fades in over the old one. Windows only, on by default, with a switch in settings.\n• Playlists on the library page, opened from a button next to the search box.\n• Sort by recently added or recently updated.\n• A picture behind the Music wallpaper, with blur, brightness and opacity, and a choice of displays (by @EyadEhab).\nChanged\n• Scenes follow Wallpaper Engine more closely: camera parallax, the opacity of effects, several blend modes, puppet layers aligned to an edge, and large clock and date texts. Many scenes will look a little different, mostly better.\n• Particles and rope effects are much closer to Wallpaper Engine (partly by @Dagda52).\n• A library with thousands of wallpapers opens several times faster.",
+     "truncated": true,
+     "url": "https://github.com/aliumutidiz/frame-rust/releases/tag/v3.4.0"
+    },
+    {
+     "version": "v3.3.0",
+     "date": "2026-12-25",
+     "notes": "Less memory, particles closer to Wallpaper Engine, KDE Plasma, Russian, and a long list of fixes.\n• Scene wallpapers use less memory, and no longer keep growing on a slow GPU\n• Particles look closer to Wallpaper Engine\n• The mouse wheel scrolls web wallpapers\n• The desktop stays responsive while a wallpaper loads\n• Russian, and a notice when a new version is out\n• Linux: KDE Plasma 6 support (experimental)\nNew\n• Update notice while running: the app now looks for a new version every few hours, not only when it starts, and tells you once from the tray. It still installs only when you ask.\n• Russian (by @Ansh-Vortex).\n• KDE Plasma 6 on Wayland, experimental (by @Kenraaliskuutteri, #163). Desktop icons and widgets stay on top of the wallpaper. KDE users have one step to do: choose Frame as the wallpaper type in Plasma's \"Desktop and Wallpaper\" settings, or the wallpaper will not start. See the Linux guide.\n• While a wallpaper loads again, its last picture is shown (by @Dagda52).\nChanged\n• Scene wallpapers take less memory. In one heavy scene it could climb to about 750 MB and now stays near 370 MB.\n• Heavy scenes on Intel graphics load without waiting for an idle GPU (by @Dagda52).",
+     "truncated": true,
+     "url": "https://github.com/aliumutidiz/frame-rust/releases/tag/v3.3.0"
+    },
+    {
+     "version": "v3.2.0",
+     "date": "2026-12-24",
+     "notes": "Videos that stop on their last frame, library folders, many scene fixes and the F is back.\n• A video can play once, or for a few seconds, and stay on its last frame\n• Folders for your wallpaper library\n• Move the picture when Cover cuts it\n• Many more scripted scenes behave as they do in Wallpaper Engine\n• Fixed scenes with missing or misplaced layers, and YouTube showing nothing\nNew\n• Stop on the last frame: in a video wallpaper's settings, \"Playback\" can loop as before, play once, or stop after 5, 10, 30 or 60 seconds. Ctrl+Alt+R (or Ctrl+Alt+Shift+R if another program uses that) plays it again.\n• Folders: right-click a wallpaper to put it in one, then pick the folder above the library. Your files stay where they are.\n• Picture position: with alignment on Cover, two sliders choose which part stays in view.\n• Scene scripts can move the camera, play puppet animations, react to the cursor and more (by @Dagda52).\n• New icon: the F, redrawn.\n• Arch Linux package on the release page (by @Seraph919).\nChanged\n• \"Decode a video once\" (experimental, off by default) now also covers wallpapers shown on all displays and YouTube (by @riyazalsodie).",
+     "truncated": true,
+     "url": "https://github.com/aliumutidiz/frame-rust/releases/tag/v3.2.0"
+    }
    ]
   },
   {
@@ -1259,7 +1612,30 @@
     }
    ],
    "icon": "https://dl.flathub.org/media/org/freecad/FreeCAD/e16359a6a848d0bc5634370d5bbfa19a/icons/128x128/org.freecad.FreeCAD.png",
-   "description": "FreeCAD is an open-source parametric 3D modeler built to help you design real-world objects of any size. With parametric modeling, you can easily modify your designs by adjusting parameters in the model history. FreeCAD is suitable for a wide range of uses, from product design and mechanical engineering to architecture and 3D printing.\n\nThe software allows you to create constrained 2D sketches, which can be used as the basis for more complex 3D models. It includes tools to adjust dimensions, extract design details, and produce production-ready technical drawings. FreeCAD is available on Windows, Mac, and Linux, and supports various file formats like STEP, IGES, STL, SVG, DXF, OBJ, IFC, and more, making it easy to fit into existing workflows. It also supports customization through Python scripting for those who want to automate tasks or develop custom features.\n\nFreeCAD offers several specialized workbenches, including tools for Finite Element Analysis (FEA), Building Information Modeling (BIM), CAM / CNC and robot movement simulation. You can expand its capabilities with add-ons, plugins, and macros created by the FreeCAD community, which can be installed directly from the application. This flexibility makes it a practical choice for both professionals and hobbyists."
+   "description": "FreeCAD is an open-source parametric 3D modeler built to help you design real-world objects of any size. With parametric modeling, you can easily modify your designs by adjusting parameters in the model history. FreeCAD is suitable for a wide range of uses, from product design and mechanical engineering to architecture and 3D printing.\n\nThe software allows you to create constrained 2D sketches, which can be used as the basis for more complex 3D models. It includes tools to adjust dimensions, extract design details, and produce production-ready technical drawings. FreeCAD is available on Windows, Mac, and Linux, and supports various file formats like STEP, IGES, STL, SVG, DXF, OBJ, IFC, and more, making it easy to fit into existing workflows. It also supports customization through Python scripting for those who want to automate tasks or develop custom features.\n\nFreeCAD offers several specialized workbenches, including tools for Finite Element Analysis (FEA), Building Information Modeling (BIM), CAM / CNC and robot movement simulation. You can expand its capabilities with add-ons, plugins, and macros created by the FreeCAD community, which can be installed directly from the application. This flexibility makes it a practical choice for both professionals and hobbyists.",
+   "releases": [
+    {
+     "version": "26.3",
+     "date": "2026-12-03",
+     "notes": "🎉 FreeCAD 26.3 is out!\nThis is the first release on our new schedule of three releases per year with calendar-based version numbers, so 26.3 follows 1.1: nothing was skipped and nothing was renamed. The next release will be 27.1.\nHighlights:\n• Core: Multiple documents can be edited at the same time, each with its own tasks and undo/redo stack, recomputes run in the background and are fine-grained so large models stay responsive, and autocompletion in the expression editor now uses fuzzy matching.\n• A new Mass Properties command for volume, mass, density, surface area, center of gravity and inertia, with material-aware results.\n• Part Design: parametric Defeaturing, cosmetic threads on holes, point, path and circular patterns, start offsets for Pad, Pocket, Hole, Revolution and Groove, a Common operation for subtractive features, and the attachment dialog when creating a new sketch.\n• Sketcher: a text tool (experimental), dimensioning directly against model edges outside the sketch, reliable internal faces for overlapping geometry, and constraints less prone to flipping",
+     "truncated": true,
+     "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3"
+    },
+    {
+     "version": "1.1.4",
+     "date": "2026-09-28",
+     "notes": "FreeCAD 1.1.4 is the last planned maintenance release in the 1.1.x series. It includes two security fixes addressing file-handling vulnerabilities that can be triggered by opening a maliciously crafted FCStd file. All previously-released versions are affected by these issues, so we strongly recommend that all users upgrade, especially anyone who opens FreeCAD files from untrusted or unknown sources.\nHow to download\nThe assets section below is automatically populated as the builds complete: if you don't see a download for your system, please be patient, the builds can take several hours to complete. Windows and macOS builds are signed by The FreeCAD project association AISBL.\nWhat's Changed\n• fix COIN3D_MICRO_VERSION regex for coin 4.0.10 by @moench-tegeder in #30899 (backported by PR #31571)\n• core: Improve performance of fps label by @ipatch in #29628 (backported by PR #31657)\n• Gui: Fix visibility icons for link group sub-items by @maxwxyz in #31559 (backported by PR #31684)\n• TechDraw: Projection Group jumps to origin by @WandererFan in #27094 (backported by PR #31687)",
+     "truncated": true,
+     "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/1.1.4"
+    },
+    {
+     "version": "1.1.3",
+     "date": "2026-07-25",
+     "notes": "FreeCAD 1.1.3 is a maintenance release in the 1.1.x series. It includes several security fixes addressing code-execution and other file-handling vulnerabilities that can be triggered by opening a maliciously crafted FCStd file. All previously-released versions are affected by one or more of these issues, so we strongly recommend that all users upgrade, especially anyone who opens FreeCAD files from untrusted or unknown sources.\nWhat happened to 1.1.2?\nShortly after the release of 1.1.2 we discovered that a bugfix that had been intended for inclusion in the next release had been inadvertently omitted. It is not a security bug, so if you've already installed 1.1.2 there is no urgent need to update to 1.1.3, though the bug is an annoyance (repeated warnings of a version update when saving a file) so you will likely want to upgrade sooner rather than later.\nHow to download\nThe assets section below is automatically populated as the builds complete: if you don't see a download for your system, please be patient, the builds can take several hours to complete. Windows and macOS builds are signed by The FreeCAD project association AISBL.",
+     "truncated": true,
+     "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/1.1.3"
+    }
+   ]
   },
   {
    "schema_version": 1,
@@ -1297,7 +1673,27 @@
     }
    ],
    "icon": "https://dl.flathub.org/media/org/gimp/GIMP/800933a572869e1c8daee367dc2287cb/icons/128x128/org.gimp.GIMP.png",
-   "description": "GIMP is an acronym for GNU Image Manipulation Program. It is Community-driven Free Software for high-end image creation and manipulation.\n\nIt has many capabilities. It can be used as a paint program, an expert quality photo retouching program, image composition, an online batch processing system, a mass production image renderer, an image format converter, etc.\n\nGIMP is expandable and extensible. It is designed to be augmented with plug-ins and extensions to do just about anything. The advanced scripting interface allows everything from the simplest task to the most complex image manipulation procedures to be easily scripted. GIMP is available for Linux, Microsoft Windows and macOS."
+   "description": "GIMP is an acronym for GNU Image Manipulation Program. It is Community-driven Free Software for high-end image creation and manipulation.\n\nIt has many capabilities. It can be used as a paint program, an expert quality photo retouching program, image composition, an online batch processing system, a mass production image renderer, an image format converter, etc.\n\nGIMP is expandable and extensible. It is designed to be augmented with plug-ins and extensions to do just about anything. The advanced scripting interface allows everything from the simplest task to the most complex image manipulation procedures to be easily scripted. GIMP is available for Linux, Microsoft Windows and macOS.",
+   "releases": [
+    {
+     "version": "3.2.8",
+     "date": "2026-11-02",
+     "notes": "GIMP 3.2.8 fixes a lot of bugs, including platform specific bugs (for instance windowing bugs on macOS and Windows).",
+     "url": "https://www.gimp.org/release/3.2.8/"
+    },
+    {
+     "version": "3.2.6",
+     "date": "2026-09-10",
+     "notes": "This new bugfix release of GIMP 3.2 brings a whole new level of stability:\n• New input axis \"Rotation\" (a.k.a. \"barrel rotation\") supported in dynamics\n• Bug fixes and usability improvements to recently added features and non-destructive workflows\n• A lot of maintenance love happened for the macOS version\n• gimptool utility can now compile GEGL operations (filters) and work better on macOS, Windows and AppImage\n• Many file formats support improved\n• Various vulnerabilities fixed",
+     "url": "https://www.gimp.org/release/3.2.6/"
+    },
+    {
+     "version": "3.2.4",
+     "date": "2026-04-17",
+     "notes": "The second bugfix release of the GIMP 3.2 series brings it to quite a stable state again as bugs reports are slowing down.\n• Bug fixed where GIMP would fail to open some XCF\n• When moving a floating layer or selection with a selection tool, marching ants are now disabled\n• Improved Text tool, especially regarding prioritizing global actions\n• Better temporary folder handling\n• Fill actions now behave accordingly to the target item type\n• Various file formats support improved\n• A new function and a deprecation in the libgimp API for plug-ins",
+     "url": "https://www.gimp.org/release/3.2.4/"
+    }
+   ]
   },
   {
    "schema_version": 1,
@@ -1441,6 +1837,28 @@
       "asset": "^gridcraft-[0-9][0-9A-Za-z.+-]*-macos-universal\\.dmg$"
      }
     }
+   ],
+   "releases": [
+    {
+     "version": "v0.20.0",
+     "date": "2026-11-29",
+     "notes": "Highlights\n• Improvements to charts, pivot refresh, filtering, CSV import, and printing.\n• Spreadsheet compatibility fixes covering formulas, table resizing, sorting, and preserved chart XML.\nParity delta\nThe command catalog increased from 281/296 (94.9%) to 282/296 (95.3%), adding Decorative Text. All 282 implemented catalog commands are available through the engine registry used by the CLI and MCP server. This measures command coverage, not complete feature fidelity.\nWhat's Changed\n• fix(engine): calculated pivot fields may not build arrays from scalars\n• fix(mcp): send the control token only to a loopback address\n• fix(formula): bound the wrappers stacked on one path of a parsed formula\n• print: bound the print area to the grid; render charts once and budget picture and chart output\n• Security: one work budget across every call of a lifted function\n• check, xtask stats: visited directories keyed by (dev, inode); stats reads only regular files\n• engine: index merges and bound the page in HTML export and clipboard HTML\n• engine: work limits for Advanced Filter, Remove Duplicates, filters, AutoFit, macro footprints; range sizes saturate\n• xlsx: read .xls through craft-xls",
+     "truncated": true,
+     "url": "https://github.com/storytold/gridcraft/releases/tag/v0.20.0"
+    },
+    {
+     "version": "v0.19.1",
+     "date": "2026-11-12",
+     "notes": "What's Changed\n• Release 0.19.1: repair Flatpak update checks and self-updates",
+     "url": "https://github.com/storytold/gridcraft/releases/tag/v0.19.1"
+    },
+    {
+     "version": "v0.19.0",
+     "date": "2026-11-11",
+     "notes": "What's Changed\n• Sort: order Arabic text by its letters, not its vowel marks or digit script\n• AutoFit: estimate Arabic text width from measured glyph widths\n• Number formats: honour the B1/B2 calendar prefixes (Hijri dates for B2)\n• Arabic font fallback in cells, the formula bar and the web\n• Arabic bidi layout and cell reading direction in the grid and editors\n• XLSX: legacy formulas (no dynamic-array cm) open with Excel's implicit @ and calculate like Excel\n• UI.1265: align CJK fallback text with the Latin baseline\n• M12: regional format data (Region, 20 regions)\n• XLS: formulas open as legacy formulas with Excel's implicit @\n• Naming: use Diagram and Decorative Text in the feature catalog\n• i18n(uk): translate Chart as Діаграма\n• PDF export: index merged areas when drawing a block\n• Go To: index defined names when resolving and listing them\n• xtask: probe keytip commands without file access, and refuse text that could escape generated code\n• engine: show overlong format codes as General without hashing them per cell\n• ui-egui: embed craft-fonts files only from inside the checkout\n• engine: Consolidate finds keys through hash maps and refuses an oversized table",
+     "truncated": true,
+     "url": "https://github.com/storytold/gridcraft/releases/tag/v0.19.0"
+    }
    ]
   },
   {
@@ -1479,7 +1897,26 @@
     }
    ],
    "icon": "https://dl.flathub.org/media/org/inkscape/Inkscape/d06b79da7ad6df73032683fbcf8c4d56/icons/128x128/org.inkscape.Inkscape.png",
-   "description": "A Free and open source vector graphics editor. It offers a rich set of features and is widely used for both artistic and technical illustrations such as cartoons, clip art, logos, typography, diagramming and flowcharting.\n\nIt uses vector graphics to allow for sharp printouts and renderings at unlimited resolution and is not bound to a fixed number of pixels like raster graphics. Inkscape uses the standardized SVG file format as its main format, which is supported by many other applications including web browsers.\n\nInkscape supports many advanced SVG features (markers, clones, alpha blending, etc.) and great care is taken in designing a streamlined interface. It is very easy to edit nodes, perform complex path operations, trace bitmaps and much more. We also aim to maintain a thriving user and developer community by using open, community-oriented development."
+   "description": "A Free and open source vector graphics editor. It offers a rich set of features and is widely used for both artistic and technical illustrations such as cartoons, clip art, logos, typography, diagramming and flowcharting.\n\nIt uses vector graphics to allow for sharp printouts and renderings at unlimited resolution and is not bound to a fixed number of pixels like raster graphics. Inkscape uses the standardized SVG file format as its main format, which is supported by many other applications including web browsers.\n\nInkscape supports many advanced SVG features (markers, clones, alpha blending, etc.) and great care is taken in designing a streamlined interface. It is very easy to edit nodes, perform complex path operations, trace bitmaps and much more. We also aim to maintain a thriving user and developer community by using open, community-oriented development.",
+   "releases": [
+    {
+     "version": "1.4.4",
+     "date": "2026-05-06",
+     "notes": "Inkscape 1.4.4\n• Many crash fixes\n• New format for multipage documents\n• Translation updates",
+     "url": "https://inkscape.org/doc/release_notes/1.4.4/Inkscape_1.4.4.html"
+    },
+    {
+     "version": "1.4.3",
+     "date": "2025-12-25",
+     "notes": "Inkscape 1.4.3\n• Many crash fixes\n• Fixed a few UI issues with handles\n• Translation updates",
+     "url": "https://inkscape.org/doc/release_notes/1.4.3/Inkscape_1.4.3.html"
+    },
+    {
+     "version": "1.4.2",
+     "date": "2025-05-09",
+     "notes": "Inkscape 1.4.2\n• Bugfix release following 1.4.1 issues"
+    }
+   ]
   },
   {
    "schema_version": 1,
@@ -1568,7 +2005,29 @@
     }
    ],
    "icon": "https://dl.flathub.org/media/org/keepassxc/KeePassXC.desktop/8703bd4e659abcb1dac1d6646881bb00/icons/128x128/org.keepassxc.KeePassXC.desktop.png",
-   "description": "KeePassXC is a modern, secure, and open-source password manager for your most sensitive information. Designed for people with extremely high demands of secure personal data management. You can store many different types of information, such as usernames, passwords, URLs, attachments, and notes in an offline, encrypted file. Major features include: Auto-Type into any window, browser integration, password generator, advanced search, comprehensive reports, FDO Secret Service integration, SSH agent key management, and many more!"
+   "description": "KeePassXC is a modern, secure, and open-source password manager for your most sensitive information. Designed for people with extremely high demands of secure personal data management. You can store many different types of information, such as usernames, passwords, URLs, attachments, and notes in an offline, encrypted file. Major features include: Auto-Type into any window, browser integration, password generator, advanced search, comprehensive reports, FDO Secret Service integration, SSH agent key management, and many more!",
+   "releases": [
+    {
+     "version": "2.8.0",
+     "date": "2026-10-21",
+     "notes": "New Features\n• Add remote database synchronization and import using external tools [#7222, #10896, #11271]\n• Allow configuring keyboard shortcuts [#9643]\n• SSH Agent: Add support for generating RSA, ECDSA, and Ed25519 keys [#7215]\n• Linux: Add Wayland Auto-Type support using XDG Desktop Portals [#13359, #13449, #13579, #13770, #13810]\n• Linux: Add Quick Unlock using Polkit (adds a UUID to public metadata, marking database as modified on first launch) [#8983]\n• Linux Add AArch64 AppImage [#13816]\n• macOS: Allow Quick Unlock using the device password when Touch ID is unavailable [#11410]\n• Windows: Allow administrators to enforce certain user settings via global Group Policy overrides [#11223]\n• Windows: Add native Arm64 builds [#13678, #13727]\nMajor Changes\n• Migrate to Qt 6 [#11651, #7783, #13456, #13473, #13684, #13784]\n• Linux: Store application state in XDG_STATE_HOME instead of XDG_CACHE_HOME [#9755]\nSecurity Fixes\n• Fix use-after-free when importing crafted KDB files (CVE-2026-69150; Credits: A. Ramos (@aramosf)) [#13500]",
+     "truncated": true,
+     "url": "https://github.com/keepassxreboot/keepassxc/releases/tag/2.8.0"
+    },
+    {
+     "version": "2.7.12",
+     "date": "2026-03-10",
+     "notes": "Changes\n• Passkeys: Set BE and BS flags to true (NOTE: MAY BREAK EXISTING PASSKEYS) [#13042]\n• Support TIMEOTP autotype and entry placeholder [#13117]\n• Browser: Show URLs in browser access dialog [#12906]\n• Bitwarden Import: Add support for nested folders [#13081]\nFixes\n• Prevent exploits through OpenSSL configurations [#13118, #13124]\n• Auto-Type: Revert change that caused race condition on Linux [#12738]\n• Auto-Type: Fix help button enablement [#12937]\n• Browser: Fix showing correct checkbox value in entry Browser Integration settings [#12980]\n• Browser: Fix setting browser related values to customData [#13026]\n• Passkeys: Add publicKey to register response [#12757]\n• Fix main entry URL validation when using placeholders [#12964]\n• Fix minor font and theme issues [#12814]\n• Fix 'Remove' button in Plugin Data being enabled when no row is selected [#12916]\n• Sanitize attachment file names before saving [#13114]",
+     "url": "https://github.com/keepassxreboot/keepassxc/releases/tag/2.7.12"
+    },
+    {
+     "version": "2.7.11",
+     "date": "2025-11-23",
+     "notes": "Note: The 2.7.11 macOS DMG and AppImage downloads have issues. Please download the 2.7.11-1 builds instead (also below).\nChanges\n• Add image, HTML, Markdown preview, and text editing support to inline attachment viewer [#12085, #12244, #12654]\n• Add database merge confirmation dialog [#10173]\n• Add option to auto-generate a password for new entries [#12593]\n• Add support for group sync in KeeShare [#11593]\n• Add {UUID} placeholder for use in references [#12511]\n• Add “Wait for Enter” search option [#12263]\n• Add keyboard shortcut to “Jump to Group” from search results [#12225]\n• Add predefined search for TOTP entries [#12199]\n• Add confirmation when closing database via ESC key [#11963]\n• Add support for escaping placeholder expressions [#11904]\n• Reduce tab indentation width in notes fields [#11919]\n• Cap default Argon2 parallelism when creating a new database [#11853]\n• Database lock after inactivity now enabled by default and set to 900 seconds [#12689, #12609]\n• Copying TOTP now opens setup dialog if none is configured for entry [#12584]\n• Make double click action configurable [#12322]\n• Remove unused “Last Accessed” from GUI [#12602]",
+     "truncated": true,
+     "url": "https://github.com/keepassxreboot/keepassxc/releases/tag/2.7.11"
+    }
+   ]
   },
   {
    "schema_version": 1,
@@ -1606,7 +2065,27 @@
      "cask": true
     }
    ],
-   "icon": "https://dl.flathub.org/media/org/kde/krita/fd8997858cedcfabc3b4278d54d5cb47/icons/128x128/org.kde.krita.png"
+   "icon": "https://dl.flathub.org/media/org/kde/krita/fd8997858cedcfabc3b4278d54d5cb47/icons/128x128/org.kde.krita.png",
+   "releases": [
+    {
+     "version": "5.3.5",
+     "date": "2026-11-25",
+     "notes": "A minor bugfix release for the Krita Stable channel",
+     "url": "https://krita.org/en/posts/2026/krita-5.3.5-released/"
+    },
+    {
+     "version": "5.3.4",
+     "date": "2026-09-16",
+     "notes": "A minor bugfix release for the Krita Stable channel",
+     "url": "https://krita.org/en/posts/2026/krita-5.3.4-released/"
+    },
+    {
+     "version": "5.3.3",
+     "date": "2026-07-23",
+     "notes": "A minor bugfix release for the Krita Stable channel",
+     "url": "https://krita.org/en/posts/2026/krita-5.3.3-released/"
+    }
+   ]
   },
   {
    "schema_version": 1,
@@ -1783,6 +2262,28 @@
       "asset": "^lightcraft-[0-9][0-9A-Za-z.+-]*-macos-universal\\.dmg$"
      }
     }
+   ],
+   "releases": [
+    {
+     "version": "v0.23.0",
+     "date": "2026-12-13",
+     "notes": "Before you update\n• Your library is upgraded and older versions can't open it. Once v0.23.0 has upgraded a library, v0.22.0 and earlier refuse it. The desktop app keeps a copy of the old library files beside the library as a way back, but changes made after the upgrade are not in that copy; the web version keeps none. See Going back to an older version.\n• The interface has been rebuilt on the shared Craft framework. Please report anything that looks or behaves differently from v0.22.0.\n• Photos you already edited keep their look. New photos use the updated tone curves, Whites, brush Flow and Feather, and Apple ProRAW rendering. Choose Photo ▸ Update to Current Process to use them on an edited photo.\nThe full list of changes is in What's New.\nWhat's Changed\n• fix(packaging): align Linux nightly tarball and Arch handoff and re-enable all 6 Linux formats\n• Camera look: refuse a fitted matrix led by another channel\n• LR-EDIT-CURVE: show the selected Tone Curve's sampled input histogram\n• LR-UI-DROPDOWNS: Settings Language and \"When importing a Lightroom catalog\" changed to Dropdown\n• LR-FILT-RATING: = or ≤ no stars shows the unrated photos instead of every photo",
+     "truncated": true,
+     "url": "https://github.com/storytold/lightcraft/releases/tag/v0.23.0"
+    },
+    {
+     "version": "v0.22.0",
+     "date": "2026-11-28",
+     "notes": "What's Changed\n• Use craft-gainmap from craft-libs for gain map metadata and arithmetic\n• security: bound token expansion, sanitize the name fallback, regular-file sidecar reads, recased sidecar guard\n• security(meta): bound namespace declarations in scope while parsing XMP\n• security(pipeline): one dab budget per brush mask; linear-time defringe min/max\n• security: importers and preset application index instead of rescanning\n• LRC-LIB-CATALOG-LOCK: a library is written only to the folder it was opened from\n• Migrate metadata, PSD header/resources, GIF, and JXL to craft-libs\n• meta: cargo fmt the MergeRules call (main's CI failed at fmt)\n• Fix 16-bit ZIP TIFF compression size test in CI\n• WIP: cut over crates/raw, lensdb XML, and gainmap to craft-libs\n• fix(codecs): fix craft_heif::Options missing chroma field\n• Naming: distinguish perspective controls from external feature names\n• LightCraft: use shared encoder for HDR PNG\n• Preserve shutter precision through import and export\n• codecs,raw,preview,meta,engine: cut over TIFF/JPEG/focus to craft-libs and fix CI\n• fix(meta): import DateTime and Gps in exif write_tests\n• Fix TIFF header Clippy gate without changing accepted formats",
+     "truncated": true,
+     "url": "https://github.com/storytold/lightcraft/releases/tag/v0.22.0"
+    },
+    {
+     "version": "v0.21.1",
+     "date": "2026-11-12",
+     "notes": "What's Changed\n• security(raw): shared header-scan budget for tagged previews, tile-sized lossy JPEG budget, bound deflate tile padding\n• security: O(width) box-blur priming, case-insensitive download names, stats walk skips directory links\n• security(engine): read user-named files through the opened regular file under a byte cap\n• Release: LightCraft v0.21.0 on main\n• security: mask.exportEffects refuses originals and sidecars, writes atomically\n• Use craft-tiff from craft-libs for TIFF/IFD\n• Fix Flatpak updates and bump to 0.21.1",
+     "url": "https://github.com/storytold/lightcraft/releases/tag/v0.21.1"
+    }
    ]
   },
   {
@@ -1921,6 +2422,28 @@
       "repo": "storytold/pdfcraft",
       "asset": "^pdfcraft-[0-9][0-9A-Za-z.+-]*-macos-universal\\.dmg$"
      }
+    }
+   ],
+   "releases": [
+    {
+     "version": "v0.23.2",
+     "date": "2026-12-02",
+     "notes": "PdfCraft 0.23.2 restores Greek and Cyrillic Add Text, keeps form and OCR edits from being lost, and fixes window, scrolling and Web issues reported against 0.23.1.\nViewing, scrolling and the window\n• Press F11 for a full-screen editing workspace that keeps the menu bar, tools and the selected page layout. Ctrl+L still enters presentation mode. Full-screen workspace\n• Click the current All tools tab to bring a closed Tools panel back, including from the keyboard or assistive technology. In a short window the dock scrolls to the remaining tools, and tool details include a path back to All tools. Reopen a closed panel\n• The Open button lines up with the document tabs. The page number is centered, and the page-size label has room to be read. Page navigation\n• When many files are open, the mouse wheel browses overflowing document tabs. At rest, the document scrollbar stays wide enough to grab. The Header and Footer preview is larger.",
+     "truncated": true,
+     "url": "https://github.com/storytold/pdfcraft/releases/tag/v0.23.2"
+    },
+    {
+     "version": "v0.23.1",
+     "date": "2026-12-01",
+     "notes": "PdfCraft 0.23.1 updates the Windows installer, restores floating page scrollbars and fixes edits that could disappear when you clicked away.\nWindows installation and startup\n• The x64 and Arm64 installers remove the PowerShell action that triggered Microsoft Defender alerts while refreshing PDF file associations. Upgrading from 0.23.0 can still run the old installer's cached uninstall action. If PdfCraft is missing from Explorer’s Open with list after installation, signing out and back in refreshes it. Installer fix\n• Older GPUs that expose only OpenGL now use the native OpenGL renderer. On Windows 10, that renderer uses the system title bar to align clicks with the controls on screen. The startup log records progress through the first frame. Confirmation on the two machines that reported a startup freeze is still pending. Windows startup guide\n• Restored windows keep their caption buttons on screen, and menus and dialogs open on the correct display across staggered or portrait monitors. Drag the empty part of the document tab strip to move the window, or double-click it to maximize.",
+     "truncated": true,
+     "url": "https://github.com/storytold/pdfcraft/releases/tag/v0.23.1"
+    },
+    {
+     "version": "v0.23.0",
+     "date": "2026-11-30",
+     "notes": "PdfCraft 0.23.0 improves desktop workflows, PDF editing and automation.\n• Restored macOS Finder/Open With/Dock opening, command-palette actions and toolbar icons.\n• Improved tab groups, split panes, attachment handling, text layout and highlighting.\n• Clearer guidance when an in-place save is refused, plus translated shortcut labels and consistent platform-specific menus.\n• Updated security dependencies, packaging and nightly-build isolation.\nThe Windows MSI and portable app are signed. Packaged CLI editing, rendering, text extraction, page extraction and combining passed; the Windows GUI and browser PDF edit/save/reopen checks passed. All platform release builds passed. The full macOS test run passed, including all 1,587 UI tests; Linux, coverage and SonarCloud passed. Apple accepted the app, DMG and CLI notarization, and all 54 assets passed checksum and signature verification. The latest Windows CI rerun reached its 90-minute limit while compiling tests after Clippy passed; the preceding Windows suite and packaged Windows validation passed. Subsequent corrections affect test setup only, with no production-code changes.\nFull change history:",
+     "url": "https://github.com/storytold/pdfcraft/releases/tag/v0.23.0"
     }
    ]
   },
@@ -2064,6 +2587,29 @@
       "asset": "^photocraft-[0-9][0-9A-Za-z.+-]*-macos-universal\\.dmg$"
      }
     }
+   ],
+   "releases": [
+    {
+     "version": "v0.24.6",
+     "date": "2026-12-10",
+     "notes": "What's Changed\n• Skip off-canvas taps in the feather oracle\n• Sample Shape Burst gradients only where the stroke paints\n• Run the Compose scratch retry test in its own process\n• Run the Automation scratch save test in its own process\n• Avoid backdrop copies for opaque clipping bases\n• Compare text colour passes without temporary pixel arrays\n• Write the modern vibrance table to its checkout path\n• packaging: RPM declares the glibc 2.35 floor, so RHEL 9 refuses it\n• PhotoCraft.app ships the licence files\n• Refresh CPU bevel maps when the texture changes\n• Scan the Clouds histogram once per render\n• Add sliders to Content-Aware Patch controls\n• fix(io): a large print TIFF with extra channels or layers opens past 2^30 pixels\n• Restore floating bars when resetting a workspace\n• Strip dots and spaces together in file name sanitizer\n• PSD: adjustment blocks read with checked offsets, so a hostile block can't overflow on 32-bit\n• fix(ui): the Spacing-off brush preview shows dabs spreading with speed\n• Reject '+' signs and repeated '#' in preference color parsing\n• Reject '+' signs in adjustment-layer #rrggbb colors\n• Keep rgb_to_hsb hue below 360 for reds leaning toward blue",
+     "truncated": true,
+     "url": "https://github.com/storytold/photocraft/releases/tag/v0.24.6"
+    },
+    {
+     "version": "v0.24.5",
+     "date": "2026-12-10",
+     "notes": "What's Changed\n• Layers: mask overlay colour per document, kept in PSD\n• Layers panel: group and multi-selection row menus\n• Layers panel: thumbnail sizes, Layer Bounds box and artboard child thumbnails\n• Layers panel: Copy and Paste Shape Attributes in a shape layer's row menu\n• Layers panel: eye menu Hide/Show entries, colour squares in the colour menus\n• Layers panel: effects menu entries and the fx badge menu\n• Layers panel: empty eye box for hidden layers, filled lock for Lock All\n• Layers panel: thumbnail checker, active frame, Grayscale/32-bit colours\n• Layers panel: No Thumbnails kind glyph, frame row cells, video badge\n• Layers panel: menu shortcut hints and merge, export, clip entries\n• Layers: Group Layers starts open for one selected layer or group\n• Layers panel: consecutive Opacity/Fill commits make one History state\n• Layers panel: row menu common and smart object entries\n• Layers panel: the row menu leaves out entries that cannot run on the layer\n• Layers: Alt-drag of a mask onto the Trash deletes it without the prompt\n• Layers panel: underline a clipping base's name\n• Layers panel: warn when a blank video thumbnail loads no pixels",
+     "truncated": true,
+     "url": "https://github.com/storytold/photocraft/releases/tag/v0.24.5"
+    },
+    {
+     "version": "v0.24.4",
+     "date": "2026-12-09",
+     "notes": "What's Changed\n• Magic Wand: refuse a group target with Sample All Layers off\n• Magic Wand: warn \"No pixels are selected.\" when a click leaves nothing selected\n• Object Selection: clicks on uniform, group or empty targets\n• Object Selection: hover tint follows the Overlay Options' Opacity and Outline\n• Quick Selection: a stroke never selects the active layer's transparent pixels\n• Quick Selection: no ring of partly selected pixels outside a hard edge\n• Quick Selection: a click on a uniform area selects the brush plus a constant margin\n• Quick Selection: New, Add and Subtract mode buttons\n• Quick Selection: brush Angle field on the options bar\n• Quick Selection: the brush chip opens the compact tip editor\n• Quick Selection: 30 px starting brush, Reset Tool keeps hardness, spacing and angle\n• Selection: Feather below 1 px softens the edge as measured\n• Quick Selection: a click on the pasteboard deselects, as one History step\n• Marquee options bar: show Add to selection while Shift is held over the canvas\n• Selection tools: Feather keeps tenths of a pixel and alerts on bad entries\n• Elliptical Marquee: measured levels for tiny ellipses",
+     "truncated": true,
+     "url": "https://github.com/storytold/photocraft/releases/tag/v0.24.4"
+    }
    ]
   },
   {
@@ -2105,6 +2651,136 @@
    ],
    "icon": "https://dl.flathub.org/media/org/qgis/qgis/bf273de928837960d028ef411154ec9d/icons/128x128/org.qgis.qgis.png",
    "description": "QGIS is a user friendly Open Source Geographic Information System (GIS) licensed under the GNU General Public License. QGIS is an official project of the Open Source Geospatial Foundation (OSGeo). It runs on Linux, Unix, Mac OSX, Windows and Android and supports numerous vector, raster, and database formats and functionalities."
+  },
+  {
+   "schema_version": 1,
+   "id": "io.github.juansebsol.repixel",
+   "name": "RePixel",
+   "summary": "Enlarge and restore photos with AI, on your own computer",
+   "description": "RePixel enlarges photos, web images, artwork and text, restores faces, removes dust and scratches, and colorizes old pictures. Everything runs locally: no account and no cloud.\n\nThe AI models are downloaded the first time you use them. On Windows, most of them need a graphics card; 4 GB of video memory is recommended. The Linux version is a preview.",
+   "developer": "juansebsol",
+   "license": "MIT OR Apache-2.0",
+   "homepage": "https://github.com/juansebsol/re-pixel",
+   "source_code": "https://github.com/juansebsol/re-pixel",
+   "icon": "https://raw.githubusercontent.com/juansebsol/re-pixel/main/assets/app-icon/hicolor/512x512/apps/io.github.juansebsol.repixel.png",
+   "topics": [
+    "graphics"
+   ],
+   "tags": [
+    "upscaler",
+    "photo",
+    "restore",
+    "ai",
+    "enlarge"
+   ],
+   "certified": {
+    "level": "pinned",
+    "date": "2026-12-26"
+   },
+   "installers": [
+    {
+     "platform": "windows",
+     "arch": [
+      "x86_64"
+     ],
+     "kind": "download",
+     "format": "archive",
+     "url": "https://github.com/juansebsol/re-pixel/releases/download/v0.5.0/RePixel-0.5.0-windows-x64-portable.zip",
+     "sha256": "6254fd51cac685e3ab39ce795acf9134652c2db0946295725071034cab654fd6",
+     "version": "v0.5.0",
+     "github": {
+      "repo": "juansebsol/re-pixel",
+      "asset": "^RePixel-[0-9.]+-windows-x64-portable\\.zip$"
+     },
+     "exec": "repixel.exe"
+    },
+    {
+     "platform": "windows",
+     "arch": [
+      "aarch64"
+     ],
+     "kind": "download",
+     "format": "archive",
+     "url": "https://github.com/juansebsol/re-pixel/releases/download/v0.5.0/RePixel-0.5.0-windows-arm64-portable.zip",
+     "sha256": "1de51ddd55906a2f6a8f0a4b7d1201da439e41e7334f82a8486b9d7364d4958f",
+     "version": "v0.5.0",
+     "github": {
+      "repo": "juansebsol/re-pixel",
+      "asset": "^RePixel-[0-9.]+-windows-arm64-portable\\.zip$"
+     },
+     "exec": "repixel.exe"
+    },
+    {
+     "platform": "linux",
+     "arch": [
+      "x86_64"
+     ],
+     "kind": "download",
+     "format": "archive",
+     "url": "https://github.com/juansebsol/re-pixel/releases/download/v0.5.0/RePixel-0.5.0-linux-x86_64.tar.gz",
+     "sha256": "33799373ddea1bf75e57137c090a80b6e09d4b2d10e48db72af428e6b0bc57d4",
+     "version": "v0.5.0",
+     "github": {
+      "repo": "juansebsol/re-pixel",
+      "asset": "^RePixel-[0-9.]+-linux-x86_64\\.tar\\.gz$"
+     },
+     "exec": "bin/repixel"
+    },
+    {
+     "platform": "linux",
+     "arch": [
+      "aarch64"
+     ],
+     "kind": "download",
+     "format": "archive",
+     "url": "https://github.com/juansebsol/re-pixel/releases/download/v0.5.0/RePixel-0.5.0-linux-aarch64.tar.gz",
+     "sha256": "a0254ed0a78e64c350d06ed47d83a32a2e9fd405f7d038ef046553eaded4b489",
+     "version": "v0.5.0",
+     "github": {
+      "repo": "juansebsol/re-pixel",
+      "asset": "^RePixel-[0-9.]+-linux-aarch64\\.tar\\.gz$"
+     },
+     "exec": "bin/repixel"
+    },
+    {
+     "platform": "macos",
+     "arch": [
+      "aarch64"
+     ],
+     "kind": "download",
+     "format": "installer",
+     "url": "https://github.com/juansebsol/re-pixel/releases/download/v0.5.0/RePixel-0.5.0-arm64.dmg",
+     "sha256": "7bb8cdd1e575c79620450098e32686b3905b004d0fc117b308ea5ebee1163320",
+     "version": "v0.5.0",
+     "github": {
+      "repo": "juansebsol/re-pixel",
+      "asset": "^RePixel-[0-9.]+-arm64\\.dmg$"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "version": "v0.5.0",
+     "date": "2026-12-22",
+     "notes": "What's new since 0.4.0:\n• Remove dust and scratches. Cleans dust, hairs and scratches from scanned film and prints, and leaves the rest of the picture as it was. Use it on its own at the original size, or before enlarging. Turn it on under Dust and Scratches; the model is a 2.6 GB download. It needs a Mac with Apple silicon and 16 GB of memory, or a Windows PC with 16 GB of memory and a graphics card with 4 GB of VRAM.\n• Fine detail keeps the original colours. Smooth areas, such as a blurred background, no longer show large tinted rectangles.\n• Fine detail reaches the edges of small pictures. Small pictures no longer get a strip of repeated pixels along the right and bottom edges.\n• Failed downloads explain themselves. If a model can't be downloaded, RePixel now says why and what to do. You can also download the files in your browser and install them with Choose Files….\n• See what you're downloading. Every model now shows what it does, who made it, its size and its licence before the download starts.\n• On Windows and Linux, the model list said Fine detail needs an 8 GB graphics card. 4 GB has been enough since 0.4.0, and the list now says so.",
+     "truncated": true,
+     "url": "https://github.com/juansebsol/re-pixel/releases/tag/v0.5.0"
+    },
+    {
+     "version": "v0.4.0",
+     "date": "2026-12-16",
+     "notes": "What's new since 0.3.0:\n• Fine detail on graphics cards with 4 GB of VRAM. It needed 8 GB before. It's the same model at the same quality: it now sends itself to the graphics card one layer at a time, so it needs half the memory. On an RTX 3070 it runs at the same speed as before.\n• Choose where models are installed. In Preferences → Models (or repixel-cli models folder), you can put the models on another drive, which helps if your system drive is small. Fine detail alone needs about 13 GB free while it installs.\n• A clearer download window. Before Fine detail and the face model download, a checklist shows what the model needs and what your computer has, with the model's details on a second tab. If the disk is too full, Choose Folder… takes you straight to the models folder setting.\n• Fine detail is faster and more faithful on soft pictures. On a blurry picture it used to run twice, drawing new detail on top of its own. It now runs once, so it finishes sooner (one test on a Mac took half the time) and stays closer to the original. The time estimate now matches the run. To get the old, more heavily drawn look, set Real detail to ¼.",
+     "truncated": true,
+     "url": "https://github.com/juansebsol/re-pixel/releases/tag/v0.4.0"
+    },
+    {
+     "version": "v0.3.0",
+     "date": "2026-12-11",
+     "notes": "What's new since 0.2.1:\n• Linux packages. RePixel now has a download for Linux, with a menu entry and icons. Each package is installed, run and removed on Ubuntu and Fedora before it's published.\n• The Close button works on Windows and on Linux desktops where RePixel draws its own title bar. Before, only File → Quit closed the window. Thanks to martinus for reporting it and finding the cause.\n• The request log names the right model. Art, Text and Compression repair were logged under another model's name. Each now has its own, and RePixel moves an existing setup over by itself the first time it starts. Your results don't change.\nKnown limits:\n• The Linux version has run on one desktop, KDE on Wayland. The models haven't been measured on Linux yet, and Fine detail isn't offered there.\n• Fine detail on Windows needs a graphics card with at least 8 GB of its own memory, and has been tested on one card, an NVIDIA RTX 3070.\n• On Windows, General and Art run on the processor, so they are slower than on a Mac.\n• The Text model's results come out a little darker and less red, on every system; a fix is being looked into.",
+     "truncated": true,
+     "url": "https://github.com/juansebsol/re-pixel/releases/tag/v0.3.0"
+    }
+   ]
   },
   {
    "schema_version": 1,
@@ -2265,6 +2941,29 @@
       "asset": "^RustGIS-[0-9.]+-macos-x86_64\\.dmg$"
      }
     }
+   ],
+   "releases": [
+    {
+     "version": "v0.12.0",
+     "date": "2026-12-21",
+     "notes": "RustGIS v0.12.0 connects to Google Earth Engine, makes georeferencing a point-and-click job, and moves crowded labels apart. Scripts, Python and MCP sessions sign in to Earth Engine and add an asset as live tiles or read a box of it as a raster. The Georeference pane picks control points on the image and the map, compares transformations and shows each point's residual. Labels that crowd each other move apart with callout lines, and styles now export to QGIS as .qml files. Kriging fits its own variogram, site plans in local engineering metres get maps of their own, and errors say what went wrong in plain words with a stable code. Large layers load in less memory and read faster on several threads, and opening and saving a project, drawing the tilted map and more long jobs no longer hold the window.\nHighlights\n• Google Earth Engine: sign in with your Google account or a service account's key, then add an image asset as tiles drawn by Earth Engine, or read a box of it as an ordinary raster layer, ready for clipping, zonal statistics or export. From scripts, the command line, Python and MCP on the desktop. See Data formats.",
+     "truncated": true,
+     "url": "https://github.com/opengeos/RustGIS/releases/tag/v0.12.0"
+    },
+    {
+     "version": "v0.11.0",
+     "date": "2026-12-14",
+     "notes": "RustGIS v0.11.0 gives coordinate systems a window of their own and fills out the map's symbology. The new Coordinate Systems window lists the whole catalog with each system's area of use, browsed by type or by place, with favourites, and sets the map's system. Nearby points draw as clusters or displaced apart, symbol levels order point and polygon symbols, and vector layers cast drop shadows. Labels that don't fit try smaller sizes, and Convert To Annotation keeps each label as it was drawn. Map frames take the shape of a layer's polygons and up to four grids. A new Contour tool joins Summarize Within for lines and polygons and a richer Band Math. Rasters now read from GeoPackage, File Geodatabase and GrADS, and in physical units. Edits recover from a command journal after a crash.\nHighlights\n• A Coordinate Systems window: the whole catalog with each system's area of use, browsed by type or by place, filtered, with favourites, recent systems and a full card for each one. Choose the map's coordinate system there, or open the window from the coordinate system boxes in menus. Calculate Geometry measures planar area, perimeter and length in a projected system you name. See Coordinates.",
+     "truncated": true,
+     "url": "https://github.com/opengeos/RustGIS/releases/tag/v0.11.0"
+    },
+    {
+     "version": "v0.10.0",
+     "date": "2026-12-06",
+     "notes": "RustGIS v0.10.0 puts you in charge of the AI Assistant and of the map's text. The chat pane now picks the AI, account and agent model, connects a coding agent with its approvals in view, gives every agent one set of access levels, runs several commands in one call and undoes a reply. Labels keep off other layers' points, lines and fills by an obstacle weight, and long point and polygon labels go on two lines. Layouts gain mosaic sheets with a key map and numbered detail maps, treemaps, rotation for every element, halos and far finer legends, and QGIS print layouts now import with their legends, grids, tables and atlases. Shaded Relief adds presets and coloured light, rasters take a tone curve, points can be drawn as a heat map, and Parquet tables open by web address a range at a time.",
+     "truncated": true,
+     "url": "https://github.com/opengeos/RustGIS/releases/tag/v0.10.0"
+    }
    ]
   },
   {
@@ -2382,6 +3081,28 @@
       "asset": "^soundcraft-[0-9][0-9A-Za-z.+-]*-macos-universal\\.dmg$"
      }
     }
+   ],
+   "releases": [
+    {
+     "version": "v0.21.0",
+     "date": "2026-11-29",
+     "notes": "Highlights\n• More reliable MIDI playback, including held notes after seeking and note releases at clip boundaries.\n• Bus-send pan and mute automation, working default send preferences, and clearer playback-device status.\n• Improved audio callback handling, with underrun and late-callback tracking and meters that return to silence when playback stops.\n• macOS signing entitlements for third-party plugin loading in both the app and CLI.\n• French, Spanish, and Simplified Chinese interface translations, plus a command API for the web app.\nWhat's Changed\n• Review fixes after the craft-audio switch; MIDI files from craft-midi\n• Plugins: Alt-click returns a parameter to its default value\n• Control server: close the connection after a line that isn't a request\n• Support the 1/4t grid in event.quantize\n• vst3: Add missing scan paths\n• mix.volume: say what each track got and when a value was clamped\n• Windows: include portable.txt in portable ZIP packages\n• Dialogs: Enter presses the default button only when no button has the focus\n• Import Audio: Browse selects several files at once\n• Read send destinations only while the menu is open",
+     "truncated": true,
+     "url": "https://github.com/storytold/soundcraft/releases/tag/v0.21.0"
+    },
+    {
+     "version": "v0.20.1",
+     "date": "2026-11-12",
+     "notes": "What's Changed\n• Release: SoundCraft v0.20.0 on main\n• Take audio file formats from craft-audio; remove crates/audio-io",
+     "url": "https://github.com/storytold/soundcraft/releases/tag/v0.20.1"
+    },
+    {
+     "version": "v0.20.0",
+     "date": "2026-11-11",
+     "notes": "What's Changed\n• Import: refuse sample-rate conversions that grow audio more than 128-fold\n• Consolidate: run clip effects over the clip and a bounded tail\n• packaging: use [[ for bash tests (SonarCloud S7688)\n• Fix AutomationLane::value_at overflow between extreme opposite-sign points\n• CLAP host: a reset keeps the queued note-offs, so instruments stop at Stop, Play and Locate\n• fix(engine): reject unsupported stem bounce formats\n• Compensate a hosted instrument's latency\n• fix(engine): trim skips locked clips\n• Read volume automation at every sample, not once per block\n• Updates: take craft-update from craft-libs main at 6e03f65bf\n• Replace hard-linked export destinations\n• Fix Flatpak permissions for update checks and self-updates\n• Release 0.19.1: repair Flatpak update checks and self-updates\n• Keep time- and edit-locked clips whole on separate and range edits\n• Main menu: a menu taller than the window scrolls\n• I/O menus: the search finds the hardware inputs, the main output and no route, not just buses\n• Video: check MJPEG frame size before decoding; budget each H.264 frame request\n• audio-io: cap decoder packet samples and MP4 audio timing runs",
+     "truncated": true,
+     "url": "https://github.com/storytold/soundcraft/releases/tag/v0.20.0"
+    }
    ]
   },
   {
@@ -2421,7 +3142,112 @@
     }
    ],
    "icon": "https://dl.flathub.org/media/org/stellarium/Stellarium/66fc4724e8e6e302e4759a465838d714/icons/128x128/org.stellarium.Stellarium.png",
-   "description": "Stellarium renders 3D photo-realistic skies in real time with OpenGL. It displays stars, constellations, planets and nebulae, and has many other features including multiple panoramic landscapes, fog, light pollution simulation and a built-in scripting engine.\n\nStellarium comes with a star catalogue of about 600 thousand stars and it is possible to download extra catalogues with up to 220 million stars.\n\nStellarium has multiple sky cultures - see the constellations from the traditions of Polynesian, Inuit, Navajo, Korean, Greek and Chinese astronomers, as well as the traditional Western or official modern constellations.\n\nIt is also possible to visit other planets in the solar system - see what the sky looked like to the Apollo astronauts, or what the rings of Saturn looks like from Titan."
+   "description": "Stellarium renders 3D photo-realistic skies in real time with OpenGL. It displays stars, constellations, planets and nebulae, and has many other features including multiple panoramic landscapes, fog, light pollution simulation and a built-in scripting engine.\n\nStellarium comes with a star catalogue of about 600 thousand stars and it is possible to download extra catalogues with up to 220 million stars.\n\nStellarium has multiple sky cultures - see the constellations from the traditions of Polynesian, Inuit, Navajo, Korean, Greek and Chinese astronomers, as well as the traditional Western or official modern constellations.\n\nIt is also possible to visit other planets in the solar system - see what the sky looked like to the Apollo astronauts, or what the rings of Saturn looks like from Titan.",
+   "releases": [
+    {
+     "version": "v26.3",
+     "date": "2026-09-28",
+     "notes": "Glad to announce the release of Stellarium 26.3 for all platforms. This is our third release in 2026 with exciting features and many bug fixes.\nThe major changes of this version:\n• Added Potawatomi skyculture\n• Added new plugin: Object visibility\n• Many improvements in plugins\n• Many improvements in Core and GUI\n• Many updates in sky cultures\n• Improvements in scripting engine\nThanks to all the developers, testers, and users who made this release possible with your contributions and feedback.\nWhat's Changed\nFull list of changes:\n• Added new plugin 'Object visibility'\n• Added distance to label of geo targets in ArchaeoLines plugin\n• Added support for Alpha-5 TLE format in Satellites plugin\n• Added Scenery3D endpoints to openAPI specification in Remote Control plugin\n• Added new polygons and adjust period across all skycultures\n• Added slant and ground distance to aircraft info panel\n• Added tool to follow the location changes and return to back in AstroCalc/Eclipses tools\n• Added small speedup for filling the data in AstroCalc/WUT tool\n• Added sky culture loader to SCM\n• Added Potawatomi sky culture\n• Added dome mode for core.moveToSelectedObject() method",
+     "truncated": true,
+     "url": "https://github.com/Stellarium/stellarium/releases/tag/v26.3"
+    },
+    {
+     "version": "v26.2",
+     "date": "2026-06-24",
+     "notes": "Glad to announce the release of Stellarium 26.2 for all platforms. This is our second release in 2026 with exciting features and many bug fixes.\nThe major changes of this version:\n• Added new sky culture\n• Added new plugin: Planes\n• Many improvements in plugins\n• Many improvements in Core and GUI\n• Many updates in sky cultures\nThanks to all the developers, testers, and users who made this release possible with your contributions and feedback.\nWhat's Changed\nFull list of changes:\n• Added new IAU names since Nov 2025\n• Added IAU star names with only Gaia numbers\n• Added scripting command for Equation of Time\n• Added territory.geojson data for sky cultures\n• Added Chinese Yuan Dynasty sky culture\n• Added storage permission request for Android\n• Added a workaround for Intel's garbage GLSL sin & asin\n• Added a new lightweight atmosphere model\n• Added mutiple search path for plugins and data\n• Added ability translation of designations for axes of celestial coordinate systems\n• Added util to fetch new orbit data elemets from JPL for ssystem_major and updated orbital elements of the moons\n• Added visualization of star trails\n• Added \"Common names\" tab into SkyCultureMaker plugin",
+     "truncated": true,
+     "url": "https://github.com/Stellarium/stellarium/releases/tag/v26.2"
+    },
+    {
+     "version": "v26.1",
+     "date": "2026-04-05",
+     "notes": "Glad to announce the release of Stellarium 26.1 for all platforms. This is our first release in 2026 with exciting features and many\nbug fixes.\nThe major changes of this version:\n• Added two new sky cultures\n• Added Time Navigator plugin\n• Many improvements for support Windows/arm64\n• Many significant improvements in sky cultures support\n• Many improvements in plugins\n• Many improvements in Core and GUI\n• Many updates in sky cultures\nThanks to all the developers, testers, and users who made this release possible with your contributions and feedback.\nWhat's Changed\nFull list of changes:\n• Added support to non-standard regions in list of sky cultures\n• Added Chinese (Xianglin Star Chart) and Manchu sky cultures\n• Added ability to change the density of grid lines\n• Added ability to disabling show an OAG angular limits\n• Added FOV-dependent Moon enlargement\n• Added Time Navigator plugin\n• Added \"Planetary Events\" feature for Time Navigator plugin\n• Added missing full stops in narration\n• Added Mongolian and Hieroglyph fallback fonts (Windows)\n• Added improvements for ASCOM telescopes\n• Added support of new time step: Metonic cycle",
+     "truncated": true,
+     "url": "https://github.com/Stellarium/stellarium/releases/tag/v26.1"
+    }
+   ]
+  },
+  {
+   "schema_version": 1,
+   "id": "com.tailremote.TailRemote",
+   "name": "TailRemote",
+   "summary": "See and control this computer from any web browser",
+   "description": "TailRemote is a remote desktop host of about 0.5 MB. Install it on the computer you want to reach, then open its link in a browser on another computer, a tablet or a phone. The picture goes directly between the two, over Tailscale or your local network.\n\nIt also works with Headscale, NetBird, ZeroTier and WireGuard in LAN / VPN mode. Anyone you give the access link to can control the computer: keep it private.",
+   "developer": "Lewis Orton",
+   "license": "AGPL-3.0-only",
+   "homepage": "https://tailremote.com",
+   "source_code": "https://github.com/LewisOrton/tailremote",
+   "icon": "https://raw.githubusercontent.com/LewisOrton/tailremote/main/docs/assets/logo.png",
+   "topics": [
+    "internet",
+    "utilities"
+   ],
+   "tags": [
+    "remote desktop",
+    "tailscale",
+    "headscale",
+    "webrtc",
+    "screen sharing"
+   ],
+   "certified": {
+    "level": "pinned",
+    "date": "2026-12-26"
+   },
+   "installers": [
+    {
+     "platform": "windows",
+     "arch": [
+      "x86_64"
+     ],
+     "kind": "download",
+     "format": "archive",
+     "url": "https://github.com/LewisOrton/tailremote/releases/download/v2.5.0/TailRemote-2.5.0-windows-x64.zip",
+     "sha256": "cae8de1ccee9ae942b6e8afbb7ccf5254681bc0fcaa1e451b923489a1ac6e8d5",
+     "version": "v2.5.0",
+     "github": {
+      "repo": "LewisOrton/tailremote",
+      "asset": "^TailRemote-[0-9.]+-windows-x64\\.zip$"
+     },
+     "exec": "TailRemote.exe"
+    },
+    {
+     "platform": "macos",
+     "arch": [
+      "aarch64"
+     ],
+     "kind": "download",
+     "format": "installer",
+     "url": "https://github.com/LewisOrton/tailremote/releases/download/v2.5.0/TailRemote-2.5.0-arm64.dmg",
+     "sha256": "e780b849468e54363d3a807a5ef2b40660500294c6c65d3647f81fbfb2846d69",
+     "version": "v2.5.0",
+     "github": {
+      "repo": "LewisOrton/tailremote",
+      "asset": "^TailRemote-[0-9.]+-arm64\\.dmg$"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "version": "v2.5.0",
+     "date": "2026-12-25",
+     "notes": "Merry Christmas! Here is v2.5.0, my Christmas gift release 🎄\nNative apps for iPad, Android, Desktop & Steam Deck: tailremote.com/apps (feedback: #179).\nHighlights\n• 3-OS 10-bit HDR10 & wide-gamut streaming: Added 10-bit HEVC HDR10 streaming on macOS and Linux (PipeWire / VA-API / NVENC / Wayland) alongside Windows, with accurate CICP / VUI colorimetry and SDR/HDR capability negotiation.\n• Linux GPU scaling & lower host CPU: Offloaded Linux capture scaling and format conversion to GPU pipelines (VA-API / Vulkan / CUDA), significantly reducing host CPU usage during high-resolution sessions.\n• Redesigned access code card, QR reveal & unified Tailscale install prompt: Updated the Direct Network QR card with interactive tap/hover reveal, streamlined the 3-OS Hub panels with a unified inline Tailscale install link, and polished typography, hover bars, and light/dark mode contrast.\n• Smoother mobile mouse, scroll & keyboard feel: Refined iOS Safari mouse-dock drag precision, softened Android touch haptics, calibrated Linux Wayland/portal scroll sensitivity, and fixed Android Bluetooth keyboard input and Korean/CJK IME handling.",
+     "truncated": true,
+     "url": "https://github.com/LewisOrton/tailremote/releases/tag/v2.5.0"
+    },
+    {
+     "version": "v2.4.0",
+     "date": "2026-12-21",
+     "notes": "Native apps for iPad, Android, Desktop & Steam Deck: tailremote.com/apps (feedback: #179).\nHighlights\n• Ubuntu & Debian Linux support (.deb, amd64 / arm64) and broader Wayland desktop support: Added .deb packages with in-app update support, xdg-desktop-portal + PipeWire capture and RemoteDesktop/EIS input for GNOME and KDE Plasma 6, Sway headless virtual displays, native portal virtual displays with dynamic resolution resizing, and runtime software H.264 fallback.\n• Map-like mobile touch gestures: Added momentum pan and scroll inertia, rubber-band edge bounce, one-handed tap-and-drag thumb zoom with deferred single-tap clicks, velocity-based touch mouse-mode pointer acceleration, crisper click feedback, and faster PWA shell startup.\n• On-demand 120 Hz macOS virtual displays: Enabled native 120 Hz virtual display mode on macOS hosts with capped HEVC PTS stepping.\n• Direct Network default when Tailscale is absent & persistent auth: Automatically enables Direct Network on macOS, Windows, and Linux when Tailscale is not installed, persists Direct Network session cookies across restarts, and advertises _tailremote._tcp over mDNS for native apps.",
+     "truncated": true,
+     "url": "https://github.com/LewisOrton/tailremote/releases/tag/v2.4.0"
+    },
+    {
+     "version": "v2.3.2",
+     "date": "2026-12-19",
+     "notes": "Windows hotfix release (macOS remains on v2.3.1, Linux remains on v2.3.0). Native apps for iOS, Android & Steam: tailremote.com/apps.\nFixes\n• Windows remote cursor visibility: Kept the remote cursor visible when Windows reports touch-suppressed cursor state, runs without a physical mouse attached, or runs in Remote Unlock SYSTEM service mode.",
+     "url": "https://github.com/LewisOrton/tailremote/releases/tag/v2.3.2"
+    }
+   ]
   },
   {
    "schema_version": 1,
@@ -2564,6 +3390,29 @@
       "asset": "^vectorcraft-[0-9][0-9A-Za-z.+-]*-macos-universal\\.dmg$"
      }
     }
+   ],
+   "releases": [
+    {
+     "version": "v0.27.0",
+     "date": "2026-12-21",
+     "notes": "This release expands the Repeater and Create Font, adds timed saves to your own file, and makes typing, dragging and panels do less work on each change.\nImportant fix\n• Data Recovery: VectorCraft no longer deletes folders it did not make. In earlier versions, if the Data Recovery folder was set to a folder that also held other work, such as the Desktop, starting the app could permanently delete unrelated folders in it. Unsaved drafts left by earlier versions can still be opened.\nNew features\nRepeater\n• New layouts: Along Path, Offset Path, ZigZag, Waves, Concentric, Spiral, Offset Spiral, Polygonal Spiral, Swirling Lines, Sunflower, Random, Dispersed, Halton, Hammersley, Scattered, Shapes, Template and Recursion Tiles.\n• Copies can take their size, rotation and color from the artwork beneath them.\n• The new Repeater Style dialog manages the source symbols and saves a layout as a style or preset.\nCreate Font\n• Import outlines and metrics from WOFF2 fonts, and export TTC or OTC collections, a web font package or a printable PDF specimen.\n• Build glyphs from other artboards, attach accents with anchors, and set cursor positions inside ligatures.",
+     "truncated": true,
+     "url": "https://github.com/storytold/vectorcraft/releases/tag/v0.27.0"
+    },
+    {
+     "version": "v0.26.0",
+     "date": "2026-12-16",
+     "notes": "What's Changed\n• Retire Simplify and Smooth strips after File Revert\n• Require fresh Package approval after File Revert\n• Keep Expand approval off restored artwork\n• Keep 3D effect previews in their opening drawing\n• Keep new Character and Paragraph Styles in their opening document\n• i18n: the message scan reads raw string literals\n• Preserve short width changes in Stroke profile thumbnails\n• Keep Create Object Mosaic on its original raster\n• Scripts: ExternalObject loads the XMP objects XMPMeta, XMPFile and XMPConst\n• Keep Effect Gallery edits in their opening drawing\n• Measure aligned point type when placing native artwork\n• AI import: a compound path with the gradient on its last path stays one compound path\n• Fix #4479: duplicate and Alt-drag copy artwork larger than artboard\n• Missing Fonts: Find in Folder… asks for the folder through the app\n• PDF export: the CMYK document warning says whether RGB images are converted\n• Keep Save PDF and PDF Export tied to their opening drawing\n• Keep canvas navigation during Image Trace sampler releases\n• Color conversion: index global swatch lookups\n• Place browser drops in the tiled drawing under the pointer",
+     "truncated": true,
+     "url": "https://github.com/storytold/vectorcraft/releases/tag/v0.26.0"
+    },
+    {
+     "version": "v0.25.3",
+     "date": "2026-12-07",
+     "notes": "What's Changed\n• Command Palette: a plural or verb form finds the command\n• Shapes: double-clicking a live shape's corner widget with a shape tool shows the Transform panel\n• Pen: choosing the Pen again while a path is being drawn ends that path, as Escape does\n• Panels: read the selected object in place instead of copying it each repaint\n• Type: typing kept when a dialog or a panel previews keeps its warning and selection\n• Recolor Artwork: a Color Groups list selects, saves, adds and deletes color groups\n• i18n: resolution fields show the ppi unit in the interface language\n• Type: Show Hidden Characters marks tabs, nonbreaking spaces, discretionary hyphens and forced line breaks\n• Expand: Alt/Option on Object › Expand… expands at once with the last OK'd choices\n• Workspace: Tools dropped on the canvas's left edge docks there, and the setting follows\n• Scripts: File › Scripts shows a Loading scripts row until the folder is first read\n• Links: Unembed writes several selected embedded images to one chosen folder\n• Preferences: the line under the fields describes each Type setting\n• i18n: Create Gradient Mesh dialog shows its labels translated",
+     "truncated": true,
+     "url": "https://github.com/storytold/vectorcraft/releases/tag/v0.25.3"
+    }
    ]
   },
   {
@@ -2661,7 +3510,27 @@
     }
    ],
    "icon": "https://dl.flathub.org/media/com/vscodium/codium/e0a5c354f394516c7d99300ed5e4fd4a/icons/128x128/com.vscodium.codium.png",
-   "description": "VSCodium combines the simplicity of a code editor with what developers need for the core edit-build-debug cycle.\n\nThis is the telemetry-less version of Visual Studio Code, packaged into a Flatpak.\n\nThis repackaging is not supported by Microsoft.\n\nNote: To use certain features in this flatpak version, please see Readme file."
+   "description": "VSCodium combines the simplicity of a code editor with what developers need for the core edit-build-debug cycle.\n\nThis is the telemetry-less version of Visual Studio Code, packaged into a Flatpak.\n\nThis repackaging is not supported by Microsoft.\n\nNote: To use certain features in this flatpak version, please see Readme file.",
+   "releases": [
+    {
+     "version": "1.143.17232",
+     "date": "2026-10-28",
+     "notes": "update vscode to 1.143.1\nWhat's Changed\n• fix: replace removed variable with correct variable",
+     "url": "https://github.com/VSCodium/vscodium/releases/tag/1.143.17232"
+    },
+    {
+     "version": "1.143.17183",
+     "date": "2026-10-26",
+     "notes": "update vscode to 1.143.1\nWhat's Changed\n• feat(1.143.1): update patches\n• feat: disable modernUI\n• enhance: improve branding patch\n• feat(win32): use custom inno_update",
+     "url": "https://github.com/VSCodium/vscodium/releases/tag/1.143.17183"
+    },
+    {
+     "version": "1.140.06880",
+     "date": "2026-10-13",
+     "notes": "update vscode to 1.140.0\nWhat's Changed\n• Fix rg missing for PPC64LE\n• fix zsync metadata for insiders appimage pointing to the wrong repo\n• feat(1.140): update patches and build scripts\n• fix(snap): enable core20 by building on ubuntu-24.04\n• fix(deb): support libasound2t64\n• fix: libasound patch\n• fix: correctly exclude dependency's binaries\n• Remove branding from terminal suggestion text\n• Fix ppc64le build\n• fix: remove ai sdks",
+     "url": "https://github.com/VSCodium/vscodium/releases/tag/1.140.06880"
+    }
+   ]
   },
   {
    "schema_version": 1,
@@ -2806,6 +3675,28 @@
       "asset": "^wordcraft-[0-9][0-9A-Za-z.+-]*-macos-universal\\.dmg$"
      }
     }
+   ],
+   "releases": [
+    {
+     "version": "v0.21.0",
+     "date": "2026-12-09",
+     "notes": "What's Changed\n• #9612: Match the Print Preview sheet outline to its theme\n• Reuse the exported PDF layout for font notices\n• #9843: Recognize joined compound-light monospace names\n• #9846: Show drawn dimensions in the Shape and Picture ribbons\n• Show drawn dimensions in Chart and SmartArt Design\n• #9948: Open Shape Format when clicking into a text box\n• Keep only visible source emphasis in Merge Formatting\n• Keep graphic combining marks with their bases\n• Keep allocation warnings with the adopted fragment\n• Omit spelled-out list numbers past 999999\n• Share the drawn object size lookup\n• Keep chart appearances in HTML and RTF exports\n• Keep inline picture hyperlinks in PDF exports\n• Show the caret text box wrap settings in the ribbon\n• Keep stored field emphasis in Merge Formatting\n• Validate comma grouping in table formula operands\n• Tables: text wrapping options in Table Properties\n• Report effective run language in document inspect\n• Track Changes Options: colour rows show their label and line up with the drop-downs\n• Check accessibility in visible document stories\n• Ribbon: a dialog launcher icon that stays legible when small\n• Report filenames used as picture alternative text",
+     "truncated": true,
+     "url": "https://github.com/storytold/wordcraft/releases/tag/v0.21.0"
+    },
+    {
+     "version": "v0.20.2",
+     "date": "2026-12-07",
+     "notes": "What's Changed\n• Paste copied browser images as pictures on desktop\n• Web: fix the page screenshot helper\n• Release: riscv64 smoke test no longer trips the CLI's malloc restart under QEMU\n• #7887: hovering a tracked change shows its kind, author and time\n• Paste clipboard pixels when rich formats have no content\n• #8838: a document window can be maximized and taken full screen again on Windows\n• Saving and exporting: SOURCE_DATE_EPOCH stands in for the clock\n• fonts: check family cmap coverage before loading fallback fonts and clear caches on rescan\n• Compare clears a foreign del from an inserted paragraph's mark\n• fix(engine): resolve and reopen a comment's whole thread, replies included\n• Review: keep the caret on surviving text after removing a middle paragraph\n• Layout: re-apply space before below a second stacked Top-and-Bottom object\n• Caret: skip wholly deleted paragraphs in No Markup\n• Caret: follow editor visibility for tracked deletions\n• Windows: keep the client size when cascading new documents\n• Customize Keyboard: file unimplemented commands under their ribbon tabs\n• Preserve PDF link reading order across split paragraphs",
+     "truncated": true,
+     "url": "https://github.com/storytold/wordcraft/releases/tag/v0.20.2"
+    },
+    {
+     "version": "v0.20.1",
+     "date": "2026-12-04",
+     "notes": "What's Changed\n• Release 0.20.1: maximize and full screen on Windows again",
+     "url": "https://github.com/storytold/wordcraft/releases/tag/v0.20.1"
+    }
    ]
   },
   {
@@ -2845,7 +3736,7 @@
      "cask": true
     }
    ],
-   "icon": "https://dl.flathub.org/media/org/zotero/Zotero/4464da57ad34c8c6d440cf3177c5e801/icons/128x128/org.zotero.Zotero.png"
+   "icon": "https://dl.flathub.org/media/org/zotero/Zotero/4be4b1c65fa65d9a812f725264f1044f/icons/128x128/org.zotero.Zotero.png"
   }
  ]
 }
