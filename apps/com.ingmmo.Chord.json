@@ -21,37 +21,6 @@
     "electron",
     "chromium"
   ],
-  "pezzotto": {
-    "entry": "chord",
-    "of": "Arc (The Browser Company)",
-    "original": "https://arc.net",
-    "grade": "B",
-    "verified": "desk",
-    "status": "alive",
-    "checked": "2026-10-30",
-    "coverage": [
-      "sidebar with Spaces, Favorites, Pinned and Today tabs",
-      "auto-archiving",
-      "command bar instead of URL bar",
-      "split view with custom layouts",
-      "Little windows and sidebar peek",
-      "profiles per space",
-      "Air Traffic Control link routing",
-      "boosts",
-      "picture-in-picture",
-      "downloads, history, passwords and passkeys",
-      "ad and tracker blocking, encrypted DNS, GPC",
-      "Chrome extensions",
-      "Research and AI modes (WebMCP)",
-      "auto-update"
-    ],
-    "missing": [
-      "signed and notarised macOS/Windows builds",
-      "cross-device sync",
-      "mobile companion (Arc Search)",
-      "Arc Max AI features"
-    ]
-  },
   "certified": {
     "level": "pinned",
     "date": "2026-12-22"
