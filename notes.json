@@ -43,6 +43,29 @@
    "url": "https://github.com/opengeos/RustGIS/releases/tag/v0.10.0"
   }
  ],
+ "app.sniffnet.Sniffnet": [
+  {
+   "version": "v1.6.0",
+   "date": "2026-11-16",
+   "notes": "New features\n• IPFIX collector capabilities: receive and analyze network traffic from remote devices (#1270 — fixes #303)\n• Show current data rates (#1324 — fixes #1077, #1135)\n• Service taxonomy: classify upper layer services into 20 different categories (#1312 — fixes #1102)\n• Added support for IGMP connections and messages (#1301 — fixes #1269)\n• Added support for VLAN-tagged connections (#1302 — fixes #1070)\n• Expanded view setting: slimmer header and hidden footer, allowing users to focus on what matters most (#1310 — fixes #884)\n• Added Albanian translation 🇦🇱\nImprovements\n• Enhance update checks (#1307 — fixes #1027)\n• Show output file path in Overview page when exporting a PCAP file (3f2c42c)\n• Show more details about dropped packets (#1306 — fixes #1079)\n• The Sniffnet Wiki has been moved from GitHub to sniffnet.app/wiki\n• Updated some of the existing translations to v1.6:\n• Simplified Chinese\n• Traditional Chinese (Taiwan)\n• Russian\n• French\n• Spanish\n• Vietnamese\n• Indonesian\n• Uzbek\n• Polish\nFixes\n• Avoid opening captures on Linux D-Bus devices, preventing system operations from hanging (#1320 — fixes #1190)",
+   "truncated": true,
+   "url": "https://github.com/GyulyVGC/sniffnet/releases/tag/v1.6.0"
+  },
+  {
+   "version": "v1.5.1",
+   "date": "2026-07-22",
+   "notes": "New features\n• Show latency of connections (#1194 — fixes #845)\n• Added Hungarian translation 🇭🇺\n• Added Sinhala translation 🇱🇰\nImprovements\n• Support CIDR ranges in imported IP blacklists\n• Show number of IP addresses and CIDR ranges in imported IP blacklists\n• Add relevant keywords to the .desktop file\n• Updated some of the existing translations to v1.5:\n• Ukrainian\n• German\n• French\n• Spanish\n• Indonesian\n• Swedish\n• Greek\n• Persian\n• Russian\nFixes\n• Use a thread pool for reverse DNS lookups to avoid stalling hosts resolutions (fixes #1257)\n• Fix unseen hosts and services not appearing dimmed in thumbnail mode (fixes #1142)\n• Fix X-AppImage-Version field in Linux AppImage metadata to correctly reflect the app version (#1174 — fixes #1003)\n• Fix Linux packages failing to run on distros with glibc older than 2.39 (fixes #1256)\nThanks to:\n• @recallai, @coderabbitai, @ipinfo, @cthulu201, @golanbenoni, @ZEROF, @wahn, @orhun, @3kh0 for sponsoring Sniffnet 💖\n• NLnet for supporting the development of this version via the NGI Zero Commons Fund\n• @ethical-buddy for helping with connections latency\n• @pml68 for adding Hungarian translation\n• @thambaru for adding Sinhala translation",
+   "truncated": true,
+   "url": "https://github.com/GyulyVGC/sniffnet/releases/tag/v1.5.1"
+  },
+  {
+   "version": "v1.5.0",
+   "date": "2026-04-14",
+   "notes": "New features\n• Show which apps and programs are generating network traffic (#1056 — fixes #170)\n• Add charts to preview network adapters traffic in Initial page (#1026 — fixes #556)\n• Support custom IP blacklists (#1055 — fixes #729)\n• Enhance favorites: support services, programs, and persistence (#1109 — fixes #839)\n• New command line option --config_path to print the path of the app configuration file\nImprovements\n• Migrate to Iced 0.14 (#1032 — fixes #589, #639, #653, #656, #675)\n• Add animated welcome screen\n• Support search prefixes ! and != in Inspect page filters to allow searching values that don't contain or aren't equal to a given string\n• Added various sanity checks when loading app configurations from file (window properties, scale factor, themes, notifications volume)\n• Updated some of the existing translations to v1.5:\n• Romanian\n• Japanese\n• Turkish\n• Simplified Chinese\n• Traditional Chinese (Taiwan)\nFixes\n• Fix app configurations backward-compatibility when an existing field is updated or invalid\n• Return a PCAP error when trying to start a capture from an unknown adapter name",
+   "truncated": true,
+   "url": "https://github.com/GyulyVGC/sniffnet/releases/tag/v1.5.0"
+  }
+ ],
  "codes.t3.T3Code": [
   {
    "version": "v0.1.18",

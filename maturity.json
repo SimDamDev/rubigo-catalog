@@ -7,6 +7,10 @@
   "level": "early",
   "since": "2026-10"
  },
+ "app.sniffnet.Sniffnet": {
+  "level": "proven",
+  "since": "2022-07"
+ },
  "codes.t3.T3Code": {
   "level": "early",
   "since": "2026-02"
