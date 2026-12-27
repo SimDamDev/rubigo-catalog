@@ -15,6 +15,10 @@
   "level": "early",
   "since": "2026-02"
  },
+ "com.argustask.Argus": {
+  "level": "early",
+  "since": "2026-10"
+ },
  "com.bitwarden.desktop": {
   "level": "proven",
   "since": "2016-03"
