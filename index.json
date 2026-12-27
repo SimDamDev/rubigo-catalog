@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated": "2026-12-26T23:58:46Z",
+ "generated": "2026-12-27T00:21:46Z",
  "topics": [
   {
    "id": "graphics",
@@ -90,6 +90,10 @@
      "package": "7zip.7zip"
     }
    ],
+   "maturity": {
+    "level": "proven",
+    "since": "1999"
+   },
    "releases": [
     {
      "version": "26.06",
@@ -200,6 +204,10 @@
      }
     }
    ],
+   "maturity": {
+    "level": "early",
+    "since": "2026-10"
+   },
    "releases": [
     {
      "version": "v0.7.22",
@@ -275,7 +283,11 @@
       "asset": "^ArtCraft_[0-9.]+_universal\\.dmg$"
      }
     }
-   ]
+   ],
+   "maturity": {
+    "level": "early",
+    "since": "2022-03"
+   }
   },
   {
    "schema_version": 1,
@@ -391,6 +403,10 @@
      }
     }
    ],
+   "maturity": {
+    "level": "early",
+    "since": "2026-10"
+   },
    "releases": [
     {
      "version": "v0.21.1",
@@ -451,6 +467,10 @@
    ],
    "icon": "https://dl.flathub.org/media/org/audacityteam/Audacity/328ca25127053f930b25b91e8fac12d9/icons/128x128/org.audacityteam.Audacity.png",
    "description": "Audacity is the world's most popular audio editing and recording app.\n\nYou can use Audacity to:\n• Record live audio\n• Convert tapes and records into digital recordings or CDs\n• Edit WAV, AIFF, FLAC, MP2, MP3 or Ogg Vorbis sound files\n• Cut, copy, splice or mix sounds together\n• Change the speed or pitch of a recording\n• Apply a wide range of other effects to audio recordings\n• and much more!",
+   "maturity": {
+    "level": "proven",
+    "since": "2000"
+   },
    "releases": [
     {
      "version": "Audacity-4.0.2",
@@ -519,6 +539,10 @@
      "exec": "BatteryHub.exe"
     }
    ],
+   "maturity": {
+    "level": "early",
+    "since": "2026-11"
+   },
    "releases": [
     {
      "version": "v1.1.5",
@@ -629,6 +653,10 @@
      }
     }
    ],
+   "maturity": {
+    "level": "proven",
+    "since": "2016-03"
+   },
    "releases": [
     {
      "version": "v2026.11.2",
@@ -690,6 +718,10 @@
    ],
    "icon": "https://dl.flathub.org/media/org/blender/Blender/01beb69fc29f78483cfd73d724fc8fc8/icons/128x128/org.blender.Blender.png",
    "description": "Blender is the free and open source 3D creation suite. It supports the entirety of the 3D pipeline — modeling, rigging, animation, simulation, rendering, compositing, motion tracking, and video editing.\n\nBlender is a public project, made by hundreds of people from around the world; by studios and individual artists, professionals and hobbyists, scientists, students, VFX experts, animators, game artists, modders, and the list goes on.",
+   "maturity": {
+    "level": "proven",
+    "since": "1998"
+   },
    "releases": [
     {
      "version": "5.3",
@@ -824,6 +856,10 @@
      }
     }
    ],
+   "maturity": {
+    "level": "early",
+    "since": "2026-10"
+   },
    "releases": [
     {
      "version": "v0.22.1",
@@ -920,6 +956,10 @@
      }
     }
    ],
+   "maturity": {
+    "level": "early",
+    "since": "2026-10"
+   },
    "releases": [
     {
      "version": "v0.34.1",
@@ -964,37 +1004,6 @@
     "electron",
     "chromium"
    ],
-   "pezzotto": {
-    "entry": "chord",
-    "of": "Arc (The Browser Company)",
-    "original": "https://arc.net",
-    "grade": "B",
-    "verified": "desk",
-    "status": "alive",
-    "checked": "2026-10-30",
-    "coverage": [
-     "sidebar with Spaces, Favorites, Pinned and Today tabs",
-     "auto-archiving",
-     "command bar instead of URL bar",
-     "split view with custom layouts",
-     "Little windows and sidebar peek",
-     "profiles per space",
-     "Air Traffic Control link routing",
-     "boosts",
-     "picture-in-picture",
-     "downloads, history, passwords and passkeys",
-     "ad and tracker blocking, encrypted DNS, GPC",
-     "Chrome extensions",
-     "Research and AI modes (WebMCP)",
-     "auto-update"
-    ],
-    "missing": [
-     "signed and notarised macOS/Windows builds",
-     "cross-device sync",
-     "mobile companion (Arc Search)",
-     "Arc Max AI features"
-    ]
-   },
    "certified": {
     "level": "pinned",
     "date": "2026-12-22"
@@ -1043,6 +1052,10 @@
      }
     }
    ],
+   "maturity": {
+    "level": "early",
+    "since": "2026-10"
+   },
    "releases": [
     {
      "version": "v0.47.3",
@@ -1087,33 +1100,6 @@
     "pptx",
     "rust"
    ],
-   "pezzotto": {
-    "entry": "deckcraft",
-    "of": "Microsoft PowerPoint",
-    "original": "https://www.microsoft.com/microsoft-365/powerpoint",
-    "grade": "B",
-    "verified": "desk",
-    "status": "alive",
-    "checked": "2026-10-30",
-    "coverage": [
-     "masters, layouts, themes",
-     "150+ shapes, connectors, merge shapes",
-     "pictures, tables, charts, SmartArt basics",
-     "audio/video",
-     "transitions incl. Morph",
-     "animations and motion paths",
-     "presenter view, pen, rehearse timings",
-     "pptx open/save",
-     "PDF/PNG/GIF export",
-     "200+ commands, CLI, MCP"
-    ],
-    "missing": [
-     "legacy .ppt",
-     "Designer-style AI layouts",
-     "co-authoring",
-     "add-ins"
-    ]
-   },
    "certified": {
     "level": "pinned",
     "date": "2026-12-22"
@@ -1209,6 +1195,10 @@
      }
     }
    ],
+   "maturity": {
+    "level": "early",
+    "since": "2026-10"
+   },
    "releases": [
     {
      "version": "v0.20.0",
@@ -1253,33 +1243,6 @@
     "print",
     "rust"
    ],
-   "pezzotto": {
-    "entry": "designcraft",
-    "of": "Adobe InDesign",
-    "original": "https://www.adobe.com/products/indesign.html",
-    "grade": "B",
-    "verified": "desk",
-    "status": "alive",
-    "checked": "2026-10-30",
-    "coverage": [
-     "spreads, parent/master pages",
-     "threaded text frames",
-     "paragraph and character styles",
-     "Knuth-Plass composer, hyphenation, optical margins",
-     "tables, text wrap, baseline grid",
-     "IDML import/export",
-     "INDD import (indd-utils)",
-     "PDF/X-4, PDF/A-2b, EPUB, PNG, editable pptx export",
-     "JSON control channel and MCP",
-     "web (WASM)"
-    ],
-    "missing": [
-     "INDD export",
-     "InCopy-style workflows",
-     "plugin ecosystem",
-     "Publish Online"
-    ]
-   },
    "certified": {
     "level": "pinned",
     "date": "2026-12-22"
@@ -1375,6 +1338,10 @@
      }
     }
    ],
+   "maturity": {
+    "level": "early",
+    "since": "2026-10"
+   },
    "releases": [
     {
      "version": "v0.23.0",
@@ -1421,31 +1388,6 @@
     "compositing",
     "rust"
    ],
-   "pezzotto": {
-    "entry": "effectcraft",
-    "of": "Adobe After Effects",
-    "original": "https://www.adobe.com/products/aftereffects.html",
-    "grade": "C",
-    "verified": "desk",
-    "status": "alive",
-    "checked": "2026-10-30",
-    "coverage": [
-     "compositions and layers",
-     "keyframes",
-     "308 effects",
-     "layer styles",
-     "expressions",
-     "3D cameras and lights",
-     "render queue",
-     "web (WASM)"
-    ],
-    "missing": [
-     ".aep import",
-     "third-party plugin hosting",
-     "Cinema 4D renderer",
-     "Dynamic Link"
-    ]
-   },
    "certified": {
     "level": "pinned",
     "date": "2026-12-22"
@@ -1541,6 +1483,10 @@
      }
     }
    ],
+   "maturity": {
+    "level": "early",
+    "since": "2026-10"
+   },
    "releases": [
     {
      "version": "v0.27.0",
@@ -1682,6 +1628,10 @@
      }
     }
    ],
+   "maturity": {
+    "level": "early",
+    "since": "2026-10"
+   },
    "releases": [
     {
      "version": "v0.21.0",
@@ -1727,32 +1677,6 @@
     "nle",
     "rust"
    ],
-   "pezzotto": {
-    "entry": "filmcraft",
-    "of": "Adobe Premiere Pro",
-    "original": "https://www.adobe.com/products/premiere.html",
-    "grade": "C",
-    "verified": "desk",
-    "status": "alive",
-    "checked": "2026-10-30",
-    "coverage": [
-     "editing and trimming",
-     "multicam",
-     "colour",
-     "keyframes and effects",
-     "titles and captions",
-     "audio mixing",
-     "hardware decode (macOS/Windows, partial Linux)",
-     "FCP7 XML / AAF / OTIO interchange",
-     "H.264/H.265 export"
-    ],
-    "missing": [
-     ".prproj import",
-     "VST3/AU/OpenFX plugins",
-     "GPU colour grading and export",
-     "broad delivery codecs"
-    ]
-   },
    "certified": {
     "level": "pinned",
     "date": "2026-12-22"
@@ -1848,6 +1772,10 @@
      }
     }
    ],
+   "maturity": {
+    "level": "early",
+    "since": "2026-09"
+   },
    "releases": [
     {
      "version": "v0.21.1",
@@ -1914,6 +1842,10 @@
      "exec": "frame-rust.exe"
     }
    ],
+   "maturity": {
+    "level": "early",
+    "since": "2026-12"
+   },
    "releases": [
     {
      "version": "v3.4.0",
@@ -1975,6 +1907,10 @@
    ],
    "icon": "https://dl.flathub.org/media/org/freecad/FreeCAD/e16359a6a848d0bc5634370d5bbfa19a/icons/128x128/org.freecad.FreeCAD.png",
    "description": "FreeCAD is an open-source parametric 3D modeler built to help you design real-world objects of any size. With parametric modeling, you can easily modify your designs by adjusting parameters in the model history. FreeCAD is suitable for a wide range of uses, from product design and mechanical engineering to architecture and 3D printing.\n\nThe software allows you to create constrained 2D sketches, which can be used as the basis for more complex 3D models. It includes tools to adjust dimensions, extract design details, and produce production-ready technical drawings. FreeCAD is available on Windows, Mac, and Linux, and supports various file formats like STEP, IGES, STL, SVG, DXF, OBJ, IFC, and more, making it easy to fit into existing workflows. It also supports customization through Python scripting for those who want to automate tasks or develop custom features.\n\nFreeCAD offers several specialized workbenches, including tools for Finite Element Analysis (FEA), Building Information Modeling (BIM), CAM / CNC and robot movement simulation. You can expand its capabilities with add-ons, plugins, and macros created by the FreeCAD community, which can be installed directly from the application. This flexibility makes it a practical choice for both professionals and hobbyists.",
+   "maturity": {
+    "level": "proven",
+    "since": "2002"
+   },
    "releases": [
     {
      "version": "26.3",
@@ -2047,6 +1983,10 @@
      ]
     }
    ],
+   "maturity": {
+    "level": "proven",
+    "since": "1995"
+   },
    "releases": [
     {
      "version": "3.2.8",
@@ -2090,32 +2030,6 @@
     "xlsx",
     "rust"
    ],
-   "pezzotto": {
-    "entry": "gridcraft",
-    "of": "Microsoft Excel",
-    "original": "https://www.microsoft.com/microsoft-365/excel",
-    "grade": "C",
-    "verified": "desk",
-    "status": "alive",
-    "checked": "2026-10-30",
-    "coverage": [
-     "ribbon",
-     "513 worksheet functions",
-     "tables and conditional formatting",
-     "sparklines",
-     "charts",
-     "xlsx read/write",
-     "CLI, JSON control channel, MCP",
-     "web (WASM)",
-     "plugins (Python, R, .NET, VBA via sister repos)"
-    ],
-    "missing": [
-     ".xls import",
-     "xlsx fidelity on real-world files",
-     "very large workbooks / multithreaded recalc",
-     "chart depth"
-    ]
-   },
    "certified": {
     "level": "pinned",
     "date": "2026-12-22"
@@ -2211,6 +2125,10 @@
      }
     }
    ],
+   "maturity": {
+    "level": "early",
+    "since": "2026-10"
+   },
    "releases": [
     {
      "version": "v0.20.0",
@@ -2273,6 +2191,10 @@
     }
    ],
    "icon": "https://dl.flathub.org/media/fr/handbrake/ghb/ed1ed9c600f96ff98d8ea81fd4daf4f1/icons/128x128/fr.handbrake.ghb.png",
+   "maturity": {
+    "level": "proven",
+    "since": "2003"
+   },
    "releases": [
     {
      "version": "1.12.0",
@@ -2416,6 +2338,10 @@
      }
     }
    ],
+   "maturity": {
+    "level": "early",
+    "since": "2026-11"
+   },
    "releases": [
     {
      "version": "v0.1.81",
@@ -2474,6 +2400,10 @@
    ],
    "icon": "https://dl.flathub.org/media/org/inkscape/Inkscape/d06b79da7ad6df73032683fbcf8c4d56/icons/128x128/org.inkscape.Inkscape.png",
    "description": "A Free and open source vector graphics editor. It offers a rich set of features and is widely used for both artistic and technical illustrations such as cartoons, clip art, logos, typography, diagramming and flowcharting.\n\nIt uses vector graphics to allow for sharp printouts and renderings at unlimited resolution and is not bound to a fixed number of pixels like raster graphics. Inkscape uses the standardized SVG file format as its main format, which is supported by many other applications including web browsers.\n\nInkscape supports many advanced SVG features (markers, clones, alpha blending, etc.) and great care is taken in designing a streamlined interface. It is very easy to edit nodes, perform complex path operations, trace bitmaps and much more. We also aim to maintain a thriving user and developer community by using open, community-oriented development.",
+   "maturity": {
+    "level": "proven",
+    "since": "2003"
+   },
    "releases": [
     {
      "version": "1.4.4",
@@ -2525,7 +2455,11 @@
     }
    ],
    "icon": "https://dl.flathub.org/media/org/openstreetmap/josm/be4e5fdc2e1cc363c95488c618c54f8e/icons/128x128/org.openstreetmap.josm.png",
-   "description": "JOSM is an extensible off-line editor for ​OpenStreetMap (OSM) written in ​Java.\n\nIt supports loading stand-alone GPX tracks and GPX track data from the OSM database as well as loading and editing existing nodes, ways, metadata tags and relations from the OSM database."
+   "description": "JOSM is an extensible off-line editor for ​OpenStreetMap (OSM) written in ​Java.\n\nIt supports loading stand-alone GPX tracks and GPX track data from the OSM database as well as loading and editing existing nodes, ways, metadata tags and relations from the OSM database.",
+   "maturity": {
+    "level": "proven",
+    "since": "2005"
+   }
   },
   {
    "schema_version": 1,
@@ -2582,6 +2516,10 @@
    ],
    "icon": "https://dl.flathub.org/media/org/keepassxc/KeePassXC.desktop/8703bd4e659abcb1dac1d6646881bb00/icons/128x128/org.keepassxc.KeePassXC.desktop.png",
    "description": "KeePassXC is a modern, secure, and open-source password manager for your most sensitive information. Designed for people with extremely high demands of secure personal data management. You can store many different types of information, such as usernames, passwords, URLs, attachments, and notes in an offline, encrypted file. Major features include: Auto-Type into any window, browser integration, password generator, advanced search, comprehensive reports, FDO Secret Service integration, SSH agent key management, and many more!",
+   "maturity": {
+    "level": "proven",
+    "since": "2016-02"
+   },
    "releases": [
     {
      "version": "2.8.0",
@@ -2642,6 +2580,10 @@
     }
    ],
    "icon": "https://dl.flathub.org/media/org/kde/krita/fd8997858cedcfabc3b4278d54d5cb47/icons/128x128/org.kde.krita.png",
+   "maturity": {
+    "level": "proven",
+    "since": "2005"
+   },
    "releases": [
     {
      "version": "5.3.5",
@@ -2700,7 +2642,11 @@
     }
    ],
    "icon": "https://dl.flathub.org/media/org/libreoffice/LibreOffice/3769c6be26c9f9197365491234c3694d/icons/128x128/org.libreoffice.LibreOffice.png",
-   "description": "LibreOffice is a powerful office suite. Its clean interface and feature-rich tools help you unleash your creativity and enhance your productivity. LibreOffice includes several applications that make it the most powerful Free and Open Source office suite on the market: Writer (word processing), Calc (spreadsheets), Impress (presentations), Draw (vector graphics and flowcharts), Base (databases), and Math (formula editing).\n\nLibreOffice supports opening and saving into a wide variety of formats, so you can easily share documents with users of other popular office suites without worrying about compatibility."
+   "description": "LibreOffice is a powerful office suite. Its clean interface and feature-rich tools help you unleash your creativity and enhance your productivity. LibreOffice includes several applications that make it the most powerful Free and Open Source office suite on the market: Writer (word processing), Calc (spreadsheets), Impress (presentations), Draw (vector graphics and flowcharts), Base (databases), and Math (formula editing).\n\nLibreOffice supports opening and saving into a wide variety of formats, so you can easily share documents with users of other popular office suites without worrying about compatibility.",
+   "maturity": {
+    "level": "proven",
+    "since": "2010"
+   }
   },
   {
    "schema_version": 1,
@@ -2723,27 +2669,6 @@
     "catalog",
     "rust"
    ],
-   "pezzotto": {
-    "entry": "lightcraft",
-    "of": "Adobe Lightroom Classic",
-    "original": "https://www.adobe.com/products/photoshop-lightroom-classic.html",
-    "grade": "C",
-    "verified": "desk",
-    "status": "alive",
-    "checked": "2026-10-30",
-    "coverage": [
-     "non-destructive library",
-     "raw development",
-     "MCP server",
-     "web (WASM)"
-    ],
-    "missing": [
-     "cloud sync",
-     "mobile",
-     "AI masking parity",
-     "plugin ecosystem"
-    ]
-   },
    "certified": {
     "level": "pinned",
     "date": "2026-12-22"
@@ -2839,6 +2764,10 @@
      }
     }
    ],
+   "maturity": {
+    "level": "early",
+    "since": "2026-09"
+   },
    "releases": [
     {
      "version": "v0.23.0",
@@ -2899,7 +2828,11 @@
      "cask": true
     }
    ],
-   "icon": "https://dl.flathub.org/media/org/bunkus/mkvtoolnix-gui/5841ef8d68695fd3d493a7edea1699cf/icons/128x128/org.bunkus.mkvtoolnix-gui.png"
+   "icon": "https://dl.flathub.org/media/org/bunkus/mkvtoolnix-gui/5841ef8d68695fd3d493a7edea1699cf/icons/128x128/org.bunkus.mkvtoolnix-gui.png",
+   "maturity": {
+    "level": "proven",
+    "since": "2003"
+   }
   },
   {
    "schema_version": 1,
@@ -3022,6 +2955,10 @@
      }
     }
    ],
+   "maturity": {
+    "level": "early",
+    "since": "2026-10"
+   },
    "releases": [
     {
      "version": "v8.1.5",
@@ -3166,6 +3103,10 @@
      }
     }
    ],
+   "maturity": {
+    "level": "early",
+    "since": "2026-02"
+   },
    "releases": [
     {
      "version": "v0.11.0",
@@ -3210,29 +3151,6 @@
     "documents",
     "rust"
    ],
-   "pezzotto": {
-    "entry": "pdfcraft",
-    "of": "Adobe Acrobat",
-    "original": "https://www.adobe.com/acrobat.html",
-    "grade": "B",
-    "verified": "desk",
-    "status": "alive",
-    "checked": "2026-10-30",
-    "coverage": [
-     "reader",
-     "organize pages",
-     "combine and split",
-     "security",
-     "threaded comments",
-     "web (WASM)"
-    ],
-    "missing": [
-     "forms authoring parity",
-     "redaction workflows",
-     "e-signature services",
-     "OCR"
-    ]
-   },
    "certified": {
     "level": "pinned",
     "date": "2026-12-22"
@@ -3328,6 +3246,10 @@
      }
     }
    ],
+   "maturity": {
+    "level": "early",
+    "since": "2026-09"
+   },
    "releases": [
     {
      "version": "v0.23.2",
@@ -3372,31 +3294,6 @@
     "raster",
     "rust"
    ],
-   "pezzotto": {
-    "entry": "photocraft",
-    "of": "Adobe Photoshop",
-    "original": "https://www.adobe.com/products/photoshop.html",
-    "grade": "C",
-    "verified": "desk",
-    "status": "alive",
-    "checked": "2026-10-30",
-    "coverage": [
-     "layers and masks",
-     "adjustment layers",
-     "layer styles",
-     "type",
-     "vectors",
-     "brushes",
-     "PSD read/write",
-     "web (WASM)"
-    ],
-    "missing": [
-     "generative/AI fills",
-     "camera raw parity",
-     "3D",
-     "plugin ecosystem"
-    ]
-   },
    "certified": {
     "level": "pinned",
     "date": "2026-12-22"
@@ -3492,6 +3389,10 @@
      }
     }
    ],
+   "maturity": {
+    "level": "early",
+    "since": "2026-09"
+   },
    "releases": [
     {
      "version": "v0.24.6",
@@ -3544,6 +3445,10 @@
      "package": "Playnite.Playnite"
     }
    ],
+   "maturity": {
+    "level": "proven",
+    "since": "2017-03"
+   },
    "releases": [
     {
      "version": "10.68",
@@ -3603,6 +3508,10 @@
     }
    ],
    "icon": "https://dl.flathub.org/media/org/prismlauncher/PrismLauncher/c07e5e9a6ba9aaba20f019f3d0c20efb/icons/128x128/org.prismlauncher.PrismLauncher.png",
+   "maturity": {
+    "level": "proven",
+    "since": "2022-10"
+   },
    "releases": [
     {
      "version": "12.0.0",
@@ -3663,7 +3572,11 @@
     }
    ],
    "icon": "https://dl.flathub.org/media/org/qgis/qgis/bf273de928837960d028ef411154ec9d/icons/128x128/org.qgis.qgis.png",
-   "description": "QGIS is a user friendly Open Source Geographic Information System (GIS) licensed under the GNU General Public License. QGIS is an official project of the Open Source Geospatial Foundation (OSGeo). It runs on Linux, Unix, Mac OSX, Windows and Android and supports numerous vector, raster, and database formats and functionalities."
+   "description": "QGIS is a user friendly Open Source Geographic Information System (GIS) licensed under the GNU General Public License. QGIS is an official project of the Open Source Geospatial Foundation (OSGeo). It runs on Linux, Unix, Mac OSX, Windows and Android and supports numerous vector, raster, and database formats and functionalities.",
+   "maturity": {
+    "level": "proven",
+    "since": "2002"
+   }
   },
   {
    "schema_version": 1,
@@ -3771,6 +3684,10 @@
      }
     }
    ],
+   "maturity": {
+    "level": "early",
+    "since": "2026-11"
+   },
    "releases": [
     {
      "version": "v0.5.0",
@@ -3818,35 +3735,6 @@
     "vector",
     "rust"
    ],
-   "pezzotto": {
-    "entry": "rustgis",
-    "of": "ArcGIS Pro (Esri)",
-    "original": "https://www.esri.com/en-us/arcgis/products/arcgis-pro/overview",
-    "grade": "B",
-    "verified": "desk",
-    "status": "alive",
-    "checked": "2026-10-30",
-    "coverage": [
-     "ribbon (Home/Data/Style/Edit/Analyze/View/Publish)",
-     "layers and browser panes",
-     "attribute table",
-     "symbology",
-     "GeoTIFF/COG rasters",
-     "3D globe and projections",
-     "1,000+ GeoLibre/Whitebox tools",
-     "web app (WASM)",
-     "CLI and scripting",
-     "AI assistant",
-     "WASM plugin registry",
-     "PyPI package"
-    ],
-    "missing": [
-     "geodatabase (.gdb) editing",
-     "ArcGIS Online / Enterprise integration",
-     "ModelBuilder-style visual models",
-     "layouts and map series parity"
-    ]
-   },
    "certified": {
     "level": "pinned",
     "date": "2026-12-22"
@@ -3955,6 +3843,10 @@
      }
     }
    ],
+   "maturity": {
+    "level": "early",
+    "since": "2026-10"
+   },
    "releases": [
     {
      "version": "v0.12.0",
@@ -4095,6 +3987,10 @@
      }
     }
    ],
+   "maturity": {
+    "level": "early",
+    "since": "2026-10"
+   },
    "releases": [
     {
      "version": "v0.21.0",
@@ -4168,6 +4064,10 @@
      "fixed": "26.3.320"
     }
    ],
+   "maturity": {
+    "level": "proven",
+    "since": "2001"
+   },
    "releases": [
     {
      "version": "v26.3",
@@ -4311,7 +4211,11 @@
       "3.6.1"
      ]
     }
-   ]
+   ],
+   "maturity": {
+    "level": "proven",
+    "since": "2006"
+   }
   },
   {
    "schema_version": 1,
@@ -4405,6 +4309,10 @@
      }
     }
    ],
+   "maturity": {
+    "level": "early",
+    "since": "2026-02"
+   },
    "releases": [
     {
      "version": "v0.1.18",
@@ -4488,6 +4396,10 @@
      }
     }
    ],
+   "maturity": {
+    "level": "early",
+    "since": "2026-12"
+   },
    "releases": [
     {
      "version": "v2.5.0",
@@ -4549,7 +4461,11 @@
      "cask": true
     }
    ],
-   "icon": "https://dl.flathub.org/media//org/mozilla/thunderbird/5f3ac17885eb20d2e7cfd821523c2dfd/icons/128x128/org.mozilla.thunderbird.png"
+   "icon": "https://dl.flathub.org/media//org/mozilla/thunderbird/5f3ac17885eb20d2e7cfd821523c2dfd/icons/128x128/org.mozilla.thunderbird.png",
+   "maturity": {
+    "level": "proven",
+    "since": "2003"
+   }
   },
   {
    "schema_version": 1,
@@ -4572,32 +4488,6 @@
     "illustration",
     "rust"
    ],
-   "pezzotto": {
-    "entry": "vectorcraft",
-    "of": "Adobe Illustrator",
-    "original": "https://www.adobe.com/products/illustrator.html",
-    "grade": "B",
-    "verified": "desk",
-    "status": "alive",
-    "checked": "2026-10-30",
-    "coverage": [
-     "drawing and path tools",
-     "Pathfinder and Shape Builder",
-     "gradients, appearance, transparency",
-     "type with styles, threading, bidi",
-     "SVG, PDF, PDF-compatible .ai, legacy .ai v7, EPS, DXF, EMF/WMF",
-     "PSD in/out",
-     "Affinity document import",
-     "Print, Package",
-     "MCP server",
-     "web (WASM)"
-    ],
-    "missing": [
-     "modern native .ai internals beyond PDF stream",
-     "plugin ecosystem",
-     "cloud libraries"
-    ]
-   },
    "certified": {
     "level": "pinned",
     "date": "2026-12-22"
@@ -4693,6 +4583,10 @@
      }
     }
    ],
+   "maturity": {
+    "level": "early",
+    "since": "2026-09"
+   },
    "releases": [
     {
      "version": "v0.27.0",
@@ -4753,7 +4647,11 @@
     }
    ],
    "icon": "https://dl.flathub.org/media/org/videolan/VLC/c1c97dde88a22efc4a61b9737d318570/icons/128x128/org.videolan.VLC.png",
-   "description": "VLC is a free and open source cross-platform multimedia player and framework that plays most multimedia files as well as DVDs, Audio CDs, VCDs, and various streaming protocols."
+   "description": "VLC is a free and open source cross-platform multimedia player and framework that plays most multimedia files as well as DVDs, Audio CDs, VCDs, and various streaming protocols.",
+   "maturity": {
+    "level": "proven",
+    "since": "2001"
+   }
   },
   {
    "schema_version": 1,
@@ -4813,6 +4711,10 @@
    ],
    "icon": "https://dl.flathub.org/media/com/vscodium/codium/e0a5c354f394516c7d99300ed5e4fd4a/icons/128x128/com.vscodium.codium.png",
    "description": "VSCodium combines the simplicity of a code editor with what developers need for the core edit-build-debug cycle.\n\nThis is the telemetry-less version of Visual Studio Code, packaged into a Flatpak.\n\nThis repackaging is not supported by Microsoft.\n\nNote: To use certain features in this flatpak version, please see Readme file.",
+   "maturity": {
+    "level": "proven",
+    "since": "2018-08"
+   },
    "releases": [
     {
      "version": "1.143.17232",
@@ -4855,34 +4757,6 @@
     "documents",
     "rust"
    ],
-   "pezzotto": {
-    "entry": "wordcraft",
-    "of": "Microsoft Word",
-    "original": "https://www.microsoft.com/microsoft-365/word",
-    "grade": "B",
-    "verified": "desk",
-    "status": "alive",
-    "checked": "2026-10-30",
-    "coverage": [
-     "ribbon and styles",
-     "docx read/write",
-     "tables",
-     "track changes",
-     "references (TOC, footnotes)",
-     "mail merge",
-     "headers/footers, sections, columns",
-     "pictures and shapes with text wrap",
-     "IME, AutoCorrect, find/replace",
-     "CLI and MCP",
-     "web (WASM)"
-    ],
-    "missing": [
-     "legacy .doc",
-     "co-authoring (in sister repo craft-collab)",
-     "VBA/macros",
-     "full equation editor parity"
-    ]
-   },
    "certified": {
     "level": "pinned",
     "date": "2026-12-22"
@@ -4978,6 +4852,10 @@
      }
     }
    ],
+   "maturity": {
+    "level": "early",
+    "since": "2026-10"
+   },
    "releases": [
     {
      "version": "v0.21.0",
@@ -5038,7 +4916,11 @@
      "cask": true
     }
    ],
-   "icon": "https://dl.flathub.org/media/org/zotero/Zotero/4be4b1c65fa65d9a812f725264f1044f/icons/128x128/org.zotero.Zotero.png"
+   "icon": "https://dl.flathub.org/media/org/zotero/Zotero/4be4b1c65fa65d9a812f725264f1044f/icons/128x128/org.zotero.Zotero.png",
+   "maturity": {
+    "level": "proven",
+    "since": "2006"
+   }
   }
  ],
  "rubigo": {
