@@ -1,0 +1,120 @@
+{
+  "$schema": "../schema/app.schema.json",
+  "schema_version": 1,
+  "id": "app.sniffnet.Sniffnet",
+  "name": "Sniffnet",
+  "summary": "See what your computer sends and receives on the network",
+  "description": "Sniffnet shows your Internet traffic live: which services and programs are talking, to which servers and countries, and how much. It can warn you about chosen events and save a capture as a PCAP file. It only watches, it does not block anything.\n\nOn Windows it needs Npcap, which you install yourself from npcap.com. On Linux it needs the right to capture packets, so start it as root or grant it that right.",
+  "developer": "Giuliano Bellini",
+  "license": "Apache-2.0",
+  "homepage": "https://sniffnet.app",
+  "source_code": "https://github.com/GyulyVGC/sniffnet",
+  "icon": "https://raw.githubusercontent.com/GyulyVGC/sniffnet/main/resources/packaging/linux/graphics/sniffnet_192x192.png",
+  "topics": [
+    "internet",
+    "security"
+  ],
+  "tags": [
+    "network",
+    "traffic",
+    "monitor",
+    "packets",
+    "pcap"
+  ],
+  "certified": {
+    "level": "pinned",
+    "date": "2026-12-27"
+  },
+  "installers": [
+    {
+      "platform": "windows",
+      "arch": [
+        "x86_64"
+      ],
+      "kind": "download",
+      "format": "installer",
+      "url": "https://github.com/GyulyVGC/sniffnet/releases/download/v1.6.0/Sniffnet_Windows_x64.msi",
+      "sha256": "37da7e813f75a9881a3a7133d60b7e634ac0c97edf7df66e9fc94022ad4f2f00",
+      "version": "v1.6.0",
+      "github": {
+        "repo": "GyulyVGC/sniffnet",
+        "asset": "^Sniffnet_Windows_x64\\.msi$"
+      }
+    },
+    {
+      "platform": "windows",
+      "arch": [
+        "aarch64"
+      ],
+      "kind": "download",
+      "format": "installer",
+      "url": "https://github.com/GyulyVGC/sniffnet/releases/download/v1.6.0/Sniffnet_Windows_arm64.msi",
+      "sha256": "e9deec7d7bf0013bd51cfd4493ef63fc1fe8adbf3a507c6caa7a7c8e997c29e0",
+      "version": "v1.6.0",
+      "github": {
+        "repo": "GyulyVGC/sniffnet",
+        "asset": "^Sniffnet_Windows_arm64\\.msi$"
+      }
+    },
+    {
+      "platform": "linux",
+      "arch": [
+        "x86_64"
+      ],
+      "kind": "download",
+      "format": "appimage",
+      "url": "https://github.com/GyulyVGC/sniffnet/releases/download/v1.6.0/Sniffnet_LinuxAppImage_amd64.AppImage",
+      "sha256": "0d03ede587bd60f8d1aa84b007476aa8c88e63dd65c9e437fd70ab6ebc494d65",
+      "version": "v1.6.0",
+      "github": {
+        "repo": "GyulyVGC/sniffnet",
+        "asset": "^Sniffnet_LinuxAppImage_amd64\\.AppImage$"
+      }
+    },
+    {
+      "platform": "linux",
+      "arch": [
+        "aarch64"
+      ],
+      "kind": "download",
+      "format": "appimage",
+      "url": "https://github.com/GyulyVGC/sniffnet/releases/download/v1.6.0/Sniffnet_LinuxAppImage_arm64.AppImage",
+      "sha256": "d1ca793773cc17e55f935b17e8803e4cbe93156b5338b3efca8c8e1413abbb4e",
+      "version": "v1.6.0",
+      "github": {
+        "repo": "GyulyVGC/sniffnet",
+        "asset": "^Sniffnet_LinuxAppImage_arm64\\.AppImage$"
+      }
+    },
+    {
+      "platform": "macos",
+      "arch": [
+        "aarch64"
+      ],
+      "kind": "download",
+      "format": "installer",
+      "url": "https://github.com/GyulyVGC/sniffnet/releases/download/v1.6.0/Sniffnet_macOS_AppleSilicon.dmg",
+      "sha256": "abb83f9c186e1f40e30e1760534af6329ec226fd8a4b8b6b9cce12de11a53626",
+      "version": "v1.6.0",
+      "github": {
+        "repo": "GyulyVGC/sniffnet",
+        "asset": "^Sniffnet_macOS_AppleSilicon\\.dmg$"
+      }
+    },
+    {
+      "platform": "macos",
+      "arch": [
+        "x86_64"
+      ],
+      "kind": "download",
+      "format": "installer",
+      "url": "https://github.com/GyulyVGC/sniffnet/releases/download/v1.6.0/Sniffnet_macOS_Intel.dmg",
+      "sha256": "aee70b9263594db8477c1429d61eff4f4a89793b42765a03c62c5c193e364802",
+      "version": "v1.6.0",
+      "github": {
+        "repo": "GyulyVGC/sniffnet",
+        "asset": "^Sniffnet_macOS_Intel\\.dmg$"
+      }
+    }
+  ]
+}
