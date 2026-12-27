@@ -1,0 +1,59 @@
+{
+  "$schema": "../schema/app.schema.json",
+  "schema_version": 1,
+  "id": "com.argustask.Argus",
+  "name": "Argus",
+  "summary": "A fast task manager for Windows, with 30 days of history",
+  "description": "Argus shows what your computer is doing: processor, memory, disk, network and graphics card, live and for each app. It keeps a history, so you can see what slowed the computer down yesterday. It also lists services, startup items and network connections, and can tell which program holds a file open.\n\nIt needs Windows 10 22H2 or later. It does not touch the Windows Task Manager unless you ask it to. Its privileged service and its temperature sensors are optional.",
+  "developer": "Ray-lea",
+  "license": "AGPL-3.0-or-later",
+  "homepage": "https://argustask.com",
+  "source_code": "https://github.com/Ray-lea/Argus",
+  "icon": "https://raw.githubusercontent.com/Ray-lea/Argus/main/resources/logo.svg",
+  "topics": [
+    "utilities"
+  ],
+  "tags": [
+    "task manager",
+    "processes",
+    "monitor",
+    "cpu",
+    "history"
+  ],
+  "certified": {
+    "level": "pinned",
+    "date": "2026-12-27"
+  },
+  "installers": [
+    {
+      "platform": "windows",
+      "arch": [
+        "x86_64"
+      ],
+      "kind": "download",
+      "format": "installer",
+      "url": "https://github.com/Ray-lea/Argus/releases/download/v0.9.2/Argus_0.9.2_x64-setup.exe",
+      "sha256": "4a8300aa0024393802b7b45d343e3532ed9e901860906a0e5ab1279aa2fbbb38",
+      "version": "v0.9.2",
+      "github": {
+        "repo": "Ray-lea/Argus",
+        "asset": "^Argus_[0-9.]+_x64-setup\\.exe$"
+      }
+    },
+    {
+      "platform": "windows",
+      "arch": [
+        "aarch64"
+      ],
+      "kind": "download",
+      "format": "installer",
+      "url": "https://github.com/Ray-lea/Argus/releases/download/v0.9.2/Argus_0.9.2_arm64-setup.exe",
+      "sha256": "7f093c6cca01d2ad90fedd7d7747d1cec885ff68b370a531422f794ffde9d596",
+      "version": "v0.9.2",
+      "github": {
+        "repo": "Ray-lea/Argus",
+        "asset": "^Argus_[0-9.]+_arm64-setup\\.exe$"
+      }
+    }
+  ]
+}
