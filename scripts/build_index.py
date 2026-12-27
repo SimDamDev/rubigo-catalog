@@ -38,9 +38,6 @@ def builtin_checks(app, fname, topic_ids):
     for t in app.get("topics", []):
         if t not in topic_ids:
             errs.append(f"unknown topic '{t}'")
-    pz = app.get("pezzotto")
-    if pz and pz.get("original") and pz["original"].rstrip("/") == app.get("homepage", "").rstrip("/"):
-        errs.append("pezzotto.original points at the clone's own homepage")
     for i, inst in enumerate(app.get("installers", [])):
         where = f"installers[{i}]"
         if inst.get("platform") not in PLATFORMS:
@@ -266,6 +263,12 @@ def main():
     for e in flaws_checks(flaws, {a["id"] for a in apps}):
         print(f"advisories.json: {e}", file=sys.stderr)
         failed = True
+    maturity_file = ROOT / "maturity.json"
+    maturity = load(maturity_file) if maturity_file.exists() else {}
+    for k, v in maturity.items():
+        if v["level"] not in ("proven", "early", "sleeping") or not re.fullmatch(r"\d{4}(-\d{2})?", v["since"]):
+            print(f"maturity.json: {k}: bad entry", file=sys.stderr)
+            failed = True
     rubigo_file = ROOT / "rubigo.json"
     rubigo = load(rubigo_file) if rubigo_file.exists() else None
     for e in rubigo_checks(rubigo) if rubigo else []:
@@ -276,6 +279,8 @@ def main():
     for app in apps:
         if app["id"] in flaws:
             app["flaws"] = flaws[app["id"]]
+        if app["id"] in maturity:
+            app["maturity"] = maturity[app["id"]]
         if app["id"] in notes:
             app["releases"] = notes[app["id"]]
     apps.sort(key=lambda a: a["name"].lower())

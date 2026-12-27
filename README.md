@@ -3,8 +3,7 @@
 **Fork of [pezzotto.ai launcher-catalog](https://github.com/pezzottoai/launcher-catalog), by Marco Montanari.**
 
 The catalog of open-source applications installed by
-[Rubigo](https://github.com/SimDamDev/rubigo). Some of them imitate a
-closed-source original; for those, the grade comes from [pezzotto.ai](https://pezzotto.ai).
+[Rubigo](https://github.com/SimDamDev/rubigo).
 Each application is one JSON file in `apps/`; topics live in `topics.json`. CI validates every
 file and publishes the merged `index.json` together with its minisign signature, which is what
 the launcher downloads.
@@ -54,7 +53,6 @@ Full definition: [`schema/app.schema.json`](schema/app.schema.json) (JSON Schema
 
 - `id`: reverse-DNS. Reuse the AppStream/Flathub id when there is one. The file is `apps/<id>.json`.
 - `topics`: ids from `topics.json`; the first is the primary topic.
-- `pezzotto`: present when the app is a knock-off listed on pezzotto.ai; written by `scripts/pezzotto_sync.py` (below).
 - `installers`: in order of preference. The launcher uses the first entry matching the user's
   platform and architecture whose tool (flatpak, winget, brew) is present.
 
@@ -74,33 +72,18 @@ default `true`), `installer` (`.msi`/`.exe`/`.dmg`/`.pkg`/`.deb`, opened with th
 Any installer may set `run`: the argv used by the Launch button. `{dir}` expands to the install
 directory of a `download` installer.
 
-### Knock-offs and `pezzotto`
+### Proven, early or sleeping
 
-An app that imitates a closed-source original is graded by
-[pezzotto.ai](https://pezzotto.ai) (in Italian slang, a *pezzotto* is a knock-off). `scripts/pezzotto_sync.py` copies
-that verdict into the manifest, matching the site's `catalog/clones.json` to the apps here by
-source repository:
+`scripts/maturity.py` says how settled each project is, into `maturity.json`, and
+`build_index.py` copies it into the index:
 
-```json
-"pezzotto": {
-  "entry": "rustgis",
-  "of": "ArcGIS Pro (Esri)",
-  "original": "https://www.esri.com/en-us/arcgis/products/arcgis-pro/overview",
-  "grade": "B",
-  "verified": "desk",
-  "status": "alive",
-  "checked": "2026-10-30",
-  "coverage": ["ribbon (Home/Data/Style/Edit/Analyze/View/Publish)", "…"],
-  "missing": ["geodatabase (.gdb) editing", "…"]
-}
-```
+- `proven`: at least 3 years old, and past version 1.0;
+- `early`: the others. A good app perhaps, but nobody knows yet whether it will last;
+- `sleeping`: the repository is archived, or nothing moved there for a year.
 
-The launcher shows all of it, under an `IMITATION` badge: what the app imitates, the grade (A: fools you at arm's
-length, B: from three metres, C: from across the street, D: you'd have to be told), whether
-anyone at the stall actually ran it (`verified`: `run`) or graded it from docs and screenshots
-(`desk`), and what the original has that the clone lacks. The block is never edited by hand:
-to change a grade, change the stall's entry and rerun the script. CI reports drift on its
-weekly run.
+It says nothing about the quality of an app. Stars do not count: they can be bought. The start is
+the creation of the GitHub repository, or a year from Wikidata for the projects that are older than
+their repository or live elsewhere (`STARTED` in the script). The daily run refreshes it.
 
 ### Pinned releases and `certified`
 
@@ -161,12 +144,11 @@ public key file and the secret, and ship a Rubigo release with the new `CATALOG_
 ## Adding an application
 
 1. Copy an existing file in `apps/` to `apps/<id>.json` and edit it.
-2. Pin its downloads, pull in the stall's verdict if it is a knock-off, then check it:
+2. Pin its downloads, then check it:
    ```sh
    pip install jsonschema
    python scripts/pin.py <id>
    python scripts/notes.py <id>
-   python scripts/pezzotto_sync.py
    python scripts/build_index.py --check-remote --enrich
    ```
 3. Open a pull request. Don't commit `index.json` or `index.json.minisig`; CI rebuilds and signs them.

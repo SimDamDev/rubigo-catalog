@@ -1,0 +1,198 @@
+{
+ "app.agenthud.AgentHUD": {
+  "level": "early",
+  "since": "2026-10"
+ },
+ "app.rustgis.RustGIS": {
+  "level": "early",
+  "since": "2026-10"
+ },
+ "codes.t3.T3Code": {
+  "level": "early",
+  "since": "2026-02"
+ },
+ "com.bitwarden.desktop": {
+  "level": "proven",
+  "since": "2016-03"
+ },
+ "com.getartcraft.ArtCraft": {
+  "level": "early",
+  "since": "2022-03"
+ },
+ "com.getartcraft.ArtCraftLauncher": {
+  "level": "early",
+  "since": "2026-10"
+ },
+ "com.getartcraft.CADCraft": {
+  "level": "early",
+  "since": "2026-10"
+ },
+ "com.getartcraft.DeckCraft": {
+  "level": "early",
+  "since": "2026-10"
+ },
+ "com.getartcraft.DesignCraft": {
+  "level": "early",
+  "since": "2026-10"
+ },
+ "com.getartcraft.EffectCraft": {
+  "level": "early",
+  "since": "2026-10"
+ },
+ "com.getartcraft.FigCraft": {
+  "level": "early",
+  "since": "2026-10"
+ },
+ "com.getartcraft.FilmCraft": {
+  "level": "early",
+  "since": "2026-09"
+ },
+ "com.getartcraft.GridCraft": {
+  "level": "early",
+  "since": "2026-10"
+ },
+ "com.getartcraft.LightCraft": {
+  "level": "early",
+  "since": "2026-09"
+ },
+ "com.getartcraft.PdfCraft": {
+  "level": "early",
+  "since": "2026-09"
+ },
+ "com.getartcraft.PhotoCraft": {
+  "level": "early",
+  "since": "2026-09"
+ },
+ "com.getartcraft.SoundCraft": {
+  "level": "early",
+  "since": "2026-10"
+ },
+ "com.getartcraft.VectorCraft": {
+  "level": "early",
+  "since": "2026-09"
+ },
+ "com.getartcraft.WordCraft": {
+  "level": "early",
+  "since": "2026-10"
+ },
+ "com.ingmmo.Chord": {
+  "level": "early",
+  "since": "2026-10"
+ },
+ "com.tailremote.TailRemote": {
+  "level": "early",
+  "since": "2026-12"
+ },
+ "com.vscodium.codium": {
+  "level": "proven",
+  "since": "2018-08"
+ },
+ "dev.senseiissei.caruspex": {
+  "level": "early",
+  "since": "2026-10"
+ },
+ "email.hyperbox.Hyperbox": {
+  "level": "early",
+  "since": "2026-11"
+ },
+ "fr.handbrake.ghb": {
+  "level": "proven",
+  "since": "2003"
+ },
+ "io.github.frame_rust.Manager": {
+  "level": "early",
+  "since": "2026-12"
+ },
+ "io.github.juansebsol.repixel": {
+  "level": "early",
+  "since": "2026-11"
+ },
+ "io.github.krisgfx9.BatteryHub": {
+  "level": "early",
+  "since": "2026-11"
+ },
+ "io.github.ramazankara.nightjar": {
+  "level": "early",
+  "since": "2026-10"
+ },
+ "link.playnite.Playnite": {
+  "level": "proven",
+  "since": "2017-03"
+ },
+ "org.7-zip.7-Zip": {
+  "level": "proven",
+  "since": "1999"
+ },
+ "org.audacityteam.Audacity": {
+  "level": "proven",
+  "since": "2000"
+ },
+ "org.blender.Blender": {
+  "level": "proven",
+  "since": "1998"
+ },
+ "org.bunkus.mkvtoolnix-gui": {
+  "level": "proven",
+  "since": "2003"
+ },
+ "org.freecad.FreeCAD": {
+  "level": "proven",
+  "since": "2002"
+ },
+ "org.gimp.GIMP": {
+  "level": "proven",
+  "since": "1995"
+ },
+ "org.inkscape.Inkscape": {
+  "level": "proven",
+  "since": "2003"
+ },
+ "org.kde.krita": {
+  "level": "proven",
+  "since": "2005"
+ },
+ "org.keepassxc.KeePassXC": {
+  "level": "proven",
+  "since": "2016-02"
+ },
+ "org.libreoffice.LibreOffice": {
+  "level": "proven",
+  "since": "2010"
+ },
+ "org.mozilla.thunderbird": {
+  "level": "proven",
+  "since": "2003"
+ },
+ "org.openstreetmap.josm": {
+  "level": "proven",
+  "since": "2005"
+ },
+ "org.prismlauncher.PrismLauncher": {
+  "level": "proven",
+  "since": "2022-10"
+ },
+ "org.qgis.qgis": {
+  "level": "proven",
+  "since": "2002"
+ },
+ "org.stellarium.Stellarium": {
+  "level": "proven",
+  "since": "2001"
+ },
+ "org.sumatrapdfreader.SumatraPDF": {
+  "level": "proven",
+  "since": "2006"
+ },
+ "org.videolan.VLC": {
+  "level": "proven",
+  "since": "2001"
+ },
+ "org.zotero.Zotero": {
+  "level": "proven",
+  "since": "2006"
+ },
+ "tech.zseven.OPStudio": {
+  "level": "early",
+  "since": "2026-02"
+ }
+}
