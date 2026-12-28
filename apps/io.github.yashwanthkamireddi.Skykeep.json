@@ -1,0 +1,50 @@
+{
+  "$schema": "../schema/app.schema.json",
+  "schema_version": 1,
+  "id": "io.github.yashwanthkamireddi.Skykeep",
+  "name": "Skykeep",
+  "summary": "Your iCloud notes, reminders, calendar, files and photos on Windows and Linux",
+  "description": "Skykeep brings Apple Notes, Reminders, Calendar, Contacts, iCloud Drive and Photos to your computer, each in its own window. Everything is kept on your computer, so it also works offline.\n\nIt asks for your Apple Account, and talks to Apple directly. It is an independent project, not made or approved by Apple. On Windows, Rubigo installs the Microsoft Store version, which Microsoft signs.",
+  "developer": "Yashwanth Kamireddi",
+  "license": "GPL-3.0-only",
+  "homepage": "https://github.com/YashwanthKamireddi/Skykeep",
+  "source_code": "https://github.com/YashwanthKamireddi/Skykeep",
+  "icon": "https://raw.githubusercontent.com/YashwanthKamireddi/Skykeep/main/docs/media/icons/logo.png",
+  "topics": [
+    "internet",
+    "office"
+  ],
+  "tags": [
+    "icloud",
+    "apple",
+    "notes",
+    "calendar",
+    "photos"
+  ],
+  "certified": {
+    "level": "pinned",
+    "date": "2026-12-28"
+  },
+  "installers": [
+    {
+      "platform": "windows",
+      "kind": "winget",
+      "package": "9P6B042JNK54"
+    },
+    {
+      "platform": "linux",
+      "arch": [
+        "x86_64"
+      ],
+      "kind": "download",
+      "format": "appimage",
+      "url": "https://github.com/YashwanthKamireddi/Skykeep/releases/download/v0.4.0/Skykeep_0.4.0_amd64.AppImage",
+      "sha256": "cbe8888303f2bb1cd0316a02d1bcd5e0171e2ea6b6ace70d8edb6f010b1f07b9",
+      "version": "v0.4.0",
+      "github": {
+        "repo": "YashwanthKamireddi/Skykeep",
+        "asset": "^Skykeep_[0-9.]+_amd64\\.AppImage$"
+      }
+    }
+  ]
+}

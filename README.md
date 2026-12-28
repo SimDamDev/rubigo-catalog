@@ -18,7 +18,7 @@ Work happens on a private Forgejo instance. This GitHub repository is a push mir
 
 - The application is free/open source: an OSI- or FSF-approved license (SPDX id in `license`)
   and a public source repository (`source_code`).
-- It installs from an official source: Flathub, winget-pkgs, Homebrew, or the project's own
+- It installs from an official source: Flathub, winget-pkgs, the Microsoft Store, Homebrew, or the project's own
   releases. No repackaged binaries.
 - It runs on at least one of Linux, Windows, macOS.
 
@@ -61,7 +61,7 @@ Full definition: [`schema/app.schema.json`](schema/app.schema.json) (JSON Schema
 | kind | fields | notes |
 |---|---|---|
 | `flatpak` | `ref`, `remote` (default `flathub`) | Linux only, installed per-user |
-| `winget` | `package` | Windows only |
+| `winget` | `package` | Windows only; a winget-pkgs id, or a Microsoft Store product id (`9P6B042JNK54`) |
 | `homebrew` | `package`, `cask` (default `true`) | macOS (and Linux for formulae) |
 | `download` | `format`, `url` + `sha256` (pinned file) and/or `github` {`repo`, `asset` regex} | handled by the launcher itself; `scripts/pin.py` fills `url`, `sha256`, `version` |
 

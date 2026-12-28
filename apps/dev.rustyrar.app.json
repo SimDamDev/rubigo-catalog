@@ -1,0 +1,60 @@
+{
+  "$schema": "../schema/app.schema.json",
+  "schema_version": 1,
+  "id": "dev.rustyrar.app",
+  "name": "RustyRAR",
+  "summary": "Open, extract and create archives: ZIP, 7z, RAR, TAR",
+  "description": "RustyRAR opens ZIP, 7z, RAR, TAR, GZ and Zstandard archives, and shows a file without extracting it. It creates ZIP, 7z and TAR archives, with a password for ZIP and 7z if you want one. RAR archives can only be opened, not created.\n\nIt adds its commands to the right-click menu of Windows Explorer, and needs no administrator rights. It is a very young project, started in December 2026, and it is not related to WinRAR.",
+  "developer": "Sujalx77",
+  "license": "MIT",
+  "homepage": "https://sujalx77.github.io/Rustyrar/",
+  "source_code": "https://github.com/Sujalx77/Rustyrar",
+  "icon": "https://raw.githubusercontent.com/Sujalx77/Rustyrar/main/.github/assets/logo.png",
+  "topics": [
+    "utilities"
+  ],
+  "tags": [
+    "archive",
+    "zip",
+    "7z",
+    "rar",
+    "compression"
+  ],
+  "certified": {
+    "level": "pinned",
+    "date": "2026-12-28"
+  },
+  "installers": [
+    {
+      "platform": "windows",
+      "arch": [
+        "x86_64"
+      ],
+      "kind": "download",
+      "format": "installer",
+      "url": "https://github.com/Sujalx77/Rustyrar/releases/download/v0.3.16/RustyRAR-v0.3.16-windows-x64-setup.exe",
+      "sha256": "dc1fbd90588eebaa516a32dc19d66948e63388ecff44bff71a6913817dc12172",
+      "version": "v0.3.16",
+      "github": {
+        "repo": "Sujalx77/Rustyrar",
+        "asset": "^RustyRAR-v[0-9.]+-windows-x64-setup\\.exe$"
+      }
+    },
+    {
+      "platform": "macos",
+      "arch": [
+        "aarch64",
+        "x86_64"
+      ],
+      "kind": "download",
+      "format": "installer",
+      "url": "https://github.com/Sujalx77/Rustyrar/releases/download/v0.3.16/RustyRAR-v0.3.16-macos-universal.dmg",
+      "sha256": "91d9f85cc5a6b82dcae9d49fa1cededa6021cdd40dea47d209dfc5df2b3a9ef8",
+      "version": "v0.3.16",
+      "github": {
+        "repo": "Sujalx77/Rustyrar",
+        "asset": "^RustyRAR-v[0-9.]+-macos-universal\\.dmg$"
+      }
+    }
+  ]
+}

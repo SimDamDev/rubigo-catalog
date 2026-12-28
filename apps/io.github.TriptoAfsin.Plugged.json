@@ -1,0 +1,105 @@
+{
+  "$schema": "../schema/app.schema.json",
+  "schema_version": 1,
+  "id": "io.github.TriptoAfsin.Plugged",
+  "name": "Plugged",
+  "summary": "See what is plugged in, and whether it runs at full speed",
+  "description": "Plugged lists the devices of your computer: USB, PCIe, drives, screens, memory and network. For each one it shows the speed it runs at and the speed it could reach, and says what to check when a link is slow.\n\nIt only reads: it changes no setting and sends nothing. It is a young project, and some speed warnings can be wrong, for example on graphics cards made with 8 lanes. On Windows, Rubigo installs the portable version.",
+  "developer": "Plugged contributors",
+  "license": "AGPL-3.0-or-later",
+  "homepage": "https://plugged.t21.dev",
+  "source_code": "https://github.com/TriptoAfsin/plugged",
+  "icon": "https://raw.githubusercontent.com/TriptoAfsin/plugged/main/packaging/linux/icons/hicolor/256x256/apps/io.github.TriptoAfsin.Plugged.png",
+  "topics": [
+    "utilities"
+  ],
+  "tags": [
+    "usb",
+    "pcie",
+    "hardware",
+    "devices",
+    "speed"
+  ],
+  "certified": {
+    "level": "pinned",
+    "date": "2026-12-28"
+  },
+  "installers": [
+    {
+      "platform": "windows",
+      "arch": [
+        "x86_64"
+      ],
+      "kind": "download",
+      "format": "archive",
+      "url": "https://github.com/TriptoAfsin/plugged/releases/download/v0.9.6/Plugged_0.9.6_x64_portable.zip",
+      "sha256": "6bf5c4719a06505f6620f388d5afdb191d7ea9c2447a0b6a61d70d0fbcbda1b2",
+      "version": "v0.9.6",
+      "github": {
+        "repo": "TriptoAfsin/plugged",
+        "asset": "^Plugged_[0-9.]+_x64_portable\\.zip$"
+      },
+      "exec": "plugged.exe"
+    },
+    {
+      "platform": "linux",
+      "arch": [
+        "x86_64"
+      ],
+      "kind": "download",
+      "format": "appimage",
+      "url": "https://github.com/TriptoAfsin/plugged/releases/download/v0.9.6/Plugged_0.9.6_x86_64.AppImage",
+      "sha256": "af2c9a502991ff5189cad7fcab40637bf4f5c1a709e39315b20ffa6909854cda",
+      "version": "v0.9.6",
+      "github": {
+        "repo": "TriptoAfsin/plugged",
+        "asset": "^Plugged_[0-9.]+_x86_64\\.AppImage$"
+      }
+    },
+    {
+      "platform": "linux",
+      "arch": [
+        "aarch64"
+      ],
+      "kind": "download",
+      "format": "appimage",
+      "url": "https://github.com/TriptoAfsin/plugged/releases/download/v0.9.6/Plugged_0.9.6_aarch64.AppImage",
+      "sha256": "4fde60290306545c8cf92fb4b03a5ac3be83ac20e1ae955cfc94479831f00539",
+      "version": "v0.9.6",
+      "github": {
+        "repo": "TriptoAfsin/plugged",
+        "asset": "^Plugged_[0-9.]+_aarch64\\.AppImage$"
+      }
+    },
+    {
+      "platform": "macos",
+      "arch": [
+        "aarch64"
+      ],
+      "kind": "download",
+      "format": "installer",
+      "url": "https://github.com/TriptoAfsin/plugged/releases/download/v0.9.6/Plugged_0.9.6_aarch64.dmg",
+      "sha256": "b860bdffaa04894cf75c26c031d5eb572a8af38fe5e23aad60fe7471ad891481",
+      "version": "v0.9.6",
+      "github": {
+        "repo": "TriptoAfsin/plugged",
+        "asset": "^Plugged_[0-9.]+_aarch64\\.dmg$"
+      }
+    },
+    {
+      "platform": "macos",
+      "arch": [
+        "x86_64"
+      ],
+      "kind": "download",
+      "format": "installer",
+      "url": "https://github.com/TriptoAfsin/plugged/releases/download/v0.9.6/Plugged_0.9.6_x86_64.dmg",
+      "sha256": "9b7f956c1f33e613c9e857cd55dec4ca15248f5f42928f8da8ea75d1d40a7515",
+      "version": "v0.9.6",
+      "github": {
+        "repo": "TriptoAfsin/plugged",
+        "asset": "^Plugged_[0-9.]+_x86_64\\.dmg$"
+      }
+    }
+  ]
+}

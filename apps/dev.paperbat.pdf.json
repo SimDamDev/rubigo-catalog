@@ -1,0 +1,59 @@
+{
+  "$schema": "../schema/app.schema.json",
+  "schema_version": 1,
+  "id": "dev.paperbat.pdf",
+  "name": "Paperbat",
+  "summary": "Edit, sign, convert and redact PDF files, offline",
+  "description": "Paperbat opens and edits PDF files on your computer, with no account and no upload. It edits text, fills forms, signs, merges and splits, reads scanned pages, removes confidential passages and exports to Word or Markdown.\n\nIt is a very young project, started in December 2026. Its programs are not code-signed, so Windows may warn before the first start.",
+  "developer": "TargetZero1",
+  "license": "MIT",
+  "homepage": "https://github.com/TargetZero1/paperbat",
+  "source_code": "https://github.com/TargetZero1/paperbat",
+  "icon": "https://raw.githubusercontent.com/TargetZero1/paperbat/main/docs/logo.png",
+  "topics": [
+    "office"
+  ],
+  "tags": [
+    "pdf",
+    "sign",
+    "ocr",
+    "forms",
+    "redaction"
+  ],
+  "certified": {
+    "level": "pinned",
+    "date": "2026-12-28"
+  },
+  "installers": [
+    {
+      "platform": "windows",
+      "arch": [
+        "x86_64"
+      ],
+      "kind": "download",
+      "format": "installer",
+      "url": "https://github.com/TargetZero1/paperbat/releases/download/v1.1.6/Paperbat_1.1.6_x64-setup.exe",
+      "sha256": "0a98ac5ea248e473e3e3b778ba5ea3a773063ebacd972511d6f9a60ca5556ee5",
+      "version": "v1.1.6",
+      "github": {
+        "repo": "TargetZero1/paperbat",
+        "asset": "^Paperbat_[0-9.]+_x64-setup\\.exe$"
+      }
+    },
+    {
+      "platform": "linux",
+      "arch": [
+        "x86_64"
+      ],
+      "kind": "download",
+      "format": "appimage",
+      "url": "https://github.com/TargetZero1/paperbat/releases/download/v1.1.6/Paperbat_1.1.6_amd64.AppImage",
+      "sha256": "77821e55c26a5525012a5296c46090cb6b7ee0b3708102d3ec81f9c69ac79d5b",
+      "version": "v1.1.6",
+      "github": {
+        "repo": "TargetZero1/paperbat",
+        "asset": "^Paperbat_[0-9.]+_amd64\\.AppImage$"
+      }
+    }
+  ]
+}
