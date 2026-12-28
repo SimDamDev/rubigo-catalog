@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated": "2026-12-27T22:49:17Z",
+ "generated": "2026-12-28T06:27:43Z",
  "topics": [
   {
    "id": "graphics",
@@ -3218,6 +3218,90 @@
   },
   {
    "schema_version": 1,
+   "id": "dev.paperbat.pdf",
+   "name": "Paperbat",
+   "summary": "Edit, sign, convert and redact PDF files, offline",
+   "description": "Paperbat opens and edits PDF files on your computer, with no account and no upload. It edits text, fills forms, signs, merges and splits, reads scanned pages, removes confidential passages and exports to Word or Markdown.\n\nIt is a very young project, started in December 2026. Its programs are not code-signed, so Windows may warn before the first start.",
+   "developer": "TargetZero1",
+   "license": "MIT",
+   "homepage": "https://github.com/TargetZero1/paperbat",
+   "source_code": "https://github.com/TargetZero1/paperbat",
+   "icon": "https://raw.githubusercontent.com/TargetZero1/paperbat/main/docs/logo.png",
+   "topics": [
+    "office"
+   ],
+   "tags": [
+    "pdf",
+    "sign",
+    "ocr",
+    "forms",
+    "redaction"
+   ],
+   "certified": {
+    "level": "pinned",
+    "date": "2026-12-28"
+   },
+   "installers": [
+    {
+     "platform": "windows",
+     "arch": [
+      "x86_64"
+     ],
+     "kind": "download",
+     "format": "installer",
+     "url": "https://github.com/TargetZero1/paperbat/releases/download/v1.1.6/Paperbat_1.1.6_x64-setup.exe",
+     "sha256": "0a98ac5ea248e473e3e3b778ba5ea3a773063ebacd972511d6f9a60ca5556ee5",
+     "version": "v1.1.6",
+     "github": {
+      "repo": "TargetZero1/paperbat",
+      "asset": "^Paperbat_[0-9.]+_x64-setup\\.exe$"
+     }
+    },
+    {
+     "platform": "linux",
+     "arch": [
+      "x86_64"
+     ],
+     "kind": "download",
+     "format": "appimage",
+     "url": "https://github.com/TargetZero1/paperbat/releases/download/v1.1.6/Paperbat_1.1.6_amd64.AppImage",
+     "sha256": "77821e55c26a5525012a5296c46090cb6b7ee0b3708102d3ec81f9c69ac79d5b",
+     "version": "v1.1.6",
+     "github": {
+      "repo": "TargetZero1/paperbat",
+      "asset": "^Paperbat_[0-9.]+_amd64\\.AppImage$"
+     }
+    }
+   ],
+   "maturity": {
+    "level": "early",
+    "since": "2026-12"
+   },
+   "releases": [
+    {
+     "version": "v1.1.6",
+     "date": "2026-12-27",
+     "notes": "Paperbat v1.1.6 - Settings, Print Current View, Pinned Tools, Windows In-Place Updates, 21 Locales & Engine Fixes\nDownload the latest binaries below and verify them against SHA256SUMS.txt.\nWhat's New\n• In-place updates on Windows: \"Update & Restart\" upgrades the existing install without the setup wizard, keeps your install folder and shortcuts, releases the single-instance lock before launching the installer to prevent relaunch races, then restarts Paperbat and reopens your documents. Custom-folder and MSI installs update with their own package, and updates wait for unsaved documents to be saved.\n• Settings dialog and tray controls: New 4-tab Settings modal (General, Appearance & Home, Viewer & Print, Updates & Privacy) accessible from the gear icon, Menu, tray, and Ctrl+, / Cmd+,. Includes System/Dark/Light theme switching, a live-synced \"Close to system tray\" toggle, an option to hide the tray icon completely, and an unsaved-changes prompt when closing or quitting with dirty tabs.",
+     "truncated": true,
+     "url": "https://github.com/TargetZero1/paperbat/releases/tag/v1.1.6"
+    },
+    {
+     "version": "ocr-models-v1",
+     "date": "2026-12-27",
+     "notes": "Unmodified official PaddlePaddle Apache-2.0 ONNX exports hosted on TargetZero1/paperbat for single-origin SHA-256 verified offline OCR downloads.\nLatest app release remains v1.1.6:\nUpstream pinned sources and SHA-256 digests:\n• PP-OCRv5_mobile_det.onnx (4,826,518 bytes):\nSHA-256: a431985659dc921974177a95adcfbb90fd9e51989a5e04d70d0b75f597b6e61d\n• arabic_PP-OCRv5_mobile_rec.onnx (7,998,947 bytes):\nSHA-256: 799113ebf267fbe742deb99eb36e8d42c9ddc5291ceacf92add41b4d52a59110\n• PP-LCNet_x0_25_textline_ori.onnx (1,019,454 bytes):\nSHA-256: 94a6a0a0425f2b5f08b5df72086f2d72abe40f1d22f6d12d2cd83674f11f2ff3\nLicense: Apache-2.0 (PaddleOCR / PaddlePaddle).",
+     "url": "https://github.com/TargetZero1/paperbat/releases/tag/ocr-models-v1"
+    },
+    {
+     "version": "v1.1.5",
+     "date": "2026-12-26",
+     "notes": "Paperbat v1.1.5 - Offline OCR, PKCS12 Certificate Signing, Image Signatures, Arabic/RTL Extraction, Comments Panel & Packaging\nDownload the latest binaries below and verify them against SHA256SUMS.txt.\nWhat's New\n• Triple-backend 100% offline OCR: Pure-Rust ocrs/rten backend in paperbat-cli (--models, --force, --engine ocrs, keeping the desktop installer compact), plus Tesseract CLI and native Windows OCR with an invisible 3 Tr searchable PDF text layer and encrypted PDF rejection. Available from Desktop UI, CLI (paperbat ocr), and MCP (pdf_ocr).\n• PKCS#12 certificate signing and appearance modes: Sign PDFs with .p12/.pfx digital IDs (RSA, P-256, P-384) or create a self-signed ID, verify RSA/ECDSA signatures, keep earlier signatures valid with incremental updates, lock documents, and choose Full, Signature-only, or Invisible appearance modes.",
+     "truncated": true,
+     "url": "https://github.com/TargetZero1/paperbat/releases/tag/v1.1.5"
+    }
+   ]
+  },
+  {
+   "schema_version": 1,
    "id": "com.getartcraft.PdfCraft",
    "name": "PdfCraft",
    "summary": "PDF reader, editor and workbench",
@@ -3552,6 +3636,135 @@
      "date": "2026-11-29",
      "notes": "Fixed:\n• Fixed UI not scaling properly on secondary displays in some cases\n• Random selection dialog doesn't show correct install status\nNOTE: This update will reset all saved window positions and sizes in Desktop mode.",
      "url": "https://github.com/JosefNemec/Playnite/releases/tag/10.66"
+    }
+   ]
+  },
+  {
+   "schema_version": 1,
+   "id": "io.github.TriptoAfsin.Plugged",
+   "name": "Plugged",
+   "summary": "See what is plugged in, and whether it runs at full speed",
+   "description": "Plugged lists the devices of your computer: USB, PCIe, drives, screens, memory and network. For each one it shows the speed it runs at and the speed it could reach, and says what to check when a link is slow.\n\nIt only reads: it changes no setting and sends nothing. It is a young project, and some speed warnings can be wrong, for example on graphics cards made with 8 lanes. On Windows, Rubigo installs the portable version.",
+   "developer": "Plugged contributors",
+   "license": "AGPL-3.0-or-later",
+   "homepage": "https://plugged.t21.dev",
+   "source_code": "https://github.com/TriptoAfsin/plugged",
+   "icon": "https://raw.githubusercontent.com/TriptoAfsin/plugged/main/packaging/linux/icons/hicolor/256x256/apps/io.github.TriptoAfsin.Plugged.png",
+   "topics": [
+    "utilities"
+   ],
+   "tags": [
+    "usb",
+    "pcie",
+    "hardware",
+    "devices",
+    "speed"
+   ],
+   "certified": {
+    "level": "pinned",
+    "date": "2026-12-28"
+   },
+   "installers": [
+    {
+     "platform": "windows",
+     "arch": [
+      "x86_64"
+     ],
+     "kind": "download",
+     "format": "archive",
+     "url": "https://github.com/TriptoAfsin/plugged/releases/download/v0.9.6/Plugged_0.9.6_x64_portable.zip",
+     "sha256": "6bf5c4719a06505f6620f388d5afdb191d7ea9c2447a0b6a61d70d0fbcbda1b2",
+     "version": "v0.9.6",
+     "github": {
+      "repo": "TriptoAfsin/plugged",
+      "asset": "^Plugged_[0-9.]+_x64_portable\\.zip$"
+     },
+     "exec": "plugged.exe"
+    },
+    {
+     "platform": "linux",
+     "arch": [
+      "x86_64"
+     ],
+     "kind": "download",
+     "format": "appimage",
+     "url": "https://github.com/TriptoAfsin/plugged/releases/download/v0.9.6/Plugged_0.9.6_x86_64.AppImage",
+     "sha256": "af2c9a502991ff5189cad7fcab40637bf4f5c1a709e39315b20ffa6909854cda",
+     "version": "v0.9.6",
+     "github": {
+      "repo": "TriptoAfsin/plugged",
+      "asset": "^Plugged_[0-9.]+_x86_64\\.AppImage$"
+     }
+    },
+    {
+     "platform": "linux",
+     "arch": [
+      "aarch64"
+     ],
+     "kind": "download",
+     "format": "appimage",
+     "url": "https://github.com/TriptoAfsin/plugged/releases/download/v0.9.6/Plugged_0.9.6_aarch64.AppImage",
+     "sha256": "4fde60290306545c8cf92fb4b03a5ac3be83ac20e1ae955cfc94479831f00539",
+     "version": "v0.9.6",
+     "github": {
+      "repo": "TriptoAfsin/plugged",
+      "asset": "^Plugged_[0-9.]+_aarch64\\.AppImage$"
+     }
+    },
+    {
+     "platform": "macos",
+     "arch": [
+      "aarch64"
+     ],
+     "kind": "download",
+     "format": "installer",
+     "url": "https://github.com/TriptoAfsin/plugged/releases/download/v0.9.6/Plugged_0.9.6_aarch64.dmg",
+     "sha256": "b860bdffaa04894cf75c26c031d5eb572a8af38fe5e23aad60fe7471ad891481",
+     "version": "v0.9.6",
+     "github": {
+      "repo": "TriptoAfsin/plugged",
+      "asset": "^Plugged_[0-9.]+_aarch64\\.dmg$"
+     }
+    },
+    {
+     "platform": "macos",
+     "arch": [
+      "x86_64"
+     ],
+     "kind": "download",
+     "format": "installer",
+     "url": "https://github.com/TriptoAfsin/plugged/releases/download/v0.9.6/Plugged_0.9.6_x86_64.dmg",
+     "sha256": "9b7f956c1f33e613c9e857cd55dec4ca15248f5f42928f8da8ea75d1d40a7515",
+     "version": "v0.9.6",
+     "github": {
+      "repo": "TriptoAfsin/plugged",
+      "asset": "^Plugged_[0-9.]+_x86_64\\.dmg$"
+     }
+    }
+   ],
+   "maturity": {
+    "level": "early",
+    "since": "2026-11"
+   },
+   "releases": [
+    {
+     "version": "v0.9.6",
+     "date": "2026-12-27",
+     "notes": "Fixed\n• Graphics cards with 8 PCIe lanes shown as slow (issue #8): an RTX 5060 Ti at its full x8 was said to be capable of x16 and got a slow-link warning, because the card reports its chip's 16 lanes, not the 8 its board connects. Fixed for the RTX 3050, 4060, 4060 Ti, 5050, 5060 and 5060 Ti, and the laptop RTX 3050, 4060 and 5070. Fewer than 8 lanes is still reported.\nUnsigned builds\nThese downloads aren't code-signed yet. Check any download against the SHA-256 checksums at the end of these notes.\nWindows: if SmartScreen says \"Windows protected your PC\", choose More info, then Run anyway.\nmacOS: if the first launch says Plugged \"is damaged\" or \"cannot be verified\", it isn't damaged: macOS says this about any app that isn't notarised. After dragging Plugged to Applications, run this once in Terminal:\nOr on macOS 15 and later, try to open it once, then click Open Anyway in System Settings › Privacy & Security. The Homebrew cask (brew install --cask triptoafsin/tap/plugged) clears the flag for you.",
+     "url": "https://github.com/TriptoAfsin/plugged/releases/tag/v0.9.6"
+    },
+    {
+     "version": "v0.9.5",
+     "date": "2026-12-27",
+     "notes": "Fixed\n• 2.5 Gbps network adapters with \"2.5GbE\" in their name were said to do 5 Gbps, and got a note about a slow link even when running at their full 2.5 Gbps.\n• Windows: gaming mice that also have keyboard interfaces for macro buttons (Razer DeathAdder Essential) were listed as keyboards.\nUnsigned builds\nThese downloads aren't code-signed yet. Check any download against the SHA-256 checksums at the end of these notes.\nWindows: if SmartScreen says \"Windows protected your PC\", choose More info, then Run anyway.\nmacOS: if the first launch says Plugged \"is damaged\" or \"cannot be verified\", it isn't damaged: macOS says this about any app that isn't notarised. After dragging Plugged to Applications, run this once in Terminal:\nOr on macOS 15 and later, try to open it once, then click Open Anyway in System Settings › Privacy & Security. The Homebrew cask (brew install --cask triptoafsin/tap/plugged) clears the flag for you.",
+     "url": "https://github.com/TriptoAfsin/plugged/releases/tag/v0.9.5"
+    },
+    {
+     "version": "v0.9.4",
+     "date": "2026-12-27",
+     "notes": "Changed\n• Copying an issue (issue #3) now has two choices: Copy message copies just the sentence, for a search engine; Copy message and advice adds what to try and the hardware ID, for an AI chat.\nFixed\n• Memory wrongly shown as running below its rated speed on boards whose firmware reports the memory clock in MHz instead of the transfer rate (DDR4-2133 showed as running at 1067 MT/s). Plugged now shows the real speed, and the note about the base speed and memory profiles appears where it applies. Memory that really runs slower is still reported.\n• A long issue's tooltip could cover its right-click menu.\nUnsigned builds\nThese downloads aren't code-signed yet. Check any download against the SHA-256 checksums at the end of these notes.\nWindows: if SmartScreen says \"Windows protected your PC\", choose More info, then Run anyway.\nmacOS: if the first launch says Plugged \"is damaged\" or \"cannot be verified\", it isn't damaged: macOS says this about any app that isn't notarised. After dragging Plugged to Applications, run this once in Terminal:",
+     "truncated": true,
+     "url": "https://github.com/TriptoAfsin/plugged/releases/tag/v0.9.4"
     }
    ]
   },
@@ -3953,6 +4166,153 @@
      "notes": "RustGIS v0.10.0 puts you in charge of the AI Assistant and of the map's text. The chat pane now picks the AI, account and agent model, connects a coding agent with its approvals in view, gives every agent one set of access levels, runs several commands in one call and undoes a reply. Labels keep off other layers' points, lines and fills by an obstacle weight, and long point and polygon labels go on two lines. Layouts gain mosaic sheets with a key map and numbered detail maps, treemaps, rotation for every element, halos and far finer legends, and QGIS print layouts now import with their legends, grids, tables and atlases. Shaded Relief adds presets and coloured light, rasters take a tone curve, points can be drawn as a heat map, and Parquet tables open by web address a range at a time.",
      "truncated": true,
      "url": "https://github.com/opengeos/RustGIS/releases/tag/v0.10.0"
+    }
+   ]
+  },
+  {
+   "schema_version": 1,
+   "id": "dev.rustyrar.app",
+   "name": "RustyRAR",
+   "summary": "Open, extract and create archives: ZIP, 7z, RAR, TAR",
+   "description": "RustyRAR opens ZIP, 7z, RAR, TAR, GZ and Zstandard archives, and shows a file without extracting it. It creates ZIP, 7z and TAR archives, with a password for ZIP and 7z if you want one. RAR archives can only be opened, not created.\n\nIt adds its commands to the right-click menu of Windows Explorer, and needs no administrator rights. It is a very young project, started in December 2026, and it is not related to WinRAR.",
+   "developer": "Sujalx77",
+   "license": "MIT",
+   "homepage": "https://sujalx77.github.io/Rustyrar/",
+   "source_code": "https://github.com/Sujalx77/Rustyrar",
+   "icon": "https://raw.githubusercontent.com/Sujalx77/Rustyrar/main/.github/assets/logo.png",
+   "topics": [
+    "utilities"
+   ],
+   "tags": [
+    "archive",
+    "zip",
+    "7z",
+    "rar",
+    "compression"
+   ],
+   "certified": {
+    "level": "pinned",
+    "date": "2026-12-28"
+   },
+   "installers": [
+    {
+     "platform": "windows",
+     "arch": [
+      "x86_64"
+     ],
+     "kind": "download",
+     "format": "installer",
+     "url": "https://github.com/Sujalx77/Rustyrar/releases/download/v0.3.16/RustyRAR-v0.3.16-windows-x64-setup.exe",
+     "sha256": "dc1fbd90588eebaa516a32dc19d66948e63388ecff44bff71a6913817dc12172",
+     "version": "v0.3.16",
+     "github": {
+      "repo": "Sujalx77/Rustyrar",
+      "asset": "^RustyRAR-v[0-9.]+-windows-x64-setup\\.exe$"
+     }
+    },
+    {
+     "platform": "macos",
+     "arch": [
+      "aarch64",
+      "x86_64"
+     ],
+     "kind": "download",
+     "format": "installer",
+     "url": "https://github.com/Sujalx77/Rustyrar/releases/download/v0.3.16/RustyRAR-v0.3.16-macos-universal.dmg",
+     "sha256": "91d9f85cc5a6b82dcae9d49fa1cededa6021cdd40dea47d209dfc5df2b3a9ef8",
+     "version": "v0.3.16",
+     "github": {
+      "repo": "Sujalx77/Rustyrar",
+      "asset": "^RustyRAR-v[0-9.]+-macos-universal\\.dmg$"
+     }
+    }
+   ],
+   "maturity": {
+    "level": "early",
+    "since": "2026-12"
+   },
+   "releases": [
+    {
+     "version": "v0.3.13",
+     "date": "2026-12-25",
+     "notes": "The updater no longer looks like malware (46)\nThe old update flow was:\n• save the setup file in the Temp folder,\n• start a hidden PowerShell window,\n• run the setup with /S (no window),\n• delete the file and start the app again.\nAntivirus products block that pattern, and Bitdefender did.\nThe new flow is:\n• save the setup file in %LOCALAPPDATA%\\RustyRAR\\updates,\n• compare it with SHA256SUMS.txt from the same release; a file that does not match never runs,\n• start the setup with its normal window, so you see every step.\nEvery release now includes SHA256SUMS.txt. You can check any download with it.\nIf Bitdefender still blocks RustyRAR\nThe binaries are not code-signed yet. That is the main reason for the warnings.\n• Report the file to Bitdefender as a false positive.\n• Add an exclusion for the RustyRAR install folder.\n• Check the file hash against SHA256SUMS.txt.\nSECURITY.md now describes these steps.",
+     "url": "https://github.com/Sujalx77/Rustyrar/releases/tag/v0.3.13"
+    }
+   ]
+  },
+  {
+   "schema_version": 1,
+   "id": "io.github.yashwanthkamireddi.Skykeep",
+   "name": "Skykeep",
+   "summary": "Your iCloud notes, reminders, calendar, files and photos on Windows and Linux",
+   "description": "Skykeep brings Apple Notes, Reminders, Calendar, Contacts, iCloud Drive and Photos to your computer, each in its own window. Everything is kept on your computer, so it also works offline.\n\nIt asks for your Apple Account, and talks to Apple directly. It is an independent project, not made or approved by Apple. On Windows, Rubigo installs the Microsoft Store version, which Microsoft signs.",
+   "developer": "Yashwanth Kamireddi",
+   "license": "GPL-3.0-only",
+   "homepage": "https://github.com/YashwanthKamireddi/Skykeep",
+   "source_code": "https://github.com/YashwanthKamireddi/Skykeep",
+   "icon": "https://raw.githubusercontent.com/YashwanthKamireddi/Skykeep/main/docs/media/icons/logo.png",
+   "topics": [
+    "internet",
+    "office"
+   ],
+   "tags": [
+    "icloud",
+    "apple",
+    "notes",
+    "calendar",
+    "photos"
+   ],
+   "certified": {
+    "level": "pinned",
+    "date": "2026-12-28"
+   },
+   "installers": [
+    {
+     "platform": "windows",
+     "kind": "winget",
+     "package": "9P6B042JNK54"
+    },
+    {
+     "platform": "linux",
+     "arch": [
+      "x86_64"
+     ],
+     "kind": "download",
+     "format": "appimage",
+     "url": "https://github.com/YashwanthKamireddi/Skykeep/releases/download/v0.4.0/Skykeep_0.4.0_amd64.AppImage",
+     "sha256": "cbe8888303f2bb1cd0316a02d1bcd5e0171e2ea6b6ace70d8edb6f010b1f07b9",
+     "version": "v0.4.0",
+     "github": {
+      "repo": "YashwanthKamireddi/Skykeep",
+      "asset": "^Skykeep_[0-9.]+_amd64\\.AppImage$"
+     }
+    }
+   ],
+   "maturity": {
+    "level": "early",
+    "since": "2026-10"
+   },
+   "releases": [
+    {
+     "version": "v0.4.0",
+     "date": "2026-12-26",
+     "notes": "Skykeep: Notes, Reminders, Calendar, Contacts, iCloud Drive and Photos as real apps on Linux, Windows and Android, in sync with your iPhone. Works offline. Free and open source.\nWhat's new\nSkykeep for Android is rebuilt. It has five tabs (Notes, Reminders, Calendar, Photos and Drive) with Search across all of them, and Calendar and Contacts now live inside Skykeep: month, week and day views, events with repeats and alerts, and contact cards edited in place. Notes keep their formatting while you type, with an Aa bar for titles, lists, checklists and styles. Swipe a note or reminder to pin, flag or delete it, with Undo. Photos run oldest at the top as Apple orders them, pinch smoothly between sizes, and open from the photo you tapped and close back into it. Reminders get quick dates, and alerts offer Remind Me in 1 Hour or Tomorrow; the widget comes in three sizes. Drive gets list and icon views, sorting, and uploads that finish in the background. On tablets and open foldables each app shows its list and what you open side by side. iCloud event alerts now ring on the phone.",
+     "truncated": true,
+     "url": "https://github.com/YashwanthKamireddi/Skykeep/releases/tag/v0.4.0"
+    },
+    {
+     "version": "v0.3.0",
+     "date": "2026-12-24",
+     "notes": "Skykeep: Notes, Reminders, Calendar, Contacts, iCloud Drive and Photos as real apps on Linux, Windows and Android, in sync with your iPhone. Works offline. Free and open source.\nWhat's new\nSkykeep has a new look and a calmer layout. Every window now follows one design: neutral greys, the same sidebar and title in every app, blue buttons and selections, and date and time fields that work as on a Mac. Settings is laid out as System Settings, with your account first and each app's own settings together, and in a narrow window it works as Settings on an iPhone. In Calendar a click selects an event, a double click opens it, and changes save as you make them; Reminders' details open in an Info popover; Contacts are edited right on the card; Drive has a toolbar like Finder's.\nOn Android, Skykeep opens without a white flash, has four tabs (Notes, Reminders, Photos and Drive) and Search, keeps each tab where you left it, and puts your account, iCloud's status, Contacts, Calendar and settings on one Account page under your picture.",
+     "truncated": true,
+     "url": "https://github.com/YashwanthKamireddi/Skykeep/releases/tag/v0.3.0"
+    },
+    {
+     "version": "v0.2.1",
+     "date": "2026-12-14",
+     "notes": "Skykeep: Notes, Reminders, Calendar, Contacts, iCloud Drive and Photos as real apps on Linux, Windows and Android, in sync with your iPhone. Works offline. Free and open source.\nWhat's new\nSigning in works for every account again. For some Apple Accounts, Apple refuses the first step of a sign-in with error -900007 and accepts it when it is sent again straight away, which is what iCloud.com does in the browser; Skykeep stopped at the first refusal and said \"Apple sent back something unexpected\" on every try. It now sends it once more, the same way.\nWhen Apple's sign-in answers HTTP 503, Skykeep now says the sign-in service is unavailable, to try again later and to check for an update if it continues, with the step and the version for a report, instead of only asking you to wait. Thanks to trevorswanson for this change.\nAndroid\nDownload Skykeep-android.apk below (Android 10 or newer, 64-bit ARM). Its signing certificate's SHA-256 fingerprint:\nGet Skykeep\n• Windows: Microsoft Store · installer · MSI\n• Linux: Snap Store · .deb (ARM) · .rpm (ARM) · AppImage · Flatpak bundle · Fedora: sudo dnf copr enable yashonfed/skykeep && sudo dnf install skykeep · Arch: yay -S skykeep",
+     "truncated": true,
+     "url": "https://github.com/YashwanthKamireddi/Skykeep/releases/tag/v0.2.1"
     }
    ]
   },
