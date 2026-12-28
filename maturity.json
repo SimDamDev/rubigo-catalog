@@ -95,6 +95,14 @@
   "level": "proven",
   "since": "2018-08"
  },
+ "dev.paperbat.pdf": {
+  "level": "early",
+  "since": "2026-12"
+ },
+ "dev.rustyrar.app": {
+  "level": "early",
+  "since": "2026-12"
+ },
  "dev.senseiissei.caruspex": {
   "level": "early",
   "since": "2026-10"
@@ -106,6 +114,10 @@
  "fr.handbrake.ghb": {
   "level": "proven",
   "since": "2003"
+ },
+ "io.github.TriptoAfsin.Plugged": {
+  "level": "early",
+  "since": "2026-11"
  },
  "io.github.frame_rust.Manager": {
   "level": "early",
@@ -120,6 +132,10 @@
   "since": "2026-11"
  },
  "io.github.ramazankara.nightjar": {
+  "level": "early",
+  "since": "2026-10"
+ },
+ "io.github.yashwanthkamireddi.Skykeep": {
   "level": "early",
   "since": "2026-10"
  },

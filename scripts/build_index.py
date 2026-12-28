@@ -87,6 +87,11 @@ def remote_checks(app):
                 errs.append(f"{where}: flatpak ref {inst['ref']} not on Flathub")
         elif kind == "winget":
             pkg = inst["package"]
+            if re.fullmatch(r"9[0-9A-Z]{11}", pkg):  # a Microsoft Store product: winget installs it by this id
+                ok, _ = http_ok(f"https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/{pkg}")
+                if not ok:
+                    errs.append(f"{where}: {pkg} not in the Microsoft Store")
+                continue
             path = "/".join([pkg[0].lower(), *pkg.split(".")])
             ok, _ = http_ok(f"https://api.github.com/repos/microsoft/winget-pkgs/contents/manifests/{path}")
             if not ok:

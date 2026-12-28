@@ -118,6 +118,8 @@ def offered(app):
             what = "cask" if inst.get("cask", True) else "formula"
             meta = get(f"https://formulae.brew.sh/api/{what}/{inst['package']}.json")
             found.add(meta["version"].split(",")[0] if what == "cask" else meta["versions"]["stable"])
+        elif kind == "winget" and re.fullmatch(r"9[0-9A-Z]{11}", inst["package"]):
+            continue  # Microsoft Store: it gives no version number
         elif kind == "winget" and (not found or os.environ.get("GITHUB_TOKEN")):
             pkg = inst["package"]
             path = "/".join([pkg[0].lower(), *pkg.split(".")])

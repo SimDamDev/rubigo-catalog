@@ -509,6 +509,36 @@
    "url": "https://github.com/VSCodium/vscodium/releases/tag/1.140.06880"
   }
  ],
+ "dev.paperbat.pdf": [
+  {
+   "version": "v1.1.6",
+   "date": "2026-12-27",
+   "notes": "Paperbat v1.1.6 - Settings, Print Current View, Pinned Tools, Windows In-Place Updates, 21 Locales & Engine Fixes\nDownload the latest binaries below and verify them against SHA256SUMS.txt.\nWhat's New\n• In-place updates on Windows: \"Update & Restart\" upgrades the existing install without the setup wizard, keeps your install folder and shortcuts, releases the single-instance lock before launching the installer to prevent relaunch races, then restarts Paperbat and reopens your documents. Custom-folder and MSI installs update with their own package, and updates wait for unsaved documents to be saved.\n• Settings dialog and tray controls: New 4-tab Settings modal (General, Appearance & Home, Viewer & Print, Updates & Privacy) accessible from the gear icon, Menu, tray, and Ctrl+, / Cmd+,. Includes System/Dark/Light theme switching, a live-synced \"Close to system tray\" toggle, an option to hide the tray icon completely, and an unsaved-changes prompt when closing or quitting with dirty tabs.",
+   "truncated": true,
+   "url": "https://github.com/TargetZero1/paperbat/releases/tag/v1.1.6"
+  },
+  {
+   "version": "ocr-models-v1",
+   "date": "2026-12-27",
+   "notes": "Unmodified official PaddlePaddle Apache-2.0 ONNX exports hosted on TargetZero1/paperbat for single-origin SHA-256 verified offline OCR downloads.\nLatest app release remains v1.1.6:\nUpstream pinned sources and SHA-256 digests:\n• PP-OCRv5_mobile_det.onnx (4,826,518 bytes):\nSHA-256: a431985659dc921974177a95adcfbb90fd9e51989a5e04d70d0b75f597b6e61d\n• arabic_PP-OCRv5_mobile_rec.onnx (7,998,947 bytes):\nSHA-256: 799113ebf267fbe742deb99eb36e8d42c9ddc5291ceacf92add41b4d52a59110\n• PP-LCNet_x0_25_textline_ori.onnx (1,019,454 bytes):\nSHA-256: 94a6a0a0425f2b5f08b5df72086f2d72abe40f1d22f6d12d2cd83674f11f2ff3\nLicense: Apache-2.0 (PaddleOCR / PaddlePaddle).",
+   "url": "https://github.com/TargetZero1/paperbat/releases/tag/ocr-models-v1"
+  },
+  {
+   "version": "v1.1.5",
+   "date": "2026-12-26",
+   "notes": "Paperbat v1.1.5 - Offline OCR, PKCS12 Certificate Signing, Image Signatures, Arabic/RTL Extraction, Comments Panel & Packaging\nDownload the latest binaries below and verify them against SHA256SUMS.txt.\nWhat's New\n• Triple-backend 100% offline OCR: Pure-Rust ocrs/rten backend in paperbat-cli (--models, --force, --engine ocrs, keeping the desktop installer compact), plus Tesseract CLI and native Windows OCR with an invisible 3 Tr searchable PDF text layer and encrypted PDF rejection. Available from Desktop UI, CLI (paperbat ocr), and MCP (pdf_ocr).\n• PKCS#12 certificate signing and appearance modes: Sign PDFs with .p12/.pfx digital IDs (RSA, P-256, P-384) or create a self-signed ID, verify RSA/ECDSA signatures, keep earlier signatures valid with incremental updates, lock documents, and choose Full, Signature-only, or Invisible appearance modes.",
+   "truncated": true,
+   "url": "https://github.com/TargetZero1/paperbat/releases/tag/v1.1.5"
+  }
+ ],
+ "dev.rustyrar.app": [
+  {
+   "version": "v0.3.13",
+   "date": "2026-12-25",
+   "notes": "The updater no longer looks like malware (46)\nThe old update flow was:\n• save the setup file in the Temp folder,\n• start a hidden PowerShell window,\n• run the setup with /S (no window),\n• delete the file and start the app again.\nAntivirus products block that pattern, and Bitdefender did.\nThe new flow is:\n• save the setup file in %LOCALAPPDATA%\\RustyRAR\\updates,\n• compare it with SHA256SUMS.txt from the same release; a file that does not match never runs,\n• start the setup with its normal window, so you see every step.\nEvery release now includes SHA256SUMS.txt. You can check any download with it.\nIf Bitdefender still blocks RustyRAR\nThe binaries are not code-signed yet. That is the main reason for the warnings.\n• Report the file to Bitdefender as a false positive.\n• Add an exclusion for the RustyRAR install folder.\n• Check the file hash against SHA256SUMS.txt.\nSECURITY.md now describes these steps.",
+   "url": "https://github.com/Sujalx77/Rustyrar/releases/tag/v0.3.13"
+  }
+ ],
  "dev.senseiissei.caruspex": [
   {
    "version": "v0.34.1",
@@ -570,6 +600,27 @@
    "date": "2026-03-22",
    "notes": "Upgrade Notice\nBefore updating HandBrake, please make sure there are no pending encodes in the queue, and be sure to make a backup of any custom presets and app preferences you have, as they may not be compatible with newer versions.\nWindows users, please make sure to install Microsoft .NET Desktop Runtime version 10.0\nDownload available from Microsoft:\n• For x64 (AMD or Intel CPUs)\n• For Arm64 (Qualcomm or other)\nAudio\n• Fixed a crash that could happen when scanning a PCM track in a DVD-Video or Blu-ray\nThird-party libraries\n• Updated libraries\n• Jansson 2.15.0 (JSON architecture)\n• zlib 1.3.2 (general)\nWindows\n• Removed dependency on having Microsoft .NET 8 Desktop Runtime installed\n• Fixed the file type selection in the save panel\n• Fixed a number of issues that impacted screen reader tools ability to read combo box controls",
    "url": "https://github.com/HandBrake/HandBrake/releases/tag/1.11.1"
+  }
+ ],
+ "io.github.TriptoAfsin.Plugged": [
+  {
+   "version": "v0.9.6",
+   "date": "2026-12-27",
+   "notes": "Fixed\n• Graphics cards with 8 PCIe lanes shown as slow (issue #8): an RTX 5060 Ti at its full x8 was said to be capable of x16 and got a slow-link warning, because the card reports its chip's 16 lanes, not the 8 its board connects. Fixed for the RTX 3050, 4060, 4060 Ti, 5050, 5060 and 5060 Ti, and the laptop RTX 3050, 4060 and 5070. Fewer than 8 lanes is still reported.\nUnsigned builds\nThese downloads aren't code-signed yet. Check any download against the SHA-256 checksums at the end of these notes.\nWindows: if SmartScreen says \"Windows protected your PC\", choose More info, then Run anyway.\nmacOS: if the first launch says Plugged \"is damaged\" or \"cannot be verified\", it isn't damaged: macOS says this about any app that isn't notarised. After dragging Plugged to Applications, run this once in Terminal:\nOr on macOS 15 and later, try to open it once, then click Open Anyway in System Settings › Privacy & Security. The Homebrew cask (brew install --cask triptoafsin/tap/plugged) clears the flag for you.",
+   "url": "https://github.com/TriptoAfsin/plugged/releases/tag/v0.9.6"
+  },
+  {
+   "version": "v0.9.5",
+   "date": "2026-12-27",
+   "notes": "Fixed\n• 2.5 Gbps network adapters with \"2.5GbE\" in their name were said to do 5 Gbps, and got a note about a slow link even when running at their full 2.5 Gbps.\n• Windows: gaming mice that also have keyboard interfaces for macro buttons (Razer DeathAdder Essential) were listed as keyboards.\nUnsigned builds\nThese downloads aren't code-signed yet. Check any download against the SHA-256 checksums at the end of these notes.\nWindows: if SmartScreen says \"Windows protected your PC\", choose More info, then Run anyway.\nmacOS: if the first launch says Plugged \"is damaged\" or \"cannot be verified\", it isn't damaged: macOS says this about any app that isn't notarised. After dragging Plugged to Applications, run this once in Terminal:\nOr on macOS 15 and later, try to open it once, then click Open Anyway in System Settings › Privacy & Security. The Homebrew cask (brew install --cask triptoafsin/tap/plugged) clears the flag for you.",
+   "url": "https://github.com/TriptoAfsin/plugged/releases/tag/v0.9.5"
+  },
+  {
+   "version": "v0.9.4",
+   "date": "2026-12-27",
+   "notes": "Changed\n• Copying an issue (issue #3) now has two choices: Copy message copies just the sentence, for a search engine; Copy message and advice adds what to try and the hardware ID, for an AI chat.\nFixed\n• Memory wrongly shown as running below its rated speed on boards whose firmware reports the memory clock in MHz instead of the transfer rate (DDR4-2133 showed as running at 1067 MT/s). Plugged now shows the real speed, and the note about the base speed and memory profiles appears where it applies. Memory that really runs slower is still reported.\n• A long issue's tooltip could cover its right-click menu.\nUnsigned builds\nThese downloads aren't code-signed yet. Check any download against the SHA-256 checksums at the end of these notes.\nWindows: if SmartScreen says \"Windows protected your PC\", choose More info, then Run anyway.\nmacOS: if the first launch says Plugged \"is damaged\" or \"cannot be verified\", it isn't damaged: macOS says this about any app that isn't notarised. After dragging Plugged to Applications, run this once in Terminal:",
+   "truncated": true,
+   "url": "https://github.com/TriptoAfsin/plugged/releases/tag/v0.9.4"
   }
  ],
  "io.github.frame_rust.Manager": [
@@ -662,6 +713,29 @@
    "notes": "The performance overlay is much smaller, and you choose its size. On Android, Smoothest video repeats fewer pictures on a busy Wi-Fi, and split screen keeps every controller, bitrate and place. For games in the background, update your PC to Rubylight 8.1.2 too.\nWhat's new\n• A game in the background while somebody uses the PC (Rubylight #335): With Rubylight 8.1.2 on the PC and the switch turned on there, your game runs in a Windows session of its own. The PC keeps its screen and its sound for the person in front of it.\n• A smaller overlay, as large as you like: It is much smaller on Windows, Mac and Linux and a little smaller on phones and tablets. Overlay size changes it, and at 100% Overlay opacity nothing of the game shines through. On computers the Control Center is smaller too.\n• Alt+Tab here or on the PC, while you play: Ctrl+Alt+Shift+G, or System keys in the Control Center, switches where Alt+Tab, the Windows key and similar go. The choice holds until you switch again or the stream starts anew. On Android it needs a physical keyboard, and only some Android versions and devices hand these keys to an app.",
    "truncated": true,
    "url": "https://github.com/RamazanKara/nightjar/releases/tag/v8.1.2"
+  }
+ ],
+ "io.github.yashwanthkamireddi.Skykeep": [
+  {
+   "version": "v0.4.0",
+   "date": "2026-12-26",
+   "notes": "Skykeep: Notes, Reminders, Calendar, Contacts, iCloud Drive and Photos as real apps on Linux, Windows and Android, in sync with your iPhone. Works offline. Free and open source.\nWhat's new\nSkykeep for Android is rebuilt. It has five tabs (Notes, Reminders, Calendar, Photos and Drive) with Search across all of them, and Calendar and Contacts now live inside Skykeep: month, week and day views, events with repeats and alerts, and contact cards edited in place. Notes keep their formatting while you type, with an Aa bar for titles, lists, checklists and styles. Swipe a note or reminder to pin, flag or delete it, with Undo. Photos run oldest at the top as Apple orders them, pinch smoothly between sizes, and open from the photo you tapped and close back into it. Reminders get quick dates, and alerts offer Remind Me in 1 Hour or Tomorrow; the widget comes in three sizes. Drive gets list and icon views, sorting, and uploads that finish in the background. On tablets and open foldables each app shows its list and what you open side by side. iCloud event alerts now ring on the phone.",
+   "truncated": true,
+   "url": "https://github.com/YashwanthKamireddi/Skykeep/releases/tag/v0.4.0"
+  },
+  {
+   "version": "v0.3.0",
+   "date": "2026-12-24",
+   "notes": "Skykeep: Notes, Reminders, Calendar, Contacts, iCloud Drive and Photos as real apps on Linux, Windows and Android, in sync with your iPhone. Works offline. Free and open source.\nWhat's new\nSkykeep has a new look and a calmer layout. Every window now follows one design: neutral greys, the same sidebar and title in every app, blue buttons and selections, and date and time fields that work as on a Mac. Settings is laid out as System Settings, with your account first and each app's own settings together, and in a narrow window it works as Settings on an iPhone. In Calendar a click selects an event, a double click opens it, and changes save as you make them; Reminders' details open in an Info popover; Contacts are edited right on the card; Drive has a toolbar like Finder's.\nOn Android, Skykeep opens without a white flash, has four tabs (Notes, Reminders, Photos and Drive) and Search, keeps each tab where you left it, and puts your account, iCloud's status, Contacts, Calendar and settings on one Account page under your picture.",
+   "truncated": true,
+   "url": "https://github.com/YashwanthKamireddi/Skykeep/releases/tag/v0.3.0"
+  },
+  {
+   "version": "v0.2.1",
+   "date": "2026-12-14",
+   "notes": "Skykeep: Notes, Reminders, Calendar, Contacts, iCloud Drive and Photos as real apps on Linux, Windows and Android, in sync with your iPhone. Works offline. Free and open source.\nWhat's new\nSigning in works for every account again. For some Apple Accounts, Apple refuses the first step of a sign-in with error -900007 and accepts it when it is sent again straight away, which is what iCloud.com does in the browser; Skykeep stopped at the first refusal and said \"Apple sent back something unexpected\" on every try. It now sends it once more, the same way.\nWhen Apple's sign-in answers HTTP 503, Skykeep now says the sign-in service is unavailable, to try again later and to check for an update if it continues, with the step and the version for a report, instead of only asking you to wait. Thanks to trevorswanson for this change.\nAndroid\nDownload Skykeep-android.apk below (Android 10 or newer, 64-bit ARM). Its signing certificate's SHA-256 fingerprint:\nGet Skykeep\n• Windows: Microsoft Store · installer · MSI\n• Linux: Snap Store · .deb (ARM) · .rpm (ARM) · AppImage · Flatpak bundle · Fedora: sudo dnf copr enable yashonfed/skykeep && sudo dnf install skykeep · Arch: yay -S skykeep",
+   "truncated": true,
+   "url": "https://github.com/YashwanthKamireddi/Skykeep/releases/tag/v0.2.1"
   }
  ],
  "link.playnite.Playnite": [
