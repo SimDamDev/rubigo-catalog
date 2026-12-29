@@ -27,6 +27,10 @@
   "level": "proven",
   "since": "2016-03"
  },
+ "com.fluxdown.FluxDown": {
+  "level": "early",
+  "since": "2026-07"
+ },
  "com.getartcraft.ArtCraft": {
   "level": "early",
   "since": "2022-03"

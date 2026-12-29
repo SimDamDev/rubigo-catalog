@@ -131,6 +131,28 @@ holds a version installed from here; the others are printed as "unclear", for a 
 The launcher shows the flaws above the description. No flaw listed does not mean an app is safe: the
 libraries inside the apps are not checked.
 
+## Known problems
+
+An app that does not work well on some systems, because of a bug that is not fixed yet, can stay in the
+catalog and say so. Add `problems` to its file:
+
+```json
+"problems": [
+  { "level": "partial", "platform": "windows", "from": "26300.10251",
+    "text": "What the user may see, and what to do.",
+    "url": "https://github.com/owner/repo/issues/1", "date": "2026-12-29" }
+]
+```
+
+- `level`: `partial` when part of the app may not work, `broken` when the app may not work at all or crashes.
+- `from`, `before`: the versions of Windows that have the bug, `before` not included. Both can be left out.
+- `text`: what was tried and what was only read or reported must be clear.
+
+The launcher warns on these systems only, and still installs the app. Rubigo 0.4.0 and older do not show
+the warning: say the same in the `description` of the app while people still use them. A new version of
+the app does not take the warning away: delete the entry by hand once the bug is fixed. A security flaw
+does not go here.
+
 ## Release of Rubigo
 
 `rubigo.json` names the release that installed copies of Rubigo update to. After a release is

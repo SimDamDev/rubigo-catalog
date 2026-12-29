@@ -62,6 +62,33 @@ def builtin_checks(app, fname, topic_ids):
     return errs
 
 
+def problems_checks(app):
+    """`problems` is written by hand, and a wrong version would hide the warning without a word."""
+    errs = []
+    for i, p in enumerate(app.get("problems", [])):
+        where = f"problems[{i}]"
+        if set(p) - {"level", "platform", "from", "before", "text", "url", "date"}:
+            errs.append(f"{where}: bad fields")
+        if p.get("level") not in ("partial", "broken"):
+            errs.append(f"{where}: level must be partial or broken")
+        if p.get("platform") not in {inst.get("platform") for inst in app.get("installers", [])}:
+            errs.append(f"{where}: the app does not install on this platform")
+        bounds = [p[k] for k in ("from", "before") if k in p]
+        if bounds and p.get("platform") != "windows":
+            errs.append(f"{where}: from and before are versions of Windows")
+        if not all(re.fullmatch(r"[0-9]{5}\.[0-9]{1,6}", str(b)) for b in bounds):
+            errs.append(f"{where}: a version of Windows looks like 26300.10251")
+        elif len(bounds) == 2 and [int(n) for n in bounds[0].split(".")] >= [int(n) for n in bounds[1].split(".")]:
+            errs.append(f"{where}: from must come before before")
+        if not 0 < len(p.get("text", "")) <= 400:
+            errs.append(f"{where}: text empty or too long")
+        if not p.get("url", "").startswith("https://"):
+            errs.append(f"{where}: url must be https")
+        if not re.fullmatch(r"\d{4}-\d\d-\d\d", p.get("date", "")):
+            errs.append(f"{where}: bad date")
+    return errs
+
+
 def http_ok(url):
     headers = {"User-Agent": "rubigo-catalog"}
     if url.startswith("https://api.github.com/") and os.environ.get("GITHUB_TOKEN"):
@@ -261,7 +288,7 @@ def main():
     apps, failed = [], False
     for path in sorted((ROOT / "apps").glob("*.json")):
         app = load(path)
-        errs = builtin_checks(app, path.name, topic_ids)
+        errs = builtin_checks(app, path.name, topic_ids) + problems_checks(app)
         if validator:
             errs += [f"{'/'.join(map(str, e.absolute_path))}: {e.message}" for e in validator.iter_errors(app)]
         if args.check_remote and not errs:
