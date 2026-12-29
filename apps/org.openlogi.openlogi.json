@@ -4,7 +4,7 @@
   "id": "org.openlogi.openlogi",
   "name": "OpenLogi",
   "summary": "Set up Logitech mice, keyboards and webcams without Logi Options+",
-  "description": "OpenLogi changes the buttons, the pointer speed and the scroll wheel of Logitech mice, and the settings of Logitech keyboards and webcams. It needs no account and keeps its settings on your computer. Quit Logi Options+ before you start it.\n\nOn some Windows computers, it may not work at all: a bug in a library it uses makes it crash and start again in a loop.\n\nIt is a young project, and its author says that it is not stable yet.\n\nVersion 0.9.0 contains libraries with published security flaws. Whether these flaws can be used against OpenLogi was not checked.",
+  "description": "OpenLogi changes the buttons, the pointer speed and the scroll wheel of Logitech mice, and the settings of Logitech keyboards and webcams. It needs no account and keeps its settings on your computer. Quit Logi Options+ before you start it.\n\nOn some Windows computers, it may not work at all: a bug in a library it uses makes it crash and start again in a loop.\n\nIt is a young project, and its author says that it is not stable yet.\n\nNo published flaw of OpenLogi itself is known in version 0.9.0, but it contains old libraries that have some. Whether these can be used against OpenLogi was not checked.",
   "developer": "AprilNEA",
   "license": "MIT OR Apache-2.0",
   "homepage": "https://openlogi.org",

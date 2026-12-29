@@ -4,7 +4,7 @@
   "id": "com.fluxdown.app",
   "name": "FluxDown",
   "summary": "Download manager for web files, torrents and video streams",
-  "description": "FluxDown downloads files in several parts at once and resumes them after a stop. It handles HTTP, FTP, BitTorrent, eD2K and video streams (HLS, DASH), and an extension for Chrome, Edge and Firefox can send it the downloads of the browser.\n\nOn some Windows computers, it may not work at all: a bug in a library it uses can cut its window off from its download engine.\n\nIt is a young project. Its Windows installer is not signed, so Windows shows a warning. It sends anonymous usage statistics, and shares the speed of the download servers it uses, unless you turn both off in its settings.",
+  "description": "FluxDown downloads files in several parts at once and resumes them after a stop. It handles HTTP, FTP, BitTorrent, eD2K and video streams (HLS, DASH), and an extension for Chrome, Edge and Firefox can send it the downloads of the browser.\n\nOn some Windows computers, it may not work at all: a bug in a library it uses can cut its window off from its download engine.\n\nIt is a young project. Its Windows installer is not signed, so Windows shows a warning. It sends anonymous usage statistics, and shares the speed of the download servers it uses, unless you turn both off in its settings.\n\nNo published flaw of FluxDown itself is known in version 0.6.14, but it contains libraries that have some. Whether these can be used against FluxDown was not checked.",
   "developer": "zerx-lab",
   "license": "AGPL-3.0-only",
   "homepage": "https://fluxdown.com",
