@@ -1,0 +1,29 @@
+{
+  "$schema": "../schema/app.schema.json",
+  "schema_version": 1,
+  "id": "net.winscp.WinSCP",
+  "name": "WinSCP",
+  "summary": "Copy files to and from a server: SFTP, FTP, S3, WebDAV",
+  "description": "WinSCP shows your computer and a server side by side, and copies files between them. It can keep two folders in step, open a remote file in your editor, and run from scripts. It does the same job as FileZilla.",
+  "developer": "Martin Přikryl",
+  "license": "GPL-3.0-or-later",
+  "homepage": "https://winscp.net",
+  "source_code": "https://github.com/winscp/winscp",
+  "topics": [
+    "internet",
+    "utilities"
+  ],
+  "tags": [
+    "sftp",
+    "ftp",
+    "file-transfer",
+    "filezilla"
+  ],
+  "installers": [
+    {
+      "platform": "windows",
+      "kind": "winget",
+      "package": "WinSCP.WinSCP"
+    }
+  ]
+}

@@ -46,6 +46,7 @@ STARTED = {
     "org.zotero.Zotero": "2006",
     "org.mozilla.firefox": "2002",
     "org.wireshark.Wireshark": "1998",
+    "net.winscp.WinSCP": "2000",
     "uk.org.greenend.chiark.sgtatham.putty": "1998",
 }
 

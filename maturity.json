@@ -91,6 +91,10 @@
   "level": "early",
   "since": "2026-10"
  },
+ "com.juandenis.faro": {
+  "level": "early",
+  "since": "2026-05"
+ },
  "com.tailremote.TailRemote": {
   "level": "early",
   "since": "2026-12"
@@ -158,6 +162,10 @@
  "net.rainmeter.Rainmeter": {
   "level": "proven",
   "since": "2012-03"
+ },
+ "net.winscp.WinSCP": {
+  "level": "proven",
+  "since": "2000"
  },
  "org.7-zip.7-Zip": {
   "level": "proven",

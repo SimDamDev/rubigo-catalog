@@ -46,6 +46,7 @@ NVD = {
     "org.mozilla.firefox": "mozilla:firefox",
     "org.qbittorrent.qBittorrent": "qbittorrent:qbittorrent",
     "org.wireshark.Wireshark": "wireshark:wireshark",
+    "net.winscp.WinSCP": "winscp:winscp",
     "uk.org.greenend.chiark.sgtatham.putty": "putty:putty",
     "com.wireguard.windows": "wireguard:wireguard",
     "org.telegram.desktop": "telegram:telegram_desktop",
