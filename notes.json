@@ -785,6 +785,26 @@
    "url": "https://github.com/RamazanKara/nightjar/releases/tag/v8.1.2"
   }
  ],
+ "io.github.tobi.disktree": [
+  {
+   "version": "v1.6.0",
+   "date": "2026-12-28",
+   "notes": "What's Changed\n• perf: compact in-memory tree with CI fixes for macOS and Windows\n• perf(scanner,core): compact in-memory tree storage and single-tree UI (8-12x lower peak RAM, unchanged redb format)\n• fix(scanner): eliminate quadratic hardlink, purge, and ancestor work in redb persistence\n• Account for purgeable APFS space in the disk meter and cache headroom\n• Keep a quick scan from landing before a test can see it\n• A scan that failed says so\n• Right-click opens a directory instead of showing it in its parent\n• Turn the trail into a path field to type or paste where to go",
+   "url": "https://github.com/tobi/disktree/releases/tag/v1.6.0"
+  },
+  {
+   "version": "v0.11.0",
+   "date": "2026-10-04",
+   "notes": "What's Changed\n• Integrate Windows scanning, drive picker and navigation fixes\n• Steam libraries on a second drive show as media, not cache\n• Switching between Size and Files keeps you in the same folder\n• fix(windows): embed icon in executable\n• fix: wire the mouse side buttons to back and forward\n• feat: read a whole NTFS drive from its file table when elevated\n• feat: volume picker dialog and centered alert dialog popups\n• Cancel a scan in progress\n• README: document the AUR packages\n• Fix macOS cmux launches without regressing Unicode arguments\n• macOS: keep command-line launches alive in cmux\n• Fix repeated mount accounting and external SSD deletion guards\n• Count bind mounts and repeated mounts once\n• feat: add saved Power Efficiency scan worker presets (3% faster, 53% less CPU at 8 threads)\n• Flag a marked path whose name is not valid Unicode\n• Show a size that rounds up to 1024 in the next unit\n• Reveal a tile in the file manager on right-click\n• Improves scan speed on macOS, better memory profile everywhere\n• fix(space): exclude foreign-volume marks from free-space projection\n• release 0.11.0",
+   "url": "https://github.com/tobi/disktree/releases/tag/v0.11.0"
+  },
+  {
+   "version": "v0.10.1",
+   "date": "2026-09-25",
+   "notes": "What's Changed\n• gpui-omarchy 0.1.3, and the quarantine fix for macOS downloads\n• release 0.10.1",
+   "url": "https://github.com/tobi/disktree/releases/tag/v0.10.1"
+  }
+ ],
  "io.github.yashwanthkamireddi.Skykeep": [
   {
    "version": "v0.4.0",
