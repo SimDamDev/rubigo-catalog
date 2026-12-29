@@ -99,6 +99,10 @@
   "level": "early",
   "since": "2026-05"
  },
+ "com.rustdesk.RustDesk": {
+  "level": "proven",
+  "since": "2020-09"
+ },
  "com.tailremote.TailRemote": {
   "level": "early",
   "since": "2026-12"
@@ -222,6 +226,10 @@
  "org.mozilla.thunderbird": {
   "level": "proven",
   "since": "2003"
+ },
+ "org.openlogi.openlogi": {
+  "level": "early",
+  "since": "2026-05"
  },
  "org.openstreetmap.josm": {
   "level": "proven",

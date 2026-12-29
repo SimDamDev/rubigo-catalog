@@ -536,6 +536,28 @@
    "url": "https://github.com/jhd3197/Faro/releases/tag/v1.4.33"
   }
  ],
+ "com.rustdesk.RustDesk": [
+  {
+   "version": "1.5.5",
+   "date": "2026-12-08",
+   "notes": "Changelog\nChangelog\nAdded\n• feat: optionally close other connections with the remote desktop window #17447\n• feat(client): add options to hide camera, terminal, and TCP tunneling menu entries on the controller #17442\nChanges\n• revert(clipboard): drop the macOS file-url ownership check #17476\nFixes\n• fix(flutter): let Tab leave the shortcut recorder #17421\n• fix: wait briefly for the peer after rejecting a pending connection #17445\n• fix(flutter): show session names in the CM tab dropdown #17444\n• fix(clipboard): honor file-only mode on Windows #17463\n• fix(windows): authenticate the portable service IPC server before sending its token #17455\n• fix(linux): revoke uinput connections on logind session changes #17483",
+   "url": "https://github.com/rustdesk/rustdesk/releases/tag/1.5.5"
+  },
+  {
+   "version": "1.5.4",
+   "date": "2026-12-05",
+   "notes": "Changelog\nChangelog\nAdded\n• feat: support custom Quit button text in incoming-only clients #16968\n• feat: allow custom clients to hide username and password login #17092\n• Feat: Windows, and an option to skip firewall rules #17107\n• macOS: implement View Camera (remote camera viewing) #17135\n• feat(linux): ship DRM capture in every Linux package behind allow-drm-capture #17089\n• Make the idle API heartbeat interval configurable #17256\n• Add keyboard mode to Display settings #17236\n• feat: add custom client options to hide session toolbar actions and menus #17318\n• Feature: Address book & accessible devices side panels resizable #17153\nChanges\n• refact: Remove outdated selinux helper card #17197\n• Update rustls to 0.23.46 #17371\nFixes\n• fix(macos): use a patched default-net 0.22 to fix a launch panic #16954\n• fix(flutter): show Windows drives when sorting by size or type #16973\n• clipboard: declare file sizes in the Windows file list #16240\n• fix(linux): preserve maximized layout after minimize and restore #16988\n• fix(android): move the log toggle native into ffi.FFI #16993\n• fix(linux): forward horizontal wheel events through uinput #16986",
+   "truncated": true,
+   "url": "https://github.com/rustdesk/rustdesk/releases/tag/1.5.4"
+  },
+  {
+   "version": "1.5.3",
+   "date": "2026-11-09",
+   "notes": "Changelog\nChangelog\nAdded\n• feat: request approval #16784\nChanges\n• Only relay to addresses this peer offered, and bound relay uuids #16858\nFixes\n• fix(macos): turn privacy mode off before locking at session end #16729\n• fix(flutter): keep Windows accept window side panels on the current monitor #16855\n• fix(windows): drop the named-pipe installer handoff that F-Secure blocks #16889\n• fix(port-forward): keep the KCP handle alive and send a close reason #16880\n• fix(linux): serve a greetd Wayland login screen over DRM #16894\n• fix(macos): launch the service daemon directly instead of through sh #16879\n• fix: block sensitive config options in strategy updates #16696\n• fix(windows): continue removal after configuration sync errors #16865\n• fix(drm): stop re-encoding a still screen #16888\n• fix(windows): retry service IPC before terminating the GUI #16913\n• Fix/windows installer directory guard #16908\n• fix(audio): look up the named audio input among input devices only #16906\n• fix(windows): write the clipboard owner marker first #16695\n• fix(server): ignore spaces around IP whitelist entries #16692\n• Fix/windows ipc server auth #16755\n• Fix/windows installer temp junction #16871",
+   "truncated": true,
+   "url": "https://github.com/rustdesk/rustdesk/releases/tag/1.5.3"
+  }
+ ],
  "com.tailremote.TailRemote": [
   {
    "version": "v2.5.1",
@@ -1052,6 +1074,29 @@
    "notes": "Note: The 2.7.11 macOS DMG and AppImage downloads have issues. Please download the 2.7.11-1 builds instead (also below).\nChanges\n• Add image, HTML, Markdown preview, and text editing support to inline attachment viewer [#12085, #12244, #12654]\n• Add database merge confirmation dialog [#10173]\n• Add option to auto-generate a password for new entries [#12593]\n• Add support for group sync in KeeShare [#11593]\n• Add {UUID} placeholder for use in references [#12511]\n• Add “Wait for Enter” search option [#12263]\n• Add keyboard shortcut to “Jump to Group” from search results [#12225]\n• Add predefined search for TOTP entries [#12199]\n• Add confirmation when closing database via ESC key [#11963]\n• Add support for escaping placeholder expressions [#11904]\n• Reduce tab indentation width in notes fields [#11919]\n• Cap default Argon2 parallelism when creating a new database [#11853]\n• Database lock after inactivity now enabled by default and set to 900 seconds [#12689, #12609]\n• Copying TOTP now opens setup dialog if none is configured for entry [#12584]\n• Make double click action configurable [#12322]\n• Remove unused “Last Accessed” from GUI [#12602]",
    "truncated": true,
    "url": "https://github.com/keepassxreboot/keepassxc/releases/tag/2.7.11"
+  }
+ ],
+ "org.openlogi.openlogi": [
+  {
+   "version": "v0.9.0",
+   "date": "2026-11-03",
+   "notes": "Highlights\n• Flow: move between computers. Pair two computers running OpenLogi and the pointer and keyboard follow you across the screen edge, with host switching handled for you. Set it up from the new Flow window: pairing, placing the other computer, per-device channels and removal. Idle Flow connections now stay alive instead of timing out.\n• A reworked Actions Ring. Aim by direction instead of hitting a slot exactly; hold the trigger and release to pick; choose a small, medium or large ring per device; slots now float translucently with tailed labels.\n• Magic Mouse–style momentum scrolling. Optional per-device glide for a free-spinning smoothed wheel, with adjustable distance per notch, glide shape, max speed, length and repeat speed-up.\n• New hardware. Headset sidetone on the G535 and support for the Spotlight receiver 046d:c53e.\n• Accessibility and GUI polish. Visible focus rings, named icon buttons, Escape closes dialogs, Ctrl shortcuts outside macOS, and better contrast throughout.\n• Platform fixes.\n• Linux: debounced mouse buttons and wheel.\n• Windows: wheel direction, vendor report routing, tray icon.\n• macOS: agent watchdog, camera reset.",
+   "truncated": true,
+   "url": "https://github.com/AprilNEA/OpenLogi/releases/tag/v0.9.0"
+  },
+  {
+   "version": "v0.8.20",
+   "date": "2026-11-01",
+   "notes": "What's Changed\n• fix(overlay): keep the macos actions ring from taking key focus\n• fix(windows): mark extended virtual keys with KEYEVENTF_EXTENDEDKEY\n• feat(hid): identify HID++ 1.0 devices behind a Unifying receiver\n• fix(device,agent): drop the linux kernel's echo of a diverted button\n• fix: various fixes and usability improvements\n• fix(device): deliver the click of a gesture source without raw xy\n• fix(hid): name Karabiner-Elements when a granted device open fails\n• fix(gui): fit new windows to the display work area\n• feat: add G502 LIGHTSPEED support (by @RisenID)\n• fix(gui): name Karabiner-Elements in the stalled Input Monitoring note\n• fix(windows): offer to launch openlogi when the msi finishes\n• fix(desktop): refuse shift with a symbol key when recording a shortcut\n• fix(device): keep a direct channel that answers its refresh ping\n• feat(cli): add diag mouse-buttons to read 0x8110 slots\n• fix(hidpp): decode unifying device kinds with the hid++ 1.0 type table\n• fix(device): skip a refused root row in the feature dump\n• feat: MX Creative Keypad support — LCD keys, binding pages, app profiles\n• fix(macos): press shortcut modifiers as keys on the CGEvent fallback",
+   "truncated": true,
+   "url": "https://github.com/AprilNEA/OpenLogi/releases/tag/v0.8.20"
+  },
+  {
+   "version": "v0.8.19",
+   "date": "2026-10-29",
+   "notes": "What's Changed\n• fix(desktop): mark the selected pill with the accent border\n• fix(overlay): keep the Windows Actions Ring from taking the foreground\n• fix(agent): recover mouse capture across Bluetooth and Bolt switches\n• fix(agent): keep the macOS relaunch successor out of the agent's process group\n• fix(macos): keep held modifiers on re-posted media keys\n• fix(cli): read 0x1001 battery voltage in diag battery\n• fix(linux): retry Hyprland desktop switches with the Lua dispatcher\n• fix(linux): stabilize actions ring placement during GNOME animations\n• fix(desktop): replace a sub-floor smartshift threshold before saving it\n• fix(hook): follow WM_CLASS rewrites on the focused X11 window\n• perf(hook): read the power epoch only while a callback is entered\n• fix(linux): require read/write access to /dev/uinput in the input access probe\n• fix(agent): apply the macOS menu-bar toggle without a restart\n• feat(core): accept Insert and keycap abbreviations in shortcuts\n• fix(gui): size the camera preview with the interface scale\n• fix(gui): restore native keyboard controls when clearing bindings\n• fix(cli): request Input Monitoring before direct fixture capture",
+   "truncated": true,
+   "url": "https://github.com/AprilNEA/OpenLogi/releases/tag/v0.8.19"
   }
  ],
  "org.prismlauncher.PrismLauncher": [

@@ -1,0 +1,69 @@
+{
+  "$schema": "../schema/app.schema.json",
+  "schema_version": 1,
+  "id": "org.openlogi.openlogi",
+  "name": "OpenLogi",
+  "summary": "Set up Logitech mice, keyboards and webcams without Logi Options+",
+  "description": "OpenLogi changes the buttons, the pointer speed and the scroll wheel of Logitech mice, and the settings of Logitech keyboards and webcams. It needs no account and keeps its settings on your computer. Quit Logi Options+ before you start it.\n\nOn some Windows computers, it may not work at all: a bug in a library it uses makes it crash and start again in a loop.\n\nIt is a young project, and its author says that it is not stable yet.\n\nVersion 0.9.0 contains libraries with published security flaws. Whether these flaws can be used against OpenLogi was not checked.",
+  "developer": "AprilNEA",
+  "license": "MIT OR Apache-2.0",
+  "homepage": "https://openlogi.org",
+  "source_code": "https://github.com/AprilNEA/OpenLogi",
+  "icon": "https://assets.openlogi.org/brand/openlogi-icon.png",
+  "topics": [
+    "utilities"
+  ],
+  "tags": [
+    "logitech",
+    "mouse",
+    "keyboard",
+    "webcam",
+    "logi-options",
+    "remap"
+  ],
+  "problems": [
+    {
+      "level": "broken",
+      "platform": "windows",
+      "text": "On some Windows computers, the part of OpenLogi that talks to your devices crashes and starts again in a loop. The cause is a bug in a library it uses (mio). This was reported by a user of OpenLogi 0.9.0, not tried here. If it happens, remove it and wait for a fixed version.",
+      "url": "https://github.com/AprilNEA/OpenLogi/issues/2863",
+      "date": "2026-12-29"
+    }
+  ],
+  "certified": {
+    "level": "pinned",
+    "date": "2026-12-29"
+  },
+  "installers": [
+    {
+      "platform": "windows",
+      "arch": [
+        "x86_64"
+      ],
+      "kind": "download",
+      "format": "installer",
+      "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.0/OpenLogi-v0.9.0-windows-x86_64.msi",
+      "sha256": "f6ac399e7ab2935866f09dab16258a4a519ca32678d8e1b48ab8a259d6e366e8",
+      "version": "v0.9.0",
+      "github": {
+        "repo": "AprilNEA/OpenLogi",
+        "asset": "^OpenLogi-v[0-9.]+-windows-x86_64\\.msi$"
+      }
+    },
+    {
+      "platform": "windows",
+      "arch": [
+        "aarch64"
+      ],
+      "kind": "download",
+      "format": "installer",
+      "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.0/OpenLogi-v0.9.0-windows-arm64.msi",
+      "sha256": "3327a187e95e604c7eecec46513755b65dda453479551eeacd12e1998bfbd9cd",
+      "version": "v0.9.0",
+      "github": {
+        "repo": "AprilNEA/OpenLogi",
+        "asset": "^OpenLogi-v[0-9.]+-windows-arm64\\.msi$"
+      }
+    }
+  ]
+}

@@ -31,6 +31,7 @@ SEVERITIES = ["critical", "high", "medium", "low"]
 KEEP = 20
 # app id -> CPE vendor:product
 NVD = {
+    "com.rustdesk.RustDesk": "rustdesk:rustdesk",
     "org.blender.Blender": "blender:blender",
     "org.gimp.GIMP": "gimp:gimp",
     "org.inkscape.Inkscape": "inkscape:inkscape",

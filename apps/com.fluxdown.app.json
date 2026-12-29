@@ -4,7 +4,7 @@
   "id": "com.fluxdown.app",
   "name": "FluxDown",
   "summary": "Download manager for web files, torrents and video streams",
-  "description": "FluxDown downloads files in several parts at once and resumes them after a stop. It handles HTTP, FTP, BitTorrent, eD2K and video streams (HLS, DASH), and an extension for Chrome, Edge and Firefox can send it the downloads of the browser.\n\nOn some computers with Windows 11 build 26300.10251 or later, it may not work at all: a bug in a library it uses can cut its window off from its download engine.\n\nIt is a young project. Its Windows installer is not signed, so Windows shows a warning. It sends anonymous usage statistics, and shares the speed of the download servers it uses, unless you turn both off in its settings.",
+  "description": "FluxDown downloads files in several parts at once and resumes them after a stop. It handles HTTP, FTP, BitTorrent, eD2K and video streams (HLS, DASH), and an extension for Chrome, Edge and Firefox can send it the downloads of the browser.\n\nOn some Windows computers, it may not work at all: a bug in a library it uses can cut its window off from its download engine.\n\nIt is a young project. Its Windows installer is not signed, so Windows shows a warning. It sends anonymous usage statistics, and shares the speed of the download servers it uses, unless you turn both off in its settings.",
   "developer": "zerx-lab",
   "license": "AGPL-3.0-only",
   "homepage": "https://fluxdown.com",
@@ -26,8 +26,7 @@
     {
       "level": "broken",
       "platform": "windows",
-      "from": "26300.10251",
-      "text": "On some computers with this version of Windows, FluxDown may open but never reach its download engine. The cause is a bug in a library it uses (mio). This comes from reading its code and from reports on other apps: FluxDown itself was not tried. If it stays disconnected, remove it and wait for a fixed version.",
+      "text": "On some Windows computers, FluxDown may open but never reach its download engine. The cause is a bug in a library it uses (mio). This comes from reading its code and from reports on other apps: FluxDown itself was not tried. If it stays disconnected, remove it and wait for a fixed version.",
       "url": "https://github.com/tokio-rs/mio/issues/2055",
       "date": "2026-12-29"
     }
