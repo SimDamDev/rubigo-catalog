@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated": "2026-12-29T05:50:42Z",
+ "generated": "2026-12-29T06:19:22Z",
  "topics": [
   {
    "id": "graphics",
@@ -587,6 +587,72 @@
   },
   {
    "schema_version": 1,
+   "id": "io.balena.etcher",
+   "name": "balenaEtcher",
+   "summary": "Write system images to USB sticks and SD cards",
+   "description": "Etcher writes an image to a USB stick or an SD card, then reads it back to check it. It hides the system disks by default. Everything on the chosen stick is erased.",
+   "developer": "Balena",
+   "license": "Apache-2.0",
+   "homepage": "https://etcher.balena.io",
+   "source_code": "https://github.com/balena-io/etcher",
+   "icon": "https://raw.githubusercontent.com/balena-io/etcher/master/assets/icon.png",
+   "topics": [
+    "utilities"
+   ],
+   "tags": [
+    "usb",
+    "sd-card",
+    "image",
+    "iso"
+   ],
+   "certified": {
+    "level": "pinned",
+    "date": "2026-12-29"
+   },
+   "installers": [
+    {
+     "platform": "windows",
+     "arch": [
+      "x86_64"
+     ],
+     "kind": "download",
+     "format": "installer",
+     "url": "https://github.com/balena-io/etcher/releases/download/v2.1.12/Etcher-2.1.12.Setup.exe",
+     "sha256": "6d05593b1b08ae886ff85c4bb70db494d7c628538b18aecd54a436fcb19c078e",
+     "version": "v2.1.12",
+     "github": {
+      "repo": "balena-io/etcher",
+      "asset": "^Etcher-[0-9.]+\\.Setup\\.exe$"
+     }
+    }
+   ],
+   "maturity": {
+    "level": "proven",
+    "since": "2015-10"
+   },
+   "releases": [
+    {
+     "version": "v2.1.12",
+     "date": "2026-12-07",
+     "notes": "Following the rebrand of Balena, this is the rebrand of Etcher.\nIt's back to it's original name, and has a new skin; but besides that, it's the same Etcher we know and love.\nae3b7aff (naming, 2026-12-02)\n906befdd (styling, 2026-12-02)\n24270071 (font, 2026-12-02)\n5ac94f57 (styling, 2026-12-03)\n357e75a8 (styling adjustments, 2026-12-03)\nc56672fd (patch fix naming, 2026-12-03)\n488bbe94 (dmg background, 2026-12-03)\n0fba0e0f (icons, 2026-12-03)\nef389d7e (patch fix naming for linux, 2026-12-04)\nc112b7bd (fix flash another button, 2026-12-07)\n124b6401 (Merge pull request #4696 from balena-io/reskin, 2026-12-07)\n2eaed08b (v2.1.11, 2026-12-07)\nd6b6014d (patch: reskin following new bran, 2026-12-07)",
+     "url": "https://github.com/balena-io/etcher/releases/tag/v2.1.12"
+    },
+    {
+     "version": "v2.1.9",
+     "date": "2026-10-22",
+     "notes": "d78b091e (patch: Update Electron to 44.9.1 and etcher-util to Node.js 24, 2026-10-22)\nbc583991 (patch: Build native addons with upstream node-gyp on Windows, 2026-10-22)\n65b08091 (patch: Move Intel macOS CI to macos-26-large, 2026-10-22)\n84bb0506 (Test Linux on a 32-core GitHub-hosted larger runner, 2026-10-22)\ncdff2a0c (patch: Build etcher-util on Node.js 24.22.1 for the eMudhra CA fix, 2026-10-22)\n20c3024e (patch: Check etcher-util starts on Linux CI, 2026-10-22)",
+     "url": "https://github.com/balena-io/etcher/releases/tag/v2.1.9"
+    },
+    {
+     "version": "v2.1.8",
+     "date": "2026-10-19",
+     "notes": "80d23f64 (patch: Restore entitlements needed by etcher-util on macOS, 2026-10-07)\n2fe1c06b (patch: Harden etcher-util startup on macOS, 2026-10-14)",
+     "url": "https://github.com/balena-io/etcher/releases/tag/v2.1.8"
+    }
+   ]
+  },
+  {
+   "schema_version": 1,
    "id": "io.github.krisgfx9.BatteryHub",
    "name": "BatteryHub",
    "summary": "Battery levels of your wireless devices on the Windows taskbar",
@@ -654,6 +720,71 @@
      "notes": "New devices\n59+ new devices and receivers, among them the Logitech G PRO X 2 LIGHTSPEED, G522 and ASTRO A20 X, Razer Kraken V3 Pro, Sony PULSE 3D and WF-C510, JBL Quantum 910, Thunderobot ML903, ROCCAT Kone XP Air, SteelSeries Prime Mini, Glorious Model I 2, CHERRY MX-LP 2.1, MCHOSE G98 V2, AULA F99 MAX, 8BitDo Retro 87 and Ultimate 3 for Xbox, GameSir Nova Vision / T3XS / Cyclone 3 / N3S, Moto Buds and many more.\nNew features\n• Left-click a device to open its battery history, with a button back to the dashboard\n• Default battery alert level for all devices (now 20 %), and \"Clear all battery history\"\n• Tidier menu: one \"Battery style\" choice, \"Position on the taskbar\" and \"Warn when...\" groups; the menu stays open while you tick options\n• App volumes mixer, keyboard shortcuts (mute, deafen, switch output or input device)\n• Headset controls through HeadsetControl (opt-in) and disconnect of idle Bluetooth controllers (opt-in)\n• \"Pause while the PC is idle\" polling option, so the screen can turn off\n• Brand colours in every style, each earbud and the case drawn with its own icon on the taskbar\n• Hover card shows time since the last charge and awake time",
      "truncated": true,
      "url": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor/releases/tag/v1.1.3"
+    }
+   ]
+  },
+  {
+   "schema_version": 1,
+   "id": "com.bcuninstaller.BCUninstaller",
+   "name": "BCUninstaller",
+   "summary": "Uninstall many programs at once, and what they leave behind",
+   "description": "Bulk Crap Uninstaller lists the programs of your computer, removes several in one go, and looks for leftover files and registry keys. Read the list of leftovers before you confirm: it can hold things you want to keep.",
+   "developer": "Marcin Szeniak",
+   "license": "Apache-2.0",
+   "homepage": "https://www.bcuninstaller.com",
+   "source_code": "https://github.com/Klocman/Bulk-Crap-Uninstaller",
+   "topics": [
+    "utilities"
+   ],
+   "tags": [
+    "uninstall",
+    "cleanup"
+   ],
+   "certified": {
+    "level": "pinned",
+    "date": "2026-12-29"
+   },
+   "installers": [
+    {
+     "platform": "windows",
+     "arch": [
+      "x86_64"
+     ],
+     "kind": "download",
+     "format": "installer",
+     "url": "https://github.com/BCUninstaller/Bulk-Crap-Uninstaller/releases/download/v6.3/BCUninstaller_6.3.0_setup.exe",
+     "sha256": "d89c81f4dd029b4862fc6261262a4a9851a6948827af3e55d54e9a8c53b13d88",
+     "version": "v6.3",
+     "github": {
+      "repo": "Klocman/Bulk-Crap-Uninstaller",
+      "asset": "^BCUninstaller_[0-9.]+_setup\\.exe$"
+     }
+    }
+   ],
+   "maturity": {
+    "level": "proven",
+    "since": "2016-08"
+   },
+   "releases": [
+    {
+     "version": "v6.3",
+     "date": "2026-09-07",
+     "notes": "Features\n• Add Custom Notes feature for uninstaller entries\n• Add JSON output format to BCU-console list and export\n• Add dry-run mode to BCU-console uninstall command\n• (Portable ver) Add Windows ARM64 support to launcher and publish script\nFixes\n• Clarify uninstall progress - leftover scan next step\n• Fix BCU-console hanging on Console.ReadKey() after showing help\n• Uninstall: Execute the Confirmed Directory Entry\n• Do not offer to send access denied error during junk backup creation\n• Show a better error message for missing or blocked BCU files and do not offer to send\n• Catch OverflowException in HandleDestroy\n• Add additional error checking to NSIS quiet uninstall\nTranslations\n• Arabic language translation file update\n• Updated Simplified Chinese translations\n• Add Ukrainian language support\n• Update Ukrainian localization\n• Add Korean translation\n• Add Greek translation\nOther\n• Install the setup-selected language even when Extra Languages is deselected\n• Installer: verify current .NET runtime bootstrap\n• Fixed and cleaned up tests\n• Updated MSTest dependencies\n• ci.yaml - force windows-2022",
+     "url": "https://github.com/BCUninstaller/Bulk-Crap-Uninstaller/releases/tag/v6.3"
+    },
+    {
+     "version": "v6.2",
+     "date": "2026-06-09",
+     "notes": "Features\n• Add invalid-uninstaller view preset\n• Add certificate and integrity columns to app list\n• Improve Scoop custom path detection\nFixes\n• Improve uninstall list load error handling\n• Fix tweak visibility filtering\n• Fix orphaned-only view preset\n• Stabilize icon handle ownership\n• Fix: Use Directory.GetLastWriteTime for install date fallback\n• Do not offer to send \"no way to uninstall\" error messages\n• Ignore ERROR_BAD_CONFIGURATION when listing MSI components\n• Eat InvalidOperationException coming from ListViewGroupAccessibleObject\n• Harden BCU console export and size detection - Fix BCU-console export failures\n• Harden registry factory parsing\n• Guard startup uninstall list loading\n• Clean generated files on uninstall\nTranslations\n• Updated Hungarian translation\n• Updated Vietnamese translations\n• Fix : Swedish translation causes UI overflow in some windows\nOther\n• Fix publish script after v6.1\n• Updated the localization pack\nRepository\n• Moved the repository under a new BCUninstaller organization (old links still work)\n• Added two maintainers: @hazeliscoding and @One-Simon\n• Added PR merge rules (require up-to-date approval and CI to pass)",
+     "truncated": true,
+     "url": "https://github.com/BCUninstaller/Bulk-Crap-Uninstaller/releases/tag/v6.2"
+    },
+    {
+     "version": "v6.1",
+     "date": "2026-03-06",
+     "notes": "Mainly a bugfix release. Check v6.0 release notes for more info.\nThe v6.1.0.1 binaries contain a hotfix for\nFeatures\n• Added detecting of all installed files for Msiexec uninstallers\n• Installation locations are now detected for more applications with Msiexec uninstallers - thanks to this there's less duplicate \"orphaned\" entries\n• There's more executables listed in the Run menu, including ones outside of the install directory\n• May impact startup time by at most a few seconds\n• Not used for junk detection yet\n• Added a proper ResultWin32 enum with (almost) all Windows error codes and better error message handling\n• Some errors will have much better error messages now.\n• Added special error handling for crashes caused by outdated Win7 (now shows a messagebox with explanation)\nFixes\n• Fixed wrong settings filename (v6.0 regression) - settings are no longer lost when upgrading from v5.9 and older\n• Fixed broken \"is-installed\" detection (v6.0 regression) - BCU no longer acts like a portable version when installed\n• Fixed bug reports having wrong version numbers (6.0 regression)\n• Fixed UninstallFromDirectory crashing on some directories",
+     "truncated": true,
+     "url": "https://github.com/BCUninstaller/Bulk-Crap-Uninstaller/releases/tag/v6.1"
     }
    ]
   },
@@ -1897,6 +2028,48 @@
      "url": "https://github.com/storytold/filmcraft/releases/tag/v0.20.1"
     }
    ]
+  },
+  {
+   "schema_version": 1,
+   "id": "org.mozilla.firefox",
+   "name": "Firefox",
+   "summary": "Web browser made by a non-profit foundation",
+   "description": "Firefox opens websites, blocks many trackers by default, and has a large choice of add-ons. It has its own engine, unlike most other browsers, which use the one of Chrome.",
+   "developer": "Mozilla",
+   "license": "MPL-2.0",
+   "homepage": "https://www.firefox.com/",
+   "source_code": "https://github.com/mozilla-firefox/firefox",
+   "topics": [
+    "internet"
+   ],
+   "tags": [
+    "browser",
+    "web",
+    "privacy"
+   ],
+   "installers": [
+    {
+     "platform": "linux",
+     "kind": "flatpak",
+     "ref": "org.mozilla.firefox"
+    },
+    {
+     "platform": "windows",
+     "kind": "winget",
+     "package": "Mozilla.Firefox"
+    },
+    {
+     "platform": "macos",
+     "kind": "homebrew",
+     "package": "firefox",
+     "cask": true
+    }
+   ],
+   "icon": "https://dl.flathub.org/media/icons/128x128/org.mozilla.firefox.png",
+   "maturity": {
+    "level": "proven",
+    "since": "2002"
+   }
   },
   {
    "schema_version": 1,
@@ -3881,6 +4054,123 @@
   },
   {
    "schema_version": 1,
+   "id": "uk.org.greenend.chiark.sgtatham.putty",
+   "name": "PuTTY",
+   "summary": "Connect to other computers over SSH or a serial port",
+   "description": "PuTTY is a small terminal for SSH, Telnet and serial connections. It keeps your sessions, and comes with tools to copy files and to create and hold SSH keys.",
+   "developer": "Simon Tatham",
+   "license": "MIT",
+   "homepage": "https://www.chiark.greenend.org.uk/~sgtatham/putty/",
+   "source_code": "https://git.tartarus.org/?p=simon/putty.git",
+   "topics": [
+    "internet",
+    "development"
+   ],
+   "tags": [
+    "ssh",
+    "terminal",
+    "serial",
+    "telnet"
+   ],
+   "installers": [
+    {
+     "platform": "windows",
+     "kind": "winget",
+     "package": "PuTTY.PuTTY"
+    },
+    {
+     "platform": "macos",
+     "kind": "homebrew",
+     "package": "putty",
+     "cask": false
+    }
+   ],
+   "maturity": {
+    "level": "proven",
+    "since": "1998"
+   }
+  },
+  {
+   "schema_version": 1,
+   "id": "org.qbittorrent.qBittorrent",
+   "name": "qBittorrent",
+   "summary": "Download and share files over BitTorrent",
+   "description": "qBittorrent downloads and shares torrents, without ads. It has a search engine, RSS feeds with rules, a download order you choose, and a web page to control it from another device.",
+   "developer": "The qBittorrent project",
+   "license": "GPL-3.0-or-later",
+   "homepage": "https://www.qbittorrent.org",
+   "source_code": "https://github.com/qbittorrent/qBittorrent",
+   "topics": [
+    "internet"
+   ],
+   "tags": [
+    "torrent",
+    "bittorrent",
+    "download"
+   ],
+   "certified": {
+    "level": "pinned",
+    "date": "2026-12-29"
+   },
+   "installers": [
+    {
+     "platform": "windows",
+     "arch": [
+      "x86_64"
+     ],
+     "kind": "download",
+     "format": "installer",
+     "url": "https://github.com/qbittorrent/qBittorrent/releases/download/release-5.3.2/qbittorrent_5.3.2_x64_setup.exe",
+     "sha256": "be11da32eeaedba833c0c05a01f763f0528c41afd020addfdf0f5c9b8d2f0984",
+     "version": "release-5.3.2",
+     "github": {
+      "repo": "qbittorrent/qBittorrent",
+      "asset": "^qbittorrent_[0-9.]+_x64_setup\\.exe$"
+     }
+    },
+    {
+     "platform": "linux",
+     "kind": "flatpak",
+     "ref": "org.qbittorrent.qBittorrent"
+    },
+    {
+     "platform": "macos",
+     "kind": "homebrew",
+     "package": "qbittorrent",
+     "cask": true
+    }
+   ],
+   "icon": "https://dl.flathub.org/media/org/qbittorrent/qBittorrent/3ed08a7471574dfd108de8792736f4c9/icons/128x128/org.qbittorrent.qBittorrent.png",
+   "maturity": {
+    "level": "proven",
+    "since": "2012-02"
+   },
+   "releases": [
+    {
+     "version": "release-5.3.2",
+     "date": "2026-12-24",
+     "notes": "• BUGFIX: Correctly update item-by-path mapping on folder renamed (glassez) #25135\n• BUGFIX: Ignore invalid port mapping handles (jsavyasachi) #25260\n• BUGFIX: Suppress the misleading Qt translation warning for English (pederbe) #25453\n• BUGFIX: Fix crash when exiting after downloads complete (droplet-gag-saint) #25459\n• BUGFIX: Query torrent and files progress with the same granularity (glassez) #25474\n• BUGFIX: Avoid separate event loop in RaisedMessageBox static methods (glassez) #25547\n• BUGFIX: Fix crash when merging trackers to removed torrent (savef) #25556\n• WEBUI: Open Transfers if the saved tab is hidden (ThanhNguyxn07) #25559\n• WEBUI: Don't expire connections mid-request (zichen0116) #25563\n• PLUGINS: Expose TorrentOperatingMode to Lua (glassez) #25418\n• PLUGINS: Make ShareLimitsMode fields writable by Lua plugins (glassez) #25419\n• PLUGINS: Fix Lua functions cannot be called with some argument types (glassez) #25430\n• PLUGINS: Expose Tag to Lua (glassez) #25431\n• WINDOWS: NSIS: Revise \"start qBittorrent on Windows startup\" (Chocobo1) #25342\n• WINDOWS: NSIS: Prevent finish page re-entrancy hang (matheusmonteiro15) #25584",
+     "truncated": true,
+     "url": "https://github.com/qbittorrent/qBittorrent/releases/tag/release-5.3.2"
+    },
+    {
+     "version": "release-5.3.1",
+     "date": "2026-11-24",
+     "notes": "• BUGFIX: Don't try to obtain pieces info when no metadata is available (glassez) #25070\n• BUGFIX: Add mnemonic for Plugins menu item (vafada) #25111\n• BUGFIX: Preserve encoded plus signs in HTTP queries (zepx) #25114\n• BUGFIX: Treat a lockfile that names our own PID as stale (ghz-max) #25128\n• BUGFIX: Correctly update item-by-path mapping on folder renamed (glassez) #25135\n• BUGFIX: Fix unexpected drop behavior when dragging from Firefox on Windows (Chocobo1) #25140\n• BUGFIX: Use system theme fallback icon for Open Destination Folder button (FTA7700) #25153\n• BUGFIX: Fix content layout isn't applied on deduplicated filenames (glassez) #25183\n• BUGFIX: Save search session after restoring it (droplet-gag-saint) #25196\n• BUGFIX: Allow renaming files with invalid names (droplet-gag-saint) #25197\n• BUGFIX: Ensure that recently queued jobs are performed before shutdown (glassez) #25215\n• BUGFIX: Adopt \"producer-consumer\" pattern in file-based resume data storage (glassez) #25217\n• BUGFIX: Fix WebTorrent trackers are rejected from magnet links (glassez) #25259\n• BUGFIX: Fix performance statistics time units (Chocobo1) #25277",
+     "truncated": true,
+     "url": "https://github.com/qbittorrent/qBittorrent/releases/tag/release-5.3.1"
+    },
+    {
+     "version": "release-5.3.0",
+     "date": "2026-10-20",
+     "notes": "• FEATURE: Add an option to match all share limits (glassez) #24043\n• FEATURE: Put Email examples in placeholder text (Chocobo1) #23949\n• FEATURE: Add support for widely used image types in HTTP server (Chocobo1) #23886\n• FEATURE: Allow to filter torrent list by infohash (stalkerok) #23829\n• FEATURE: Add \"Copy path\" in Content tab (vafada) #23973\n• FEATURE: Don't overwrite config file when it has no write permission (Chocobo1) #23817\n• FEATURE: Allow banning IP range (KagurazakaNyaa) #23157\n• FEATURE: Enhance filename validation (cocopaw) #23386\n• FEATURE: Allow monochrome tray icon to follow color mode (glassez) #24083\n• FEATURE: Add \"Queued tracker announces\" session metric (Chocobo1) #24084\n• FEATURE: Improve \"Deletion confirmation\" dialog (glassez) #24117\n• FEATURE: Add scroll bars to Statistics dialog (Chocobo1) #24122\n• FEATURE: Decide system tray icon color based on Windows color scheme (glassez) #24127\n• FEATURE: Create a group for status bar related settings (Chocobo1) #24150\n• FEATURE: Add 'request latency' metric to Statistics dialog (Chocobo1) #24152\n• FEATURE: Add \"Contribution\" column to Peers list (aaron-kruse) #23989",
+     "truncated": true,
+     "url": "https://github.com/qbittorrent/qBittorrent/releases/tag/release-5.3.0"
+    }
+   ]
+  },
+  {
+   "schema_version": 1,
    "id": "org.qgis.qgis",
    "name": "QGIS",
    "summary": "Create, edit, analyse and publish geospatial information",
@@ -3922,6 +4212,70 @@
     "level": "proven",
     "since": "2002"
    }
+  },
+  {
+   "schema_version": 1,
+   "id": "net.rainmeter.Rainmeter",
+   "name": "Rainmeter",
+   "summary": "Put clocks, meters and your own widgets on the desktop",
+   "description": "Rainmeter shows small customizable widgets on the Windows desktop: clock, weather, processor load, music. Many skins are made by its community: they can run scripts, so take them from people you trust.",
+   "developer": "Rainmeter Team",
+   "license": "GPL-2.0-only",
+   "homepage": "https://www.rainmeter.net",
+   "source_code": "https://github.com/rainmeter/rainmeter",
+   "topics": [
+    "utilities"
+   ],
+   "tags": [
+    "desktop",
+    "widgets",
+    "skins"
+   ],
+   "certified": {
+    "level": "pinned",
+    "date": "2026-12-29"
+   },
+   "installers": [
+    {
+     "platform": "windows",
+     "arch": [
+      "x86_64"
+     ],
+     "kind": "download",
+     "format": "installer",
+     "url": "https://github.com/rainmeter/rainmeter/releases/download/v5.0.2.5423/Rainmeter-5.0.2.exe",
+     "sha256": "949d14cdae5c8713f0cf2e6f856334e65d3e6c623e85cadbf62a20002e2d3478",
+     "version": "v5.0.2.5423",
+     "github": {
+      "repo": "rainmeter/rainmeter",
+      "asset": "^Rainmeter-[0-9.]+\\.exe$"
+     }
+    }
+   ],
+   "maturity": {
+    "level": "proven",
+    "since": "2012-03"
+   },
+   "releases": [
+    {
+     "version": "v5.0.2.5423",
+     "date": "2026-12-23",
+     "notes": "December 23, 2026 release of Rainmeter 5.0.2\nRelease Notes · Version History · Manual\nRainmeter 5.0 requires Windows 11 or 64-bit Windows 10 version 1903+. For older versions of Windows or 32-bit Windows, download Rainmeter 4.5.28.",
+     "url": "https://github.com/rainmeter/rainmeter/releases/tag/v5.0.2.5423"
+    },
+    {
+     "version": "v5.0.1.5402",
+     "date": "2026-12-20",
+     "notes": "December 20, 2026 release of Rainmeter 5.0.1\nChangelog · Rainmeter manual\nRainmeter 5.0 requires Windows 11 or 64-bit Windows 10 version 1903+. For older versions of Windows or 32-bit Windows, download Rainmeter 4.5.28.",
+     "url": "https://github.com/rainmeter/rainmeter/releases/tag/v5.0.1.5402"
+    },
+    {
+     "version": "v4.5.28.3936",
+     "date": "2026-10-12",
+     "notes": "October 12, 2026 release of Rainmeter 4.5.28\nChangelog:",
+     "url": "https://github.com/rainmeter/rainmeter/releases/tag/v4.5.28.3936"
+    }
+   ]
   },
   {
    "schema_version": 1,
@@ -5074,6 +5428,81 @@
   },
   {
    "schema_version": 1,
+   "id": "org.telegram.desktop",
+   "name": "Telegram Desktop",
+   "summary": "Desktop app of the Telegram messenger",
+   "description": "Telegram Desktop shows your Telegram chats, groups and channels on your computer. It needs a Telegram account. The app is open source, the servers are not. Ordinary chats are not end-to-end encrypted.",
+   "developer": "Telegram FZ-LLC",
+   "license": "GPL-3.0-only",
+   "homepage": "https://desktop.telegram.org",
+   "source_code": "https://github.com/telegramdesktop/tdesktop",
+   "topics": [
+    "internet"
+   ],
+   "tags": [
+    "chat",
+    "messenger"
+   ],
+   "certified": {
+    "level": "pinned",
+    "date": "2026-12-29"
+   },
+   "installers": [
+    {
+     "platform": "windows",
+     "arch": [
+      "x86_64"
+     ],
+     "kind": "download",
+     "format": "installer",
+     "url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.5.4/td-setup-win-x64-7.5.4.exe",
+     "sha256": "ce0c2129bb1479eeb00ebe54e2c1a5a4aa0b07aeb64372a168b75e93803a3266",
+     "version": "v7.5.4",
+     "github": {
+      "repo": "telegramdesktop/tdesktop",
+      "asset": "^td-setup-win-x64-[0-9.]+\\.exe$"
+     }
+    },
+    {
+     "platform": "linux",
+     "kind": "flatpak",
+     "ref": "org.telegram.desktop"
+    },
+    {
+     "platform": "macos",
+     "kind": "homebrew",
+     "package": "telegram-desktop",
+     "cask": true
+    }
+   ],
+   "icon": "https://dl.flathub.org/media/org/telegram/desktop/529f3ca8c1e94e6e77c6c6970a64eb36/icons/128x128/org.telegram.desktop.png",
+   "maturity": {
+    "level": "proven",
+    "since": "2014-05"
+   },
+   "releases": [
+    {
+     "version": "v7.5.4",
+     "date": "2026-12-22",
+     "notes": "• Select several chats in the list to archive, mute or delete together.\n• Export chat history of a whole forum or a topic from its menu.\n• Pause animated profile pictures in chats in Power Usage settings.\n• Ask for confirmation before making a public channel private.\n• Reconnect faster after sleep or a network change.\n• Fix missing messages that arrive while the chats list is loading.\n• Many crash fixes and other bug fixes.",
+     "url": "https://github.com/telegramdesktop/tdesktop/releases/tag/v7.5.4"
+    },
+    {
+     "version": "v7.5.3",
+     "date": "2026-12-11",
+     "notes": "• Craft a gift bought on-chain straight from the craft list.\n• Record voice messages without a muted start and fades.\n• Many crash fixes and other bug fixes.",
+     "url": "https://github.com/telegramdesktop/tdesktop/releases/tag/v7.5.3"
+    },
+    {
+     "version": "v7.5.2",
+     "date": "2026-12-08",
+     "notes": "• Choose News channels by folders and hide channels from For You.\n• Translate For You posts automatically, set up in News Settings.\n• Open News in a separate window from the main menu.\n• Many crash fixes and other bug fixes.",
+     "url": "https://github.com/telegramdesktop/tdesktop/releases/tag/v7.5.2"
+    }
+   ]
+  },
+  {
+   "schema_version": 1,
    "id": "org.mozilla.thunderbird",
    "name": "Thunderbird",
    "summary": "Email, calendar and contacts in one application",
@@ -5384,6 +5813,80 @@
      "url": "https://github.com/VSCodium/vscodium/releases/tag/1.140.06880"
     }
    ]
+  },
+  {
+   "schema_version": 1,
+   "id": "com.wireguard.windows",
+   "name": "WireGuard",
+   "summary": "Fast and simple VPN tunnels",
+   "description": "WireGuard connects this computer to a VPN server you already have access to: your home, your company or a provider. You import a small configuration file and switch the tunnel on. It is not a VPN service by itself.",
+   "developer": "WireGuard LLC",
+   "license": "MIT",
+   "homepage": "https://www.wireguard.com",
+   "source_code": "https://github.com/WireGuard/wireguard-windows",
+   "topics": [
+    "internet",
+    "security"
+   ],
+   "tags": [
+    "vpn",
+    "tunnel"
+   ],
+   "installers": [
+    {
+     "platform": "windows",
+     "kind": "winget",
+     "package": "WireGuard.WireGuard"
+    }
+   ],
+   "maturity": {
+    "level": "proven",
+    "since": "2019-02"
+   }
+  },
+  {
+   "schema_version": 1,
+   "id": "org.wireshark.Wireshark",
+   "name": "Wireshark",
+   "summary": "Look inside network traffic, packet by packet",
+   "description": "Wireshark records network traffic and explains each packet, for hundreds of protocols. It is a tool for people who know networks, or want to learn.\n\nOn Windows it needs Npcap to record traffic.",
+   "developer": "The Wireshark Foundation",
+   "license": "GPL-2.0-or-later",
+   "homepage": "https://www.wireshark.org",
+   "source_code": "https://gitlab.com/wireshark/wireshark",
+   "topics": [
+    "internet",
+    "security"
+   ],
+   "tags": [
+    "network",
+    "packets",
+    "pcap",
+    "protocols"
+   ],
+   "installers": [
+    {
+     "platform": "linux",
+     "kind": "flatpak",
+     "ref": "org.wireshark.Wireshark"
+    },
+    {
+     "platform": "windows",
+     "kind": "winget",
+     "package": "WiresharkFoundation.Wireshark"
+    },
+    {
+     "platform": "macos",
+     "kind": "homebrew",
+     "package": "wireshark-app",
+     "cask": true
+    }
+   ],
+   "icon": "https://dl.flathub.org/media/org/wireshark/Wireshark/4311fe4816656e80363c5c62482503bd/icons/128x128/org.wireshark.Wireshark.png",
+   "maturity": {
+    "level": "proven",
+    "since": "1998"
+   }
   },
   {
    "schema_version": 1,
