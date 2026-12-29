@@ -101,7 +101,7 @@ update.api = lambda path: [trap, NEW, OLD]
 update.check_content = lambda *a: None
 app = {"id": "x", "installers": copy.deepcopy(INST)}
 rel, _, why = update.look(app, now)
-assert rel["tag_name"] == "v1.1" and why[0] == "v1.2" and "eve" in why[1]
+assert rel["tag_name"] == "v1.1" and why[0] == "v1.2" and why[1] == "people" and "eve" in why[2]
 update.api = lambda path: [trap, NEW]
-assert "gone upstream" in update.look(app, now)[2][1]
+assert "gone upstream" in update.look(app, now)[2][2]
 print("ok")

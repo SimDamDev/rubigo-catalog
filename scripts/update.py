@@ -15,7 +15,8 @@ pinned release is the reference, and the newest release that passes is pinned:
   flaws      no published advisory names the new version
   virustotal no more alerts than VT_MAX, when VT_API_KEY is set; without the key, the check is skipped
 
-A refused release changes nothing: the app keeps its pin, and held.json says why, for a human.
+A refused release changes nothing: the app keeps its pin, and held.json says why, for a human
+(the homelab opens an issue for each entry).
 Nothing that is downloaded is ever run.
 
 Usage:
@@ -49,7 +50,11 @@ SCRIPTS = {".bat", ".cmd", ".ps1", ".psm1", ".vbs", ".vbe", ".wsf", ".hta", ".sc
 
 
 class Refused(Exception):
-    """This release must not be pinned."""
+    """This release must not be pinned. `rule` is one of the words of the list above."""
+
+    def __init__(self, rule, why):
+        super().__init__(why)
+        self.rule = rule
 
 
 class OutOfCalls(Exception):
@@ -107,26 +112,26 @@ def check_release(repo, old, rel, insts):
     """The checks that need nothing but the two descriptions of the releases."""
     home = f"https://github.com/{repo}/releases/".lower()
     if not rel["html_url"].lower().startswith(home):
-        raise Refused("the repository moved to another name or owner")
+        raise Refused("repo", "the repository moved to another name or owner")
     pairs = []
     for i in insts:
         before, after = asset_for(old, i), asset_for(rel, i)
         if not after:
-            raise Refused(f"no file matches {i['github']['asset']}")
+            raise Refused("files", f"no file matches {i['github']['asset']}")
         if after["state"] != "uploaded" or not re.fullmatch(r"sha256:[0-9a-f]{64}", after.get("digest") or ""):
-            raise Refused(f"{after['name']}: no digest from GitHub")
+            raise Refused("files", f"{after['name']}: no digest from GitHub")
         if not after["browser_download_url"].lower().startswith(home):
-            raise Refused(f"{after['name']}: not a file of this repository")
+            raise Refused("files", f"{after['name']}: not a file of this repository")
         if not before:
-            raise Refused(f"the pinned release lost the file that matches {i['github']['asset']}")
+            raise Refused("files", f"the pinned release lost the file that matches {i['github']['asset']}")
         if (before.get("digest") or "sha256:" + i["sha256"]) != "sha256:" + i["sha256"]:
-            raise Refused(f"{before['name']}: the pinned file itself was replaced upstream")
+            raise Refused("files", f"{before['name']}: the pinned file itself was replaced upstream")
         if not before["size"] / 2 <= after["size"] <= before["size"] * 2:
-            raise Refused(f"{after['name']}: {after['size'] >> 20} MB, was {before['size'] >> 20} MB")
+            raise Refused("size", f"{after['name']}: {after['size'] >> 20} MB, was {before['size'] >> 20} MB")
         pairs.append((i, before, after))
     new = people(rel, [p[2] for p in pairs]) - people(old, [p[1] for p in pairs])
     if new:
-        raise Refused(f"published by {', '.join(sorted(new))}, who did not publish the pinned release")
+        raise Refused("people", f"published by {', '.join(sorted(new))}, who did not publish the pinned release")
     return pairs
 
 
@@ -138,11 +143,11 @@ def download(url, sha, folder):
         while chunk := r.read(1 << 20):
             size += len(chunk)
             if size > MAX_BYTES:
-                raise Refused("file too big to look into")
+                raise Refused("archive", "file too big to look into")
             h.update(chunk)
             f.write(chunk)
     if h.hexdigest() != sha:
-        raise Refused("the file is not the one its digest announces")
+        raise Refused("files", "the file is not the one its digest announces")
     return path
 
 
@@ -155,18 +160,18 @@ def listing(path):
         with tarfile.open(path) as t:
             return t.getnames()
     except (zipfile.BadZipFile, tarfile.TarError, OSError) as e:
-        raise Refused("unreadable archive") from e
+        raise Refused("archive", "unreadable archive") from e
 
 
 def check_listing(before, after, exec_name):
     for n in after:
         if n.startswith("/") or re.match(r"[A-Za-z]:", n) or ".." in n.split("/"):
-            raise Refused(f"the archive writes outside its folder: {n[:80]}")
+            raise Refused("archive", f"the archive writes outside its folder: {n[:80]}")
     if not any(n.removeprefix("./") == exec_name or n.removeprefix("./").endswith("/" + exec_name) for n in after):
-        raise Refused(f"{exec_name} is not in the archive any more")
+        raise Refused("archive", f"{exec_name} is not in the archive any more")
     kinds = lambda names: {pathlib.PurePosixPath(n).suffix.lower() for n in names} & SCRIPTS
     if new := kinds(after) - kinds(before):
-        raise Refused(f"the archive now holds {', '.join(sorted(new))} files")
+        raise Refused("archive", f"the archive now holds {', '.join(sorted(new))} files")
 
 
 def attested(repo, sha):
@@ -181,7 +186,7 @@ def attested(repo, sha):
 def check_flaws(repo, tag):
     for flaw, hit, _, _ in advisories.from_github(repo, {tag}):
         if hit:
-            raise Refused(f"{flaw['id']} names this version")
+            raise Refused("flaws", f"{flaw['id']} names this version")
 
 
 def virustotal(sha):
@@ -199,11 +204,11 @@ def virustotal(sha):
 def check_content(repo, rel, pairs):
     """The checks that cost calls and downloads: only for a release that passed the others."""
     if attested(repo, pairs[0][0]["sha256"]) and not attested(repo, pairs[0][2]["digest"][7:]):
-        raise Refused("no build attestation, the pinned release had one")
+        raise Refused("build", "no build attestation, the pinned release had one")
     check_flaws(repo, rel["tag_name"])
     for i, before, after in pairs:
         if os.environ.get("VT_API_KEY") and (virustotal(after["digest"][7:]) or 0) > VT_MAX:
-            raise Refused(f"{after['name']}: VirusTotal alerts")
+            raise Refused("virustotal", f"{after['name']}: VirusTotal alerts")
         if i.get("format") == "archive":
             with tempfile.TemporaryDirectory() as d:
                 check_listing(listing(download(before["browser_download_url"], i["sha256"], d)),
@@ -217,14 +222,14 @@ def look(app, now):
     if not insts:
         return None, None, None
     if len(repos) > 1 or len(pins) > 1:
-        return None, None, (None, "several repositories or versions: by hand")
+        return None, None, (None, "manual", "several repositories or versions: by hand")
     repo, pinned = repos.pop(), pins.pop()
     if latest_tag(repo) == pinned:
         return None, None, None
     releases = api(f"repos/{repo}/releases?per_page=100")
     old = next((r for r in releases if r["tag_name"] == pinned), None)
     if not old:
-        return None, None, (None, f"the pinned release {pinned} is gone upstream")
+        return None, None, (None, "repo", f"the pinned release {pinned} is gone upstream")
     why = None
     for rel in candidates(releases, old, insts):
         if not old_enough(rel, insts, now):
@@ -235,7 +240,7 @@ def look(app, now):
             check_content(repo, rel, pairs)
             return rel, pairs, why
         except Refused as e:
-            why = why or (rel["tag_name"], str(e))
+            why = why or (rel["tag_name"], e.rule, str(e))
     return None, None, why
 
 
@@ -262,8 +267,9 @@ def main():
             continue
         held.pop(app_id, None)
         if why:
-            held[app_id] = {"version": why[0], "why": why[1]}
-            print(f"{app_id}: {why[0]} REFUSED: {why[1]}")
+            held[app_id] = {"version": why[0], "pinned": next(i["version"] for i in app["installers"] if i.get("version")),
+                            "name": app["name"], "rule": why[1], "why": why[2]}
+            print(f"{app_id}: {why[0]} REFUSED: {why[2]}")
         if rel:
             print(f"{app_id}: {pairs[0][0]['version']} -> {rel['tag_name']} passes")
             moved.append(app_id)
