@@ -1,0 +1,46 @@
+{
+  "$schema": "../schema/app.schema.json",
+  "schema_version": 1,
+  "id": "com.juandenis.faro",
+  "name": "Faro",
+  "summary": "Files on a server, next to an SSH terminal",
+  "description": "Faro shows your files and those of a server side by side, over SFTP, FTP, S3 or WebDAV, with an SSH terminal in the same window. It can import the saved sites of FileZilla and the sessions of PuTTY. It does not support implicit FTPS.\n\nIt is a young project, started in May 2026 and mostly written by one person. Its Windows installer is not signed, so Windows shows a warning. It can also let another computer control this one: that is off unless you turn it on.",
+  "developer": "Juan Denis",
+  "license": "MIT",
+  "homepage": "https://github.com/jhd3197/Faro",
+  "source_code": "https://github.com/jhd3197/Faro",
+  "icon": "https://raw.githubusercontent.com/jhd3197/Faro/main/src-tauri/icons/128x128.png",
+  "topics": [
+    "internet",
+    "utilities"
+  ],
+  "tags": [
+    "sftp",
+    "ftp",
+    "ssh",
+    "s3",
+    "file-transfer",
+    "filezilla"
+  ],
+  "certified": {
+    "level": "pinned",
+    "date": "2026-12-29"
+  },
+  "installers": [
+    {
+      "platform": "windows",
+      "arch": [
+        "x86_64"
+      ],
+      "kind": "download",
+      "format": "installer",
+      "url": "https://github.com/jhd3197/Faro/releases/download/v1.4.35/Faro_1.4.35_x64-setup.exe",
+      "sha256": "6f817652f13b908f3c223c4def42098dc88735df52708efcedcf82d68eab5a1e",
+      "version": "v1.4.35",
+      "github": {
+        "repo": "jhd3197/Faro",
+        "asset": "^Faro_[0-9.]+_x64-setup\\.exe$"
+      }
+    }
+  ]
+}

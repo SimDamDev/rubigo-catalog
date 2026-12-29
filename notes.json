@@ -491,6 +491,29 @@
    "url": "https://github.com/chord-browser/chord/releases/tag/v0.47.0"
   }
  ],
+ "com.juandenis.faro": [
+  {
+   "version": "v1.4.35",
+   "date": "2026-12-26",
+   "notes": "Add a compact server list and fix FTP folders that never open\n• New Compact server list: one line per server, folders inside folders, and a filter on top. Turn it on in Settings › Appearance › Server list, or from the card that asks you once after the update. Classic is still there and stays the default.\n• In Compact you can drag several servers or a whole folder at once, undo it in one step, and mark a folder as production.\n• There's a vote on which list you prefer: issue 143 on GitHub. It's also linked next to the setting.\n• FTP folders open on servers where they kept loading forever or showed the start folder again.\n• Saving or uploading several files in a row over FTPS no longer fails on ProFTPD servers.\n• Renaming a group keeps its SSH gateway. Before, its servers could connect directly or through another group's gateway.\n• Leaving Zen mode no longer reconnects servers you had disconnected.\nCross-platform desktop client for SFTP · FTP · S3 · plus the Agent Bridge (hand a live SSH session to an AI agent). Grab the installer for your OS below.",
+   "truncated": true,
+   "url": "https://github.com/jhd3197/Faro/releases/tag/v1.4.35"
+  },
+  {
+   "version": "v1.4.34",
+   "date": "2026-12-24",
+   "notes": "Fix faro-cli on Windows and verify it before installing\n• faro-cli starts again on Windows. Downloads from 1.4.28 to 1.4.33 closed with an error right away.\n• If the installed faro-cli doesn't start, Settings says so and Faro offers to replace it.\n• Faro checks the signature on faro-cli before installing or updating it, and refuses a download that isn't signed or was changed.\n• Deleting a HubSpot, WordPress or Dynamics connection also removes its saved credentials from your computer.\nCross-platform desktop client for SFTP · FTP · S3 · plus the Agent Bridge (hand a live SSH session to an AI agent). Grab the installer for your OS below.\n🖥️ Desktop app\nmacOS (universal — Intel + Apple Silicon)\n⚠️ macOS Gatekeeper: these builds are not notarized by Apple, so the first launch is blocked (\"Faro is damaged / from an unidentified developer\"). Drag Faro.app into /Applications, then run this once in Terminal:\nThen open it normally. (You only need to do this once per install.)\nWindows (x64)\n⚠️ Windows SmartScreen: unsigned installer, so you'll see \"Windows protected your PC.\" Click More info → Run anyway. The -setup.exe is the NSIS installer; the .msi is for managed/MDM deployments.",
+   "truncated": true,
+   "url": "https://github.com/jhd3197/Faro/releases/tag/v1.4.34"
+  },
+  {
+   "version": "v1.4.33",
+   "date": "2026-12-23",
+   "notes": "Connect HubSpot with a personal access key and browse real design folders\n• HubSpot connections accept a personal access key (the one hs account auth asks for), not only a private-app token.\n• HubSpot design folders list their real files and subfolders instead of looking empty, and deleting or renaming one now takes effect.\n• Settings › CLIs recognizes accounts signed in with HubSpot CLI 8, and Sign in runs the current hs account auth command.\n• Renaming a HubSpot design folder copies every file before removing the old ones.\n• Pressing Escape just as a dialog opens closes that dialog, not the window underneath it.\nDetails and test notes: #133, #135\nCross-platform desktop client for SFTP · FTP · S3 · plus the Agent Bridge (hand a live SSH session to an AI agent). Grab the installer for your OS below.\n🖥️ Desktop app\nmacOS (universal — Intel + Apple Silicon)\n⚠️ macOS Gatekeeper: these builds are not notarized by Apple, so the first launch is blocked (\"Faro is damaged / from an unidentified developer\"). Drag Faro.app into /Applications, then run this once in Terminal:\nThen open it normally. (You only need to do this once per install.)",
+   "truncated": true,
+   "url": "https://github.com/jhd3197/Faro/releases/tag/v1.4.33"
+  }
+ ],
  "com.tailremote.TailRemote": [
   {
    "version": "v2.5.1",
