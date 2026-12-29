@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated": "2026-12-29T19:56:32Z",
+ "generated": "2026-12-29T20:53:52Z",
  "topics": [
   {
    "id": "graphics",
@@ -1329,7 +1329,7 @@
    ],
    "certified": {
     "level": "pinned",
-    "date": "2026-12-22"
+    "date": "2026-12-29"
    },
    "installers": [
     {
@@ -1339,9 +1339,9 @@
      ],
      "kind": "download",
      "format": "appimage",
-     "url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-x86_64.AppImage",
-     "sha256": "55343fb3b2dcb1ffca35623b0f8321cdee59639edfad2c66a30bfba960058ed0",
-     "version": "v0.20.0",
+     "url": "https://github.com/storytold/deckcraft/releases/download/v0.21.0/deckcraft-0.21.0-linux-x86_64.AppImage",
+     "sha256": "eb68ab12287e12c6d2ff9b2a8cd928a944f62e318762f8cc74d79037a24cddd3",
+     "version": "v0.21.0",
      "github": {
       "repo": "storytold/deckcraft",
       "asset": "^deckcraft-[0-9][0-9A-Za-z.+-]*-linux-x86_64\\.AppImage$"
@@ -1354,9 +1354,9 @@
      ],
      "kind": "download",
      "format": "appimage",
-     "url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-aarch64.AppImage",
-     "sha256": "c56caa0b4f183a27f5efa0168a446faacb47867f5cb153ae709fdbdc2e771f46",
-     "version": "v0.20.0",
+     "url": "https://github.com/storytold/deckcraft/releases/download/v0.21.0/deckcraft-0.21.0-linux-aarch64.AppImage",
+     "sha256": "4e0adc19ac79ee6bdedaff5e1d1eed8a264292bdcb201b56e44d03bc5dd37b5b",
+     "version": "v0.21.0",
      "github": {
       "repo": "storytold/deckcraft",
       "asset": "^deckcraft-[0-9][0-9A-Za-z.+-]*-linux-aarch64\\.AppImage$"
@@ -1369,9 +1369,9 @@
      ],
      "kind": "download",
      "format": "archive",
-     "url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-windows-x64-portable.zip",
-     "sha256": "742230a2cc80460cac8346d91454e80bdde6b3d722055a517cf61ab8aa9e14b5",
-     "version": "v0.20.0",
+     "url": "https://github.com/storytold/deckcraft/releases/download/v0.21.0/deckcraft-0.21.0-windows-x64-portable.zip",
+     "sha256": "9944088af847e7a94fba365bc5665849037db074f34556d161e3612ceb1a1661",
+     "version": "v0.21.0",
      "github": {
       "repo": "storytold/deckcraft",
       "asset": "^deckcraft-[0-9][0-9A-Za-z.+-]*-windows-x64-portable\\.zip$"
@@ -1385,9 +1385,9 @@
      ],
      "kind": "download",
      "format": "archive",
-     "url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-windows-arm64-portable.zip",
-     "sha256": "a4f4c7eeb41f7ea4262458579832d9f480efdaf8f53e1b30f8f2f3fd73411479",
-     "version": "v0.20.0",
+     "url": "https://github.com/storytold/deckcraft/releases/download/v0.21.0/deckcraft-0.21.0-windows-arm64-portable.zip",
+     "sha256": "e46520d06f6043548d48f807637b474157e99f80f04bcfe40c3a70d4c655e907",
+     "version": "v0.21.0",
      "github": {
       "repo": "storytold/deckcraft",
       "asset": "^deckcraft-[0-9][0-9A-Za-z.+-]*-windows-arm64-portable\\.zip$"
@@ -1401,9 +1401,9 @@
      ],
      "kind": "download",
      "format": "installer",
-     "url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-windows-x64.msi",
-     "sha256": "4b0d6145aa062b7ad6343b4602b2cdfb3c35be062d22e39ff17f346062a84c56",
-     "version": "v0.20.0",
+     "url": "https://github.com/storytold/deckcraft/releases/download/v0.21.0/deckcraft-0.21.0-windows-x64.msi",
+     "sha256": "3e8de91966d3a4bb2ba2088be6564ba12df9c2d2278bd374ab38ff8851971e54",
+     "version": "v0.21.0",
      "github": {
       "repo": "storytold/deckcraft",
       "asset": "^deckcraft-[0-9][0-9A-Za-z.+-]*-windows-x64\\.msi$"
@@ -1413,9 +1413,9 @@
      "platform": "macos",
      "kind": "download",
      "format": "installer",
-     "url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-macos-universal.dmg",
-     "sha256": "e820ee8f0d4cf938de1e759607a45e6361111c938eca1491c796d5825d6ead86",
-     "version": "v0.20.0",
+     "url": "https://github.com/storytold/deckcraft/releases/download/v0.21.0/deckcraft-0.21.0-macos-universal.dmg",
+     "sha256": "7f1dc6aa65dc8f5bce734c2b322a978c11e951830fd3d0ccf06d6b993ba31609",
+     "version": "v0.21.0",
      "github": {
       "repo": "storytold/deckcraft",
       "asset": "^deckcraft-[0-9][0-9A-Za-z.+-]*-macos-universal\\.dmg$"
@@ -1428,6 +1428,13 @@
    },
    "releases": [
     {
+     "version": "v0.21.0",
+     "date": "2026-12-26",
+     "notes": "DeckCraft v0.21.0 succeeds v0.20.0 and contains 322 merged pull requests since that version. Highlights include German, French and Spanish interface languages, safer saving that refuses formats DeckCraft cannot write, non-blocking file dialogs, the accessibility checker improvements, Flatpak updates moved outside the sandbox, and the fix for the full-screen crash on Touch Bar Macs. Please report anything that regresses compared with v0.20.0, with your platform, package format and steps to reproduce.\nBreaking changes and behaviour changes\n• Flatpak updates moved outside the sandbox. Stable and Nightly Flatpaks no longer self-update or start host update helpers, and neither Flatpak manifest grants access to the host-command D-Bus service. Document portals, shared fonts, graphics, audio and network access remain available.\n• Save destinations are stricter: formats DeckCraft can export but not write as a presentation are refused as Save targets, and export formats that conflict with the chosen path are rejected. If a save fails, Save As is offered instead.\n• FreeBSD binaries need FreeBSD 15.1+ and declare their runtime package dependencies; audio uses PulseAudio without requiring ALSA.",
+     "truncated": true,
+     "url": "https://github.com/storytold/deckcraft/releases/tag/v0.21.0"
+    },
+    {
      "version": "v0.20.0",
      "date": "2026-11-28",
      "notes": "What's Changed\n• Use the shared nightly launcher template\n• Switch on supervised nightlies on the nightly-signer branch\n• DeckCraft: move to craft-libs next (minimal port)\n• text: a tab stop past the right margin sits at it\n• show: an audio icon with Hide During Show stays hidden while it plays\n• Fix chart legend ignores per-point colours (c:dPt) on pie charts\n• Fix line chart legend key is a filled square instead of the series line\n• text: a hanging indent is the first tab stop\n• Parity checklist: headless counts (RFC-0052)\n• Nightly signing pin, macOS docs layout, and profile_root reopen fix",
@@ -1439,18 +1446,8 @@
      "notes": "What's Changed\n• Video: decode H.264, HEVC, VP9 and AV1 with craft-video\n• Decrease Font Size steps down one size at a time from any size\n• Pictures in a placeholder show the layout placeholder's fill\n• Charts: legend entries keep their own text size, weight and colour\n• fix(pptx): bound the chartEx writer's caches and series\n• Chart render: budget category-by-series cells\n• PPTX: evaluate a custom geometry's guide lists once per coordinate space\n• Metafile: read WMF, EMF and EMF+ with craft-metafile\n• Automation roots: compare names exactly and refuse COM¹ to LPT³\n• PPTX: keep inherited group backing on transparent pictures\n• Delete a whole grapheme cluster with the forward Delete key\n• pptx: infer paragraph builds when bldP does not disable them\n• PPTX: report missing slide relationships and refuse over-limit lists\n• engine: shape.merge refuses a shape inside a group\n• engine: a shape copied from a group pastes where it was drawn\n• engine: edit.duplicate copies a shape inside a group into its group\n• engine: arrange.ungroup frees a group nested in another group\n• Fix pPTX bar chart: series-level\n• PPTX: preserve empty imported master text styles",
      "truncated": true,
      "url": "https://github.com/storytold/deckcraft/releases/tag/v0.19.1"
-    },
-    {
-     "version": "v0.18.1",
-     "date": "2026-11-12",
-     "notes": "What's Changed\n• Release 0.18.1: repair Flatpak update checks and self-updates",
-     "url": "https://github.com/storytold/deckcraft/releases/tag/v0.18.1"
     }
-   ],
-   "pending": {
-    "version": "v0.21.0",
-    "state": "blocked"
-   }
+   ]
   },
   {
    "schema_version": 1,
