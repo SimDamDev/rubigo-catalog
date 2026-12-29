@@ -1,7 +1,7 @@
 {
   "$schema": "../schema/app.schema.json",
   "schema_version": 1,
-  "id": "com.fluxdown.FluxDown",
+  "id": "com.fluxdown.app",
   "name": "FluxDown",
   "summary": "Download manager for web files, torrents and video streams",
   "description": "FluxDown downloads files in several parts at once and resumes them after a stop. It handles HTTP, FTP, BitTorrent, eD2K and video streams (HLS, DASH), and an extension for Chrome, Edge and Firefox can send it the downloads of the browser.\n\nOn some computers with Windows 11 build 26300.10251 or later, it may not work at all: a bug in a library it uses can cut its window off from its download engine.\n\nIt is a young project. Its Windows installer is not signed, so Windows shows a warning. It sends anonymous usage statistics, and shares the speed of the download servers it uses, unless you turn both off in its settings.",
