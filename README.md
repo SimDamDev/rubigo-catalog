@@ -138,14 +138,15 @@ catalog and say so. Add `problems` to its file:
 
 ```json
 "problems": [
-  { "level": "partial", "platform": "windows", "from": "26300.10251",
+  { "level": "partial", "platform": "windows",
     "text": "What the user may see, and what to do.",
     "url": "https://github.com/owner/repo/issues/1", "date": "2026-12-29" }
 ]
 ```
 
 - `level`: `partial` when part of the app may not work, `broken` when the app may not work at all or crashes.
-- `from`, `before`: the versions of Windows that have the bug, `before` not included. Both can be left out.
+- `from`, `before`: the versions of Windows that have the bug, `before` not included, as in `26300.10251`.
+  Leave both out when nobody can prove which versions have it, and say "on some computers" in `text`.
 - `text`: what was tried and what was only read or reported must be clear.
 
 The launcher warns on these systems only, and still installs the app. Rubigo 0.4.0 and older do not show
