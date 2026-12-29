@@ -38,7 +38,7 @@ jobs:
           git fetch --quiet origin "$GITHUB_SHA"
           git checkout --quiet --detach "$GITHUB_SHA"
       - name: Validate the manifests and build the index
-        run: cd repo && python scripts/test_advisories.py && python scripts/test_maturity.py && python scripts/test_update.py && python scripts/build_index.py --enrich
+        run: cd repo && python scripts/test_advisories.py && python scripts/test_maturity.py && python scripts/test_problems.py && python scripts/test_update.py && python scripts/build_index.py --enrich
 
   publish:
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'

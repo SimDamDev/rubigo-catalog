@@ -35,6 +35,30 @@
       "items": { "type": "string", "pattern": "^[a-z0-9-]+$" }
     },
     "tags": { "description": "Free-form search keywords.", "type": "array", "items": { "type": "string" } },
+    "flaws_unchecked": {
+      "description": "Security flaws of this app were published, and nobody checked all of them against the version on offer. The launcher then says so instead of \"No published security flaw found\". Say more in the description, and delete it by hand once they are checked.",
+      "const": true
+    },
+    "problems": {
+      "description": "What is known not to work on some systems: a bug, not a security flaw (those are in advisories.json). The launcher warns on these systems only, and still installs the app. Delete the entry once it is fixed.",
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 5,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["level", "platform", "text", "url", "date"],
+        "properties": {
+          "level": { "description": "partial: part of the app may not work. broken: the app may not work at all, or crashes.", "enum": ["partial", "broken"] },
+          "platform": { "$ref": "#/$defs/platform" },
+          "from": { "description": "First version of Windows that has it: build.revision, as winver shows it. Omit when every version has it.", "$ref": "#/$defs/windows_build" },
+          "before": { "description": "First version of Windows that no longer has it.", "$ref": "#/$defs/windows_build" },
+          "text": { "description": "What the user may see, and what to do. Say when it was read or reported, not tried.", "type": "string", "minLength": 1, "maxLength": 400 },
+          "url": { "description": "Where to follow it.", "type": "string", "format": "uri", "pattern": "^https://" },
+          "date": { "description": "When it was last looked at.", "type": "string", "format": "date" }
+        }
+      }
+    },
     "certified": {
       "description": "Set by scripts/pin.py once every download installer is pinned to one release (url + sha256). The launcher shows it and, in strict mode, only installs pinned downloads.",
       "type": "object",
@@ -55,6 +79,7 @@
   "$defs": {
     "platform": { "enum": ["linux", "windows", "macos"] },
     "arch": { "enum": ["x86_64", "aarch64"] },
+    "windows_build": { "type": "string", "pattern": "^[0-9]{5}\\.[0-9]{1,6}$" },
     "run": {
       "description": "Command used to launch the installed app (argv). {dir} expands to the install directory for 'download' installers.",
       "type": "array",
