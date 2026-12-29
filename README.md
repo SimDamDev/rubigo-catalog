@@ -108,7 +108,12 @@ release looks like the ones before it: online and unchanged for 24 hours, same r
 by the same accounts, files of a similar size with a digest, no new kind of script in the archive, a
 build attestation if there was one, no published flaw, and no VirusTotal alert when the forge has a
 `VT_API_KEY` secret. Nothing downloaded is run. A refused release leaves the app on its pinned version,
-and `held.json` says why. After a look by hand, `scripts/pin.py <id>` and a pull request let it through.
+and `held.json` says why. After a look by hand, `scripts/pin.py <id>` and a pull request let it through,
+for every system.
+
+Who published a file is judged for each system on its own. When a stranger uploads the macOS file only,
+Windows and Linux move and macOS keeps its pin; the app stays in `held.json` until macOS moves too. Any
+other refusal stops the release for all the systems.
 
 The launcher also learns what is not on offer yet: `pending.json` names the newest release that waits or
 is blocked, `fixes.json` the pin that ended published flaws.

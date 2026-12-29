@@ -20,7 +20,7 @@ def release(tag, sha, date="2026-01-01T00:00:00Z", size=1000, who="ann"):
             "browser_download_url": f"{H}download/{tag}/app-{tag}.zip"}]}
 
 
-INST = [{"kind": "download", "format": "archive", "sha256": "a" * 64, "version": "v1.0", "exec": "app.exe",
+INST = [{"platform": "windows", "kind": "download", "format": "archive", "sha256": "a" * 64, "version": "v1.0", "exec": "app.exe",
          "github": {"repo": REPO, "asset": r"^app-.*\.zip$"}}]
 OLD, NEW = release("v1.0", "a"), release("v1.1", "b")
 
@@ -37,10 +37,11 @@ def refused(fn, word):
 def bad(word, change, old=None):
     rel, before = copy.deepcopy(NEW), copy.deepcopy(OLD)
     change(before if old else rel)
-    refused(lambda: update.check_release(REPO, before, rel, INST), word)
+    refused(lambda: update.check_release(REPO, {"v1.0": before}, rel, INST), word)
 
 
-assert len(update.check_release(REPO, OLD, NEW, INST)) == 1
+pairs, left = update.check_release(REPO, {"v1.0": OLD}, NEW, INST)
+assert len(pairs) == 1 and left is None
 bad("moved to another", lambda r: r.update(html_url="https://github.com/eve/app/releases/tag/v1.1"))
 bad("not a file of", lambda r: r["assets"][0].update(browser_download_url="https://evil.example/app.zip"))
 bad("published by eve", lambda r: r["author"].update(login="eve"))
@@ -82,7 +83,6 @@ with tempfile.TemporaryDirectory() as d:
     refused(lambda: update.download("https://x", "0" * 64, d), "not the one")
 
 # Build attestation, flaws, VirusTotal.
-pairs = update.check_release(REPO, OLD, NEW, INST)
 update.attested = lambda repo, sha: sha == "a" * 64
 refused(lambda: update.check_content(REPO, NEW, pairs), "attestation")
 update.attested = lambda repo, sha: False
@@ -109,4 +109,62 @@ rel, _, why, pending = update.look(app, now)
 assert rel["tag_name"] == "v1.1" and pending == {"version": "v1.3", "state": "waiting", "ready": "2026-01-03T12:00:00Z"}
 update.api = lambda path: [trap, NEW]
 assert "gone upstream" in update.look(app, now)[2][2]
+
+# One system held back. A second file, for macOS, that eve uploads: Windows goes on, macOS keeps its pin.
+def two(tag, sha, mac="ann", win="ann", author="ann", date="2026-01-01T00:00:00Z", mac_size=1000):
+    rel = release(tag, sha, date, who=win)
+    dmg = {**copy.deepcopy(rel["assets"][0]), "name": f"app-{tag}.dmg", "size": mac_size, "digest": "sha256:" + sha * 64,
+           "uploader": {"login": mac}, "browser_download_url": f"{H}download/{tag}/app-{tag}.dmg"}
+    return {**rel, "author": {"login": author}, "assets": rel["assets"] + [dmg]}
+
+
+def systems(win, mac):
+    return {"id": "x", "installers": [
+        {**copy.deepcopy(INST[0]), "version": win[0], "sha256": win[1] * 64},
+        {**copy.deepcopy(INST[0]), "platform": "macos", "format": "installer", "version": mac[0], "sha256": mac[1] * 64,
+         "github": {"repo": REPO, "asset": r"^app-.*\.dmg$"}}]}
+
+
+def run(app, *releases):
+    update.latest_tag = lambda repo: releases[0]["tag_name"]
+    update.api = lambda path: list(releases)
+    rel, pairs, why, pending = update.look(app, now)
+    return rel and rel["tag_name"], [i["platform"] for i, _, _ in pairs or []], why, pending
+
+
+both, first = systems(("v1.0", "a"), ("v1.0", "a")), two("v1.0", "a")
+assert run(both, two("v1.1", "b"), first) == ("v1.1", ["windows", "macos"], None, None)
+tag, moved, why, pending = run(both, two("v1.1", "b", mac="eve"), first)
+assert (tag, moved) == ("v1.1", ["windows"]) and why[:2] == ("v1.1", "people") and why[2].startswith("macos: published by eve")
+assert pending == {"version": "v1.1", "state": "blocked"}
+tag, moved, why, _ = run(both, two("v1.1", "b", win="eve"), first)
+assert (tag, moved) == ("v1.1", ["macos"]) and why[2].startswith("windows: published by eve")
+# A stranger who publishes the release itself, or both files: nothing moves.
+for trap in (two("v1.1", "b", author="eve"), two("v1.1", "b", mac="eve", win="eve")):
+    tag, moved, why, _ = run(both, trap, first)
+    assert tag is None and why[1] == "people" and why[2].startswith("macos, windows: published by eve")
+# An account known for one system is a stranger for the other.
+tag, moved, why, _ = run(both, two("v1.1", "b", win="bob"), two("v1.0", "a", mac="bob"))
+assert moved == ["macos"] and why[2].startswith("windows: published by bob")
+# Every other rule still stops the release for all the systems.
+tag, moved, why, _ = run(both, two("v1.1", "b", mac_size=5000), first)
+assert tag is None and why[1] == "size"
+# So does a pinned file that was replaced, even the one of a system that would be left out.
+tag, moved, why, _ = run(systems(("v1.0", "a"), ("v1.0", "f")), two("v1.1", "b", mac="eve"), first)
+assert tag is None and why[1] == "files" and "replaced upstream" in why[2]
+
+# The runs after that one, with Windows on v1.1 and macOS on v1.0. Nothing new: macOS is still reported.
+split, second = systems(("v1.1", "b"), ("v1.0", "a")), two("v1.1", "b", mac="eve")
+tag, moved, why, pending = run(split, second, first)
+assert tag is None and why[:2] == ("v1.1", "people") and why[2].startswith("macos: ") and pending["state"] == "blocked"
+# Eve again, and a file that grew since the pin of macOS: Windows goes on.
+third = two("v1.2", "c", mac="eve", mac_size=5000)
+tag, moved, why, _ = run(split, third, second, first)
+assert (tag, moved) == ("v1.2", ["windows"]) and why[0] == "v1.2" and why[2].startswith("macos: ")
+# Eve did not publish the Windows file of v1.1: she is still a stranger there.
+tag, moved, why, _ = run(split, two("v1.2", "c", mac="eve", win="eve"), second, first)
+assert tag is None and why[2].startswith("macos, windows: ")
+# The usual account is back: both systems move, and nothing is held any more.
+assert run(split, two("v1.2", "c"), second, first) == ("v1.2", ["windows", "macos"], None, None)
+assert update.oldest(split["installers"]) == "v1.0"
 print("ok")
