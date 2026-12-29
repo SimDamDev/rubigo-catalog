@@ -22,6 +22,13 @@
  ],
  "app.rustgis.RustGIS": [
   {
+   "version": "v0.13.0",
+   "date": "2026-12-27",
+   "notes": "RustGIS v0.13.0 keeps the heights and measures of your data, lets you move a scan into place before georeferencing it, and publishes layers to a GeoLens server. A feature's Z and M values now stay with it from file to project to export, in GeoPackage, FlatGeobuf, GeoParquet and PostGIS. Earth Engine makes cloud-masked composites from a collection and a date range, Hot Spot Analysis finds clusters of high and low values, and layers export as GeoParquet 2.0. The Assistant starts by asking how you want to use AI with your map, and large Shapefiles, GeoParquet and GeoJSON files open, sort and publish faster and in less memory.\nHighlights\n• Heights and measures: the Z and M values of vertices are kept in projects, GeoPackage, FlatGeobuf, GeoParquet, PostGIS and ArcGIS layers, and heights in GeoJSON and TopoJSON. Simplify, Clip, Erase and other tools keep them for the vertices they keep, a layer records the vertical system its heights are in, and what can't be kept is counted and said. See Data formats.",
+   "truncated": true,
+   "url": "https://github.com/opengeos/RustGIS/releases/tag/v0.13.0"
+  },
+  {
    "version": "v0.12.0",
    "date": "2026-12-21",
    "notes": "RustGIS v0.12.0 connects to Google Earth Engine, makes georeferencing a point-and-click job, and moves crowded labels apart. Scripts, Python and MCP sessions sign in to Earth Engine and add an asset as live tiles or read a box of it as a raster. The Georeference pane picks control points on the image and the map, compares transformations and shows each point's residual. Labels that crowd each other move apart with callout lines, and styles now export to QGIS as .qml files. Kriging fits its own variogram, site plans in local engineering metres get maps of their own, and errors say what went wrong in plain words with a stable code. Large layers load in less memory and read faster on several threads, and opening and saving a project, drawing the tilted map and more long jobs no longer hold the window.\nHighlights\n• Google Earth Engine: sign in with your Google account or a service account's key, then add an image asset as tiles drawn by Earth Engine, or read a box of it as an ordinary raster layer, ready for clipping, zonal statistics or export. From scripts, the command line, Python and MCP on the desktop. See Data formats.",
@@ -34,13 +41,6 @@
    "notes": "RustGIS v0.11.0 gives coordinate systems a window of their own and fills out the map's symbology. The new Coordinate Systems window lists the whole catalog with each system's area of use, browsed by type or by place, with favourites, and sets the map's system. Nearby points draw as clusters or displaced apart, symbol levels order point and polygon symbols, and vector layers cast drop shadows. Labels that don't fit try smaller sizes, and Convert To Annotation keeps each label as it was drawn. Map frames take the shape of a layer's polygons and up to four grids. A new Contour tool joins Summarize Within for lines and polygons and a richer Band Math. Rasters now read from GeoPackage, File Geodatabase and GrADS, and in physical units. Edits recover from a command journal after a crash.\nHighlights\n• A Coordinate Systems window: the whole catalog with each system's area of use, browsed by type or by place, filtered, with favourites, recent systems and a full card for each one. Choose the map's coordinate system there, or open the window from the coordinate system boxes in menus. Calculate Geometry measures planar area, perimeter and length in a projected system you name. See Coordinates.",
    "truncated": true,
    "url": "https://github.com/opengeos/RustGIS/releases/tag/v0.11.0"
-  },
-  {
-   "version": "v0.10.0",
-   "date": "2026-12-06",
-   "notes": "RustGIS v0.10.0 puts you in charge of the AI Assistant and of the map's text. The chat pane now picks the AI, account and agent model, connects a coding agent with its approvals in view, gives every agent one set of access levels, runs several commands in one call and undoes a reply. Labels keep off other layers' points, lines and fills by an obstacle weight, and long point and polygon labels go on two lines. Layouts gain mosaic sheets with a key map and numbered detail maps, treemaps, rotation for every element, halos and far finer legends, and QGIS print layouts now import with their legends, grids, tables and atlases. Shaded Relief adds presets and coloured light, rasters take a tone curve, points can be drawn as a heat map, and Parquet tables open by web address a range at a time.",
-   "truncated": true,
-   "url": "https://github.com/opengeos/RustGIS/releases/tag/v0.10.0"
   }
  ],
  "app.sniffnet.Sniffnet": [
@@ -91,6 +91,13 @@
  ],
  "com.argustask.Argus": [
   {
+   "version": "v0.10.0",
+   "date": "2026-12-28",
+   "notes": "简体中文 · 繁體中文 · English · Español · Deutsch · 日本語 · 한국어 · Français · Русский · Türkçe · Português (Brasil) · Italiano · עברית · Українська · العربية\n简体中文\nv0.10.0 可以在核心图上为进程选择 CPU 核心，也可以用规则在程序启动时自动应用。进程、服务、启动与连接页新增按字段搜索。桌面监控新增“磁贴”与“矩阵”样式，任务栏监控新增紧凑布局，两个监控都可在独立窗口中边改边看。\n本版还支持查看进程的 NPU 利用率、试用社区语言插件和断点续传更新安装包。使用特权服务或从旧版升级时，请先阅读“破坏性变更”和“升级提示”。\n破坏性变更\n• 旧版升级：v0.8.0 及之后版本可直接升级。使用 v0.7.0 或更早版本时，即使收到新版提示，也请先手动下载并运行 v0.9.2。使用安装版时，先安装并启动一次 v0.9.2，再升级到本版。\n• 特权服务协议：通信协议从第 14 版升至第 15 版。服务同时核对授权账户和程序文件。更新服务前，依赖服务的读数暂时缺失，手动操作与规则按 Argus 自身的权限执行。\n新功能\n• 进程分组：“设置 → 语言与外观 → 按类型分组进程”新增“始终分组”和“不分组”。在“按应用”和“列表”视图中，选择“始终分组”后，按 CPU、内存等列排序也会保留“应用”“后台进程”和“Windows 进程”三组，分别在组内排序。“按应用”视图的表头和分类标题同时显示进程数与条目数。（@huxc573 #828、#437）\n• 按字段搜索：进程、服务、启动与连接页的搜索框可补全字段名和可选值。用空格组合条件，用 | 匹配任一组条件。例如，在进程页输入 user:system name:svchost，可查看由 SYSTEM 账户运行的 svchost 进程。（@kkkklooooo #862）\n• 进程列与资源值：在“选择列”中可显示“用户名”“CPU 核心”和读写速率合计的“磁盘”列。右键单击表头，打开“资源值”，可为各项资源分别选择“百分比”或“数值”。（#282、#286）\n• 复制进程信息：在进程详细信息面板顶部，可选中并复制窗口标题、进程名与公司名。（@Xiasts #923、#892）\n• 取消选择：在服务、启动、连接和历史页，再次单击选中的行即可取消选择。\n• CPU 核心与进程规则：在进程右键菜单的“优先级与核心”中，可在核心图上逐个选择逻辑处理器，用 CPU 集指定优先使用的核心，或用 CPU 相关性限制可用核心。“更多操作 → 进程规则”在独立窗口打开，可在程序启动时自动设置核心、I/O 优先级和内存优先级。",
+   "truncated": true,
+   "url": "https://github.com/Ray-lea/Argus/releases/tag/v0.10.0"
+  },
+  {
    "version": "v0.9.2",
    "date": "2026-12-21",
    "notes": "简体中文 · 繁體中文 · English · Español · Deutsch · 日本語 · 한국어 · Français · Русский · Türkçe · Português (Brasil) · עברית · Українська · العربية\n简体中文\nv0.9.2 新增进程名称旁的标识、数字签名校验、进程页的“分布”视图与任务栏监控的“双排曲线”样式，并改善了滚轮与触控板的滚动手感。本版还降低了部分主板开启内核传感器后整机卡死的风险，并修复了多种任务栏布局下任务栏监控的位置。使用特权服务或 AI 访问时，请先阅读“升级提示”。\n新功能\n• 进程名称旁的标识：进程页在名称后标出“32 位”“未响应”“未签名”与“签名无效”，并用盾牌标出用户会话中以管理员身份运行的非系统进程；分组内任一进程符合时，整组显示对应标识，悬停可查看原因。可在“设置 → 语言与外观 → 名称旁的标识”中展开四个开关逐项关闭，默认全部开启，两种签名标识共用“数字签名”开关。\n• 历史与进程观察中的标识：历史页与进程观察页也显示 32 位与数字签名标识。查看过去的记录或观察的程序未运行时，标识取自 Argus 上次见到同名程序时的状态。\n• 数字签名校验：Argus 在后台离线校验程序文件的数字签名，不查询证书吊销状态；需要读取整个文件时，处理器繁忙则推迟校验。校验结果在本机最多缓存 30 天。进程页新增可选列“数字签名”，详细信息面板的“版本与签名”一节与 AI 访问的 get_process 可查看签名状态与经验证的签名者。\n• 分布视图：进程页新增“分布”视图，以矩形面积比较各程序的 CPU 或内存占用，也可左右或上下并列查看两项。分组、名称、搜索与筛选沿用“按应用”视图，较小的块合并为“其他”。单击程序所在的块即选中对应的行，悬停可查看名称、数值与进程数。（@Dynesshely #467）\n• 滚动与触控板手势：滚轮连续滚动时速度更均匀，停转后更快停稳。用触控板或触摸屏滑过进程、服务等列表以及设置页、组件页与关于页的两端时，内容会回弹；历史图表支持双指捏合缩放与左右滑动平移。关闭“界面动画”后，滚轮与翻页键直接滚到目标位置，不再滑行。（#582）\n• 历史页的键盘操作：历史页进程表支持用 ↑ ↓ 选择进程，按 Enter 与双击效果相同；屏幕阅读器可跟随当前选择。\n• 双排曲线样式：任务栏监控新增“双排曲线”样式：名称与数值排成两行，文字背后画出各项读数最近 40 次采样的曲线。曲线随阈值变色；任务栏较矮时按“标签”样式显示，垂直任务栏上按“曲线”样式显示。（@Nnnnn-xx #506、#505）",
@@ -103,13 +110,6 @@
    "notes": "简体中文 · 繁體中文 · English · Español · Deutsch · 日本語 · 한국어 · Français · Русский · Türkçe · Português (Brasil) · עברית · Українська · العربية\n修复\n• 任务栏监控与新版任务栏：较新的 Windows 11 把通知图标与时钟放进了任务栏按钮所在的区域。v0.9.0 因此误判“托盘旁”没有空余：按钮居中时退到“任务栏左侧”，按钮靠左或在垂直任务栏上时不显示。现在任务栏监控可正常显示在托盘旁。（#639、#640、#641）\n• 任务栏监控时有时无：尝试修复 Windows 11 任务栏按钮居中时（例如在其他显示器上），任务栏监控反复消失又出现、使用截图工具后消失的问题。开始按钮的位置改为以实际读到的按钮为准。\n• 管理员运行与免安装版：开启“允许以管理员身份运行”后，以普通权限运行另放的免安装版，打开的是该免安装版本身，不再转而打开已授权的安装版。需要管理员权限时，以管理员身份运行它即可。\n• 界面偏好保存：修复两次保存重叠时界面偏好文件末尾残留旧内容，此后每次保存都失败、偏好回到默认值的问题。这样损坏的文件在下次保存时自动修复，保留原有偏好与窗口位置，原文件另存为 preferences.json.bad。\nFixes\n• Taskbar monitor on the newer taskbar: Newer Windows 11 builds place the notification icons and the clock in the same area as the taskbar buttons. v0.9.0 therefore found no room at “Next to tray”: the monitor moved to the “Left side” on a taskbar with centered buttons, and did not show on a left-aligned or vertical taskbar. The taskbar monitor now shows next to the tray again.",
    "truncated": true,
    "url": "https://github.com/Ray-lea/Argus/releases/tag/v0.9.1"
-  },
-  {
-   "version": "v0.9.0",
-   "date": "2026-12-17",
-   "notes": "简体中文 · 繁體中文 · English · Español · Deutsch · 日本語 · 한국어 · Français · Русский · Türkçe · Português (Brasil) · עברית · Українська · العربية\n简体中文\nv0.9.0 在性能页新增内存与 GPU 详情，可按插槽对比内存参数、查看实时内存时序与温度，以及显卡传感器、功耗曲线、限频时长与 PCIe 链路。磁盘详情支持读取 USB 连接模式与部分 USB 硬盘盒中 NVMe 硬盘的健康信息。进程页新增进程检查窗口、混合架构处理器的 CPU 核心（CPU 集）设置、关注的进程、浏览器子进程任务描述，并在按应用视图中列出任务栏窗口。\n本版还支持设置与组件页搜索、配置文件导入与导出、隐藏托盘图标、任务栏监控偏移与拖动调整位置、监控文字粗细与自定义配色，新增更多监控读数与阈值，并加入土耳其语、巴西葡萄牙语、希伯来语、乌克兰语与阿拉伯语界面（希伯来语与阿拉伯语采用从右到左镜像布局）。历史记录与进程观察改用新的列式压缩格式，磁盘与内存占用大幅降低，查询更快。\n使用特权服务或需要与旧版共用历史目录时，请先阅读“升级提示”。各项功能的详细用法可前往文档站查看。\n破坏性变更\n• 特权服务协议：通信协议由第 13 版升至第 14 版。读取服务数据与执行特权操作要求双方使用同一版本：本版须先更新 0.8.0 及更早版本安装的特权服务，更新后的服务也不再为旧版 Argus 执行这些请求。\n• 历史记录与进程观察文件：新建的历史日文件改用第 5 版格式，按分钟合并的记录改用第 6 版格式，进程观察文件升至第 2 版。本版仍可直接读取 0.6.0 及之后版本的历史文件，并在首次打开 0.8.0 的进程观察文件时自动升级；0.8.0 及更早版本无法读取新版写入的历史与观察文件。\n新功能\n• 内存详情：性能页的内存视图新增“详情”切换，按插槽对比容量、已配置速率、最高支持速率、Rank 数、数据 / 总位宽与配置电压，单击“全部”可一并查看空插槽。开启“内核传感器”后，支持的平台还会持续读取内存控制器的“实时内存时序”及 DDR4、DDR5 内存条的“内存温度”。\n• GPU 详情：性能页的 GPU 视图新增“详情”切换，持续展示驱动提供的显卡传感器、功耗曲线与 PCIe 链路，涵盖 AMD 与 Intel 的多点温度、供电温度、显存活动率、有效频率及显存读写带宽。NVIDIA 显卡支持对照“1 秒平均功耗”与“瞬时功耗”曲线，查看“频率策略”“距温度上限”与本次运行期间各项原因的“限频时长”，以及 PCIe 当前代际、宽度、收发速率与重放次数。",
-   "truncated": true,
-   "url": "https://github.com/Ray-lea/Argus/releases/tag/v0.9.0"
   }
  ],
  "com.bitwarden.desktop": [
@@ -136,24 +136,24 @@
  ],
  "com.getartcraft.ArtCraftLauncher": [
   {
+   "version": "v0.21.3",
+   "date": "2026-12-25",
+   "notes": "Performance improvements\n• Moving the pointer within an app card triggers fewer redraws. Downloads, update checks and notifications also wake the window less often.\n• Hiding the launcher in the tray pauses drawing and the Fonts watcher. Background jobs can still finish.\n• On Windows, the launcher tries hardware OpenGL before falling back to software rendering when hardware Direct3D 12 is unavailable. The log now identifies the selected graphics adapter.\n• The launcher does less work at startup and reuses results while browsing Apps, Fonts, Extensions, release notes and themes.\n• The web launcher now loads several catalog and release requests in parallel.\nWhat's Changed\n• feat(icons): bundle StencilCraft nightly fallback icon\n• feat(catalog): embed verified nightly icons from launcher-catalog at build time\n• Release ArtCraft Launcher v0.21.3\n• Clear Rust 1.101 Clippy warnings in download progress\n• fix(ui): skip redraws when pointer movement leaves the hover target unchanged\n• fix(windows): try hardware OpenGL before WARP and log selected graphics adapter\n• fix(native): limit download progress events to about 10 a second",
+   "truncated": true,
+   "url": "https://github.com/storytold/craft-launcher/releases/tag/v0.21.3"
+  },
+  {
+   "version": "v0.21.2",
+   "date": "2026-12-23",
+   "notes": "What's Changed\n• fix(ui): redraw less while the window is drawn in software\n• fix(native): an AppImage another launcher copy installed is replaced on update\n• feat(linux): switch an installed app to the preferred Flatpak or AppImage\n• fix(i18n): translate the BoxCraft tagline\n• feat(ui): the theme editor's color picker has an eyedropper and a Copy button\n• feat(ui): the theme editor starts with the overall look, then fine-tuning\n• feat(ui): the theme editor edits light and dark apart\n• fix(ui): a picked card color changes the cards only\n• feat(ui): the theme editor marks picked colors and can let them go\n• feat(ui): the theme editor has a Background color\n• fix(ui): picked surfaces stay as picked, and text fits the surface under it\n• feat(ui): the theme editor has colors for tabs and fields, selected, menus and borders\n• feat(ui): Base has a padlock once every part has its own color\n• feat(ui): Save as new asks for the theme's name\n• fix(ui): polish theme editor picker, dropper, slider thumb, and save-name modal\n• Release ArtCraft Launcher v0.21.2",
+   "url": "https://github.com/storytold/craft-launcher/releases/tag/v0.21.2"
+  },
+  {
    "version": "v0.21.1",
    "date": "2026-12-22",
    "notes": "Highlights\n• The launcher's themes are now called Modern and Classic. Choose Classic in Settings → Appearance → Themes for the earlier colors, card size and solid Update buttons.\n• Adjust card height, gaps, hover color, corners, and spacing. Compact cards keep just the icon, name, and buttons.\n• Import and export themes from the gallery. Customize keeps the save controls in reach on narrow windows and asks before you leave with unsaved changes. Save as new keeps built-in themes intact.\n• Moving an app keeps a running copy intact and checks that the destination belongs to no other app. If the disk cannot confirm the new folders were saved, the launcher keeps the old copy.\n• Nightly installs include the matching command-line tool. The launcher can also find tools inside macOS app bundles.\n• Classic cards have the size, spacing and lettering of the original card again, so more apps fit in a window, and the first row of buttons stays in view on short windows.\n• An empty Nightly page explains when a check failed and lets you retry. Download sizes appear when available, and an empty cache reads 0 B.",
    "truncated": true,
    "url": "https://github.com/storytold/craft-launcher/releases/tag/v0.21.1"
-  },
-  {
-   "version": "v0.21.0",
-   "date": "2026-12-14",
-   "notes": "What's Changed\n• fix(native): allow ASSETS.md in macOS and Linux nightly archives\n• feat(catalog): onboard NoteCraft as a community app\n• fix(i18n): update NoteCraft tagline translations to match catalog\n• fix(ui): combine download size and Last updated onto one card metadata row\n• feat(catalog): fetch hosted Developer Build nightly icons from launcher-catalog\n• Fix flatpak apps in mcp\n• Keep launcher controls accessible above sheets\n• fix(ci): run the Developer Build install tests only where Nightly installs are staged\n• Integrate the ArtCraft Launcher design system for visual review\n• Apply the design system palette to launcher surfaces and controls\n• Add responsive catalogue grids and app icon sizes\n• Use Figtree for launcher typography\n• Add publisher filters and keyboard app search\n• Browse craft.ing extension listings from ArtCraft Launcher\n• Preview ArtCraft Launcher with a local design state fixture\n• Organize desktop Settings into categories\n• Add tabbed app details and a scroll-aware header\n• Add a desktop font specimen grid\n• Add the design-system control glyphs\n• Clarify installed versions and restore catalog table dividers",
-   "truncated": true,
-   "url": "https://github.com/storytold/craft-launcher/releases/tag/v0.21.0"
-  },
-  {
-   "version": "v0.20.9",
-   "date": "2026-12-09",
-   "notes": "What's Changed\n• Release ArtCraft Launcher v0.20.9 with the nightly descriptor and FreeBSD package fixes",
-   "url": "https://github.com/storytold/craft-launcher/releases/tag/v0.20.9"
   }
  ],
  "com.getartcraft.CADCraft": [
@@ -313,6 +313,13 @@
  ],
  "com.getartcraft.LightCraft": [
   {
+   "version": "v0.24.0",
+   "date": "2026-12-25",
+   "notes": "Before you update\n• Your library is upgraded and older versions can't open it. v0.24.0 upgrades a library's catalog from format 17 to format 30. After that, v0.23.0 and earlier refuse to open it. On desktop, LightCraft backs up the old catalog files in the library folder before it upgrades, but changes made after the upgrade are not in that backup; the web version keeps no backup. Close LightCraft and back up the library (including prefs.json) before updating. See Going back to an older version.\n• Photos you already edited keep their look. New photos use the updated rendering: Exposure on JPEG, PNG and TIFF no longer burns out highlights, and imported camera profiles with their own tone curve keep saturated colours. Choose Photo ▸ Update to Current Process to use it on an edited photo.\n• Automation can no longer choose the program Edit In starts. A control-channel or MCP client can only open the editor set in Settings ▸ External Editing, or PhotoCraft, and can't change that setting. Set your editor there yourself, as before.\nThe full list of changes is in What's New.\nWhat's Changed\n• Reload virtual copies from their own files",
+   "truncated": true,
+   "url": "https://github.com/storytold/lightcraft/releases/tag/v0.24.0"
+  },
+  {
    "version": "v0.23.0",
    "date": "2026-12-13",
    "notes": "Before you update\n• Your library is upgraded and older versions can't open it. Once v0.23.0 has upgraded a library, v0.22.0 and earlier refuse it. The desktop app keeps a copy of the old library files beside the library as a way back, but changes made after the upgrade are not in that copy; the web version keeps none. See Going back to an older version.\n• The interface has been rebuilt on the shared Craft framework. Please report anything that looks or behaves differently from v0.22.0.\n• Photos you already edited keep their look. New photos use the updated tone curves, Whites, brush Flow and Feather, and Apple ProRAW rendering. Choose Photo ▸ Update to Current Process to use them on an edited photo.\nThe full list of changes is in What's New.\nWhat's Changed\n• fix(packaging): align Linux nightly tarball and Arch handoff and re-enable all 6 Linux formats\n• Camera look: refuse a fitted matrix led by another channel\n• LR-EDIT-CURVE: show the selected Tone Curve's sampled input histogram\n• LR-UI-DROPDOWNS: Settings Language and \"When importing a Lightroom catalog\" changed to Dropdown\n• LR-FILT-RATING: = or ≤ no stars shows the unrated photos instead of every photo",
@@ -325,12 +332,6 @@
    "notes": "What's Changed\n• Use craft-gainmap from craft-libs for gain map metadata and arithmetic\n• security: bound token expansion, sanitize the name fallback, regular-file sidecar reads, recased sidecar guard\n• security(meta): bound namespace declarations in scope while parsing XMP\n• security(pipeline): one dab budget per brush mask; linear-time defringe min/max\n• security: importers and preset application index instead of rescanning\n• LRC-LIB-CATALOG-LOCK: a library is written only to the folder it was opened from\n• Migrate metadata, PSD header/resources, GIF, and JXL to craft-libs\n• meta: cargo fmt the MergeRules call (main's CI failed at fmt)\n• Fix 16-bit ZIP TIFF compression size test in CI\n• WIP: cut over crates/raw, lensdb XML, and gainmap to craft-libs\n• fix(codecs): fix craft_heif::Options missing chroma field\n• Naming: distinguish perspective controls from external feature names\n• LightCraft: use shared encoder for HDR PNG\n• Preserve shutter precision through import and export\n• codecs,raw,preview,meta,engine: cut over TIFF/JPEG/focus to craft-libs and fix CI\n• fix(meta): import DateTime and Gps in exif write_tests\n• Fix TIFF header Clippy gate without changing accepted formats",
    "truncated": true,
    "url": "https://github.com/storytold/lightcraft/releases/tag/v0.22.0"
-  },
-  {
-   "version": "v0.21.1",
-   "date": "2026-11-12",
-   "notes": "What's Changed\n• security(raw): shared header-scan budget for tagged previews, tile-sized lossy JPEG budget, bound deflate tile padding\n• security: O(width) box-blur priming, case-insensitive download names, stats walk skips directory links\n• security(engine): read user-named files through the opened regular file under a byte cap\n• Release: LightCraft v0.21.0 on main\n• security: mask.exportEffects refuses originals and sidecars, writes atomically\n• Use craft-tiff from craft-libs for TIFF/IFD\n• Fix Flatpak updates and bump to 0.21.1",
-   "url": "https://github.com/storytold/lightcraft/releases/tag/v0.21.1"
   }
  ],
  "com.getartcraft.PdfCraft": [
@@ -425,6 +426,13 @@
  ],
  "com.getartcraft.WordCraft": [
   {
+   "version": "v0.22.0",
+   "date": "2026-12-23",
+   "notes": "Highlights\n• KeyTips can be turned off again without freezing the app.\n• A visible I-beam in every text field on Windows.\n• Files embedded in a document can be opened or saved.\n• Lines pasted from web pages stay separate lines.\n• Many fixes to Compare, mail merge, table layout and right-to-left text.\n• Separate Intel and Apple silicon Mac downloads; the universal one stays.\n• wordcraft-cli exit codes and argument checks changed, so scripts may need updating.\nWhat's Changed\n• DOCX: packages may unpack to 1 GiB on the desktop; the total limit is named as such\n• Keep Select Similar from selecting intervening text\n• fix(ui-egui): fall back to ctx.copy_text when system clipboard is unavailable\n• Tables: an older-mode table moves out by its default cell margin, not the first cell's own\n• #6059: symbols such as ▲ ※ ① Ⅳ ℃ stand upright in vertical text, as Unicode's vertical orientation says\n• Date pictures: accept the A/P day-period token\n• Shapes: dashed outlines keep square and round caps inside each dash, as in Word\n• feat(options): allow free percentage input for Interface size\n• validate: evidence checker for grade attestations (#8079 PR1)",
+   "truncated": true,
+   "url": "https://github.com/storytold/wordcraft/releases/tag/v0.22.0"
+  },
+  {
    "version": "v0.21.0",
    "date": "2026-12-09",
    "notes": "What's Changed\n• #9612: Match the Print Preview sheet outline to its theme\n• Reuse the exported PDF layout for font notices\n• #9843: Recognize joined compound-light monospace names\n• #9846: Show drawn dimensions in the Shape and Picture ribbons\n• Show drawn dimensions in Chart and SmartArt Design\n• #9948: Open Shape Format when clicking into a text box\n• Keep only visible source emphasis in Merge Formatting\n• Keep graphic combining marks with their bases\n• Keep allocation warnings with the adopted fragment\n• Omit spelled-out list numbers past 999999\n• Share the drawn object size lookup\n• Keep chart appearances in HTML and RTF exports\n• Keep inline picture hyperlinks in PDF exports\n• Show the caret text box wrap settings in the ribbon\n• Keep stored field emphasis in Merge Formatting\n• Validate comma grouping in table formula operands\n• Tables: text wrapping options in Table Properties\n• Report effective run language in document inspect\n• Track Changes Options: colour rows show their label and line up with the drop-downs\n• Check accessibility in visible document stories\n• Ribbon: a dialog launcher icon that stays legible when small\n• Report filenames used as picture alternative text",
@@ -437,12 +445,6 @@
    "notes": "What's Changed\n• Paste copied browser images as pictures on desktop\n• Web: fix the page screenshot helper\n• Release: riscv64 smoke test no longer trips the CLI's malloc restart under QEMU\n• #7887: hovering a tracked change shows its kind, author and time\n• Paste clipboard pixels when rich formats have no content\n• #8838: a document window can be maximized and taken full screen again on Windows\n• Saving and exporting: SOURCE_DATE_EPOCH stands in for the clock\n• fonts: check family cmap coverage before loading fallback fonts and clear caches on rescan\n• Compare clears a foreign del from an inserted paragraph's mark\n• fix(engine): resolve and reopen a comment's whole thread, replies included\n• Review: keep the caret on surviving text after removing a middle paragraph\n• Layout: re-apply space before below a second stacked Top-and-Bottom object\n• Caret: skip wholly deleted paragraphs in No Markup\n• Caret: follow editor visibility for tracked deletions\n• Windows: keep the client size when cascading new documents\n• Customize Keyboard: file unimplemented commands under their ribbon tabs\n• Preserve PDF link reading order across split paragraphs",
    "truncated": true,
    "url": "https://github.com/storytold/wordcraft/releases/tag/v0.20.2"
-  },
-  {
-   "version": "v0.20.1",
-   "date": "2026-12-04",
-   "notes": "What's Changed\n• Release 0.20.1: maximize and full screen on Windows again",
-   "url": "https://github.com/storytold/wordcraft/releases/tag/v0.20.1"
   }
  ],
  "com.ingmmo.Chord": [
@@ -469,6 +471,13 @@
  ],
  "com.tailremote.TailRemote": [
   {
+   "version": "v2.5.1",
+   "date": "2026-12-26",
+   "notes": "Native apps for iPad, Android, Desktop & Steam Deck: tailremote.com/apps (feedback: #179).\nHighlights\n• Automatic HDR10 in Maxxing mode: HDR10 is now negotiated automatically when both host display and viewer browser support HEVC Main10, with a live H.265 HDR indicator in the Stats HUD (removing the manual HDR toggle).\n• Smoother LAN audio and lower input latency: Bounded LAN video keyframe bursts so Opus audio stays uninterrupted alongside 4K video, improved SCTP latency, and improved Windows timer precision.\n• Cleaner controls: Removed the Wake-on-LAN device list from the web stream settings panel, simplified desktop panel wake status to Waking up..., allowed dragging the Linux panel window from any empty background area, and kept the Diagnostics panel open when clicking the remote screen.\nFixes\n• Windows Intel QSV hardware encoding: Fixed async Media Foundation stream-change handling so Intel QSV hardware H.264 encoders no longer fail startup negotiation and fall back to software encoding.\n• iPhone paste reliability: Read plain text directly from clipboard items before falling back so dismissing the iOS paste prompt reliably syncs text to the remote host.",
+   "truncated": true,
+   "url": "https://github.com/LewisOrton/tailremote/releases/tag/v2.5.1"
+  },
+  {
    "version": "v2.5.0",
    "date": "2026-12-25",
    "notes": "Merry Christmas! Here is v2.5.0, my Christmas gift release 🎄\nNative apps for iPad, Android, Desktop & Steam Deck: tailremote.com/apps (feedback: #179).\nHighlights\n• 3-OS 10-bit HDR10 & wide-gamut streaming: Added 10-bit HEVC HDR10 streaming on macOS and Linux (PipeWire / VA-API / NVENC / Wayland) alongside Windows, with accurate CICP / VUI colorimetry and SDR/HDR capability negotiation.\n• Linux GPU scaling & lower host CPU: Offloaded Linux capture scaling and format conversion to GPU pipelines (VA-API / Vulkan / CUDA), significantly reducing host CPU usage during high-resolution sessions.\n• Redesigned access code card, QR reveal & unified Tailscale install prompt: Updated the Direct Network QR card with interactive tap/hover reveal, streamlined the 3-OS Hub panels with a unified inline Tailscale install link, and polished typography, hover bars, and light/dark mode contrast.\n• Smoother mobile mouse, scroll & keyboard feel: Refined iOS Safari mouse-dock drag precision, softened Android touch haptics, calibrated Linux Wayland/portal scroll sensitivity, and fixed Android Bluetooth keyboard input and Korean/CJK IME handling.",
@@ -481,12 +490,6 @@
    "notes": "Native apps for iPad, Android, Desktop & Steam Deck: tailremote.com/apps (feedback: #179).\nHighlights\n• Ubuntu & Debian Linux support (.deb, amd64 / arm64) and broader Wayland desktop support: Added .deb packages with in-app update support, xdg-desktop-portal + PipeWire capture and RemoteDesktop/EIS input for GNOME and KDE Plasma 6, Sway headless virtual displays, native portal virtual displays with dynamic resolution resizing, and runtime software H.264 fallback.\n• Map-like mobile touch gestures: Added momentum pan and scroll inertia, rubber-band edge bounce, one-handed tap-and-drag thumb zoom with deferred single-tap clicks, velocity-based touch mouse-mode pointer acceleration, crisper click feedback, and faster PWA shell startup.\n• On-demand 120 Hz macOS virtual displays: Enabled native 120 Hz virtual display mode on macOS hosts with capped HEVC PTS stepping.\n• Direct Network default when Tailscale is absent & persistent auth: Automatically enables Direct Network on macOS, Windows, and Linux when Tailscale is not installed, persists Direct Network session cookies across restarts, and advertises _tailremote._tcp over mDNS for native apps.",
    "truncated": true,
    "url": "https://github.com/LewisOrton/tailremote/releases/tag/v2.4.0"
-  },
-  {
-   "version": "v2.3.2",
-   "date": "2026-12-19",
-   "notes": "Windows hotfix release (macOS remains on v2.3.1, Linux remains on v2.3.0). Native apps for iOS, Android & Steam: tailremote.com/apps.\nFixes\n• Windows remote cursor visibility: Kept the remote cursor visible when Windows reports touch-suppressed cursor state, runs without a physical mouse attached, or runs in Remote Unlock SYSTEM service mode.",
-   "url": "https://github.com/LewisOrton/tailremote/releases/tag/v2.3.2"
   }
  ],
  "com.vscodium.codium": [
@@ -541,43 +544,45 @@
  ],
  "dev.senseiissei.caruspex": [
   {
+   "version": "v0.36.0",
+   "date": "2026-12-27",
+   "notes": "Deutsch\nÄltere VW, Audi, Seat und Skoda lassen sich jetzt auch mit einem Android-Handy auslesen, über ein KKL-Kabel. Und wer eine ungenaue Tankanzeige hat, kann sie mit eigenen Punkten geraderücken.\nNeu am Android-Handy\n• KKL-Kabel (VAG 409.1) mit einem OTG-Adapter: Caruspex liest die Steuergeräte mit ihren Fehlern, dazu Messwerte und Anpassungskanäle\n• „Erster Test am Auto“ im Profimodus zeigt, wo es hakt, falls keine Verbindung klappt\n• Vorerst wird nur gelesen. Löschen, Stellgliedtest und Grundeinstellung gehen weiter am PC oder Mac. K+DCAN-Kabel für BMW gehen nur dort\nEigene Werte und Garage\n• INTERP rechnet einen Wert über eine Tabelle aus Punkten um, zum Beispiel für einen Tankgeber, der nicht gleichmäßig anzeigt. Tabellen lassen sich je Auto speichern\n• Die Tankgröße steht jetzt beim Auto in der Garage\nBesser\n• Findet Caruspex Bluetooth-Geräte, aber keinen bekannten Adapter, sagt es das jetzt und nennt, wie viele andere Geräte in der Nähe sind\n• Ist eine Datei beschädigt, bleiben die letzten drei Kopien erhalten statt nur einer\n• Die App lädt beim Start weniger",
+   "truncated": true,
+   "url": "https://github.com/SenseiIssei/Caruspex/releases/tag/v0.36.0"
+  },
+  {
+   "version": "v0.35.0",
+   "date": "2026-12-27",
+   "notes": "Deutsch\nNach einer Reparatur fragt Caruspex jetzt, was es am Ende war. Eigene Werte können rechnen, entscheiden und sich etwas merken. Und Autos, die keine Fahrgestellnummer melden, kommen beim Scan viel weiter.\nNeu\n• „Was war es am Ende?“: Nach dem Löschen eines Fehlers kannst du festhalten, welches Teil es war. Die Antwort bleibt beim Auto und steht wieder da, wenn der Code zurückkommt. Wer will, teilt sie über GitHub oder per Mail, vorher siehst du den ganzen Text. Ohne Fahrgestellnummer, aber nicht anonym\n• Kommen so genug Antworten zusammen, zeigt die Fehlerseite ab drei Autos zum Beispiel: „Bei 12 von 15 Autos deiner Marke mit diesem Code: Schlauch oder Undichtigkeit“. Noch ist die Liste leer\n• iPhone und iPad: Die App ist über TestFlight für alle offen, der Link steht auf der Website\nEigene Werte\n• Formeln können entscheiden und Text zeigen: if … then … else, Vergleiche, and, or, not, Texte in Hochkommas. Fehlt ein Wert, steht ein Strich da, geht eine Rechnung nicht, steht der Grund dabei\n• Werte über die Zeit mit TMED, HOLD, LATCH und RESET. Auf Wunsch macht ein Wert bei der nächsten Messung desselben Autos dort weiter, wo er aufgehört hat",
+   "truncated": true,
+   "url": "https://github.com/SenseiIssei/Caruspex/releases/tag/v0.35.0"
+  },
+  {
    "version": "v0.34.1",
    "date": "2026-12-26",
    "notes": "Deutsch\nEine kleine Version, die zwei Fehler bei der Verbindung behebt. Beide sind an echten Autos aufgefallen.\nBehoben\n• Manche Bluetooth-Adapter können Bluetooth LE und klassisches Bluetooth. Riss die Verbindung über Bluetooth LE beim Einrichten ab, gab Caruspex auf. Jetzt versucht es danach klassisches Bluetooth\n• Ältere Autos mit ISO 9141-2: Wer eigene Werte aus einer Torque-Liste las, bekam danach manchmal gar keine Werte mehr, auch nicht die normalen. Caruspex stellt den Adapter jetzt wieder richtig zurück\nEnglish\nA small version that fixes two connection faults. Both showed up on real cars.\nFixed\n• Some Bluetooth adapters have Bluetooth LE and classic Bluetooth. When the Bluetooth LE link dropped during the setup, Caruspex gave up. Now it tries classic Bluetooth after that\n• Older cars with ISO 9141-2: after reading own values from a Torque list, sometimes no values came at all any more, not even the normal ones. Caruspex now sets the adapter back the right way",
    "url": "https://github.com/SenseiIssei/Caruspex/releases/tag/v0.34.1"
-  },
-  {
-   "version": "v0.34.0",
-   "date": "2026-12-26",
-   "notes": "Deutsch\nAutos ohne lesbare Fahrgestellnummer bekommen jetzt auch einen Platz in der Garage, die Verbindung kommt nach einer Pause von selbst zurück, und Caruspex sieht ruhiger aus. Neu ist Hebräisch als 19. Sprache.\nNeu\n• Garage: Autos, die keine Fahrgestellnummer melden, lassen sich anlegen und werden beim nächsten Verbinden wiedererkannt, zum Beispiel an der Seriennummer des Motorsteuergeräts. Ist sich Caruspex nicht sicher, fragt es. Einen Adapter kannst du fest einem Auto zuordnen. Bisherige Garagen werden übernommen\n• Hebräisch, mit Anzeige von rechts nach links\n• Eigene Werte aus Torque-Listen: Viele Formeln, die Caruspex bisher ablehnte, gehen jetzt, zum Beispiel LOOKUP, BARO(), val{Name}, Mittelwerte und Summen über die Zeit\n• Eigene Werte auch bei älteren Autos vor CAN, etwa der Tankinhalt bei einem Ford von 1999. Die Kennungen dafür stehen auf einer festen Liste, andere lehnt Caruspex ab\n• Importierte Werte bleiben nach einem Neustart da und lassen sich einzeln oder alle zusammen entfernen\nVerbindung\n• Bluetooth und WLAN: Reißt die Verbindung ab, versucht Caruspex es weiter, nach den ersten vier Versuchen jede Minute. Ein Knopf beendet das",
-   "truncated": true,
-   "url": "https://github.com/SenseiIssei/Caruspex/releases/tag/v0.34.0"
-  },
-  {
-   "version": "v0.33.1",
-   "date": "2026-12-26",
-   "notes": "Deutsch\nEine kleine Version, die einen Absturz behebt.\nBehoben\n• Windows: Auf manchen PCs mit Windows 10 beendete sich Caruspex beim Start oder bei der Adaptersuche. Schuld war eine Programmbibliothek, die nach CAN-Sticks am USB sucht. Caruspex nimmt jetzt wieder deren vorige Version\nStartet 0.33.0 bei dir nicht, lade 0.33.1 von der Release-Seite und installiere es darüber. Deine Garage und die Einstellungen bleiben erhalten.\nEnglish\nA small version that fixes a crash.\nFixed\n• Windows: On some PCs with Windows 10, Caruspex closed at the start or while looking for adapters. The cause was a library that looks for CAN sticks on USB. Caruspex uses its previous version again\nIf 0.33.0 does not start for you, download 0.33.1 from the release page and install it over the old one. Your garage and settings stay.",
-   "url": "https://github.com/SenseiIssei/Caruspex/releases/tag/v0.33.1"
   }
  ],
  "email.hyperbox.Hyperbox": [
   {
-   "version": "v0.1.81",
+   "version": "v0.1.84",
+   "date": "2026-12-27",
+   "notes": "What's Changed\n• Fix images in the text of a mail that disappear at another size\n• Fix a theme file that breaks when a save is cut off\n• Fix discarded drafts that still hide the reply bar in a thread\n• Fix a right click in the list of a full day that opens the menu of another event\n• Fix a booking calendar that looks unchecked but still counts\n• Fix the hours over the free times that run into each other\n• Hide the selected calendar when its checkbox is cleared\n• Fix the repeats of an Outlook series counted as unreadable events\n• Fix the freeze when you paste a screenshot\n• Fix attachments that do not open because their base64 is not exact\n• Fix the place of Send in a reply and a new message\n• Close an open draft when an agent deletes it\n• Fix clicks in a popup that also reach the mail behind it\n• IMAP: index messages by Message-ID to avoid repeated cross-folder searches\n• Account setup: the Gmail page always uses Google's servers\n• AI signature runs use web search and web fetch only\n• Fix Send later by key, which can send the reply at once\n• Fix Undo of a reply from the list, which leaves the focus outside the reply\n• Fix a discarded draft that opens again",
+   "truncated": true,
+   "url": "https://github.com/daedlock/hyperbox/releases/tag/v0.1.84"
+  },
+  {
+   "version": "v0.1.83",
+   "date": "2026-12-27",
+   "notes": "What's Changed\n• Attachments: one list of program file types for every system",
+   "url": "https://github.com/daedlock/hyperbox/releases/tag/v0.1.83"
+  },
+  {
+   "version": "v0.1.82",
    "date": "2026-12-26",
-   "notes": "What's Changed\n• IMAP: fall back when a server refuses UID SEARCH keys\n• fix(windows): restore notification sender identity and toast activation\n• Compose: the text uses the full width\n• fix(imap): cap SEARCH_BATCH at 16 to stay under 32 sub-query limit\n• Add Antigravity (agy CLI) as AI backend and MCP agent\n• Drafts: Delete discards the draft, never the thread; a delete has an Undo\n• Reader: make the thread subject selectable and copyable\n• MCP: include the sender signature in drafts from create_draft\n• Stop the previous thread's scroll when a new thread opens\n• Fix macOS Edit shortcuts in the thread list, preview and signature editor\n• Stop the macOS trackpad glide when system momentum ends\n• Release the mailbox and reader stretch when macOS momentum starts\n• Windows: open attachments with ShellExecuteW, SHOpenWithDialog, and native paths\n• Fix Outlook sync that stops at one removed message Graph refuses\n• IMAP: go on when a server always refuses the Message-ID search as busy\n• Use the system trackpad scroll distance on macOS",
-   "url": "https://github.com/daedlock/hyperbox/releases/tag/v0.1.81"
-  },
-  {
-   "version": "v0.1.80",
-   "date": "2026-12-25",
-   "notes": "What's Changed\n• Fix Esc in the lists of Settings\n• Linux: reload D-Bus service files and refresh icon cache on registration\n• Fix the second taskbar icon after each Windows update\n• Fix an archive that is lost when the server refuses SELECT\n• Fix Outlook mail that loses its sender, subject and date\n• Linux: system monitors show hyperbox, not AppRun\n• Fix a bulk archive or delete that is lost when Hyperbox quits\n• Fix Remove account, which does not say which drafts are only on this computer\n• Fix Discard on a draft card that can discard another draft\n• Fix a forward that keeps the files of the other message after Undo of \"Reply moved\"\n• Fix a mail write that fails while the calendar writes\n• Fix AI tasks that take the user's CLAUDE.md along\n• Fix an account that stops when only SMTP refuses the sign-in\n• Fix an agent search that misses mail behind the mail of a closed account\n• Fix a message that disappears when an IMAP line cannot be read\n• Calendar: let a new all-day event span several days\n• Import and export: accounts, sign-ins and settings in one file\n• Auth: scope macOS Keychain vault entries by HYPERBOX_HOME\n• Fix a forward that leaves without the original message",
-   "url": "https://github.com/daedlock/hyperbox/releases/tag/v0.1.80"
-  },
-  {
-   "version": "v0.1.79",
-   "date": "2026-12-24",
-   "notes": "What's Changed\n• README: link the website and its comparison pages\n• Thread pane: on the right or at the bottom, open or closed, with a full view\n• Contributor role: tell a contributor once where to claim it in Discord\n• Pane motion part by part, reply in the pane, Full view and Close in the toolbar\n• The pane moves as the sidebar does; no jump under the list's header; a quick reply stays in view\n• The command palette keeps its list while it fades out\n• View original: source, parts, authentication and delivery path",
-   "url": "https://github.com/daedlock/hyperbox/releases/tag/v0.1.79"
+   "notes": "What's Changed\n• Own HTML signatures: show and send images from any https address\n• Fix Windows attachment downloads when the file name contains a colon or quotes",
+   "url": "https://github.com/daedlock/hyperbox/releases/tag/v0.1.82"
   }
  ],
  "fr.handbrake.ghb": [
@@ -625,6 +630,13 @@
  ],
  "io.github.frame_rust.Manager": [
   {
+   "version": "v3.5.0",
+   "date": "2026-12-27",
+   "notes": "Your own shortcuts for playlists, Persian, Wallpaper Engine import, faster loading of heavy scenes, and lights and text that match Wallpaper Engine much more closely.\n• Keyboard shortcuts of your own for playlists, per display\n• Folders and playlists can be imported from Wallpaper Engine\n• Heavy scenes load about twice as fast\n• Lights, clocks and other texts in scenes look as they do in Wallpaper Engine\n• Persian, right to left\nNew\n• Your own shortcuts: show a playlist or the next wallpaper with keys you choose, on one display or all. Settings, Hotkeys. Windows only.\n• Change the wallpaper when frame-rust starts, in Playlists.\n• Pick several wallpapers with Ctrl or Shift and add them to a folder or playlist together.\n• The library is remembered: sort, thumbnail size, folder and filters stay as you left them.\n• Import from Wallpaper Engine: your folders and the playlists your screens use. Settings, Library & System.\n• Zoom a video, picture or scene wallpaper.\n• A proxy for YouTube: HTTP proxies, under Settings, Library & System.\n• Persian interface, with a right-to-left layout (by @amirwolf512k).\n• Folders can be left out of \"All\".",
+   "truncated": true,
+   "url": "https://github.com/aliumutidiz/frame-rust/releases/tag/v3.5.0"
+  },
+  {
    "version": "v3.4.0",
    "date": "2026-12-26",
    "notes": "Smooth transitions, scenes much closer to Wallpaper Engine, playlists on the library page, and a long list of fixes.\n• Wallpapers fade into each other\n• Scenes with parallax, see-through effects and blend modes look closer to Wallpaper Engine\n• Playlists open from the library, which can now sort by date\n• Energy Saver on Windows 11 now pauses wallpapers\n• A large library opens faster\nNew\n• Smooth transition: the next wallpaper fades in over the old one. Windows only, on by default, with a switch in settings.\n• Playlists on the library page, opened from a button next to the search box.\n• Sort by recently added or recently updated.\n• A picture behind the Music wallpaper, with blur, brightness and opacity, and a choice of displays (by @EyadEhab).\nChanged\n• Scenes follow Wallpaper Engine more closely: camera parallax, the opacity of effects, several blend modes, puppet layers aligned to an edge, and large clock and date texts. Many scenes will look a little different, mostly better.\n• Particles and rope effects are much closer to Wallpaper Engine (partly by @Dagda52).\n• A library with thousands of wallpapers opens several times faster.",
@@ -637,16 +649,16 @@
    "notes": "Less memory, particles closer to Wallpaper Engine, KDE Plasma, Russian, and a long list of fixes.\n• Scene wallpapers use less memory, and no longer keep growing on a slow GPU\n• Particles look closer to Wallpaper Engine\n• The mouse wheel scrolls web wallpapers\n• The desktop stays responsive while a wallpaper loads\n• Russian, and a notice when a new version is out\n• Linux: KDE Plasma 6 support (experimental)\nNew\n• Update notice while running: the app now looks for a new version every few hours, not only when it starts, and tells you once from the tray. It still installs only when you ask.\n• Russian (by @Ansh-Vortex).\n• KDE Plasma 6 on Wayland, experimental (by @Kenraaliskuutteri, #163). Desktop icons and widgets stay on top of the wallpaper. KDE users have one step to do: choose Frame as the wallpaper type in Plasma's \"Desktop and Wallpaper\" settings, or the wallpaper will not start. See the Linux guide.\n• While a wallpaper loads again, its last picture is shown (by @Dagda52).\nChanged\n• Scene wallpapers take less memory. In one heavy scene it could climb to about 750 MB and now stays near 370 MB.\n• Heavy scenes on Intel graphics load without waiting for an idle GPU (by @Dagda52).",
    "truncated": true,
    "url": "https://github.com/aliumutidiz/frame-rust/releases/tag/v3.3.0"
-  },
-  {
-   "version": "v3.2.0",
-   "date": "2026-12-24",
-   "notes": "Videos that stop on their last frame, library folders, many scene fixes and the F is back.\n• A video can play once, or for a few seconds, and stay on its last frame\n• Folders for your wallpaper library\n• Move the picture when Cover cuts it\n• Many more scripted scenes behave as they do in Wallpaper Engine\n• Fixed scenes with missing or misplaced layers, and YouTube showing nothing\nNew\n• Stop on the last frame: in a video wallpaper's settings, \"Playback\" can loop as before, play once, or stop after 5, 10, 30 or 60 seconds. Ctrl+Alt+R (or Ctrl+Alt+Shift+R if another program uses that) plays it again.\n• Folders: right-click a wallpaper to put it in one, then pick the folder above the library. Your files stay where they are.\n• Picture position: with alignment on Cover, two sliders choose which part stays in view.\n• Scene scripts can move the camera, play puppet animations, react to the cursor and more (by @Dagda52).\n• New icon: the F, redrawn.\n• Arch Linux package on the release page (by @Seraph919).\nChanged\n• \"Decode a video once\" (experimental, off by default) now also covers wallpapers shown on all displays and YouTube (by @riyazalsodie).",
-   "truncated": true,
-   "url": "https://github.com/aliumutidiz/frame-rust/releases/tag/v3.2.0"
   }
  ],
  "io.github.juansebsol.repixel": [
+  {
+   "version": "v0.6.0",
+   "date": "2026-12-26",
+   "notes": "What's new since 0.5.0:\n• Colorize. Gives black and white photos natural colors and keeps their own light and detail. Use it on its own, or before enlarging, and set how strong the colors are. It uses the same 2.6 GB model as Remove dust and scratches, so if you have that one, there is nothing more to download. It needs a Mac with Apple silicon and 16 GB of memory, or a Windows PC with 16 GB of memory and a graphics card with 4 GB of VRAM.\n• Keep the file's dates and the photo's information. Two new check boxes when you export: one keeps the original file's dates, the other keeps when the photo was taken, the camera, the lens, the author and more. The place where it was taken is left out unless you choose to include it.\n• RePixel opens on more Windows PCs. It closed before its window appeared on PCs with older Intel graphics drivers, and on PCs where it found another program's shader compiler. Both are fixed. RePixel also writes a log file now, so problems like these are easier to solve.\n• File names in Chinese, Japanese, Korean, Arabic and other languages are shown correctly instead of as black squares.",
+   "truncated": true,
+   "url": "https://github.com/juansebsol/re-pixel/releases/tag/v0.6.0"
+  },
   {
    "version": "v0.5.0",
    "date": "2026-12-22",
@@ -660,13 +672,6 @@
    "notes": "What's new since 0.3.0:\n• Fine detail on graphics cards with 4 GB of VRAM. It needed 8 GB before. It's the same model at the same quality: it now sends itself to the graphics card one layer at a time, so it needs half the memory. On an RTX 3070 it runs at the same speed as before.\n• Choose where models are installed. In Preferences → Models (or repixel-cli models folder), you can put the models on another drive, which helps if your system drive is small. Fine detail alone needs about 13 GB free while it installs.\n• A clearer download window. Before Fine detail and the face model download, a checklist shows what the model needs and what your computer has, with the model's details on a second tab. If the disk is too full, Choose Folder… takes you straight to the models folder setting.\n• Fine detail is faster and more faithful on soft pictures. On a blurry picture it used to run twice, drawing new detail on top of its own. It now runs once, so it finishes sooner (one test on a Mac took half the time) and stays closer to the original. The time estimate now matches the run. To get the old, more heavily drawn look, set Real detail to ¼.",
    "truncated": true,
    "url": "https://github.com/juansebsol/re-pixel/releases/tag/v0.4.0"
-  },
-  {
-   "version": "v0.3.0",
-   "date": "2026-12-11",
-   "notes": "What's new since 0.2.1:\n• Linux packages. RePixel now has a download for Linux, with a menu entry and icons. Each package is installed, run and removed on Ubuntu and Fedora before it's published.\n• The Close button works on Windows and on Linux desktops where RePixel draws its own title bar. Before, only File → Quit closed the window. Thanks to martinus for reporting it and finding the cause.\n• The request log names the right model. Art, Text and Compression repair were logged under another model's name. Each now has its own, and RePixel moves an existing setup over by itself the first time it starts. Your results don't change.\nKnown limits:\n• The Linux version has run on one desktop, KDE on Wayland. The models haven't been measured on Linux yet, and Fine detail isn't offered there.\n• Fine detail on Windows needs a graphics card with at least 8 GB of its own memory, and has been tested on one card, an NVIDIA RTX 3070.\n• On Windows, General and Art run on the processor, so they are slower than on a Mac.\n• The Text model's results come out a little darker and less red, on every system; a fix is being looked into.",
-   "truncated": true,
-   "url": "https://github.com/juansebsol/re-pixel/releases/tag/v0.3.0"
   }
  ],
  "io.github.krisgfx9.BatteryHub": [

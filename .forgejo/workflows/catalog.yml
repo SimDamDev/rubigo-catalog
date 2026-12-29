@@ -9,7 +9,8 @@ on:
   push:
     branches: [main]
   schedule:
-    - cron: "40 5 * * *"   # daily: security flaws published since the day before
+    - cron: "40 5 * * *"        # daily: security flaws published since the day before
+    - cron: "40 2,8-23/3 * * *"  # the rest of the day: new releases of the apps (scripts/update.py)
 
 concurrency:
   group: catalog-${{ github.ref }}
@@ -37,7 +38,7 @@ jobs:
           git fetch --quiet origin "$GITHUB_SHA"
           git checkout --quiet --detach "$GITHUB_SHA"
       - name: Validate the manifests and build the index
-        run: cd repo && python scripts/test_advisories.py && python scripts/test_maturity.py && python scripts/build_index.py --enrich
+        run: cd repo && python scripts/test_advisories.py && python scripts/test_maturity.py && python scripts/test_update.py && python scripts/build_index.py --enrich
 
   publish:
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
@@ -55,9 +56,26 @@ jobs:
           git clone --quiet "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY.git" repo
           cd repo
           git checkout --quiet --detach "$GITHUB_SHA"
-      - name: Look for new security flaws and for projects that fell asleep
+      # GitHub answers 60 calls an hour without a token: the two searches never share an hour.
+      - name: Look for new security flaws and sleeping projects, or for new releases
         if: github.event_name == 'schedule'
-        run: cd repo && python scripts/advisories.py && python scripts/maturity.py
+        env:
+          VT_API_KEY: ${{ secrets.VT_API_KEY }}   # optional
+        run: |
+          set -eu
+          cd repo
+          case "$(date -u +%H)" in
+            05|06|07) python scripts/advisories.py && python scripts/maturity.py; exit 0 ;;
+          esac
+          python scripts/test_update.py
+          python scripts/update.py
+          moved=$(cat .moved)
+          if [ -n "$moved" ]; then
+            # Notes that cannot be read today are no reason to hold a release back.
+            python scripts/notes.py $moved || echo "some notes are missing"
+          fi
+          # A result that does not hold together is dropped: the catalog stays as it was.
+          python scripts/build_index.py --check || git checkout -- apps notes.json pending.json fixes.json
       - name: Validate the manifests and build the index
         run: cd repo && python scripts/build_index.py --enrich
       - name: Sign index.json
@@ -83,7 +101,7 @@ jobs:
         run: |
           set -eu
           cd repo
-          git add advisories.json maturity.json index.json index.json.minisig
+          git add apps notes.json held.json pending.json fixes.json advisories.json maturity.json index.json index.json.minisig
           if git diff --cached --quiet; then echo "nothing to publish"; exit 0; fi
           git -c user.name="rubigo-catalog robot" -c user.email="noreply@users.noreply.github.com" \
             commit --quiet -m "Rebuild and sign index.json"

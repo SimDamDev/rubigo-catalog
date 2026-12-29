@@ -165,6 +165,22 @@ def flaws_checks(flaws, app_ids):
     return errs
 
 
+def outlook_checks(pending, fixes, app_ids):
+    """pending.json and fixes.json (update.py) hold version names chosen by other people."""
+    errs = [f"pending.json or fixes.json: unknown app '{i}'" for i in {*pending, *fixes} - app_ids]
+    for app_id, e in [*pending.items(), *fixes.items()]:
+        if not re.fullmatch(r"[\w.+-]{1,40}", e.get("version", "")):
+            errs.append(f"{app_id}: bad version")
+    for app_id, e in pending.items():
+        ok = {"waiting": {"version", "state", "ready"}, "blocked": {"version", "state"}}.get(e.get("state"))
+        if set(e) != ok or not re.fullmatch(r"\d{4}-\d\d-\d\dT\d\d:\d\d:\d\dZ", e.get("ready", "2026-01-01T00:00:00Z")):
+            errs.append(f"pending.json: {app_id}: bad entry")
+    for app_id, e in fixes.items():
+        if set(e) != {"version", "flaws"} or not all(re.fullmatch(r"(CVE|GHSA)-[0-9a-z-]+", f) for f in e["flaws"]):
+            errs.append(f"fixes.json: {app_id}: bad entry")
+    return errs
+
+
 class _HtmlText(html.parser.HTMLParser):
     """AppStream descriptions are a small HTML subset: <p>, <ul>/<ol>, <li>, <em>, <code>."""
 
@@ -274,6 +290,11 @@ def main():
         if v["level"] not in ("proven", "early", "sleeping") or not re.fullmatch(r"\d{4}(-\d{2})?", v["since"]):
             print(f"maturity.json: {k}: bad entry", file=sys.stderr)
             failed = True
+    pending = load(ROOT / "pending.json") if (ROOT / "pending.json").exists() else {}
+    fixes = load(ROOT / "fixes.json") if (ROOT / "fixes.json").exists() else {}
+    for e in outlook_checks(pending, fixes, {a["id"] for a in apps}):
+        print(e, file=sys.stderr)
+        failed = True
     rubigo_file = ROOT / "rubigo.json"
     rubigo = load(rubigo_file) if rubigo_file.exists() else None
     for e in rubigo_checks(rubigo) if rubigo else []:
@@ -288,6 +309,10 @@ def main():
             app["maturity"] = maturity[app["id"]]
         if app["id"] in notes:
             app["releases"] = notes[app["id"]]
+        if app["id"] in pending:
+            app["pending"] = pending[app["id"]]
+        if app["id"] in fixes:
+            app["fix"] = fixes[app["id"]]
     apps.sort(key=lambda a: a["name"].lower())
     print(f"{len(apps)} apps OK")
     if not args.check:

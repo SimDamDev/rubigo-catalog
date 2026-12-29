@@ -99,8 +99,21 @@ is pinned, the script adds
 
 and CI refuses a certified app that loses a pin. The launcher shows the pin in the app details,
 and in strict mode (`--strict` or `RUBIGO_STRICT=1`) it installs only pinned
-downloads. The weekly CI run reports pins that fell behind upstream; refresh them with
-`scripts/pin.py` (one app: `scripts/pin.py <id>`) and open a pull request.
+downloads.
+
+### New releases
+
+Every 3 hours the forge runs `scripts/update.py`. It moves a pin to a newer release only when that
+release looks like the ones before it: online and unchanged for 24 hours, same repository, published
+by the same accounts, files of a similar size with a digest, no new kind of script in the archive, a
+build attestation if there was one, no published flaw, and no VirusTotal alert when the forge has a
+`VT_API_KEY` secret. Nothing downloaded is run. A refused release leaves the app on its pinned version,
+and `held.json` says why. After a look by hand, `scripts/pin.py <id>` and a pull request let it through.
+
+The launcher also learns what is not on offer yet: `pending.json` names the newest release that waits or
+is blocked, `fixes.json` the pin that ended published flaws.
+
+These checks stop a stolen account or a swapped file. They cannot prove that a program is harmless.
 
 ## Release notes
 
