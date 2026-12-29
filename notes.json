@@ -202,6 +202,13 @@
  ],
  "com.getartcraft.DeckCraft": [
   {
+   "version": "v0.21.0",
+   "date": "2026-12-26",
+   "notes": "DeckCraft v0.21.0 succeeds v0.20.0 and contains 322 merged pull requests since that version. Highlights include German, French and Spanish interface languages, safer saving that refuses formats DeckCraft cannot write, non-blocking file dialogs, the accessibility checker improvements, Flatpak updates moved outside the sandbox, and the fix for the full-screen crash on Touch Bar Macs. Please report anything that regresses compared with v0.20.0, with your platform, package format and steps to reproduce.\nBreaking changes and behaviour changes\n• Flatpak updates moved outside the sandbox. Stable and Nightly Flatpaks no longer self-update or start host update helpers, and neither Flatpak manifest grants access to the host-command D-Bus service. Document portals, shared fonts, graphics, audio and network access remain available.\n• Save destinations are stricter: formats DeckCraft can export but not write as a presentation are refused as Save targets, and export formats that conflict with the chosen path are rejected. If a save fails, Save As is offered instead.\n• FreeBSD binaries need FreeBSD 15.1+ and declare their runtime package dependencies; audio uses PulseAudio without requiring ALSA.",
+   "truncated": true,
+   "url": "https://github.com/storytold/deckcraft/releases/tag/v0.21.0"
+  },
+  {
    "version": "v0.20.0",
    "date": "2026-11-28",
    "notes": "What's Changed\n• Use the shared nightly launcher template\n• Switch on supervised nightlies on the nightly-signer branch\n• DeckCraft: move to craft-libs next (minimal port)\n• text: a tab stop past the right margin sits at it\n• show: an audio icon with Hide During Show stays hidden while it plays\n• Fix chart legend ignores per-point colours (c:dPt) on pie charts\n• Fix line chart legend key is a filled square instead of the series line\n• text: a hanging indent is the first tab stop\n• Parity checklist: headless counts (RFC-0052)\n• Nightly signing pin, macOS docs layout, and profile_root reopen fix",
@@ -213,12 +220,6 @@
    "notes": "What's Changed\n• Video: decode H.264, HEVC, VP9 and AV1 with craft-video\n• Decrease Font Size steps down one size at a time from any size\n• Pictures in a placeholder show the layout placeholder's fill\n• Charts: legend entries keep their own text size, weight and colour\n• fix(pptx): bound the chartEx writer's caches and series\n• Chart render: budget category-by-series cells\n• PPTX: evaluate a custom geometry's guide lists once per coordinate space\n• Metafile: read WMF, EMF and EMF+ with craft-metafile\n• Automation roots: compare names exactly and refuse COM¹ to LPT³\n• PPTX: keep inherited group backing on transparent pictures\n• Delete a whole grapheme cluster with the forward Delete key\n• pptx: infer paragraph builds when bldP does not disable them\n• PPTX: report missing slide relationships and refuse over-limit lists\n• engine: shape.merge refuses a shape inside a group\n• engine: a shape copied from a group pastes where it was drawn\n• engine: edit.duplicate copies a shape inside a group into its group\n• engine: arrange.ungroup frees a group nested in another group\n• Fix pPTX bar chart: series-level\n• PPTX: preserve empty imported master text styles",
    "truncated": true,
    "url": "https://github.com/storytold/deckcraft/releases/tag/v0.19.1"
-  },
-  {
-   "version": "v0.18.1",
-   "date": "2026-11-12",
-   "notes": "What's Changed\n• Release 0.18.1: repair Flatpak update checks and self-updates",
-   "url": "https://github.com/storytold/deckcraft/releases/tag/v0.18.1"
   }
  ],
  "com.getartcraft.DesignCraft": [
