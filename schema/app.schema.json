@@ -35,6 +35,10 @@
       "items": { "type": "string", "pattern": "^[a-z0-9-]+$" }
     },
     "tags": { "description": "Free-form search keywords.", "type": "array", "items": { "type": "string" } },
+    "flaws_unchecked": {
+      "description": "Security flaws of this app were published, and nobody checked all of them against the version on offer. The launcher then says so instead of \"No published security flaw found\". Say more in the description, and delete it by hand once they are checked.",
+      "const": true
+    },
     "problems": {
       "description": "What is known not to work on some systems: a bug, not a security flaw (those are in advisories.json). The launcher warns on these systems only, and still installs the app. Delete the entry once it is fixed.",
       "type": "array",

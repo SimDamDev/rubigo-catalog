@@ -10,7 +10,8 @@ def errs(**change):
     return problems_checks({"installers": [{"platform": "windows"}, {"platform": "linux"}], "problems": [entry]})
 
 
-assert problems_checks({"installers": []}) == []
+assert problems_checks({"installers": []}) == problems_checks({"flaws_unchecked": True}) == []
+assert all(len(problems_checks({"flaws_unchecked": bad})) == 1 for bad in ("yes", 1, False))
 assert errs() == errs(before="28000.1") == errs(platform="linux", **{"from": None}) == []
 for word, change in [
     ("level", {"level": "bad"}), ("level", {"level": None}), ("platform", {"platform": "macos", "from": None}),

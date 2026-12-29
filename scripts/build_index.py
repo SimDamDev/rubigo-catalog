@@ -64,7 +64,7 @@ def builtin_checks(app, fname, topic_ids):
 
 def problems_checks(app):
     """`problems` is written by hand, and a wrong version would hide the warning without a word."""
-    errs = []
+    errs = [] if app.get("flaws_unchecked", True) is True else ["flaws_unchecked: true, or leave it out"]
     for i, p in enumerate(app.get("problems", [])):
         where = f"problems[{i}]"
         if set(p) - {"level", "platform", "from", "before", "text", "url", "date"}:

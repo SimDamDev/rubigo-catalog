@@ -22,6 +22,7 @@
     "teamviewer",
     "anydesk"
   ],
+  "flaws_unchecked": true,
   "problems": [
     {
       "level": "partial",

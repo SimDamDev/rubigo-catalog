@@ -131,6 +131,10 @@ holds a version installed from here; the others are printed as "unclear", for a 
 The launcher shows the flaws above the description. No flaw listed does not mean an app is safe: the
 libraries inside the apps are not checked.
 
+When flaws were published but nobody checked all of them against the version on offer, add
+`"flaws_unchecked": true` to the file of the app: the launcher then says so instead of "No published
+security flaw found". Delete it by hand once they are checked.
+
 ## Known problems
 
 An app that does not work well on some systems, because of a bug that is not fixed yet, can stay in the
