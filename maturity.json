@@ -151,6 +151,10 @@
   "level": "early",
   "since": "2026-10"
  },
+ "io.github.tobi.disktree": {
+  "level": "early",
+  "since": "2026-09"
+ },
  "io.github.yashwanthkamireddi.Skykeep": {
   "level": "early",
   "since": "2026-10"

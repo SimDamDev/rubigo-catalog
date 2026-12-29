@@ -1,0 +1,59 @@
+{
+  "$schema": "../schema/app.schema.json",
+  "schema_version": 1,
+  "id": "io.github.tobi.disktree",
+  "name": "disktree",
+  "summary": "See what fills your disk, and clear it",
+  "description": "disktree draws your folders as a map: the bigger the tile, the more space it takes. You walk into it with the mouse or the keyboard, mark what should go, and review the list before anything is removed. It moves files to the Recycle Bin, or deletes them for good if you choose that, and then it asks first.\n\nIt refuses to remove Windows folders and user profiles. It can ask for administrator rights to read a whole drive faster. Its installer is not signed, so Windows shows a warning. It does the same job as WizTree and WinDirStat.",
+  "developer": "Tobi Lütke",
+  "license": "MIT",
+  "homepage": "https://github.com/tobi/disktree",
+  "source_code": "https://github.com/tobi/disktree",
+  "icon": "https://raw.githubusercontent.com/tobi/disktree/main/assets/disktree.svg",
+  "topics": [
+    "utilities"
+  ],
+  "tags": [
+    "disk space",
+    "cleanup",
+    "treemap",
+    "wiztree",
+    "windirstat"
+  ],
+  "certified": {
+    "level": "pinned",
+    "date": "2026-12-29"
+  },
+  "installers": [
+    {
+      "platform": "windows",
+      "arch": [
+        "x86_64"
+      ],
+      "kind": "download",
+      "format": "installer",
+      "url": "https://github.com/tobi/disktree/releases/download/v1.6.0/disktree-1.6.0-x86_64-windows-setup.exe",
+      "sha256": "5ae8f66a0b5876b0f13539e42b6c8578a0ab61111fe054962bfa7d1d42d40390",
+      "version": "v1.6.0",
+      "github": {
+        "repo": "tobi/disktree",
+        "asset": "^disktree-[0-9.]+-x86_64-windows-setup\\.exe$"
+      }
+    },
+    {
+      "platform": "windows",
+      "arch": [
+        "aarch64"
+      ],
+      "kind": "download",
+      "format": "installer",
+      "url": "https://github.com/tobi/disktree/releases/download/v1.6.0/disktree-1.6.0-aarch64-windows-setup.exe",
+      "sha256": "4c96d791e0d329397c6c96a1387a9b7edb428090467aa8f819313f67cf57a221",
+      "version": "v1.6.0",
+      "github": {
+        "repo": "tobi/disktree",
+        "asset": "^disktree-[0-9.]+-aarch64-windows-setup\\.exe$"
+      }
+    }
+  ]
+}
