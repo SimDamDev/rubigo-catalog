@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated": "2026-12-29T06:19:22Z",
+ "generated": "2026-12-29T06:31:23Z",
  "topics": [
   {
    "id": "graphics",
@@ -1739,6 +1739,78 @@
      "notes": "Highlights\n• After Effects compatibility: .aep import is twice as fast and handles huge or hostile files without stalling, keeps effects it can't map as placeholders, and imports text animator Stroke Opacity and Source Text expressions. Dozens of effect parameters now take After Effects' ranges, and Ball Grid gets every CC Ball Action control.\n• Media: video and audio decoding moved to the shared Craft media libraries, with many import fixes (ProRes alpha, MOV timecode and audio edits, Matroska aspect and duration, MXF, AVI and FLAC).\n• Caching rebuilt: footage is decoded once, all caches share one memory budget, and idle caching is on. Closing a project frees its memory.\n• Editing: the Graph Editor follows the theme and draws curves through every keyframe, number fields accept arithmetic (960/2), Effect Controls can be locked to a layer, the Composition viewer has a 1 | 2 | 4 views switch, and reversed layers play their audio backwards.\n• Fixes: file dialogs that can't open are errors instead of crashes, Warp Stabilizer and 3D Camera Tracker analyses survive offline footage and older projects, and LUT and OCIO files are re-read when they change on disk.",
      "truncated": true,
      "url": "https://github.com/storytold/effectcraft/releases/tag/v0.25.1"
+    }
+   ]
+  },
+  {
+   "schema_version": 1,
+   "id": "com.juandenis.faro",
+   "name": "Faro",
+   "summary": "Files on a server, next to an SSH terminal",
+   "description": "Faro shows your files and those of a server side by side, over SFTP, FTP, S3 or WebDAV, with an SSH terminal in the same window. It can import the saved sites of FileZilla and the sessions of PuTTY. It does not support implicit FTPS.\n\nIt is a young project, started in May 2026 and mostly written by one person. Its Windows installer is not signed, so Windows shows a warning. It can also let another computer control this one: that is off unless you turn it on.",
+   "developer": "Juan Denis",
+   "license": "MIT",
+   "homepage": "https://github.com/jhd3197/Faro",
+   "source_code": "https://github.com/jhd3197/Faro",
+   "icon": "https://raw.githubusercontent.com/jhd3197/Faro/main/src-tauri/icons/128x128.png",
+   "topics": [
+    "internet",
+    "utilities"
+   ],
+   "tags": [
+    "sftp",
+    "ftp",
+    "ssh",
+    "s3",
+    "file-transfer",
+    "filezilla"
+   ],
+   "certified": {
+    "level": "pinned",
+    "date": "2026-12-29"
+   },
+   "installers": [
+    {
+     "platform": "windows",
+     "arch": [
+      "x86_64"
+     ],
+     "kind": "download",
+     "format": "installer",
+     "url": "https://github.com/jhd3197/Faro/releases/download/v1.4.35/Faro_1.4.35_x64-setup.exe",
+     "sha256": "6f817652f13b908f3c223c4def42098dc88735df52708efcedcf82d68eab5a1e",
+     "version": "v1.4.35",
+     "github": {
+      "repo": "jhd3197/Faro",
+      "asset": "^Faro_[0-9.]+_x64-setup\\.exe$"
+     }
+    }
+   ],
+   "maturity": {
+    "level": "early",
+    "since": "2026-05"
+   },
+   "releases": [
+    {
+     "version": "v1.4.35",
+     "date": "2026-12-26",
+     "notes": "Add a compact server list and fix FTP folders that never open\n• New Compact server list: one line per server, folders inside folders, and a filter on top. Turn it on in Settings › Appearance › Server list, or from the card that asks you once after the update. Classic is still there and stays the default.\n• In Compact you can drag several servers or a whole folder at once, undo it in one step, and mark a folder as production.\n• There's a vote on which list you prefer: issue 143 on GitHub. It's also linked next to the setting.\n• FTP folders open on servers where they kept loading forever or showed the start folder again.\n• Saving or uploading several files in a row over FTPS no longer fails on ProFTPD servers.\n• Renaming a group keeps its SSH gateway. Before, its servers could connect directly or through another group's gateway.\n• Leaving Zen mode no longer reconnects servers you had disconnected.\nCross-platform desktop client for SFTP · FTP · S3 · plus the Agent Bridge (hand a live SSH session to an AI agent). Grab the installer for your OS below.",
+     "truncated": true,
+     "url": "https://github.com/jhd3197/Faro/releases/tag/v1.4.35"
+    },
+    {
+     "version": "v1.4.34",
+     "date": "2026-12-24",
+     "notes": "Fix faro-cli on Windows and verify it before installing\n• faro-cli starts again on Windows. Downloads from 1.4.28 to 1.4.33 closed with an error right away.\n• If the installed faro-cli doesn't start, Settings says so and Faro offers to replace it.\n• Faro checks the signature on faro-cli before installing or updating it, and refuses a download that isn't signed or was changed.\n• Deleting a HubSpot, WordPress or Dynamics connection also removes its saved credentials from your computer.\nCross-platform desktop client for SFTP · FTP · S3 · plus the Agent Bridge (hand a live SSH session to an AI agent). Grab the installer for your OS below.\n🖥️ Desktop app\nmacOS (universal — Intel + Apple Silicon)\n⚠️ macOS Gatekeeper: these builds are not notarized by Apple, so the first launch is blocked (\"Faro is damaged / from an unidentified developer\"). Drag Faro.app into /Applications, then run this once in Terminal:\nThen open it normally. (You only need to do this once per install.)\nWindows (x64)\n⚠️ Windows SmartScreen: unsigned installer, so you'll see \"Windows protected your PC.\" Click More info → Run anyway. The -setup.exe is the NSIS installer; the .msi is for managed/MDM deployments.",
+     "truncated": true,
+     "url": "https://github.com/jhd3197/Faro/releases/tag/v1.4.34"
+    },
+    {
+     "version": "v1.4.33",
+     "date": "2026-12-23",
+     "notes": "Connect HubSpot with a personal access key and browse real design folders\n• HubSpot connections accept a personal access key (the one hs account auth asks for), not only a private-app token.\n• HubSpot design folders list their real files and subfolders instead of looking empty, and deleting or renaming one now takes effect.\n• Settings › CLIs recognizes accounts signed in with HubSpot CLI 8, and Sign in runs the current hs account auth command.\n• Renaming a HubSpot design folder copies every file before removing the old ones.\n• Pressing Escape just as a dialog opens closes that dialog, not the window underneath it.\nDetails and test notes: #133, #135\nCross-platform desktop client for SFTP · FTP · S3 · plus the Agent Bridge (hand a live SSH session to an AI agent). Grab the installer for your OS below.\n🖥️ Desktop app\nmacOS (universal — Intel + Apple Silicon)\n⚠️ macOS Gatekeeper: these builds are not notarized by Apple, so the first launch is blocked (\"Faro is damaged / from an unidentified developer\"). Drag Faro.app into /Applications, then run this once in Terminal:\nThen open it normally. (You only need to do this once per install.)",
+     "truncated": true,
+     "url": "https://github.com/jhd3197/Faro/releases/tag/v1.4.33"
     }
    ]
   },
@@ -5813,6 +5885,38 @@
      "url": "https://github.com/VSCodium/vscodium/releases/tag/1.140.06880"
     }
    ]
+  },
+  {
+   "schema_version": 1,
+   "id": "net.winscp.WinSCP",
+   "name": "WinSCP",
+   "summary": "Copy files to and from a server: SFTP, FTP, S3, WebDAV",
+   "description": "WinSCP shows your computer and a server side by side, and copies files between them. It can keep two folders in step, open a remote file in your editor, and run from scripts. It does the same job as FileZilla.",
+   "developer": "Martin Přikryl",
+   "license": "GPL-3.0-or-later",
+   "homepage": "https://winscp.net",
+   "source_code": "https://github.com/winscp/winscp",
+   "topics": [
+    "internet",
+    "utilities"
+   ],
+   "tags": [
+    "sftp",
+    "ftp",
+    "file-transfer",
+    "filezilla"
+   ],
+   "installers": [
+    {
+     "platform": "windows",
+     "kind": "winget",
+     "package": "WinSCP.WinSCP"
+    }
+   ],
+   "maturity": {
+    "level": "proven",
+    "since": "2000"
+   }
   },
   {
    "schema_version": 1,
