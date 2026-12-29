@@ -19,6 +19,10 @@
   "level": "early",
   "since": "2026-10"
  },
+ "com.bcuninstaller.BCUninstaller": {
+  "level": "proven",
+  "since": "2016-08"
+ },
  "com.bitwarden.desktop": {
   "level": "proven",
   "since": "2016-03"
@@ -95,6 +99,10 @@
   "level": "proven",
   "since": "2018-08"
  },
+ "com.wireguard.windows": {
+  "level": "proven",
+  "since": "2019-02"
+ },
  "dev.paperbat.pdf": {
   "level": "early",
   "since": "2026-12"
@@ -114,6 +122,10 @@
  "fr.handbrake.ghb": {
   "level": "proven",
   "since": "2003"
+ },
+ "io.balena.etcher": {
+  "level": "proven",
+  "since": "2015-10"
  },
  "io.github.TriptoAfsin.Plugged": {
   "level": "early",
@@ -142,6 +154,10 @@
  "link.playnite.Playnite": {
   "level": "proven",
   "since": "2017-03"
+ },
+ "net.rainmeter.Rainmeter": {
+  "level": "proven",
+  "since": "2012-03"
  },
  "org.7-zip.7-Zip": {
   "level": "proven",
@@ -183,6 +199,10 @@
   "level": "proven",
   "since": "2010"
  },
+ "org.mozilla.firefox": {
+  "level": "proven",
+  "since": "2002"
+ },
  "org.mozilla.thunderbird": {
   "level": "proven",
   "since": "2003"
@@ -194,6 +214,10 @@
  "org.prismlauncher.PrismLauncher": {
   "level": "proven",
   "since": "2022-10"
+ },
+ "org.qbittorrent.qBittorrent": {
+  "level": "proven",
+  "since": "2012-02"
  },
  "org.qgis.qgis": {
   "level": "proven",
@@ -207,9 +231,17 @@
   "level": "proven",
   "since": "2006"
  },
+ "org.telegram.desktop": {
+  "level": "proven",
+  "since": "2014-05"
+ },
  "org.videolan.VLC": {
   "level": "proven",
   "since": "2001"
+ },
+ "org.wireshark.Wireshark": {
+  "level": "proven",
+  "since": "1998"
  },
  "org.zotero.Zotero": {
   "level": "proven",
@@ -218,5 +250,9 @@
  "tech.zseven.OPStudio": {
   "level": "early",
   "since": "2026-02"
+ },
+ "uk.org.greenend.chiark.sgtatham.putty": {
+  "level": "proven",
+  "since": "1998"
  }
 }

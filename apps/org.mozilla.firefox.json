@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/app.schema.json",
+  "schema_version": 1,
+  "id": "org.mozilla.firefox",
+  "name": "Firefox",
+  "summary": "Web browser made by a non-profit foundation",
+  "description": "Firefox opens websites, blocks many trackers by default, and has a large choice of add-ons. It has its own engine, unlike most other browsers, which use the one of Chrome.",
+  "developer": "Mozilla",
+  "license": "MPL-2.0",
+  "homepage": "https://www.firefox.com/",
+  "source_code": "https://github.com/mozilla-firefox/firefox",
+  "topics": [
+    "internet"
+  ],
+  "tags": [
+    "browser",
+    "web",
+    "privacy"
+  ],
+  "installers": [
+    {
+      "platform": "linux",
+      "kind": "flatpak",
+      "ref": "org.mozilla.firefox"
+    },
+    {
+      "platform": "windows",
+      "kind": "winget",
+      "package": "Mozilla.Firefox"
+    },
+    {
+      "platform": "macos",
+      "kind": "homebrew",
+      "package": "firefox",
+      "cask": true
+    }
+  ]
+}

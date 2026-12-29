@@ -43,6 +43,12 @@ NVD = {
     "fr.handbrake.ghb": "handbrake:handbrake",
     "org.keepassxc.KeePassXC": "keepassxc:keepassxc",
     "org.audacityteam.Audacity": "audacityteam:audacity",
+    "org.mozilla.firefox": "mozilla:firefox",
+    "org.qbittorrent.qBittorrent": "qbittorrent:qbittorrent",
+    "org.wireshark.Wireshark": "wireshark:wireshark",
+    "uk.org.greenend.chiark.sgtatham.putty": "putty:putty",
+    "com.wireguard.windows": "wireguard:wireguard",
+    "org.telegram.desktop": "telegram:telegram_desktop",
 }
 _cache = {}
 

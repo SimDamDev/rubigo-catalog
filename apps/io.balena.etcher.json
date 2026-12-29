@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/app.schema.json",
+  "schema_version": 1,
+  "id": "io.balena.etcher",
+  "name": "balenaEtcher",
+  "summary": "Write system images to USB sticks and SD cards",
+  "description": "Etcher writes an image to a USB stick or an SD card, then reads it back to check it. It hides the system disks by default. Everything on the chosen stick is erased.",
+  "developer": "Balena",
+  "license": "Apache-2.0",
+  "homepage": "https://etcher.balena.io",
+  "source_code": "https://github.com/balena-io/etcher",
+  "icon": "https://raw.githubusercontent.com/balena-io/etcher/master/assets/icon.png",
+  "topics": [
+    "utilities"
+  ],
+  "tags": [
+    "usb",
+    "sd-card",
+    "image",
+    "iso"
+  ],
+  "certified": {
+    "level": "pinned",
+    "date": "2026-12-29"
+  },
+  "installers": [
+    {
+      "platform": "windows",
+      "arch": [
+        "x86_64"
+      ],
+      "kind": "download",
+      "format": "installer",
+      "url": "https://github.com/balena-io/etcher/releases/download/v2.1.12/Etcher-2.1.12.Setup.exe",
+      "sha256": "6d05593b1b08ae886ff85c4bb70db494d7c628538b18aecd54a436fcb19c078e",
+      "version": "v2.1.12",
+      "github": {
+        "repo": "balena-io/etcher",
+        "asset": "^Etcher-[0-9.]+\\.Setup\\.exe$"
+      }
+    }
+  ]
+}

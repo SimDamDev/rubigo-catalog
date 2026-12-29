@@ -25,7 +25,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "maturity.json"
 PROVEN_YEARS = 3
 SLEEPING_DAYS = 365
-# Year the project started, from Wikidata (inception or first publication), read on 2026-12-27.
+# Year the project started, from Wikidata (inception or first publication), read on 2026-12-27 and 2026-12-29.
 STARTED = {
     "org.7-zip.7-Zip": "1999",
     "org.audacityteam.Audacity": "2000",
@@ -44,6 +44,9 @@ STARTED = {
     "org.sumatrapdfreader.SumatraPDF": "2006",
     "org.videolan.VLC": "2001",
     "org.zotero.Zotero": "2006",
+    "org.mozilla.firefox": "2002",
+    "org.wireshark.Wireshark": "1998",
+    "uk.org.greenend.chiark.sgtatham.putty": "1998",
 }
 
 

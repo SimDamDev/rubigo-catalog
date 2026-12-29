@@ -1,0 +1,51 @@
+{
+  "$schema": "../schema/app.schema.json",
+  "schema_version": 1,
+  "id": "org.telegram.desktop",
+  "name": "Telegram Desktop",
+  "summary": "Desktop app of the Telegram messenger",
+  "description": "Telegram Desktop shows your Telegram chats, groups and channels on your computer. It needs a Telegram account. The app is open source, the servers are not. Ordinary chats are not end-to-end encrypted.",
+  "developer": "Telegram FZ-LLC",
+  "license": "GPL-3.0-only",
+  "homepage": "https://desktop.telegram.org",
+  "source_code": "https://github.com/telegramdesktop/tdesktop",
+  "topics": [
+    "internet"
+  ],
+  "tags": [
+    "chat",
+    "messenger"
+  ],
+  "certified": {
+    "level": "pinned",
+    "date": "2026-12-29"
+  },
+  "installers": [
+    {
+      "platform": "windows",
+      "arch": [
+        "x86_64"
+      ],
+      "kind": "download",
+      "format": "installer",
+      "url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.5.4/td-setup-win-x64-7.5.4.exe",
+      "sha256": "ce0c2129bb1479eeb00ebe54e2c1a5a4aa0b07aeb64372a168b75e93803a3266",
+      "version": "v7.5.4",
+      "github": {
+        "repo": "telegramdesktop/tdesktop",
+        "asset": "^td-setup-win-x64-[0-9.]+\\.exe$"
+      }
+    },
+    {
+      "platform": "linux",
+      "kind": "flatpak",
+      "ref": "org.telegram.desktop"
+    },
+    {
+      "platform": "macos",
+      "kind": "homebrew",
+      "package": "telegram-desktop",
+      "cask": true
+    }
+  ]
+}

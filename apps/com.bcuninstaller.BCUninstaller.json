@@ -1,0 +1,40 @@
+{
+  "$schema": "../schema/app.schema.json",
+  "schema_version": 1,
+  "id": "com.bcuninstaller.BCUninstaller",
+  "name": "BCUninstaller",
+  "summary": "Uninstall many programs at once, and what they leave behind",
+  "description": "Bulk Crap Uninstaller lists the programs of your computer, removes several in one go, and looks for leftover files and registry keys. Read the list of leftovers before you confirm: it can hold things you want to keep.",
+  "developer": "Marcin Szeniak",
+  "license": "Apache-2.0",
+  "homepage": "https://www.bcuninstaller.com",
+  "source_code": "https://github.com/Klocman/Bulk-Crap-Uninstaller",
+  "topics": [
+    "utilities"
+  ],
+  "tags": [
+    "uninstall",
+    "cleanup"
+  ],
+  "certified": {
+    "level": "pinned",
+    "date": "2026-12-29"
+  },
+  "installers": [
+    {
+      "platform": "windows",
+      "arch": [
+        "x86_64"
+      ],
+      "kind": "download",
+      "format": "installer",
+      "url": "https://github.com/BCUninstaller/Bulk-Crap-Uninstaller/releases/download/v6.3/BCUninstaller_6.3.0_setup.exe",
+      "sha256": "d89c81f4dd029b4862fc6261262a4a9851a6948827af3e55d54e9a8c53b13d88",
+      "version": "v6.3",
+      "github": {
+        "repo": "Klocman/Bulk-Crap-Uninstaller",
+        "asset": "^BCUninstaller_[0-9.]+_setup\\.exe$"
+      }
+    }
+  ]
+}
