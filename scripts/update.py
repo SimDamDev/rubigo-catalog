@@ -19,6 +19,10 @@ A refused release changes nothing: the app keeps its pin, and held.json says why
 (the homelab opens an issue for each entry).
 Nothing that is downloaded is ever run.
 
+Two more files feed the launcher, which tells people whether to update:
+  pending.json  the newest release that is not on offer: "waiting" until `ready`, or "blocked"
+  fixes.json    the pin that ended published flaws of the pin before it, with their names
+
 Usage:
   scripts/update.py                     # every app
   scripts/update.py --dry-run [<id>…]   # say what would happen, change nothing
@@ -43,6 +47,8 @@ from pin import APP_ORDER, INSTALLER_ORDER, ordered, request
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 HELD = ROOT / "held.json"
+PENDING = ROOT / "pending.json"
+FIXES = ROOT / "fixes.json"
 DELAY_HOURS = 24
 VT_MAX = 2  # one or two engines out of seventy cry wolf on almost every small unsigned program
 MAX_BYTES = 600 << 20
@@ -103,9 +109,23 @@ def candidates(releases, old, insts):
     return [rel for _, rel in sorted(found, key=lambda x: x[0], reverse=True)]
 
 
-def old_enough(rel, insts, now):
+def ready(rel, insts):
+    """When this release, if its files stay the same, is old enough."""
     dates = [rel["published_at"]] + [a["updated_at"] for a in (asset_for(rel, i) for i in insts) if a]
-    return now - max(map(when, dates)) >= datetime.timedelta(hours=DELAY_HOURS)
+    return max(map(when, dates)) + datetime.timedelta(hours=DELAY_HOURS)
+
+
+def old_enough(rel, insts, now):
+    return now >= ready(rel, insts)
+
+
+def read(path):
+    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+
+
+def write(path, entries, known):
+    entries = {k: entries[k] for k in sorted(entries) if k in known}
+    path.write_text(json.dumps(entries, indent=1, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
 
 
 def check_release(repo, old, rel, insts):
@@ -216,32 +236,36 @@ def check_content(repo, rel, pairs):
 
 
 def look(app, now):
-    """(release, pairs, why): the release to pin, or None and why the newest old enough was refused."""
+    """(release, pairs, why, pending): the release to pin, or None; why the newest one old enough was
+    refused; and the newest release that stays out of the catalog."""
     insts = [i for i in app["installers"] if i["kind"] == "download" and "github" in i and i.get("version")]
     repos, pins = {i["github"]["repo"] for i in insts}, {i["version"] for i in insts}
     if not insts:
-        return None, None, None
+        return None, None, None, None
     if len(repos) > 1 or len(pins) > 1:
-        return None, None, (None, "manual", "several repositories or versions: by hand")
+        return None, None, (None, "manual", "several repositories or versions: by hand"), None
     repo, pinned = repos.pop(), pins.pop()
     if latest_tag(repo) == pinned:
-        return None, None, None
+        return None, None, None, None
     releases = api(f"repos/{repo}/releases?per_page=100")
     old = next((r for r in releases if r["tag_name"] == pinned), None)
     if not old:
-        return None, None, (None, "repo", f"the pinned release {pinned} is gone upstream")
-    why = None
+        return None, None, (None, "repo", f"the pinned release {pinned} is gone upstream"), None
+    why = pending = None
     for rel in candidates(releases, old, insts):
         if not old_enough(rel, insts, now):
             print(f"{app['id']}: {rel['tag_name']} is less than {DELAY_HOURS} h old, wait")
+            pending = pending or {"version": rel["tag_name"], "state": "waiting",
+                                  "ready": ready(rel, insts).strftime("%Y-%m-%dT%H:%M:%SZ")}
             continue
         try:
             pairs = check_release(repo, old, rel, insts)
             check_content(repo, rel, pairs)
-            return rel, pairs, why
+            return rel, pairs, why, pending
         except Refused as e:
             why = why or (rel["tag_name"], e.rule, str(e))
-    return None, None, why
+            pending = pending or {"version": rel["tag_name"], "state": "blocked"}
+    return None, None, why, pending
 
 
 def main():
@@ -250,7 +274,7 @@ def main():
     ap.add_argument("ids", nargs="*")
     args = ap.parse_args()
     now = datetime.datetime.now(datetime.timezone.utc)
-    held = json.loads(HELD.read_text(encoding="utf-8")) if HELD.exists() else {}
+    held, waiting, fixes, flaws = read(HELD), read(PENDING), read(FIXES), read(advisories.OUT)
     known, moved = {p.stem for p in (ROOT / "apps").glob("*.json")}, []
     if not os.environ.get("VT_API_KEY"):
         print("no VT_API_KEY: VirusTotal is not asked")
@@ -258,7 +282,7 @@ def main():
         path = ROOT / "apps" / f"{app_id}.json"
         app = json.loads(path.read_text(encoding="utf-8"))
         try:
-            rel, pairs, why = look(app, now)
+            rel, pairs, why, pending = look(app, now)
         except OutOfCalls:
             print("GitHub answers no more calls for now: the other apps wait for the next run", file=sys.stderr)
             break
@@ -266,6 +290,9 @@ def main():
             print(f"{app_id}: {type(e).__name__} {e}, kept as it is", file=sys.stderr)
             continue
         held.pop(app_id, None)
+        waiting.pop(app_id, None)
+        if pending:
+            waiting[app_id] = pending
         if why:
             held[app_id] = {"version": why[0], "pinned": next(i["version"] for i in app["installers"] if i.get("version")),
                             "name": app["name"], "rule": why[1], "why": why[2]}
@@ -273,6 +300,9 @@ def main():
         if rel:
             print(f"{app_id}: {pairs[0][0]['version']} -> {rel['tag_name']} passes")
             moved.append(app_id)
+            ended = [f["id"] for f in flaws.get(app_id, []) if pairs[0][0]["version"] in f["versions"]]
+            if ended:  # check_flaws has made sure that the new version has none
+                fixes[app_id] = {"version": rel["tag_name"], "flaws": ended}
             for i, _, after in pairs:
                 i.update(url=after["browser_download_url"], sha256=after["digest"][7:], version=rel["tag_name"])
             if "certified" in app:
@@ -281,8 +311,9 @@ def main():
             if not args.dry_run:
                 path.write_text(json.dumps(ordered(app, APP_ORDER), indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
     if not args.dry_run:
-        held = {k: held[k] for k in sorted(held) if k in known}
-        HELD.write_text(json.dumps(held, indent=1, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
+        write(HELD, held, known)
+        write(PENDING, waiting, known)
+        write(FIXES, fixes, known)
         (ROOT / ".moved").write_text(" ".join(moved), encoding="utf-8")
     print(f"{len(moved)} moved, {len(held)} held")
 

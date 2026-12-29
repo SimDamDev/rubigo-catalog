@@ -75,7 +75,7 @@ jobs:
             python scripts/notes.py $moved || echo "some notes are missing"
           fi
           # A result that does not hold together is dropped: the catalog stays as it was.
-          python scripts/build_index.py --check || git checkout -- apps notes.json
+          python scripts/build_index.py --check || git checkout -- apps notes.json pending.json fixes.json
       - name: Validate the manifests and build the index
         run: cd repo && python scripts/build_index.py --enrich
       - name: Sign index.json
@@ -101,7 +101,7 @@ jobs:
         run: |
           set -eu
           cd repo
-          git add apps notes.json held.json advisories.json maturity.json index.json index.json.minisig
+          git add apps notes.json held.json pending.json fixes.json advisories.json maturity.json index.json index.json.minisig
           if git diff --cached --quiet; then echo "nothing to publish"; exit 0; fi
           git -c user.name="rubigo-catalog robot" -c user.email="noreply@users.noreply.github.com" \
             commit --quiet -m "Rebuild and sign index.json"

@@ -110,6 +110,9 @@ build attestation if there was one, no published flaw, and no VirusTotal alert w
 `VT_API_KEY` secret. Nothing downloaded is run. A refused release leaves the app on its pinned version,
 and `held.json` says why. After a look by hand, `scripts/pin.py <id>` and a pull request let it through.
 
+The launcher also learns what is not on offer yet: `pending.json` names the newest release that waits or
+is blocked, `fixes.json` the pin that ended published flaws.
+
 These checks stop a stolen account or a swapped file. They cannot prove that a program is harmless.
 
 ## Release notes

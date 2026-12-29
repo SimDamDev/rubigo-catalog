@@ -100,8 +100,13 @@ update.latest_tag = lambda repo: "v1.2"
 update.api = lambda path: [trap, NEW, OLD]
 update.check_content = lambda *a: None
 app = {"id": "x", "installers": copy.deepcopy(INST)}
-rel, _, why = update.look(app, now)
+rel, _, why, pending = update.look(app, now)
 assert rel["tag_name"] == "v1.1" and why[0] == "v1.2" and why[1] == "people" and "eve" in why[2]
+assert pending == {"version": "v1.2", "state": "blocked"}
+fresh = release("v1.3", "d", "2026-01-02T12:00:00Z")
+update.api = lambda path: [fresh, trap, NEW, OLD]
+rel, _, why, pending = update.look(app, now)
+assert rel["tag_name"] == "v1.1" and pending == {"version": "v1.3", "state": "waiting", "ready": "2026-01-03T12:00:00Z"}
 update.api = lambda path: [trap, NEW]
 assert "gone upstream" in update.look(app, now)[2][2]
 print("ok")
