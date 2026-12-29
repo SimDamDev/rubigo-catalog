@@ -1,0 +1,41 @@
+{
+  "$schema": "../schema/app.schema.json",
+  "schema_version": 1,
+  "id": "net.rainmeter.Rainmeter",
+  "name": "Rainmeter",
+  "summary": "Put clocks, meters and your own widgets on the desktop",
+  "description": "Rainmeter shows small customizable widgets on the Windows desktop: clock, weather, processor load, music. Many skins are made by its community: they can run scripts, so take them from people you trust.",
+  "developer": "Rainmeter Team",
+  "license": "GPL-2.0-only",
+  "homepage": "https://www.rainmeter.net",
+  "source_code": "https://github.com/rainmeter/rainmeter",
+  "topics": [
+    "utilities"
+  ],
+  "tags": [
+    "desktop",
+    "widgets",
+    "skins"
+  ],
+  "certified": {
+    "level": "pinned",
+    "date": "2026-12-29"
+  },
+  "installers": [
+    {
+      "platform": "windows",
+      "arch": [
+        "x86_64"
+      ],
+      "kind": "download",
+      "format": "installer",
+      "url": "https://github.com/rainmeter/rainmeter/releases/download/v5.0.2.5423/Rainmeter-5.0.2.exe",
+      "sha256": "949d14cdae5c8713f0cf2e6f856334e65d3e6c623e85cadbf62a20002e2d3478",
+      "version": "v5.0.2.5423",
+      "github": {
+        "repo": "rainmeter/rainmeter",
+        "asset": "^Rainmeter-[0-9.]+\\.exe$"
+      }
+    }
+  ]
+}

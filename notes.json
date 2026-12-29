@@ -112,6 +112,28 @@
    "url": "https://github.com/Ray-lea/Argus/releases/tag/v0.9.1"
   }
  ],
+ "com.bcuninstaller.BCUninstaller": [
+  {
+   "version": "v6.3",
+   "date": "2026-09-07",
+   "notes": "Features\n• Add Custom Notes feature for uninstaller entries\n• Add JSON output format to BCU-console list and export\n• Add dry-run mode to BCU-console uninstall command\n• (Portable ver) Add Windows ARM64 support to launcher and publish script\nFixes\n• Clarify uninstall progress - leftover scan next step\n• Fix BCU-console hanging on Console.ReadKey() after showing help\n• Uninstall: Execute the Confirmed Directory Entry\n• Do not offer to send access denied error during junk backup creation\n• Show a better error message for missing or blocked BCU files and do not offer to send\n• Catch OverflowException in HandleDestroy\n• Add additional error checking to NSIS quiet uninstall\nTranslations\n• Arabic language translation file update\n• Updated Simplified Chinese translations\n• Add Ukrainian language support\n• Update Ukrainian localization\n• Add Korean translation\n• Add Greek translation\nOther\n• Install the setup-selected language even when Extra Languages is deselected\n• Installer: verify current .NET runtime bootstrap\n• Fixed and cleaned up tests\n• Updated MSTest dependencies\n• ci.yaml - force windows-2022",
+   "url": "https://github.com/BCUninstaller/Bulk-Crap-Uninstaller/releases/tag/v6.3"
+  },
+  {
+   "version": "v6.2",
+   "date": "2026-06-09",
+   "notes": "Features\n• Add invalid-uninstaller view preset\n• Add certificate and integrity columns to app list\n• Improve Scoop custom path detection\nFixes\n• Improve uninstall list load error handling\n• Fix tweak visibility filtering\n• Fix orphaned-only view preset\n• Stabilize icon handle ownership\n• Fix: Use Directory.GetLastWriteTime for install date fallback\n• Do not offer to send \"no way to uninstall\" error messages\n• Ignore ERROR_BAD_CONFIGURATION when listing MSI components\n• Eat InvalidOperationException coming from ListViewGroupAccessibleObject\n• Harden BCU console export and size detection - Fix BCU-console export failures\n• Harden registry factory parsing\n• Guard startup uninstall list loading\n• Clean generated files on uninstall\nTranslations\n• Updated Hungarian translation\n• Updated Vietnamese translations\n• Fix : Swedish translation causes UI overflow in some windows\nOther\n• Fix publish script after v6.1\n• Updated the localization pack\nRepository\n• Moved the repository under a new BCUninstaller organization (old links still work)\n• Added two maintainers: @hazeliscoding and @One-Simon\n• Added PR merge rules (require up-to-date approval and CI to pass)",
+   "truncated": true,
+   "url": "https://github.com/BCUninstaller/Bulk-Crap-Uninstaller/releases/tag/v6.2"
+  },
+  {
+   "version": "v6.1",
+   "date": "2026-03-06",
+   "notes": "Mainly a bugfix release. Check v6.0 release notes for more info.\nThe v6.1.0.1 binaries contain a hotfix for\nFeatures\n• Added detecting of all installed files for Msiexec uninstallers\n• Installation locations are now detected for more applications with Msiexec uninstallers - thanks to this there's less duplicate \"orphaned\" entries\n• There's more executables listed in the Run menu, including ones outside of the install directory\n• May impact startup time by at most a few seconds\n• Not used for junk detection yet\n• Added a proper ResultWin32 enum with (almost) all Windows error codes and better error message handling\n• Some errors will have much better error messages now.\n• Added special error handling for crashes caused by outdated Win7 (now shows a messagebox with explanation)\nFixes\n• Fixed wrong settings filename (v6.0 regression) - settings are no longer lost when upgrading from v5.9 and older\n• Fixed broken \"is-installed\" detection (v6.0 regression) - BCU no longer acts like a portable version when installed\n• Fixed bug reports having wrong version numbers (6.0 regression)\n• Fixed UninstallFromDirectory crashing on some directories",
+   "truncated": true,
+   "url": "https://github.com/BCUninstaller/Bulk-Crap-Uninstaller/releases/tag/v6.1"
+  }
+ ],
  "com.bitwarden.desktop": [
   {
    "version": "v2026.11.2",
@@ -607,6 +629,26 @@
    "url": "https://github.com/HandBrake/HandBrake/releases/tag/1.11.1"
   }
  ],
+ "io.balena.etcher": [
+  {
+   "version": "v2.1.12",
+   "date": "2026-12-07",
+   "notes": "Following the rebrand of Balena, this is the rebrand of Etcher.\nIt's back to it's original name, and has a new skin; but besides that, it's the same Etcher we know and love.\nae3b7aff (naming, 2026-12-02)\n906befdd (styling, 2026-12-02)\n24270071 (font, 2026-12-02)\n5ac94f57 (styling, 2026-12-03)\n357e75a8 (styling adjustments, 2026-12-03)\nc56672fd (patch fix naming, 2026-12-03)\n488bbe94 (dmg background, 2026-12-03)\n0fba0e0f (icons, 2026-12-03)\nef389d7e (patch fix naming for linux, 2026-12-04)\nc112b7bd (fix flash another button, 2026-12-07)\n124b6401 (Merge pull request #4696 from balena-io/reskin, 2026-12-07)\n2eaed08b (v2.1.11, 2026-12-07)\nd6b6014d (patch: reskin following new bran, 2026-12-07)",
+   "url": "https://github.com/balena-io/etcher/releases/tag/v2.1.12"
+  },
+  {
+   "version": "v2.1.9",
+   "date": "2026-10-22",
+   "notes": "d78b091e (patch: Update Electron to 44.9.1 and etcher-util to Node.js 24, 2026-10-22)\nbc583991 (patch: Build native addons with upstream node-gyp on Windows, 2026-10-22)\n65b08091 (patch: Move Intel macOS CI to macos-26-large, 2026-10-22)\n84bb0506 (Test Linux on a 32-core GitHub-hosted larger runner, 2026-10-22)\ncdff2a0c (patch: Build etcher-util on Node.js 24.22.1 for the eMudhra CA fix, 2026-10-22)\n20c3024e (patch: Check etcher-util starts on Linux CI, 2026-10-22)",
+   "url": "https://github.com/balena-io/etcher/releases/tag/v2.1.9"
+  },
+  {
+   "version": "v2.1.8",
+   "date": "2026-10-19",
+   "notes": "80d23f64 (patch: Restore entitlements needed by etcher-util on macOS, 2026-10-07)\n2fe1c06b (patch: Harden etcher-util startup on macOS, 2026-10-14)",
+   "url": "https://github.com/balena-io/etcher/releases/tag/v2.1.8"
+  }
+ ],
  "io.github.TriptoAfsin.Plugged": [
   {
    "version": "v0.9.6",
@@ -761,6 +803,26 @@
    "date": "2026-11-29",
    "notes": "Fixed:\n• Fixed UI not scaling properly on secondary displays in some cases\n• Random selection dialog doesn't show correct install status\nNOTE: This update will reset all saved window positions and sizes in Desktop mode.",
    "url": "https://github.com/JosefNemec/Playnite/releases/tag/10.66"
+  }
+ ],
+ "net.rainmeter.Rainmeter": [
+  {
+   "version": "v5.0.2.5423",
+   "date": "2026-12-23",
+   "notes": "December 23, 2026 release of Rainmeter 5.0.2\nRelease Notes · Version History · Manual\nRainmeter 5.0 requires Windows 11 or 64-bit Windows 10 version 1903+. For older versions of Windows or 32-bit Windows, download Rainmeter 4.5.28.",
+   "url": "https://github.com/rainmeter/rainmeter/releases/tag/v5.0.2.5423"
+  },
+  {
+   "version": "v5.0.1.5402",
+   "date": "2026-12-20",
+   "notes": "December 20, 2026 release of Rainmeter 5.0.1\nChangelog · Rainmeter manual\nRainmeter 5.0 requires Windows 11 or 64-bit Windows 10 version 1903+. For older versions of Windows or 32-bit Windows, download Rainmeter 4.5.28.",
+   "url": "https://github.com/rainmeter/rainmeter/releases/tag/v5.0.1.5402"
+  },
+  {
+   "version": "v4.5.28.3936",
+   "date": "2026-10-12",
+   "notes": "October 12, 2026 release of Rainmeter 4.5.28\nChangelog:",
+   "url": "https://github.com/rainmeter/rainmeter/releases/tag/v4.5.28.3936"
   }
  ],
  "org.7-zip.7-Zip": [
@@ -948,6 +1010,29 @@
    "url": "https://github.com/PrismLauncher/PrismLauncher/releases/tag/11.1.0"
   }
  ],
+ "org.qbittorrent.qBittorrent": [
+  {
+   "version": "release-5.3.2",
+   "date": "2026-12-24",
+   "notes": "• BUGFIX: Correctly update item-by-path mapping on folder renamed (glassez) #25135\n• BUGFIX: Ignore invalid port mapping handles (jsavyasachi) #25260\n• BUGFIX: Suppress the misleading Qt translation warning for English (pederbe) #25453\n• BUGFIX: Fix crash when exiting after downloads complete (droplet-gag-saint) #25459\n• BUGFIX: Query torrent and files progress with the same granularity (glassez) #25474\n• BUGFIX: Avoid separate event loop in RaisedMessageBox static methods (glassez) #25547\n• BUGFIX: Fix crash when merging trackers to removed torrent (savef) #25556\n• WEBUI: Open Transfers if the saved tab is hidden (ThanhNguyxn07) #25559\n• WEBUI: Don't expire connections mid-request (zichen0116) #25563\n• PLUGINS: Expose TorrentOperatingMode to Lua (glassez) #25418\n• PLUGINS: Make ShareLimitsMode fields writable by Lua plugins (glassez) #25419\n• PLUGINS: Fix Lua functions cannot be called with some argument types (glassez) #25430\n• PLUGINS: Expose Tag to Lua (glassez) #25431\n• WINDOWS: NSIS: Revise \"start qBittorrent on Windows startup\" (Chocobo1) #25342\n• WINDOWS: NSIS: Prevent finish page re-entrancy hang (matheusmonteiro15) #25584",
+   "truncated": true,
+   "url": "https://github.com/qbittorrent/qBittorrent/releases/tag/release-5.3.2"
+  },
+  {
+   "version": "release-5.3.1",
+   "date": "2026-11-24",
+   "notes": "• BUGFIX: Don't try to obtain pieces info when no metadata is available (glassez) #25070\n• BUGFIX: Add mnemonic for Plugins menu item (vafada) #25111\n• BUGFIX: Preserve encoded plus signs in HTTP queries (zepx) #25114\n• BUGFIX: Treat a lockfile that names our own PID as stale (ghz-max) #25128\n• BUGFIX: Correctly update item-by-path mapping on folder renamed (glassez) #25135\n• BUGFIX: Fix unexpected drop behavior when dragging from Firefox on Windows (Chocobo1) #25140\n• BUGFIX: Use system theme fallback icon for Open Destination Folder button (FTA7700) #25153\n• BUGFIX: Fix content layout isn't applied on deduplicated filenames (glassez) #25183\n• BUGFIX: Save search session after restoring it (droplet-gag-saint) #25196\n• BUGFIX: Allow renaming files with invalid names (droplet-gag-saint) #25197\n• BUGFIX: Ensure that recently queued jobs are performed before shutdown (glassez) #25215\n• BUGFIX: Adopt \"producer-consumer\" pattern in file-based resume data storage (glassez) #25217\n• BUGFIX: Fix WebTorrent trackers are rejected from magnet links (glassez) #25259\n• BUGFIX: Fix performance statistics time units (Chocobo1) #25277",
+   "truncated": true,
+   "url": "https://github.com/qbittorrent/qBittorrent/releases/tag/release-5.3.1"
+  },
+  {
+   "version": "release-5.3.0",
+   "date": "2026-10-20",
+   "notes": "• FEATURE: Add an option to match all share limits (glassez) #24043\n• FEATURE: Put Email examples in placeholder text (Chocobo1) #23949\n• FEATURE: Add support for widely used image types in HTTP server (Chocobo1) #23886\n• FEATURE: Allow to filter torrent list by infohash (stalkerok) #23829\n• FEATURE: Add \"Copy path\" in Content tab (vafada) #23973\n• FEATURE: Don't overwrite config file when it has no write permission (Chocobo1) #23817\n• FEATURE: Allow banning IP range (KagurazakaNyaa) #23157\n• FEATURE: Enhance filename validation (cocopaw) #23386\n• FEATURE: Allow monochrome tray icon to follow color mode (glassez) #24083\n• FEATURE: Add \"Queued tracker announces\" session metric (Chocobo1) #24084\n• FEATURE: Improve \"Deletion confirmation\" dialog (glassez) #24117\n• FEATURE: Add scroll bars to Statistics dialog (Chocobo1) #24122\n• FEATURE: Decide system tray icon color based on Windows color scheme (glassez) #24127\n• FEATURE: Create a group for status bar related settings (Chocobo1) #24150\n• FEATURE: Add 'request latency' metric to Statistics dialog (Chocobo1) #24152\n• FEATURE: Add \"Contribution\" column to Peers list (aaron-kruse) #23989",
+   "truncated": true,
+   "url": "https://github.com/qbittorrent/qBittorrent/releases/tag/release-5.3.0"
+  }
+ ],
  "org.stellarium.Stellarium": [
   {
    "version": "v26.3",
@@ -969,6 +1054,26 @@
    "notes": "Glad to announce the release of Stellarium 26.1 for all platforms. This is our first release in 2026 with exciting features and many\nbug fixes.\nThe major changes of this version:\n• Added two new sky cultures\n• Added Time Navigator plugin\n• Many improvements for support Windows/arm64\n• Many significant improvements in sky cultures support\n• Many improvements in plugins\n• Many improvements in Core and GUI\n• Many updates in sky cultures\nThanks to all the developers, testers, and users who made this release possible with your contributions and feedback.\nWhat's Changed\nFull list of changes:\n• Added support to non-standard regions in list of sky cultures\n• Added Chinese (Xianglin Star Chart) and Manchu sky cultures\n• Added ability to change the density of grid lines\n• Added ability to disabling show an OAG angular limits\n• Added FOV-dependent Moon enlargement\n• Added Time Navigator plugin\n• Added \"Planetary Events\" feature for Time Navigator plugin\n• Added missing full stops in narration\n• Added Mongolian and Hieroglyph fallback fonts (Windows)\n• Added improvements for ASCOM telescopes\n• Added support of new time step: Metonic cycle",
    "truncated": true,
    "url": "https://github.com/Stellarium/stellarium/releases/tag/v26.1"
+  }
+ ],
+ "org.telegram.desktop": [
+  {
+   "version": "v7.5.4",
+   "date": "2026-12-22",
+   "notes": "• Select several chats in the list to archive, mute or delete together.\n• Export chat history of a whole forum or a topic from its menu.\n• Pause animated profile pictures in chats in Power Usage settings.\n• Ask for confirmation before making a public channel private.\n• Reconnect faster after sleep or a network change.\n• Fix missing messages that arrive while the chats list is loading.\n• Many crash fixes and other bug fixes.",
+   "url": "https://github.com/telegramdesktop/tdesktop/releases/tag/v7.5.4"
+  },
+  {
+   "version": "v7.5.3",
+   "date": "2026-12-11",
+   "notes": "• Craft a gift bought on-chain straight from the craft list.\n• Record voice messages without a muted start and fades.\n• Many crash fixes and other bug fixes.",
+   "url": "https://github.com/telegramdesktop/tdesktop/releases/tag/v7.5.3"
+  },
+  {
+   "version": "v7.5.2",
+   "date": "2026-12-08",
+   "notes": "• Choose News channels by folders and hide channels from For You.\n• Translate For You posts automatically, set up in News Settings.\n• Open News in a separate window from the main menu.\n• Many crash fixes and other bug fixes.",
+   "url": "https://github.com/telegramdesktop/tdesktop/releases/tag/v7.5.2"
   }
  ],
  "tech.zseven.OPStudio": [

@@ -1,0 +1,27 @@
+{
+  "$schema": "../schema/app.schema.json",
+  "schema_version": 1,
+  "id": "com.wireguard.windows",
+  "name": "WireGuard",
+  "summary": "Fast and simple VPN tunnels",
+  "description": "WireGuard connects this computer to a VPN server you already have access to: your home, your company or a provider. You import a small configuration file and switch the tunnel on. It is not a VPN service by itself.",
+  "developer": "WireGuard LLC",
+  "license": "MIT",
+  "homepage": "https://www.wireguard.com",
+  "source_code": "https://github.com/WireGuard/wireguard-windows",
+  "topics": [
+    "internet",
+    "security"
+  ],
+  "tags": [
+    "vpn",
+    "tunnel"
+  ],
+  "installers": [
+    {
+      "platform": "windows",
+      "kind": "winget",
+      "package": "WireGuard.WireGuard"
+    }
+  ]
+}

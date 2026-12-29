@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/app.schema.json",
+  "schema_version": 1,
+  "id": "uk.org.greenend.chiark.sgtatham.putty",
+  "name": "PuTTY",
+  "summary": "Connect to other computers over SSH or a serial port",
+  "description": "PuTTY is a small terminal for SSH, Telnet and serial connections. It keeps your sessions, and comes with tools to copy files and to create and hold SSH keys.",
+  "developer": "Simon Tatham",
+  "license": "MIT",
+  "homepage": "https://www.chiark.greenend.org.uk/~sgtatham/putty/",
+  "source_code": "https://git.tartarus.org/?p=simon/putty.git",
+  "topics": [
+    "internet",
+    "development"
+  ],
+  "tags": [
+    "ssh",
+    "terminal",
+    "serial",
+    "telnet"
+  ],
+  "installers": [
+    {
+      "platform": "windows",
+      "kind": "winget",
+      "package": "PuTTY.PuTTY"
+    },
+    {
+      "platform": "macos",
+      "kind": "homebrew",
+      "package": "putty",
+      "cask": false
+    }
+  ]
+}

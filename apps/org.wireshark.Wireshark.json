@@ -1,0 +1,40 @@
+{
+  "$schema": "../schema/app.schema.json",
+  "schema_version": 1,
+  "id": "org.wireshark.Wireshark",
+  "name": "Wireshark",
+  "summary": "Look inside network traffic, packet by packet",
+  "description": "Wireshark records network traffic and explains each packet, for hundreds of protocols. It is a tool for people who know networks, or want to learn.\n\nOn Windows it needs Npcap to record traffic.",
+  "developer": "The Wireshark Foundation",
+  "license": "GPL-2.0-or-later",
+  "homepage": "https://www.wireshark.org",
+  "source_code": "https://gitlab.com/wireshark/wireshark",
+  "topics": [
+    "internet",
+    "security"
+  ],
+  "tags": [
+    "network",
+    "packets",
+    "pcap",
+    "protocols"
+  ],
+  "installers": [
+    {
+      "platform": "linux",
+      "kind": "flatpak",
+      "ref": "org.wireshark.Wireshark"
+    },
+    {
+      "platform": "windows",
+      "kind": "winget",
+      "package": "WiresharkFoundation.Wireshark"
+    },
+    {
+      "platform": "macos",
+      "kind": "homebrew",
+      "package": "wireshark-app",
+      "cask": true
+    }
+  ]
+}
