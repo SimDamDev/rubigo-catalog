@@ -23,7 +23,7 @@
   ],
   "certified": {
     "level": "pinned",
-    "date": "2026-12-26"
+    "date": "2026-12-29"
   },
   "installers": [
     {
@@ -33,9 +33,9 @@
       ],
       "kind": "download",
       "format": "archive",
-      "url": "https://github.com/daedlock/hyperbox/releases/download/v0.1.81/Hyperbox-0.1.81-windows-x86_64-Portable.zip",
-      "sha256": "6d40544726f0b9c2331f27be978da2963459698777549288b8209187be4f1f0d",
-      "version": "v0.1.81",
+      "url": "https://github.com/daedlock/hyperbox/releases/download/v0.1.84/Hyperbox-0.1.84-windows-x86_64-Portable.zip",
+      "sha256": "56cf5c47ecb21dd88935f7a2e00f83e2e1240c24cb01fa0e0116907800cadcb2",
+      "version": "v0.1.84",
       "github": {
         "repo": "daedlock/hyperbox",
         "asset": "^Hyperbox-[0-9.]+-windows-x86_64-Portable\\.zip$"
@@ -49,9 +49,9 @@
       ],
       "kind": "download",
       "format": "archive",
-      "url": "https://github.com/daedlock/hyperbox/releases/download/v0.1.81/Hyperbox-0.1.81-windows-arm64-Portable.zip",
-      "sha256": "dfea76183d4cd9bbbf60e2ee33925dd3f544f6331e22860f2b69b45e75633add",
-      "version": "v0.1.81",
+      "url": "https://github.com/daedlock/hyperbox/releases/download/v0.1.84/Hyperbox-0.1.84-windows-arm64-Portable.zip",
+      "sha256": "0d91e48847715b56018f1ab1bbd2044c282a6f4fc5e422fdd418df87ceb25908",
+      "version": "v0.1.84",
       "github": {
         "repo": "daedlock/hyperbox",
         "asset": "^Hyperbox-[0-9.]+-windows-arm64-Portable\\.zip$"
@@ -65,9 +65,9 @@
       ],
       "kind": "download",
       "format": "appimage",
-      "url": "https://github.com/daedlock/hyperbox/releases/download/v0.1.81/Hyperbox-0.1.81-linux-x86_64.AppImage",
-      "sha256": "49b37514ddace0027388e51e5c06dc3354f5e09c0810b18f89dc188400e074ce",
-      "version": "v0.1.81",
+      "url": "https://github.com/daedlock/hyperbox/releases/download/v0.1.84/Hyperbox-0.1.84-linux-x86_64.AppImage",
+      "sha256": "ec504c80c34b9e4d172017fd8c2bf74e8bfbeef11cc6fea9fc16801688bc6c34",
+      "version": "v0.1.84",
       "github": {
         "repo": "daedlock/hyperbox",
         "asset": "^Hyperbox-[0-9.]+-linux-x86_64\\.AppImage$"
@@ -80,9 +80,9 @@
       ],
       "kind": "download",
       "format": "appimage",
-      "url": "https://github.com/daedlock/hyperbox/releases/download/v0.1.81/Hyperbox-0.1.81-linux-aarch64.AppImage",
-      "sha256": "6d7133441b280b409a7e42698d4b1873d34adeebddeac8746de401ef55d704fb",
-      "version": "v0.1.81",
+      "url": "https://github.com/daedlock/hyperbox/releases/download/v0.1.84/Hyperbox-0.1.84-linux-aarch64.AppImage",
+      "sha256": "e66e6bf1b52b3b2b3f4968c45dcc7139a068e28e7b6bf2aa0c0202e12f709510",
+      "version": "v0.1.84",
       "github": {
         "repo": "daedlock/hyperbox",
         "asset": "^Hyperbox-[0-9.]+-linux-aarch64\\.AppImage$"
@@ -95,9 +95,9 @@
       ],
       "kind": "download",
       "format": "installer",
-      "url": "https://github.com/daedlock/hyperbox/releases/download/v0.1.81/Hyperbox-0.1.81-macos-arm64.dmg",
-      "sha256": "72295bc9a2be5620e6b5c383c7fa06b96122cefb9218754701b8f18bf298f9b7",
-      "version": "v0.1.81",
+      "url": "https://github.com/daedlock/hyperbox/releases/download/v0.1.84/Hyperbox-0.1.84-macos-arm64.dmg",
+      "sha256": "1849dd33d135955181bc5695216337619a0f85a167850564b447083ee55d71ff",
+      "version": "v0.1.84",
       "github": {
         "repo": "daedlock/hyperbox",
         "asset": "^Hyperbox-[0-9.]+-macos-arm64\\.dmg$"
@@ -110,9 +110,9 @@
       ],
       "kind": "download",
       "format": "installer",
-      "url": "https://github.com/daedlock/hyperbox/releases/download/v0.1.81/Hyperbox-0.1.81-macos-x86_64.dmg",
-      "sha256": "de42f12532301e701a348e8c103acb4580bb9d7182776bfef55c2908cc00f682",
-      "version": "v0.1.81",
+      "url": "https://github.com/daedlock/hyperbox/releases/download/v0.1.84/Hyperbox-0.1.84-macos-x86_64.dmg",
+      "sha256": "c484f27e28b21c26595470a32180553a460e3ea20493774771ee2364af57c2f1",
+      "version": "v0.1.84",
       "github": {
         "repo": "daedlock/hyperbox",
         "asset": "^Hyperbox-[0-9.]+-macos-x86_64\\.dmg$"

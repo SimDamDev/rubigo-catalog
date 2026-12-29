@@ -20,7 +20,7 @@
   ],
   "certified": {
     "level": "pinned",
-    "date": "2026-12-22"
+    "date": "2026-12-29"
   },
   "installers": [
     {
@@ -30,9 +30,9 @@
       ],
       "kind": "download",
       "format": "appimage",
-      "url": "https://github.com/storytold/craft-launcher/releases/download/v0.21.1/artcraft-launcher-0.21.1-linux-x86_64.AppImage",
-      "sha256": "a16262f3e4c67d86accc8cedb8b3eb5b4f73a9ce3ef088466668ccbc5785daab",
-      "version": "v0.21.1",
+      "url": "https://github.com/storytold/craft-launcher/releases/download/v0.21.3/artcraft-launcher-0.21.3-linux-x86_64.AppImage",
+      "sha256": "fd4ef8babfbea0683ef65f4a0f89958dd1fac2f86df0a8c7c3d3fc20b0439520",
+      "version": "v0.21.3",
       "github": {
         "repo": "storytold/craft-launcher",
         "asset": "^artcraft-launcher-[0-9][0-9A-Za-z.+-]*-linux-x86_64\\.AppImage$"
@@ -45,9 +45,9 @@
       ],
       "kind": "download",
       "format": "appimage",
-      "url": "https://github.com/storytold/craft-launcher/releases/download/v0.21.1/artcraft-launcher-0.21.1-linux-aarch64.AppImage",
-      "sha256": "d76d87640388b9c1e87435213ad808c035901547887981aa70faf2bfc6a2a422",
-      "version": "v0.21.1",
+      "url": "https://github.com/storytold/craft-launcher/releases/download/v0.21.3/artcraft-launcher-0.21.3-linux-aarch64.AppImage",
+      "sha256": "04400877c2d720b8431f9ebaf423631fda50d5742a1cc592b80ef9338c0d8eb7",
+      "version": "v0.21.3",
       "github": {
         "repo": "storytold/craft-launcher",
         "asset": "^artcraft-launcher-[0-9][0-9A-Za-z.+-]*-linux-aarch64\\.AppImage$"
@@ -60,9 +60,9 @@
       ],
       "kind": "download",
       "format": "archive",
-      "url": "https://github.com/storytold/craft-launcher/releases/download/v0.21.1/artcraft-launcher-0.21.1-windows-x64-portable.zip",
-      "sha256": "fce68d394950a1974157e790065cb7551ae673eb1e3c005a25bae2ff30941d7e",
-      "version": "v0.21.1",
+      "url": "https://github.com/storytold/craft-launcher/releases/download/v0.21.3/artcraft-launcher-0.21.3-windows-x64-portable.zip",
+      "sha256": "941ab0a26fc64d22bd82d97ca69ee21de3e1cdccc067caec4022258f13c7793d",
+      "version": "v0.21.3",
       "github": {
         "repo": "storytold/craft-launcher",
         "asset": "^artcraft-launcher-[0-9][0-9A-Za-z.+-]*-windows-x64-portable\\.zip$"
@@ -76,9 +76,9 @@
       ],
       "kind": "download",
       "format": "archive",
-      "url": "https://github.com/storytold/craft-launcher/releases/download/v0.21.1/artcraft-launcher-0.21.1-windows-arm64-portable.zip",
-      "sha256": "833cf61b8da6b803142172e76c60cb43c39bbfaed2bd2f322c71368df0d9f36c",
-      "version": "v0.21.1",
+      "url": "https://github.com/storytold/craft-launcher/releases/download/v0.21.3/artcraft-launcher-0.21.3-windows-arm64-portable.zip",
+      "sha256": "16fa31797f47294c2c17ff8e50133eeaf5369eda8101742de9d98a66ec3f6c92",
+      "version": "v0.21.3",
       "github": {
         "repo": "storytold/craft-launcher",
         "asset": "^artcraft-launcher-[0-9][0-9A-Za-z.+-]*-windows-arm64-portable\\.zip$"
@@ -92,9 +92,9 @@
       ],
       "kind": "download",
       "format": "installer",
-      "url": "https://github.com/storytold/craft-launcher/releases/download/v0.21.1/artcraft-launcher-0.21.1-windows-x64.msi",
-      "sha256": "8712e188b4ddbe1ca01c8a5555ca824dc6a53638b1fd7d372a838adcb5fa3ac6",
-      "version": "v0.21.1",
+      "url": "https://github.com/storytold/craft-launcher/releases/download/v0.21.3/artcraft-launcher-0.21.3-windows-x64.msi",
+      "sha256": "acac44bfcac1bd668ce1951666647fd84309200db480e382e20004b49d9d3d9b",
+      "version": "v0.21.3",
       "github": {
         "repo": "storytold/craft-launcher",
         "asset": "^artcraft-launcher-[0-9][0-9A-Za-z.+-]*-windows-x64\\.msi$"
@@ -104,9 +104,9 @@
       "platform": "macos",
       "kind": "download",
       "format": "installer",
-      "url": "https://github.com/storytold/craft-launcher/releases/download/v0.21.1/artcraft-launcher-0.21.1-macos-universal.dmg",
-      "sha256": "30a5c41cf992256277824f146da0efa2d98535b005d65f6f77d6d6a167bf11ea",
-      "version": "v0.21.1",
+      "url": "https://github.com/storytold/craft-launcher/releases/download/v0.21.3/artcraft-launcher-0.21.3-macos-universal.dmg",
+      "sha256": "97a86410debffd98fa599d4a8d3420eac5b9fea1273213fa317bff739c98ec63",
+      "version": "v0.21.3",
       "github": {
         "repo": "storytold/craft-launcher",
         "asset": "^artcraft-launcher-[0-9][0-9A-Za-z.+-]*-macos-universal\\.dmg$"

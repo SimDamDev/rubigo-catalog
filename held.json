@@ -1,0 +1,10 @@
+{
+ "com.getartcraft.DeckCraft": {
+  "version": "v0.21.0",
+  "why": "deckcraft-0.21.0-macos-universal.dmg: 264 MB, was 118 MB"
+ },
+ "io.github.ramazankara.nightjar": {
+  "version": "v8.1.6",
+  "why": "published by RamazanKara, who did not publish the pinned release"
+ }
+}
