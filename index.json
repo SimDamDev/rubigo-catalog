@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated": "2026-12-29T21:13:52Z",
+ "generated": "2026-12-29T21:14:53Z",
  "topics": [
   {
    "id": "graphics",
@@ -2224,6 +2224,101 @@
   },
   {
    "schema_version": 1,
+   "id": "com.fluxdown.app",
+   "name": "FluxDown",
+   "summary": "Download manager for web files, torrents and video streams",
+   "description": "FluxDown downloads files in several parts at once and resumes them after a stop. It handles HTTP, FTP, BitTorrent, eD2K and video streams (HLS, DASH), and an extension for Chrome, Edge and Firefox can send it the downloads of the browser.\n\nOn some Windows computers, it may not work at all: a bug in a library it uses can cut its window off from its download engine.\n\nIt is a young project. Its Windows installer is not signed, so Windows shows a warning. It sends anonymous usage statistics, and shares the speed of the download servers it uses, unless you turn both off in its settings.\n\nNo published flaw of FluxDown itself is known in version 0.6.14, but it contains libraries that have some. Whether these can be used against FluxDown was not checked.",
+   "developer": "zerx-lab",
+   "license": "AGPL-3.0-only",
+   "homepage": "https://fluxdown.com",
+   "source_code": "https://github.com/zerx-lab/FluxDown",
+   "icon": "https://raw.githubusercontent.com/zerx-lab/FluxDown/main/assets/logo/fluxdown_logo.png",
+   "topics": [
+    "internet",
+    "utilities"
+   ],
+   "tags": [
+    "download-manager",
+    "torrent",
+    "bittorrent",
+    "ftp",
+    "hls",
+    "idm"
+   ],
+   "problems": [
+    {
+     "level": "broken",
+     "platform": "windows",
+     "text": "On some Windows computers, FluxDown may open but never reach its download engine. The cause is a bug in a library it uses (mio). This comes from reading its code and from reports on other apps: FluxDown itself was not tried. If it stays disconnected, remove it and wait for a fixed version.",
+     "url": "https://github.com/tokio-rs/mio/issues/2055",
+     "date": "2026-12-29"
+    }
+   ],
+   "certified": {
+    "level": "pinned",
+    "date": "2026-12-29"
+   },
+   "installers": [
+    {
+     "platform": "windows",
+     "arch": [
+      "x86_64"
+     ],
+     "kind": "download",
+     "format": "installer",
+     "url": "https://github.com/zerx-lab/FluxDown/releases/download/v0.6.14/FluxDown-0.6.14-windows-x64-setup.exe",
+     "sha256": "8fdcb71bd14092060a7cb84debbf5f42b449b2d2fd8be4948371fe4e6708c913",
+     "version": "v0.6.14",
+     "github": {
+      "repo": "zerx-lab/FluxDown",
+      "asset": "^FluxDown-[0-9.]+-windows-x64-setup\\.exe$"
+     }
+    },
+    {
+     "platform": "windows",
+     "arch": [
+      "aarch64"
+     ],
+     "kind": "download",
+     "format": "installer",
+     "url": "https://github.com/zerx-lab/FluxDown/releases/download/v0.6.14/FluxDown-0.6.14-windows-arm64-setup.exe",
+     "sha256": "2fa14f8eb1f3406293b97cd057e3fec03e7773e01fe2b36d3a590d72f04906af",
+     "version": "v0.6.14",
+     "github": {
+      "repo": "zerx-lab/FluxDown",
+      "asset": "^FluxDown-[0-9.]+-windows-arm64-setup\\.exe$"
+     }
+    }
+   ],
+   "maturity": {
+    "level": "early",
+    "since": "2026-07"
+   },
+   "releases": [
+    {
+     "version": "v0.6.14",
+     "date": "2026-12-11",
+     "notes": "📦 下载与安装说明（服务器 / CLI / Android / iOS）· 文件校验见 SHA256SUMS.txt\n📦 Headless 服务器：直接下载运行（免 Docker）\n解压后运行 fluxdown-agent --server（Windows 为 fluxdown-agent.exe --server），浏览器访问\n包内两个可执行文件必须放在同一目录：fluxdown-agent（含 Web 控制台，已编译进二进制）与 fluxdownd（下载 daemon，由 agent 自动拉起、退出时一并关停），无需附带任何静态资源目录。\n首次启动请在浏览器里完成「初始化 FluxDown Server」向导。向导需要数据目录 agent/setup-bootstrap 里的一次性口令（Docker 为 /data/agent/setup-bootstrap）；无人值守部署可用 FLUXDOWN_TOKEN 预置并跳过向导。\nOpenWrt：24.10 及更早用 opkg install fluxdown-server_*.ipk luci-app-fluxdown_*.ipk；25.12 起用 apk add --allow-untrusted fluxdown-server_*.apk luci-app-fluxdown_*.apk（包未用 OpenWrt 官方密钥签名）。 取路由器 /etc/apk/arch（或 opkg print-architecture）中的架构名。LuCI「服务 → FluxDown」页管理，Web 界面在 二进制含完整 Web UI，另附 fluxdownd，需 overlay 空间充足的软路由设备。\nQNAP：App Center → 手动安装 .qpkg（需在设置中允许安装未经验证的应用），装完点应用图标直达 Web 界面。\n群晖：套件中心 → 手动安装 .spk（需在「设置 → 信任来源」允许任何发行者）。DSM 7.x 装 dsm7 包（以套件专属用户运行），DSM 6.x 装 dsm6 包；Intel/AMD 机型选 x64，ARM 机型（rtd1296/rtd1619b 等）选 arm64。装完在套件中心点「打开」直达 Web 界面（端口 17800）。\n飞牛 fnOS：应用中心 → 手动安装 .fpk；x86 机型选 x64，ARM 机型选 arm64。以专用应用用户 fluxdown 运行，默认保存到安装时创建的 fluxdown 共享文件夹，其他目录在应用设置「授权目录」中添加。装完点桌面图标直达 Web 界面（端口 17800）。",
+     "truncated": true,
+     "url": "https://github.com/zerx-lab/FluxDown/releases/tag/v0.6.14"
+    },
+    {
+     "version": "v0.6.13",
+     "date": "2026-12-10",
+     "notes": "📦 下载与安装说明（服务器 / CLI / Android / iOS）· 文件校验见 SHA256SUMS.txt\n📦 Headless 服务器：直接下载运行（免 Docker）\n解压后运行 fluxdown-agent --server（Windows 为 fluxdown-agent.exe --server），浏览器访问\n包内两个可执行文件必须放在同一目录：fluxdown-agent（含 Web 控制台，已编译进二进制）与 fluxdownd（下载 daemon，由 agent 自动拉起、退出时一并关停），无需附带任何静态资源目录。\n首次启动请在浏览器里完成「初始化 FluxDown Server」向导。向导需要数据目录 agent/setup-bootstrap 里的一次性口令（Docker 为 /data/agent/setup-bootstrap）；无人值守部署可用 FLUXDOWN_TOKEN 预置并跳过向导。\nOpenWrt：24.10 及更早用 opkg install fluxdown-server_*.ipk luci-app-fluxdown_*.ipk；25.12 起用 apk add --allow-untrusted fluxdown-server_*.apk luci-app-fluxdown_*.apk（包未用 OpenWrt 官方密钥签名）。 取路由器 /etc/apk/arch（或 opkg print-architecture）中的架构名。LuCI「服务 → FluxDown」页管理，Web 界面在 二进制含完整 Web UI，另附 fluxdownd，需 overlay 空间充足的软路由设备。\nQNAP：App Center → 手动安装 .qpkg（需在设置中允许安装未经验证的应用），装完点应用图标直达 Web 界面。\n群晖：套件中心 → 手动安装 .spk（需在「设置 → 信任来源」允许任何发行者）。DSM 7.x 装 dsm7 包（以套件专属用户运行），DSM 6.x 装 dsm6 包；Intel/AMD 机型选 x64，ARM 机型（rtd1296/rtd1619b 等）选 arm64。装完在套件中心点「打开」直达 Web 界面（端口 17800）。\n飞牛 fnOS：应用中心 → 手动安装 .fpk；x86 机型选 x64，ARM 机型选 arm64。以专用应用用户 fluxdown 运行，默认保存到安装时创建的 fluxdown 共享文件夹，其他目录在应用设置「授权目录」中添加。装完点桌面图标直达 Web 界面（端口 17800）。",
+     "truncated": true,
+     "url": "https://github.com/zerx-lab/FluxDown/releases/tag/v0.6.13"
+    },
+    {
+     "version": "v0.6.12",
+     "date": "2026-12-09",
+     "notes": "🐛 问题修复\n• 桌面端：修复默认系统字体回退解析与主题同步互相触发、导致反复重装主题的死循环问题\n• 桌面端：插件视图或内部同步改写基础主题时，改为仅恢复主题样式投影而不再整套重装主题\n🐛 Bug Fixes\n• Desktop: Fixed an infinite theme reinstall loop caused by system default font fallback resolution and theme sync triggering each other\n• Desktop: Restoring an overridden base theme (e.g. from plugin views or internal sync) now re-applies the active theme projection instead of reinstalling the full theme",
+     "url": "https://github.com/zerx-lab/FluxDown/releases/tag/v0.6.12"
+    }
+   ]
+  },
+  {
+   "schema_version": 1,
    "id": "io.github.frame_rust.Manager",
    "name": "frame-rust",
    "summary": "Live wallpapers for Windows, light on memory",
@@ -3579,6 +3674,101 @@
   },
   {
    "schema_version": 1,
+   "id": "org.openlogi.openlogi",
+   "name": "OpenLogi",
+   "summary": "Set up Logitech mice, keyboards and webcams without Logi Options+",
+   "description": "OpenLogi changes the buttons, the pointer speed and the scroll wheel of Logitech mice, and the settings of Logitech keyboards and webcams. It needs no account and keeps its settings on your computer. Quit Logi Options+ before you start it.\n\nOn some Windows computers, it may not work at all: a bug in a library it uses makes it crash and start again in a loop.\n\nIt is a young project, and its author says that it is not stable yet.\n\nNo published flaw of OpenLogi itself is known in version 0.9.0, but it contains old libraries that have some. Whether these can be used against OpenLogi was not checked.",
+   "developer": "AprilNEA",
+   "license": "MIT OR Apache-2.0",
+   "homepage": "https://openlogi.org",
+   "source_code": "https://github.com/AprilNEA/OpenLogi",
+   "icon": "https://assets.openlogi.org/brand/openlogi-icon.png",
+   "topics": [
+    "utilities"
+   ],
+   "tags": [
+    "logitech",
+    "mouse",
+    "keyboard",
+    "webcam",
+    "logi-options",
+    "remap"
+   ],
+   "problems": [
+    {
+     "level": "broken",
+     "platform": "windows",
+     "text": "On some Windows computers, the part of OpenLogi that talks to your devices crashes and starts again in a loop. The cause is a bug in a library it uses (mio). This was reported by a user of OpenLogi 0.9.0, not tried here. If it happens, remove it and wait for a fixed version.",
+     "url": "https://github.com/AprilNEA/OpenLogi/issues/2863",
+     "date": "2026-12-29"
+    }
+   ],
+   "certified": {
+    "level": "pinned",
+    "date": "2026-12-29"
+   },
+   "installers": [
+    {
+     "platform": "windows",
+     "arch": [
+      "x86_64"
+     ],
+     "kind": "download",
+     "format": "installer",
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.0/OpenLogi-v0.9.0-windows-x86_64.msi",
+     "sha256": "f6ac399e7ab2935866f09dab16258a4a519ca32678d8e1b48ab8a259d6e366e8",
+     "version": "v0.9.0",
+     "github": {
+      "repo": "AprilNEA/OpenLogi",
+      "asset": "^OpenLogi-v[0-9.]+-windows-x86_64\\.msi$"
+     }
+    },
+    {
+     "platform": "windows",
+     "arch": [
+      "aarch64"
+     ],
+     "kind": "download",
+     "format": "installer",
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.0/OpenLogi-v0.9.0-windows-arm64.msi",
+     "sha256": "3327a187e95e604c7eecec46513755b65dda453479551eeacd12e1998bfbd9cd",
+     "version": "v0.9.0",
+     "github": {
+      "repo": "AprilNEA/OpenLogi",
+      "asset": "^OpenLogi-v[0-9.]+-windows-arm64\\.msi$"
+     }
+    }
+   ],
+   "maturity": {
+    "level": "early",
+    "since": "2026-05"
+   },
+   "releases": [
+    {
+     "version": "v0.9.0",
+     "date": "2026-11-03",
+     "notes": "Highlights\n• Flow: move between computers. Pair two computers running OpenLogi and the pointer and keyboard follow you across the screen edge, with host switching handled for you. Set it up from the new Flow window: pairing, placing the other computer, per-device channels and removal. Idle Flow connections now stay alive instead of timing out.\n• A reworked Actions Ring. Aim by direction instead of hitting a slot exactly; hold the trigger and release to pick; choose a small, medium or large ring per device; slots now float translucently with tailed labels.\n• Magic Mouse–style momentum scrolling. Optional per-device glide for a free-spinning smoothed wheel, with adjustable distance per notch, glide shape, max speed, length and repeat speed-up.\n• New hardware. Headset sidetone on the G535 and support for the Spotlight receiver 046d:c53e.\n• Accessibility and GUI polish. Visible focus rings, named icon buttons, Escape closes dialogs, Ctrl shortcuts outside macOS, and better contrast throughout.\n• Platform fixes.\n• Linux: debounced mouse buttons and wheel.\n• Windows: wheel direction, vendor report routing, tray icon.\n• macOS: agent watchdog, camera reset.",
+     "truncated": true,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/tag/v0.9.0"
+    },
+    {
+     "version": "v0.8.20",
+     "date": "2026-11-01",
+     "notes": "What's Changed\n• fix(overlay): keep the macos actions ring from taking key focus\n• fix(windows): mark extended virtual keys with KEYEVENTF_EXTENDEDKEY\n• feat(hid): identify HID++ 1.0 devices behind a Unifying receiver\n• fix(device,agent): drop the linux kernel's echo of a diverted button\n• fix: various fixes and usability improvements\n• fix(device): deliver the click of a gesture source without raw xy\n• fix(hid): name Karabiner-Elements when a granted device open fails\n• fix(gui): fit new windows to the display work area\n• feat: add G502 LIGHTSPEED support (by @RisenID)\n• fix(gui): name Karabiner-Elements in the stalled Input Monitoring note\n• fix(windows): offer to launch openlogi when the msi finishes\n• fix(desktop): refuse shift with a symbol key when recording a shortcut\n• fix(device): keep a direct channel that answers its refresh ping\n• feat(cli): add diag mouse-buttons to read 0x8110 slots\n• fix(hidpp): decode unifying device kinds with the hid++ 1.0 type table\n• fix(device): skip a refused root row in the feature dump\n• feat: MX Creative Keypad support — LCD keys, binding pages, app profiles\n• fix(macos): press shortcut modifiers as keys on the CGEvent fallback",
+     "truncated": true,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/tag/v0.8.20"
+    },
+    {
+     "version": "v0.8.19",
+     "date": "2026-10-29",
+     "notes": "What's Changed\n• fix(desktop): mark the selected pill with the accent border\n• fix(overlay): keep the Windows Actions Ring from taking the foreground\n• fix(agent): recover mouse capture across Bluetooth and Bolt switches\n• fix(agent): keep the macOS relaunch successor out of the agent's process group\n• fix(macos): keep held modifiers on re-posted media keys\n• fix(cli): read 0x1001 battery voltage in diag battery\n• fix(linux): retry Hyprland desktop switches with the Lua dispatcher\n• fix(linux): stabilize actions ring placement during GNOME animations\n• fix(desktop): replace a sub-floor smartshift threshold before saving it\n• fix(hook): follow WM_CLASS rewrites on the focused X11 window\n• perf(hook): read the power epoch only while a callback is entered\n• fix(linux): require read/write access to /dev/uinput in the input access probe\n• fix(agent): apply the macOS menu-bar toggle without a restart\n• feat(core): accept Insert and keycap abbreviations in shortcuts\n• fix(gui): size the camera preview with the interface scale\n• fix(gui): restore native keyboard controls when clearing bindings\n• fix(cli): request Input Monitoring before direct fixture capture",
+     "truncated": true,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/tag/v0.8.19"
+    }
+   ]
+  },
+  {
+   "schema_version": 1,
    "id": "dev.paperbat.pdf",
    "name": "Paperbat",
    "summary": "Edit, sign, convert and redact PDF files, offline",
@@ -4559,6 +4749,102 @@
      "notes": "What's new since 0.3.0:\n• Fine detail on graphics cards with 4 GB of VRAM. It needed 8 GB before. It's the same model at the same quality: it now sends itself to the graphics card one layer at a time, so it needs half the memory. On an RTX 3070 it runs at the same speed as before.\n• Choose where models are installed. In Preferences → Models (or repixel-cli models folder), you can put the models on another drive, which helps if your system drive is small. Fine detail alone needs about 13 GB free while it installs.\n• A clearer download window. Before Fine detail and the face model download, a checklist shows what the model needs and what your computer has, with the model's details on a second tab. If the disk is too full, Choose Folder… takes you straight to the models folder setting.\n• Fine detail is faster and more faithful on soft pictures. On a blurry picture it used to run twice, drawing new detail on top of its own. It now runs once, so it finishes sooner (one test on a Mac took half the time) and stays closer to the original. The time estimate now matches the run. To get the old, more heavily drawn look, set Real detail to ¼.",
      "truncated": true,
      "url": "https://github.com/juansebsol/re-pixel/releases/tag/v0.4.0"
+    }
+   ]
+  },
+  {
+   "schema_version": 1,
+   "id": "com.rustdesk.RustDesk",
+   "name": "RustDesk",
+   "summary": "See and control another computer from yours",
+   "description": "RustDesk shows the screen of another computer and lets you control it, to help someone or to reach your own computer from elsewhere. It works through the public servers of RustDesk, or through a server of your own.\n\nOn some Windows computers, nobody can stay connected to the computer: each connection is cut after a few seconds. The cause is a bug in a library it uses.\n\nIts installer adds a service that starts with Windows, and rules in the Windows firewall. Give your ID and password only to people you know: they can see and control your computer.\n\nSecurity flaws of RustDesk were published in 2026. Its authors fixed some and dispute others, and not all of them were checked in version 1.5.5. It also contains old libraries with published flaws. Whether these can be used against RustDesk was not checked.",
+   "developer": "RustDesk",
+   "license": "AGPL-3.0-only",
+   "homepage": "https://rustdesk.com",
+   "source_code": "https://github.com/rustdesk/rustdesk",
+   "icon": "https://dl.flathub.org/media/com/rustdesk/RustDesk/a7278ce08030113a1ca135044d0848e7/icons/128x128/com.rustdesk.RustDesk.png",
+   "topics": [
+    "internet",
+    "utilities"
+   ],
+   "tags": [
+    "remote-desktop",
+    "remote-control",
+    "remote-support",
+    "screen-sharing",
+    "teamviewer",
+    "anydesk"
+   ],
+   "flaws_unchecked": true,
+   "problems": [
+    {
+     "level": "partial",
+     "platform": "windows",
+     "text": "On some Windows computers, a person who connects to this computer is cut off after about 6 seconds. Connecting from this computer to another one can still work. The cause is a bug in a library it uses (mio). This was reported by users of RustDesk, not tried here. A fix is proposed, but no stable version has it yet.",
+     "url": "https://github.com/rustdesk/rustdesk/issues/17500",
+     "date": "2026-12-29"
+    }
+   ],
+   "certified": {
+    "level": "pinned",
+    "date": "2026-12-29"
+   },
+   "installers": [
+    {
+     "platform": "windows",
+     "arch": [
+      "x86_64"
+     ],
+     "kind": "download",
+     "format": "installer",
+     "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-x86_64.msi",
+     "sha256": "ce62a2b8a9071c295eb7a8661854005caeca502a27d99fee377ebc5e775efa8b",
+     "version": "1.5.5",
+     "github": {
+      "repo": "rustdesk/rustdesk",
+      "asset": "^rustdesk-[0-9.]+-x86_64\\.msi$"
+     }
+    },
+    {
+     "platform": "windows",
+     "arch": [
+      "aarch64"
+     ],
+     "kind": "download",
+     "format": "installer",
+     "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-aarch64.msi",
+     "sha256": "4c1484e1903835b13b853a111e0ac7d7a60965d2f5a658c5115d8270f18017c8",
+     "version": "1.5.5",
+     "github": {
+      "repo": "rustdesk/rustdesk",
+      "asset": "^rustdesk-[0-9.]+-aarch64\\.msi$"
+     }
+    }
+   ],
+   "maturity": {
+    "level": "proven",
+    "since": "2020-09"
+   },
+   "releases": [
+    {
+     "version": "1.5.5",
+     "date": "2026-12-08",
+     "notes": "Changelog\nChangelog\nAdded\n• feat: optionally close other connections with the remote desktop window #17447\n• feat(client): add options to hide camera, terminal, and TCP tunneling menu entries on the controller #17442\nChanges\n• revert(clipboard): drop the macOS file-url ownership check #17476\nFixes\n• fix(flutter): let Tab leave the shortcut recorder #17421\n• fix: wait briefly for the peer after rejecting a pending connection #17445\n• fix(flutter): show session names in the CM tab dropdown #17444\n• fix(clipboard): honor file-only mode on Windows #17463\n• fix(windows): authenticate the portable service IPC server before sending its token #17455\n• fix(linux): revoke uinput connections on logind session changes #17483",
+     "url": "https://github.com/rustdesk/rustdesk/releases/tag/1.5.5"
+    },
+    {
+     "version": "1.5.4",
+     "date": "2026-12-05",
+     "notes": "Changelog\nChangelog\nAdded\n• feat: support custom Quit button text in incoming-only clients #16968\n• feat: allow custom clients to hide username and password login #17092\n• Feat: Windows, and an option to skip firewall rules #17107\n• macOS: implement View Camera (remote camera viewing) #17135\n• feat(linux): ship DRM capture in every Linux package behind allow-drm-capture #17089\n• Make the idle API heartbeat interval configurable #17256\n• Add keyboard mode to Display settings #17236\n• feat: add custom client options to hide session toolbar actions and menus #17318\n• Feature: Address book & accessible devices side panels resizable #17153\nChanges\n• refact: Remove outdated selinux helper card #17197\n• Update rustls to 0.23.46 #17371\nFixes\n• fix(macos): use a patched default-net 0.22 to fix a launch panic #16954\n• fix(flutter): show Windows drives when sorting by size or type #16973\n• clipboard: declare file sizes in the Windows file list #16240\n• fix(linux): preserve maximized layout after minimize and restore #16988\n• fix(android): move the log toggle native into ffi.FFI #16993\n• fix(linux): forward horizontal wheel events through uinput #16986",
+     "truncated": true,
+     "url": "https://github.com/rustdesk/rustdesk/releases/tag/1.5.4"
+    },
+    {
+     "version": "1.5.3",
+     "date": "2026-11-09",
+     "notes": "Changelog\nChangelog\nAdded\n• feat: request approval #16784\nChanges\n• Only relay to addresses this peer offered, and bound relay uuids #16858\nFixes\n• fix(macos): turn privacy mode off before locking at session end #16729\n• fix(flutter): keep Windows accept window side panels on the current monitor #16855\n• fix(windows): drop the named-pipe installer handoff that F-Secure blocks #16889\n• fix(port-forward): keep the KCP handle alive and send a close reason #16880\n• fix(linux): serve a greetd Wayland login screen over DRM #16894\n• fix(macos): launch the service daemon directly instead of through sh #16879\n• fix: block sensitive config options in strategy updates #16696\n• fix(windows): continue removal after configuration sync errors #16865\n• fix(drm): stop re-encoding a still screen #16888\n• fix(windows): retry service IPC before terminating the GUI #16913\n• Fix/windows installer directory guard #16908\n• fix(audio): look up the named audio input among input devices only #16906\n• fix(windows): write the clipboard owner marker first #16695\n• fix(server): ignore spaces around IP whitelist entries #16692\n• Fix/windows ipc server auth #16755\n• Fix/windows installer temp junction #16871",
+     "truncated": true,
+     "url": "https://github.com/rustdesk/rustdesk/releases/tag/1.5.3"
     }
    ]
   },
