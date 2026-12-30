@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated": "2026-12-29T21:16:51Z",
+ "generated": "2026-12-30T21:15:53Z",
  "topics": [
   {
    "id": "graphics",
@@ -5912,7 +5912,7 @@
      "cask": true
     }
    ],
-   "icon": "https://dl.flathub.org/media/org/telegram/desktop/529f3ca8c1e94e6e77c6c6970a64eb36/icons/128x128/org.telegram.desktop.png",
+   "icon": "https://dl.flathub.org/media/org/telegram/desktop/62723179bebc883842f43f1b7baf6d7d/icons/128x128/org.telegram.desktop.png",
    "maturity": {
     "level": "proven",
     "since": "2014-05"
