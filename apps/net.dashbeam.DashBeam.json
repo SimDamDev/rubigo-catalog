@@ -1,0 +1,109 @@
+{
+  "$schema": "../schema/app.schema.json",
+  "schema_version": 1,
+  "id": "net.dashbeam.DashBeam",
+  "name": "DashBeam",
+  "summary": "Send files straight from one device to another, nearby or far away",
+  "description": "DashBeam sends files and folders of any size to another computer or phone, on the same network or over the Internet. You share a link, a code or a QR code, or pair your devices once. It needs no account, and the files are encrypted and not stored on a server.\n\nKnown weakness: in July 2026, a user described in public a weakness in the way it pairs devices: someone who has seen your pairing code could add their device to yours without your knowledge. From reading its code, version 0.7.4 still seems to have it; this was not tried. Give a pairing code only to people you trust, and look at your list of paired devices from time to time.\n\nWhen two devices cannot reach each other directly, the encrypted files pass through relay servers run by the makers of Iroh, the library it uses. These servers cannot read the files, but they see the IP addresses and the amount of data. You can use your own relay, or none, in the settings. Give a share link only to people you trust: whoever has it can fetch the files while you share them, and opening it in a browser also sends it to the web site of DashBeam.\n\nUnless you change its settings, it starts when you log in, keeps running when you close its window, and shows the name of your device to other DashBeam users on your network.\n\nIt is a young project. Its Windows installer is not signed, so Windows may show a warning. A paid Pro version is planned for extra services; its author says that DashBeam itself stays free and open source.\n\nIt also contains libraries with published flaws. Whether these can be used against DashBeam was not checked.",
+  "developer": "Tony Antony",
+  "license": "AGPL-3.0-only",
+  "homepage": "https://dashbeam.net",
+  "source_code": "https://github.com/tonyantony300/dashbeam",
+  "icon": "https://raw.githubusercontent.com/tonyantony300/dashbeam/main/flatpak/icons/128x128.png",
+  "topics": [
+    "internet",
+    "utilities"
+  ],
+  "tags": [
+    "file-transfer",
+    "file-sharing",
+    "p2p",
+    "airdrop",
+    "localsend",
+    "wetransfer"
+  ],
+  "flaws_unchecked": true,
+  "certified": {
+    "level": "pinned",
+    "date": "2026-12-30"
+  },
+  "installers": [
+    {
+      "platform": "windows",
+      "arch": [
+        "x86_64"
+      ],
+      "kind": "download",
+      "format": "installer",
+      "url": "https://github.com/tonyantony300/dashbeam/releases/download/v0.7.4/DashBeam_0.7.4_x64-setup.exe",
+      "sha256": "490bd96d6a0b9aa074711d0b6830249771e69b85b78c57350bf6005518fa2403",
+      "version": "v0.7.4",
+      "github": {
+        "repo": "tonyantony300/dashbeam",
+        "asset": "^DashBeam_[0-9.]+_x64-setup\\.exe$"
+      }
+    },
+    {
+      "platform": "windows",
+      "arch": [
+        "aarch64"
+      ],
+      "kind": "download",
+      "format": "installer",
+      "url": "https://github.com/tonyantony300/dashbeam/releases/download/v0.7.4/DashBeam_0.7.4_arm64-setup.exe",
+      "sha256": "ff3d404c6ed9259cb7e1321a7a428838cc6ea049b11db61343059bd79dfa5236",
+      "version": "v0.7.4",
+      "github": {
+        "repo": "tonyantony300/dashbeam",
+        "asset": "^DashBeam_[0-9.]+_arm64-setup\\.exe$"
+      }
+    },
+    {
+      "platform": "linux",
+      "arch": [
+        "x86_64"
+      ],
+      "kind": "download",
+      "format": "appimage",
+      "url": "https://github.com/tonyantony300/dashbeam/releases/download/v0.7.4/DashBeam_0.7.4_amd64.AppImage",
+      "sha256": "e4116cfc92bc69e3bf8b4bdf1a7bc5853458113a0d8fb0594df9aaf41da5a48d",
+      "version": "v0.7.4",
+      "github": {
+        "repo": "tonyantony300/dashbeam",
+        "asset": "^DashBeam_[0-9.]+_amd64\\.AppImage$"
+      }
+    },
+    {
+      "platform": "linux",
+      "arch": [
+        "aarch64"
+      ],
+      "kind": "download",
+      "format": "appimage",
+      "url": "https://github.com/tonyantony300/dashbeam/releases/download/v0.7.4/DashBeam_0.7.4_aarch64.AppImage",
+      "sha256": "f05a7cc9866e687bfc1bec2ec6ba8f39d2cffb8530767781f032d197437c23fe",
+      "version": "v0.7.4",
+      "github": {
+        "repo": "tonyantony300/dashbeam",
+        "asset": "^DashBeam_[0-9.]+_aarch64\\.AppImage$"
+      }
+    },
+    {
+      "platform": "linux",
+      "kind": "flatpak",
+      "ref": "net.dashbeam.DashBeam"
+    },
+    {
+      "platform": "macos",
+      "kind": "download",
+      "format": "installer",
+      "url": "https://github.com/tonyantony300/dashbeam/releases/download/v0.7.4/DashBeam_0.7.4_universal.dmg",
+      "sha256": "6efc638c04c868e9c901b0d5371b4a1326c663c88d97e7e4131fc45b8e66bd29",
+      "version": "v0.7.4",
+      "github": {
+        "repo": "tonyantony300/dashbeam",
+        "asset": "^DashBeam_[0-9.]+_universal\\.dmg$"
+      }
+    }
+  ]
+}
