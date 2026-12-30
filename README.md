@@ -103,7 +103,7 @@ downloads.
 
 ### New releases
 
-Every 3 hours the forge runs `scripts/update.py`. It moves a pin to a newer release only when that
+Every 3 hours (but for the daily check of flaws) the forge runs `scripts/update.py`. It moves a pin to a newer release only when that
 release looks like the ones before it: online and unchanged for 24 hours, same repository, published
 by the same accounts, files of a similar size with a digest, no new kind of script in the archive, a
 build attestation if there was one, no published flaw, and no VirusTotal alert when the forge has a
@@ -129,7 +129,7 @@ them into `index.json`, so the launcher shows them without asking GitHub. Run it
 
 ## Known security flaws
 
-`advisories.json` holds the published flaws of the versions on offer. Every day the forge runs
+`advisories.json` holds the published flaws of the versions on offer. Once a day the forge runs
 `scripts/advisories.py`, which reads the security advisories of each app's GitHub repository, and the
 NVD for the apps named in the script. A flaw is kept only when its affected range is readable and
 holds a version installed from here; the others are printed as "unclear", for a human to look at.
