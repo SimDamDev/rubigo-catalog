@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated": "2026-12-30T21:15:53Z",
+ "generated": "2026-12-30T21:21:42Z",
  "topics": [
   {
    "id": "graphics",
@@ -1303,6 +1303,140 @@
      "notes": "Fixed\n• Settings showed two titles and two lists of pages, and only the first list worked. A stale copy of the old header was left at the top of the page. Settings now has a single, grouped list, and every page in it opens.\nNew\n• Claude chats as tabs. Right-click a space → New Live Folder → Claude: my chats, a tab each.\n• Every claude.ai chat becomes a tab: starred ones first, then the newest.\n• A fixed New chat tab sits on top. A chat you start there becomes a tab of its own, and a fresh New chat takes the top again.\n• The folder uses the space's own claude.ai login.\n• Experimental: claude.ai's chat list is the one its own page reads, not a published API.\n• VS Code server folders as tabs. New Live Folder → VS Code server: a tab for each folder on a code-server, openvscode-server, code serve-web or Remote Tunnel. For example:\nWhen the server runs on this computer, ~/src/* lists every folder inside ~/src.\n• Tabs and history across computers (Settings → Sync → Between computers).\n• Type d  in the command bar to see the tabs open on your other computers. The latest few also show at the top of the command bar.",
      "truncated": true,
      "url": "https://github.com/chord-browser/chord/releases/tag/v0.47.0"
+    }
+   ]
+  },
+  {
+   "schema_version": 1,
+   "id": "net.dashbeam.DashBeam",
+   "name": "DashBeam",
+   "summary": "Send files straight from one device to another, nearby or far away",
+   "description": "DashBeam sends files and folders of any size to another computer or phone, on the same network or over the Internet. You share a link, a code or a QR code, or pair your devices once. It needs no account, and the files are encrypted and not stored on a server.\n\nKnown weakness: in July 2026, a user described in public a weakness in the way it pairs devices: someone who has seen your pairing code could add their device to yours without your knowledge. From reading its code, version 0.7.4 still seems to have it; this was not tried. Give a pairing code only to people you trust, and look at your list of paired devices from time to time.\n\nWhen two devices cannot reach each other directly, the encrypted files pass through relay servers run by the makers of Iroh, the library it uses. These servers cannot read the files, but they see the IP addresses and the amount of data. You can use your own relay, or none, in the settings. Give a share link only to people you trust: whoever has it can fetch the files while you share them, and opening it in a browser also sends it to the web site of DashBeam.\n\nUnless you change its settings, it starts when you log in, keeps running when you close its window, and shows the name of your device to other DashBeam users on your network.\n\nIt is a young project. Its Windows installer is not signed, so Windows may show a warning. A paid Pro version is planned for extra services; its author says that DashBeam itself stays free and open source.\n\nIt also contains libraries with published flaws. Whether these can be used against DashBeam was not checked.",
+   "developer": "Tony Antony",
+   "license": "AGPL-3.0-only",
+   "homepage": "https://dashbeam.net",
+   "source_code": "https://github.com/tonyantony300/dashbeam",
+   "icon": "https://raw.githubusercontent.com/tonyantony300/dashbeam/main/flatpak/icons/128x128.png",
+   "topics": [
+    "internet",
+    "utilities"
+   ],
+   "tags": [
+    "file-transfer",
+    "file-sharing",
+    "p2p",
+    "airdrop",
+    "localsend",
+    "wetransfer"
+   ],
+   "flaws_unchecked": true,
+   "certified": {
+    "level": "pinned",
+    "date": "2026-12-30"
+   },
+   "installers": [
+    {
+     "platform": "windows",
+     "arch": [
+      "x86_64"
+     ],
+     "kind": "download",
+     "format": "installer",
+     "url": "https://github.com/tonyantony300/dashbeam/releases/download/v0.7.4/DashBeam_0.7.4_x64-setup.exe",
+     "sha256": "490bd96d6a0b9aa074711d0b6830249771e69b85b78c57350bf6005518fa2403",
+     "version": "v0.7.4",
+     "github": {
+      "repo": "tonyantony300/dashbeam",
+      "asset": "^DashBeam_[0-9.]+_x64-setup\\.exe$"
+     }
+    },
+    {
+     "platform": "windows",
+     "arch": [
+      "aarch64"
+     ],
+     "kind": "download",
+     "format": "installer",
+     "url": "https://github.com/tonyantony300/dashbeam/releases/download/v0.7.4/DashBeam_0.7.4_arm64-setup.exe",
+     "sha256": "ff3d404c6ed9259cb7e1321a7a428838cc6ea049b11db61343059bd79dfa5236",
+     "version": "v0.7.4",
+     "github": {
+      "repo": "tonyantony300/dashbeam",
+      "asset": "^DashBeam_[0-9.]+_arm64-setup\\.exe$"
+     }
+    },
+    {
+     "platform": "linux",
+     "arch": [
+      "x86_64"
+     ],
+     "kind": "download",
+     "format": "appimage",
+     "url": "https://github.com/tonyantony300/dashbeam/releases/download/v0.7.4/DashBeam_0.7.4_amd64.AppImage",
+     "sha256": "e4116cfc92bc69e3bf8b4bdf1a7bc5853458113a0d8fb0594df9aaf41da5a48d",
+     "version": "v0.7.4",
+     "github": {
+      "repo": "tonyantony300/dashbeam",
+      "asset": "^DashBeam_[0-9.]+_amd64\\.AppImage$"
+     }
+    },
+    {
+     "platform": "linux",
+     "arch": [
+      "aarch64"
+     ],
+     "kind": "download",
+     "format": "appimage",
+     "url": "https://github.com/tonyantony300/dashbeam/releases/download/v0.7.4/DashBeam_0.7.4_aarch64.AppImage",
+     "sha256": "f05a7cc9866e687bfc1bec2ec6ba8f39d2cffb8530767781f032d197437c23fe",
+     "version": "v0.7.4",
+     "github": {
+      "repo": "tonyantony300/dashbeam",
+      "asset": "^DashBeam_[0-9.]+_aarch64\\.AppImage$"
+     }
+    },
+    {
+     "platform": "linux",
+     "kind": "flatpak",
+     "ref": "net.dashbeam.DashBeam"
+    },
+    {
+     "platform": "macos",
+     "kind": "download",
+     "format": "installer",
+     "url": "https://github.com/tonyantony300/dashbeam/releases/download/v0.7.4/DashBeam_0.7.4_universal.dmg",
+     "sha256": "6efc638c04c868e9c901b0d5371b4a1326c663c88d97e7e4131fc45b8e66bd29",
+     "version": "v0.7.4",
+     "github": {
+      "repo": "tonyantony300/dashbeam",
+      "asset": "^DashBeam_[0-9.]+_universal\\.dmg$"
+     }
+    }
+   ],
+   "maturity": {
+    "level": "early",
+    "since": "2025-10"
+   },
+   "releases": [
+    {
+     "version": "v0.7.4",
+     "date": "2026-12-18",
+     "notes": "[!TIP]\nDashBeam Pro is coming. Help decide what gets built: take the 1-minute survey →\nHighlights\n• DashBeam CLI - Send files and messages from the terminal on macOS, Windows and Linux, including headless servers. Pair through Nearby or a pairing code, then run dashbeam send  . Get it from the release assets on GitHub; guide:\n• MCP server for AI agents - dashbeam mcp lets Claude Code, Codex and other MCP clients send and receive files and messages between your paired devices.\n• Post-quantum encryption - Desktop, Android, iOS and the CLI now protect every connection with a hybrid post-quantum key exchange. Older versions still connect.\nFaster transfers\n• Many small files - Received files now go straight to their final place instead of through a database: a folder of 10,000 small files arrived in under 5 seconds instead of 77, with less than half the disk writes.\n• Mixed folders - A 1 GB file plus a few thousand small ones: 15 seconds instead of 36.\n• Busy Wi-Fi and the internet - A larger receive window keeps fast links full: 1 GB over busy 300 Mbit/s Wi-Fi took 32 seconds instead of 40.",
+     "truncated": true,
+     "url": "https://github.com/tonyantony300/dashbeam/releases/tag/v0.7.4"
+    },
+    {
+     "version": "v0.7.3",
+     "date": "2026-12-02",
+     "notes": "[!TIP]\nDashBeam Pro is coming. Help decide what gets built: take the 1-minute survey →\nHighlights\n• Messages - Send typed or pasted text to a device. It opens as a message you can copy or save, not as a file.\n• Receiving without the extra copy - Files now download straight into the folder you chose and are moved into place when the transfer finishes. They no longer go to your system drive first and get copied over. Saving to a second drive no longer fills up your system drive, and a receive no longer needs twice the file size in free space. (Desktop. Android works as before.)\n• Updates and changelog - See what's new before and after you update, read the release notes for every version in Settings (even offline), and check for updates yourself.\n• Review before sending - See a summary of your selection, with file counts and sizes, before you send.\n• Linux - \"Send with DashBeam\" in the GNOME Files right-click menu.\n• Languages - Missing translations filled in across the app.\nBug fixes\n• Linux - In-app updates work again for .deb installs (broken since 0.7.0). RPM packages are signed, so Fedora 45 and later can install them.",
+     "truncated": true,
+     "url": "https://github.com/tonyantony300/dashbeam/releases/tag/v0.7.3"
+    },
+    {
+     "version": "v0.7.2",
+     "date": "2026-10-14",
+     "notes": "Security\nPlease update. This release fixes a security issue in iroh-blobs (updated to 0.103.1). A bug in the provider's event mask meant push requests were accepted even though they were meant to be disabled by default. Any peer able to connect to a provider could write data into its store. The data is content-addressed and verified, so existing blobs could not be modified, but a peer could fill up disk space.\nVersions 0.94.0 through 0.103.0 of iroh-blobs are affected. Details:\nHighlights\n• Security: Update iroh-blobs to 0.103.1 (fixes the push request issue above)\n• Dependencies: Update iroh to 1.3.0 and rustls to 0.23.45\n• I18n: Use the OS language by default\nBug fixes\n• Tray: Show the tray icon on Linux by attaching its menu\n• I18n: Follow the OS language when it changes and match full language codes\n• I18n: Keep locale detection working when storage is unavailable\nDependency updates\n• Update iroh-blobs to 0.103.1\n• Update iroh to 1.3.0 and rustls to 0.23.45",
+     "url": "https://github.com/tonyantony300/dashbeam/releases/tag/v0.7.2"
     }
    ]
   },
