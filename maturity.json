@@ -171,6 +171,10 @@
   "level": "proven",
   "since": "2017-03"
  },
+ "net.dashbeam.DashBeam": {
+  "level": "early",
+  "since": "2025-10"
+ },
  "net.rainmeter.Rainmeter": {
   "level": "proven",
   "since": "2012-03"
