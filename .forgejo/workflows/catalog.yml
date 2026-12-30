@@ -9,11 +9,12 @@ on:
   push:
     branches: [main]
   schedule:
-    - cron: "40 5 * * *"        # daily: security flaws published since the day before
-    - cron: "40 2,8-23/3 * * *"  # the rest of the day: new releases of the apps (scripts/update.py)
+    - cron: "40 2-23/3 * * *"  # new releases of the apps; once a day, security flaws instead
 
 concurrency:
-  group: catalog-${{ github.ref }}
+  # ref_name: "main" for a push and for a scheduled run, which then never publish at the same time.
+  group: catalog-${{ github.ref_name }}
+  cancel-in-progress: false
 
 env:
   GIT_TERMINAL_PROMPT: "0"
@@ -41,7 +42,11 @@ jobs:
         run: cd repo && python scripts/test_advisories.py && python scripts/test_maturity.py && python scripts/test_problems.py && python scripts/test_update.py && python scripts/build_index.py --enrich
 
   publish:
-    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    # This job holds the signing key: main only. Forgejo runs schedules on the default branch only, and
+    # gives them its bare name as github.ref ("main"), where a push has "refs/heads/main".
+    if: >-
+      (github.event_name == 'push' && github.ref == 'refs/heads/main') ||
+      (github.event_name == 'schedule' && github.ref == 'main')
     runs-on: rubigo
     timeout-minutes: 25
     steps:
@@ -55,7 +60,8 @@ jobs:
           export GIT_CONFIG_VALUE_0
           git clone --quiet "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY.git" repo
           cd repo
-          git checkout --quiet --detach "$GITHUB_SHA"
+          # A scheduled run may have waited behind another one: it starts from what main is now.
+          [ "$GITHUB_EVENT_NAME" = schedule ] || git checkout --quiet --detach "$GITHUB_SHA"
       # GitHub answers 60 calls an hour without a token: the two searches never share an hour.
       - name: Look for new security flaws and sleeping projects, or for new releases
         if: github.event_name == 'schedule'
@@ -64,9 +70,17 @@ jobs:
         run: |
           set -eu
           cd repo
-          case "$(date -u +%H)" in
-            05|06|07) python scripts/advisories.py && python scripts/maturity.py; exit 0 ;;
-          esac
+          # The runner puts the token of this forge in GITHUB_TOKEN: the scripts would send it to GitHub.
+          unset GITHUB_TOKEN
+          # The first run after 05:00 UTC looks for flaws. The date is in the repository, so a late or
+          # missed run changes nothing: the next one sees what is left to do.
+          today=$(date -u +%F)
+          if [ "$(date -u +%H)" -ge 5 ] && [ "$(cat flaws_checked)" != "$today" ]; then
+            python scripts/advisories.py
+            python scripts/maturity.py
+            echo "$today" > flaws_checked
+            exit 0
+          fi
           python scripts/test_update.py
           python scripts/update.py
           moved=$(cat .moved)
@@ -74,8 +88,8 @@ jobs:
             # Notes that cannot be read today are no reason to hold a release back.
             python scripts/notes.py $moved || echo "some notes are missing"
           fi
-          # A result that does not hold together is dropped: the catalog stays as it was.
-          python scripts/build_index.py --check || git checkout -- apps notes.json pending.json fixes.json
+          # A result that does not hold together stops here, in red: the catalog stays as it was.
+          python scripts/build_index.py --check
       - name: Validate the manifests and build the index
         run: cd repo && python scripts/build_index.py --enrich
       - name: Sign index.json
@@ -101,7 +115,7 @@ jobs:
         run: |
           set -eu
           cd repo
-          git add apps notes.json held.json pending.json fixes.json advisories.json maturity.json index.json index.json.minisig
+          git add apps notes.json held.json pending.json fixes.json advisories.json maturity.json flaws_checked index.json index.json.minisig
           if git diff --cached --quiet; then echo "nothing to publish"; exit 0; fi
           git -c user.name="rubigo-catalog robot" -c user.email="noreply@users.noreply.github.com" \
             commit --quiet -m "Rebuild and sign index.json"
