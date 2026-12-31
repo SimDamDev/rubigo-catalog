@@ -1,6 +1,13 @@
 {
  "app.agenthud.AgentHUD": [
   {
+   "version": "v0.7.25",
+   "date": "2026-12-30",
+   "notes": "Ask an agent on your Mac to send a task to your Windows PC, then follow the reply from the original conversation. Paired computers can communicate directly over a local network or Tailscale without using a Remote seat. This release also adds local plugins for custom agents and experimental Codex Desktop sharing on Windows.\n中文更新说明 · Downloads and compatibility\nConnect two computers\n• On both computers, open Settings → Remote and turn on Allow local network access. Make sure they can reach each other over your LAN or Tailscale.\n• On the first computer, find Connect a computer and choose Copy link. Paste it into Join with a computer link on the other computer and choose Connect.\n• Try asking your agent to find the relevant session on the other computer, run the Windows tests there and send back the failures. If the project has no suitable session yet, ask it to start one in an offered folder.",
+   "truncated": true,
+   "url": "https://github.com/jazzenchen/agent-hud-open/releases/tag/v0.7.25"
+  },
+  {
    "version": "v0.7.24",
    "date": "2026-12-29",
    "notes": "Keep the main conversation in view while you check a subagent’s work, ask a follow-up or open a link. This release also adds account-level pricing, improves the way the HUD attributes relay usage and brings experimental Codex Desktop sharing to macOS.\n中文更新说明 · Downloads and compatibility\nWork beside the main conversation\n• Ask a side question. Open a side chat in the right panel. It starts with the latest turn from the main conversation and the passages you explicitly quote. You can ask about one decision without sending the whole conversation along.\n• Follow a subagent or a link. Select a child task on the timeline to read it in a separate tab while the parent stays open. Open a link beside the conversation or in your usual browser. Each conversation keeps its own browsing history.\n• Point to the exact detail. Select words in a reply or draw a box around part of an image, then add a comment. You can collect several comments before sending. Select a sent reference to return to the original passage or image region, even on an earlier page.",
@@ -13,13 +20,6 @@
    "notes": "Changes\n• Switch between Settings and Sessions in one desktop window without losing your draft. Use Open workbench in the tray to choose the desktop app or a browser connection.\n• Collapse the entire session sidebar and restore it at its previous width. Search and filter next to the sidebar title. Web Remote keeps its navigation rail and lets you switch between Sessions and Dashboard.\n• Expand command-line tasks and results in the timeline and revisit their history.\n• Save multiple license keys and choose which one to use on this computer. Adding a key alone does not take a seat.\n• See the account and plan together in Statistics and the HUD. Plans with no published monthly price are distinguished from free plans.\n中文更新说明\n• 设置和会话共用一个桌面窗口，切换时保留会话草稿。托盘的「打开工作台」菜单可选择桌面版、本地网页、Tailscale 或远程链接。\n• 会话左栏可完全收起，再次展开时恢复原宽。搜索和筛选移到侧栏标题旁。Web Remote 保留独立竖栏，支持在会话和用量看板之间切换。\n• 时间线可以展开命令行任务和结果，查看历史记录。\n• 支持保存多把许可证，添加时不占用名额，可单独指定这台电脑使用哪一把。\n• 统计页和 HUD 同时展示账号与套餐，区分免费套餐与未公布月价的套餐。\nDownloads and compatibility\n• macOS 14 or later. Choose the arm64 DMG for Apple Silicon or the x86_64 DMG for Intel. Both are signed and notarized.",
    "truncated": true,
    "url": "https://github.com/jazzenchen/agent-hud-open/releases/tag/v0.7.23"
-  },
-  {
-   "version": "v0.7.22",
-   "date": "2026-12-26",
-   "notes": "Changes\n• Keep long Settings menus at the position you scrolled to while the HUD refreshes. The API page now explains when another balance or quota takes priority on a saved icon.\n• Keep the balance visible on API cards with no spending data. Hide empty period and metric controls while preserving readings from longer periods.\n• Count a short quota cycle that crosses midnight only once in each weekly column on the Usage page.\n• Match the main folder of a DeepSeek Harness 0.4 workspace when starting a session, including Windows paths with different capitalization or separators.\n• Exclude calls to other vendors’ models from the value of a single-vendor subscription. Those calls still count toward the client’s total usage.\n中文更新说明\n• 设置中的长菜单在后台刷新时会保留滚动位置。若某个图标已被额度或其他余额占用，API 设置会提示改选图标。\n• API 余额卡片在没有消费数据时只显示余额，隐藏空白的周期和指标控件。如果最近一天没有消费，仍可查看有数据的较长周期。\n• 用量页按周展示额度时，同一周内跨过午夜的短周期只计一次。\n• 在 DeepSeek Harness 0.4 的工作区主目录启动会话时，会话会归入对应工作区。Windows 路径大小写和分隔符不同也能匹配。\n• 计算单一厂商的订阅价值时，排除其他厂商的模型调用。这些调用仍计入客户端总用量。\nDownloads and compatibility\n• macOS 14 or later — Choose the arm64 DMG for Apple Silicon or the x86_64 DMG for Intel. Both are signed and notarized.",
-   "truncated": true,
-   "url": "https://github.com/jazzenchen/agent-hud-open/releases/tag/v0.7.22"
   }
  ],
  "app.rustgis.RustGIS": [
@@ -642,24 +642,25 @@
  ],
  "dev.senseiissei.caruspex": [
   {
-   "version": "v0.36.0",
-   "date": "2026-12-27",
-   "notes": "Deutsch\nÄltere VW, Audi, Seat und Skoda lassen sich jetzt auch mit einem Android-Handy auslesen, über ein KKL-Kabel. Und wer eine ungenaue Tankanzeige hat, kann sie mit eigenen Punkten geraderücken.\nNeu am Android-Handy\n• KKL-Kabel (VAG 409.1) mit einem OTG-Adapter: Caruspex liest die Steuergeräte mit ihren Fehlern, dazu Messwerte und Anpassungskanäle\n• „Erster Test am Auto“ im Profimodus zeigt, wo es hakt, falls keine Verbindung klappt\n• Vorerst wird nur gelesen. Löschen, Stellgliedtest und Grundeinstellung gehen weiter am PC oder Mac. K+DCAN-Kabel für BMW gehen nur dort\nEigene Werte und Garage\n• INTERP rechnet einen Wert über eine Tabelle aus Punkten um, zum Beispiel für einen Tankgeber, der nicht gleichmäßig anzeigt. Tabellen lassen sich je Auto speichern\n• Die Tankgröße steht jetzt beim Auto in der Garage\nBesser\n• Findet Caruspex Bluetooth-Geräte, aber keinen bekannten Adapter, sagt es das jetzt und nennt, wie viele andere Geräte in der Nähe sind\n• Ist eine Datei beschädigt, bleiben die letzten drei Kopien erhalten statt nur einer\n• Die App lädt beim Start weniger",
+   "version": "v0.40.0",
+   "date": "2026-12-30",
+   "notes": "Deutsch\nDiese Version räumt auf: Viele Werte, die falsch waren oder fehlten, stimmen jetzt. Dazu kommen Traditionelles Chinesisch, 13 britische Marken und deutlich weniger Arbeitsspeicher.\nWerte und Prüfungen\n• 344 Werte bei 18 Modellen wurden am falschen Steuergerät gesucht, zum Beispiel beim VW ID.3, Audi A3, Kia Soul und Toyota RAV4 Hybrid. Sie werden jetzt dort gefragt, wo sie sind\n• Ladedruckregelung, Stickoxide, AdBlue-Stand und die Kennung der Motorsoftware werden richtig gelesen\n• Eine Prüfung, bei der die Verbindung abbricht, zählt nicht mehr als ganze. Bisher konnte sie ein Urteil aus der Hälfte der Daten geben\n• Ein Steuergerät gilt nicht mehr als „nicht verbaut“, nur weil unterwegs eine Antwort gestört war\n• Statistik und Bordcomputer rechnen gleich. Bisher zeigten sie für dieselbe Fahrt verschiedene Zahlen\n• Der Spritpreis im Bordcomputer kommt aus dem Tankbuch des Autos, auch wenn unterwegs getankt wird. Ohne eingegebenen Preis rechnet Caruspex nicht mehr mit 1,799 € je Liter\n• Der Gesundheitscheck warnt nicht mehr vor Selbsttests des Motors, die nur Nullen oder feste Werte melden. Gefunden an einem Changan",
    "truncated": true,
-   "url": "https://github.com/SenseiIssei/Caruspex/releases/tag/v0.36.0"
+   "url": "https://github.com/SenseiIssei/Caruspex/releases/tag/v0.40.0"
   },
   {
-   "version": "v0.35.0",
-   "date": "2026-12-27",
-   "notes": "Deutsch\nNach einer Reparatur fragt Caruspex jetzt, was es am Ende war. Eigene Werte können rechnen, entscheiden und sich etwas merken. Und Autos, die keine Fahrgestellnummer melden, kommen beim Scan viel weiter.\nNeu\n• „Was war es am Ende?“: Nach dem Löschen eines Fehlers kannst du festhalten, welches Teil es war. Die Antwort bleibt beim Auto und steht wieder da, wenn der Code zurückkommt. Wer will, teilt sie über GitHub oder per Mail, vorher siehst du den ganzen Text. Ohne Fahrgestellnummer, aber nicht anonym\n• Kommen so genug Antworten zusammen, zeigt die Fehlerseite ab drei Autos zum Beispiel: „Bei 12 von 15 Autos deiner Marke mit diesem Code: Schlauch oder Undichtigkeit“. Noch ist die Liste leer\n• iPhone und iPad: Die App ist über TestFlight für alle offen, der Link steht auf der Website\nEigene Werte\n• Formeln können entscheiden und Text zeigen: if … then … else, Vergleiche, and, or, not, Texte in Hochkommas. Fehlt ein Wert, steht ein Strich da, geht eine Rechnung nicht, steht der Grund dabei\n• Werte über die Zeit mit TMED, HOLD, LATCH und RESET. Auf Wunsch macht ein Wert bei der nächsten Messung desselben Autos dort weiter, wo er aufgehört hat",
+   "version": "v0.39.0",
+   "date": "2026-12-29",
+   "notes": "Deutsch\nLange Fehlerlisten kamen bisher nicht immer ganz an, zum Beispiel bei einem Ford F-150. Das ist behoben. Außerdem gehören Kraftstoff und Hubraum jetzt zum Auto und nicht mehr zur ganzen App.\nFehler lesen\n• Eine lange Antwort wird bis zum Ende gelesen. Bisher brach Caruspex nach zwei Sekunden ab, dann fehlten Codes und ganze Steuergeräte\n• Eine einzelne verlorene Antwort lässt ein Auto nicht mehr wie eines aussehen, das nur den neueren Standard UDS kann\n• Codes, deren Prüfung nur noch nicht gelaufen ist, stehen nicht mehr als Fehler da. Ford listet jeden bekannten Code so auf\n• Manche Motorsteuergeräte schweigen nach einer Anfrage an alle für rund fünf Sekunden, etwa im Fiat Doblo 1.6 Multijet. Sie werden danach noch einmal gefragt, in der App, auf der Befehlszeile und über MCP\nGarage\n• Kraftstoff und Hubraum für den Bordcomputer werden je Auto gespeichert und kommen mit in die Sicherung\n• Eigene Formeln können Angaben des Autos lesen, zum Beispiel car{TankCapacity}\n• Beim Laden einer Sicherung in ein vorhandenes Auto lassen sich geänderte Einstellungen zurückholen, mit Rückfrage",
    "truncated": true,
-   "url": "https://github.com/SenseiIssei/Caruspex/releases/tag/v0.35.0"
+   "url": "https://github.com/SenseiIssei/Caruspex/releases/tag/v0.39.0"
   },
   {
-   "version": "v0.34.1",
-   "date": "2026-12-26",
-   "notes": "Deutsch\nEine kleine Version, die zwei Fehler bei der Verbindung behebt. Beide sind an echten Autos aufgefallen.\nBehoben\n• Manche Bluetooth-Adapter können Bluetooth LE und klassisches Bluetooth. Riss die Verbindung über Bluetooth LE beim Einrichten ab, gab Caruspex auf. Jetzt versucht es danach klassisches Bluetooth\n• Ältere Autos mit ISO 9141-2: Wer eigene Werte aus einer Torque-Liste las, bekam danach manchmal gar keine Werte mehr, auch nicht die normalen. Caruspex stellt den Adapter jetzt wieder richtig zurück\nEnglish\nA small version that fixes two connection faults. Both showed up on real cars.\nFixed\n• Some Bluetooth adapters have Bluetooth LE and classic Bluetooth. When the Bluetooth LE link dropped during the setup, Caruspex gave up. Now it tries classic Bluetooth after that\n• Older cars with ISO 9141-2: after reading own values from a Torque list, sometimes no values came at all any more, not even the normal ones. Caruspex now sets the adapter back the right way",
-   "url": "https://github.com/SenseiIssei/Caruspex/releases/tag/v0.34.1"
+   "version": "v0.38.0",
+   "date": "2026-12-29",
+   "notes": "Deutsch\nMit manchen günstigen Bluetooth-Adaptern kam bisher kein einziger Live-Wert an. Das ist behoben. Außerdem bleiben Ergebnisse jetzt bei dem Auto, zu dem sie gehören, und die Garage sagt Bescheid, wenn sie nicht gespeichert werden konnte.\nVerbinden und Live-Werte\n• Manche Adapter mit ELM327 v1.5 antworten nicht, wenn sechs Werte auf einmal gefragt werden. Caruspex merkt das beim ersten Mal und fragt dann einen Wert nach dem anderen\n• Meldet das Auto seine Batteriespannung nicht, zeigt die Startseite die, die der Adapter misst, und sagt das dazu\n• Wer in den Einstellungen „CAN zuerst“ wählt, erreicht jetzt auch ältere Autos von General Motors (J1850 VPW)\nGarage und Ergebnisse\n• Nach dem Wechsel zu einem anderen Auto stehen bei Gesundheitscheck, Gebrauchtwagen-Check, Elektroauto-Seite und Steuergeräten nicht mehr die Ergebnisse des vorigen\n• Konnte die Garage nicht gespeichert werden, etwa weil die Festplatte voll ist, kommt ein Hinweis, und Caruspex versucht es noch einmal\n• Tankfüllungen und Wartungen landen nicht mehr beim falschen Auto, wenn die Verbindung zwischendurch abreißt",
+   "truncated": true,
+   "url": "https://github.com/SenseiIssei/Caruspex/releases/tag/v0.38.0"
   }
  ],
  "email.hyperbox.Hyperbox": [
@@ -750,25 +751,25 @@
  ],
  "io.github.frame_rust.Manager": [
   {
-   "version": "v3.5.0",
-   "date": "2026-12-27",
-   "notes": "Your own shortcuts for playlists, Persian, Wallpaper Engine import, faster loading of heavy scenes, and lights and text that match Wallpaper Engine much more closely.\n• Keyboard shortcuts of your own for playlists, per display\n• Folders and playlists can be imported from Wallpaper Engine\n• Heavy scenes load about twice as fast\n• Lights, clocks and other texts in scenes look as they do in Wallpaper Engine\n• Persian, right to left\nNew\n• Your own shortcuts: show a playlist or the next wallpaper with keys you choose, on one display or all. Settings, Hotkeys. Windows only.\n• Change the wallpaper when frame-rust starts, in Playlists.\n• Pick several wallpapers with Ctrl or Shift and add them to a folder or playlist together.\n• The library is remembered: sort, thumbnail size, folder and filters stay as you left them.\n• Import from Wallpaper Engine: your folders and the playlists your screens use. Settings, Library & System.\n• Zoom a video, picture or scene wallpaper.\n• A proxy for YouTube: HTTP proxies, under Settings, Library & System.\n• Persian interface, with a right-to-left layout (by @amirwolf512k).\n• Folders can be left out of \"All\".",
+   "version": "v3.8.0",
+   "date": "2026-12-30",
+   "notes": "Scenes that look right, a quicker music screen, and three new languages.\n• Missing pictures, flashing boxes and snow stuck in the middle: fixed\n• The music screen follows your player at once\n• Volume and mute change without restarting the wallpaper\n• Brazilian Portuguese, Traditional Chinese and Vietnamese\nNew\n• Volume and mute change while the wallpaper plays on (by @javid-guluzada). Before, it started again.\n• With Sound, a filter in the library for wallpapers that have sound of their own (by @javid-guluzada).\n• Hide the wallpapers that come with Wallpaper Engine, in Settings (by @javid-guluzada).\n• VLC on the music screen, and a shuffle button for players that support it (#343, by @EyadEhab). Windows only.\n• Brazilian Portuguese (by @Matheuz1480), Traditional Chinese (by @aunight) and Vietnamese (by @dung997tb).\n• Linux: an experimental Flatpak (by @Kenraaliskuutteri).\nFixed\n• Scenes with a picture missing, because one side of its fade was set to 0.\n• Scenes with a flashing box over them, and smoke that never moved. It now follows the mouse.\n• Snow, rain and petals that stayed small and in the middle of the screen.",
    "truncated": true,
-   "url": "https://github.com/aliumutidiz/frame-rust/releases/tag/v3.5.0"
+   "url": "https://github.com/aliumutidiz/frame-rust/releases/tag/v3.8.0"
   },
   {
-   "version": "v3.4.0",
-   "date": "2026-12-26",
-   "notes": "Smooth transitions, scenes much closer to Wallpaper Engine, playlists on the library page, and a long list of fixes.\n• Wallpapers fade into each other\n• Scenes with parallax, see-through effects and blend modes look closer to Wallpaper Engine\n• Playlists open from the library, which can now sort by date\n• Energy Saver on Windows 11 now pauses wallpapers\n• A large library opens faster\nNew\n• Smooth transition: the next wallpaper fades in over the old one. Windows only, on by default, with a switch in settings.\n• Playlists on the library page, opened from a button next to the search box.\n• Sort by recently added or recently updated.\n• A picture behind the Music wallpaper, with blur, brightness and opacity, and a choice of displays (by @EyadEhab).\nChanged\n• Scenes follow Wallpaper Engine more closely: camera parallax, the opacity of effects, several blend modes, puppet layers aligned to an edge, and large clock and date texts. Many scenes will look a little different, mostly better.\n• Particles and rope effects are much closer to Wallpaper Engine (partly by @Dagda52).\n• A library with thousands of wallpapers opens several times faster.",
+   "version": "v3.7.0",
+   "date": "2026-12-29",
+   "notes": "Playlists made simple, web wallpapers that feel the mouse, and your favorite scene behind the music.\n• Playlists rebuilt: pick wallpapers, press Play\n• Playlists can follow the time of day, and folders can be played too\n• Web wallpapers react to hovering, their buttons work and their videos can seek\n• A Wallpaper Engine scene behind the music screen\n• French, and a package for Fedora\nNew\n• Playlists. The lists are on one side and their wallpapers on the other. Click wallpapers to add them, drag them into order, press Play, and the first one shows at once. A sentence says what is playing, or why nothing changes. Folders from your library can be played the same way.\n• By time of day. In the Playlists window, choose which playlist or folder plays from when.\n• A scene behind the music (#217, by @asphyxia000). Music, Appearance, Background: choose a Wallpaper Engine scene. It stays silent.\n• Shortcuts for pause and mute with keys of your own. Settings, Hotkeys. Windows only.\n• Two switches in Settings, Playback & Rules: scenes that do not follow the mouse, and wallpapers that do not react to sound.\n• Hide the taskbar when idle, together with the desktop icons. Windows only.",
    "truncated": true,
-   "url": "https://github.com/aliumutidiz/frame-rust/releases/tag/v3.4.0"
+   "url": "https://github.com/aliumutidiz/frame-rust/releases/tag/v3.7.0"
   },
   {
-   "version": "v3.3.0",
-   "date": "2026-12-25",
-   "notes": "Less memory, particles closer to Wallpaper Engine, KDE Plasma, Russian, and a long list of fixes.\n• Scene wallpapers use less memory, and no longer keep growing on a slow GPU\n• Particles look closer to Wallpaper Engine\n• The mouse wheel scrolls web wallpapers\n• The desktop stays responsive while a wallpaper loads\n• Russian, and a notice when a new version is out\n• Linux: KDE Plasma 6 support (experimental)\nNew\n• Update notice while running: the app now looks for a new version every few hours, not only when it starts, and tells you once from the tray. It still installs only when you ask.\n• Russian (by @Ansh-Vortex).\n• KDE Plasma 6 on Wayland, experimental (by @Kenraaliskuutteri, #163). Desktop icons and widgets stay on top of the wallpaper. KDE users have one step to do: choose Frame as the wallpaper type in Plasma's \"Desktop and Wallpaper\" settings, or the wallpaper will not start. See the Linux guide.\n• While a wallpaper loads again, its last picture is shown (by @Dagda52).\nChanged\n• Scene wallpapers take less memory. In one heavy scene it could climb to about 750 MB and now stays near 370 MB.\n• Heavy scenes on Intel graphics load without waiting for an idle GPU (by @Dagda52).",
+   "version": "v3.6.0",
+   "date": "2026-12-28",
+   "notes": "Desktop widgets: 119 of them, from pilot's watches to a till receipt, and you can make your own.\n• 119 desktop widgets for Windows: clocks, weather, music, calendars and system meters\n• OLED care, a rotation time of your own, and random Workshop wallpapers\n• Portable copies can update themselves\n• Wallpapers no longer turn black when they pause, and come back when a display returns\n• Pause while any app is in use, if you want that\nNew\n• Widgets (Windows only). Pick them from the Widgets tab, move them on a picture of your desktop, change colours, typefaces and size, or add a whole set at once. They sit above the wallpaper and below your windows. A widget is a folder with one JSON file, so you can copy one and change it: how to write one. While none is on the desktop, nothing runs for them.\n• OLED care: a longest time for one wallpaper on a display, in Playlists (by @SebaLz).\n• A rotation time of your own, from 1 minute to 24 hours, for all displays or one.\n• Random order for the Steam Workshop in Discover.\n• Portable updates: Download & Install now works for the portable zip too, starting with the update after this one (by @Nisrock).",
    "truncated": true,
-   "url": "https://github.com/aliumutidiz/frame-rust/releases/tag/v3.3.0"
+   "url": "https://github.com/aliumutidiz/frame-rust/releases/tag/v3.6.0"
   }
  ],
  "io.github.juansebsol.repixel": [

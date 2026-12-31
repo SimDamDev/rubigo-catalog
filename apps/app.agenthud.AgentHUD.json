@@ -34,9 +34,9 @@
       ],
       "kind": "download",
       "format": "installer",
-      "url": "https://github.com/jazzenchen/agent-hud-open/releases/download/v0.7.24/Agent-HUD-0.7.24-windows-x86_64-unsigned-setup.exe",
-      "sha256": "46b31622cb8844e5a21043414258e6eab39f608469d39a01743c76944000957b",
-      "version": "v0.7.24",
+      "url": "https://github.com/jazzenchen/agent-hud-open/releases/download/v0.7.25/Agent-HUD-0.7.25-windows-x86_64-unsigned-setup.exe",
+      "sha256": "8c4895ef34fc1a9a345e4887faafa16996791e716205198532eea3230166f034",
+      "version": "v0.7.25",
       "github": {
         "repo": "jazzenchen/agent-hud-open",
         "asset": "^Agent-HUD-[0-9.]+-windows-x86_64-unsigned-setup\\.exe$"
@@ -49,9 +49,9 @@
       ],
       "kind": "download",
       "format": "appimage",
-      "url": "https://github.com/jazzenchen/agent-hud-open/releases/download/v0.7.24/Agent-HUD-0.7.24-linux-x86_64-unsigned.AppImage",
-      "sha256": "0ff505f24ab790ecde0fba29f7fd0fd82db17f2b911d7c791e25791846bfb6c2",
-      "version": "v0.7.24",
+      "url": "https://github.com/jazzenchen/agent-hud-open/releases/download/v0.7.25/Agent-HUD-0.7.25-linux-x86_64-unsigned.AppImage",
+      "sha256": "84ecab4a6fd044daef5eed63180db9493f645e3a9f1d792d3d670227eddcf4c7",
+      "version": "v0.7.25",
       "github": {
         "repo": "jazzenchen/agent-hud-open",
         "asset": "^Agent-HUD-[0-9.]+-linux-x86_64-unsigned\\.AppImage$"
@@ -64,9 +64,9 @@
       ],
       "kind": "download",
       "format": "installer",
-      "url": "https://github.com/jazzenchen/agent-hud-open/releases/download/v0.7.24/Agent-HUD-0.7.24-arm64.dmg",
-      "sha256": "99b4cb42c78e2c20afb8f15624f2a49816e08afac162ed5f7c43f9f01614580a",
-      "version": "v0.7.24",
+      "url": "https://github.com/jazzenchen/agent-hud-open/releases/download/v0.7.25/Agent-HUD-0.7.25-arm64.dmg",
+      "sha256": "eab90ecebe014f5ab3993f674ad0c7327ff59bd8500fa846b8fc21e1381c377c",
+      "version": "v0.7.25",
       "github": {
         "repo": "jazzenchen/agent-hud-open",
         "asset": "^Agent-HUD-[0-9.]+-arm64\\.dmg$"
@@ -79,9 +79,9 @@
       ],
       "kind": "download",
       "format": "installer",
-      "url": "https://github.com/jazzenchen/agent-hud-open/releases/download/v0.7.24/Agent-HUD-0.7.24-x86_64.dmg",
-      "sha256": "72adae39945fbd8d71f3b544196516545b36d49e96052e6b5845f390cb93094d",
-      "version": "v0.7.24",
+      "url": "https://github.com/jazzenchen/agent-hud-open/releases/download/v0.7.25/Agent-HUD-0.7.25-x86_64.dmg",
+      "sha256": "85626c9d44f6d2457cc1f8f352691bdf769ab3ab7d897f1d76b6fc43047710bd",
+      "version": "v0.7.25",
       "github": {
         "repo": "jazzenchen/agent-hud-open",
         "asset": "^Agent-HUD-[0-9.]+-x86_64\\.dmg$"

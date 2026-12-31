@@ -23,7 +23,7 @@
   ],
   "certified": {
     "level": "pinned",
-    "date": "2026-12-29"
+    "date": "2026-12-31"
   },
   "installers": [
     {
@@ -33,9 +33,9 @@
       ],
       "kind": "download",
       "format": "installer",
-      "url": "https://github.com/SenseiIssei/Caruspex/releases/download/v0.36.0/Caruspex-0.36.0-windows-x64-setup.exe",
-      "sha256": "720d9b16c2a9cbb504204db454f3b17560de058ff5b01cd2c3e34bbebdd555ec",
-      "version": "v0.36.0",
+      "url": "https://github.com/SenseiIssei/Caruspex/releases/download/v0.40.0/Caruspex-0.40.0-windows-x64-setup.exe",
+      "sha256": "ce5dca823f5efebe9c4fc1c13da7b68fd5c681af75163373ab25c6c2a783dab5",
+      "version": "v0.40.0",
       "github": {
         "repo": "SenseiIssei/Caruspex",
         "asset": "^Caruspex-[0-9.]+-windows-x64-setup\\.exe$"
@@ -48,9 +48,9 @@
       ],
       "kind": "download",
       "format": "appimage",
-      "url": "https://github.com/SenseiIssei/Caruspex/releases/download/v0.36.0/Caruspex-0.36.0-linux-x86_64.AppImage",
-      "sha256": "2a7d0068f3bab886adfd1f3acaf7c1fa2a4548d1b29eab426a4fd66ffe23cb40",
-      "version": "v0.36.0",
+      "url": "https://github.com/SenseiIssei/Caruspex/releases/download/v0.40.0/Caruspex-0.40.0-linux-x86_64.AppImage",
+      "sha256": "07d77da51edffb9cfaf4aea597a31910d19fa211ec13d8ba27cd5e0516d8d498",
+      "version": "v0.40.0",
       "github": {
         "repo": "SenseiIssei/Caruspex",
         "asset": "^Caruspex-[0-9.]+-linux-x86_64\\.AppImage$"
@@ -63,9 +63,9 @@
       ],
       "kind": "download",
       "format": "installer",
-      "url": "https://github.com/SenseiIssei/Caruspex/releases/download/v0.36.0/Caruspex-0.36.0-macos.dmg",
-      "sha256": "0e4aa8d5282a5600b09cce1bbbf1faadd06711a993663303aa23bfa7e7994e71",
-      "version": "v0.36.0",
+      "url": "https://github.com/SenseiIssei/Caruspex/releases/download/v0.40.0/Caruspex-0.40.0-macos.dmg",
+      "sha256": "fadf86a323f184e6613a1510b1f9a599d64a2db500b0e2b6f0f6389018ecc679",
+      "version": "v0.40.0",
       "github": {
         "repo": "SenseiIssei/Caruspex",
         "asset": "^Caruspex-[0-9.]+-macos\\.dmg$"

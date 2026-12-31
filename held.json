@@ -5,12 +5,5 @@
   "name": "PhotoCraft",
   "rule": "people",
   "why": "linux, macos, windows: published by dylanmtaylor, who did not publish the pinned release"
- },
- "dev.senseiissei.caruspex": {
-  "version": "v0.39.0",
-  "pinned": "v0.36.0",
-  "name": "Caruspex",
-  "rule": "flaws",
-  "why": "GHSA-vg79-3pq8-rvhf names this version"
  }
 }

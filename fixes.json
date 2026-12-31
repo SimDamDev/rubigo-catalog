@@ -9,6 +9,12 @@
    "GHSA-75q4-xqcg-8g62"
   ]
  },
+ "dev.senseiissei.caruspex": {
+  "version": "v0.40.0",
+  "flaws": [
+   "GHSA-vg79-3pq8-rvhf"
+  ]
+ },
  "io.github.TriptoAfsin.Plugged": {
   "version": "v0.9.10",
   "flaws": [
