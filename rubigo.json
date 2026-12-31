@@ -1,18 +1,18 @@
 {
- "version": "0.5.0",
- "page": "https://github.com/SimDamDev/rubigo/releases/tag/v0.5.0",
+ "version": "0.6.0",
+ "page": "https://github.com/SimDamDev/rubigo/releases/tag/v0.6.0",
  "files": [
   {
    "platform": "windows",
    "arch": "x86_64",
-   "url": "https://github.com/SimDamDev/rubigo/releases/download/v0.5.0/rubigo-0.5.0-windows-x86_64-setup.exe",
-   "sha256": "237fdf029da017d970ecf908b1fc80c2073553b833901b060ab34b97549f0324"
+   "url": "https://github.com/SimDamDev/rubigo/releases/download/v0.6.0/rubigo-0.6.0-windows-x86_64-setup.exe",
+   "sha256": "0ada35c77243f143836c801a88d4a878f37cec82a41d2155ee0a7c03f612dc58"
   },
   {
    "platform": "windows",
    "arch": "aarch64",
-   "url": "https://github.com/SimDamDev/rubigo/releases/download/v0.5.0/rubigo-0.5.0-windows-arm64-setup.exe",
-   "sha256": "f0e413637a520e17cbb47063503af55dcaf361b1e01bb05b11e08b35b7093008"
+   "url": "https://github.com/SimDamDev/rubigo/releases/download/v0.6.0/rubigo-0.6.0-windows-arm64-setup.exe",
+   "sha256": "a913c1cf42c9abdc6aafd6fc3d4982548dba8d8f9ba7ec05ced5d58541debe6c"
   }
  ]
 }
