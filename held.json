@@ -1,9 +1,30 @@
 {
+ "com.getartcraft.PhotoCraft": {
+  "version": "v0.25.0",
+  "pinned": "v0.24.6",
+  "name": "PhotoCraft",
+  "rule": "people",
+  "why": "linux, macos, windows: published by dylanmtaylor, who did not publish the pinned release"
+ },
+ "dev.rustyrar.app": {
+  "version": "v0.3.18",
+  "pinned": "v0.3.16",
+  "name": "RustyRAR",
+  "rule": "files",
+  "why": "no file matches ^RustyRAR-v[0-9.]+-macos-universal\\.dmg$"
+ },
+ "dev.senseiissei.caruspex": {
+  "version": "v0.39.0",
+  "pinned": "v0.36.0",
+  "name": "Caruspex",
+  "rule": "flaws",
+  "why": "GHSA-vg79-3pq8-rvhf names this version"
+ },
  "io.github.ramazankara.nightjar": {
-  "version": "v8.1.6",
+  "version": "v8.2.0",
   "pinned": "v8.1.5",
   "name": "Nightjar",
   "rule": "people",
-  "why": "published by RamazanKara, who did not publish the pinned release"
+  "why": "macos: published by RamazanKara, who did not publish the pinned release"
  }
 }

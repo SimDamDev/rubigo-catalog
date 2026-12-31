@@ -23,7 +23,7 @@
   ],
   "certified": {
     "level": "pinned",
-    "date": "2026-12-26"
+    "date": "2026-12-31"
   },
   "installers": [
     {
@@ -33,9 +33,9 @@
       ],
       "kind": "download",
       "format": "archive",
-      "url": "https://github.com/ZSeven-W/op-studio/releases/download/v0.11.0/openpencil-desktop-windows-x86_64.zip",
-      "sha256": "c93bd0f7b88f8952ec8a5bbdd5f5a7c9c7cbd0b4dc43a3b1ee9463c8325b2174",
-      "version": "v0.11.0",
+      "url": "https://github.com/ZSeven-W/op-studio/releases/download/v0.11.1/openpencil-desktop-windows-x86_64.zip",
+      "sha256": "9f407d786881f1ce27b760b4de03725b5b836130408e3a1f6f601c6d3b212477",
+      "version": "v0.11.1",
       "github": {
         "repo": "ZSeven-W/op-studio",
         "asset": "^openpencil-desktop-windows-x86_64\\.zip$"
@@ -49,9 +49,9 @@
       ],
       "kind": "download",
       "format": "archive",
-      "url": "https://github.com/ZSeven-W/op-studio/releases/download/v0.11.0/openpencil-desktop-windows-aarch64.zip",
-      "sha256": "e8c288ef2bbf9616137e8be21d74984037fd23851ede07b0353d61cf3ff42e3e",
-      "version": "v0.11.0",
+      "url": "https://github.com/ZSeven-W/op-studio/releases/download/v0.11.1/openpencil-desktop-windows-aarch64.zip",
+      "sha256": "53549c5fac1ca610b9105d50985e2780b574c7b9b44d31d7f6662e6e91d3afc4",
+      "version": "v0.11.1",
       "github": {
         "repo": "ZSeven-W/op-studio",
         "asset": "^openpencil-desktop-windows-aarch64\\.zip$"
@@ -65,9 +65,9 @@
       ],
       "kind": "download",
       "format": "appimage",
-      "url": "https://github.com/ZSeven-W/op-studio/releases/download/v0.11.0/OpenPencil-0.11.0-x64-linux.AppImage",
-      "sha256": "822a201f897789cfcd48cda5a564f6d6736b72ed247a19f9a8b4778bb2845ce1",
-      "version": "v0.11.0",
+      "url": "https://github.com/ZSeven-W/op-studio/releases/download/v0.11.1/OpenPencil-0.11.1-x64-linux.AppImage",
+      "sha256": "dfcb4ba11ee42f85c5c0f79288c46e4d2b50201a99b5383a3ec31e24f61aff10",
+      "version": "v0.11.1",
       "github": {
         "repo": "ZSeven-W/op-studio",
         "asset": "^OpenPencil-[0-9.]+-x64-linux\\.AppImage$"
@@ -80,9 +80,9 @@
       ],
       "kind": "download",
       "format": "appimage",
-      "url": "https://github.com/ZSeven-W/op-studio/releases/download/v0.11.0/OpenPencil-0.11.0-arm64-linux.AppImage",
-      "sha256": "fd0178f58b1aba0ab4adc88ba42cd0199bcbcc90ff591c5816356db7fecdc75b",
-      "version": "v0.11.0",
+      "url": "https://github.com/ZSeven-W/op-studio/releases/download/v0.11.1/OpenPencil-0.11.1-arm64-linux.AppImage",
+      "sha256": "b8a2b306b35ad3e41fbc0029267ddeeb5f00fc34221073a6f57d7077629fb717",
+      "version": "v0.11.1",
       "github": {
         "repo": "ZSeven-W/op-studio",
         "asset": "^OpenPencil-[0-9.]+-arm64-linux\\.AppImage$"
@@ -95,9 +95,9 @@
       ],
       "kind": "download",
       "format": "installer",
-      "url": "https://github.com/ZSeven-W/op-studio/releases/download/v0.11.0/OpenPencil-0.11.0-arm64-mac.dmg",
-      "sha256": "387e64a3c26c2900d49730e2ee577a67ea00a06c5585b04c57bef77abb4c17c7",
-      "version": "v0.11.0",
+      "url": "https://github.com/ZSeven-W/op-studio/releases/download/v0.11.1/OpenPencil-0.11.1-arm64-mac.dmg",
+      "sha256": "d9d6f613796620f98820cdaca9625ce04ecd0a00d35e6581df8ee57b814a10e2",
+      "version": "v0.11.1",
       "github": {
         "repo": "ZSeven-W/op-studio",
         "asset": "^OpenPencil-[0-9.]+-arm64-mac\\.dmg$"
@@ -110,9 +110,9 @@
       ],
       "kind": "download",
       "format": "installer",
-      "url": "https://github.com/ZSeven-W/op-studio/releases/download/v0.11.0/OpenPencil-0.11.0-x64-mac.dmg",
-      "sha256": "7096d3dceffc114c8a6be3d8366ad7fd4c922c362f55caec67045f18d6ad9b54",
-      "version": "v0.11.0",
+      "url": "https://github.com/ZSeven-W/op-studio/releases/download/v0.11.1/OpenPencil-0.11.1-x64-mac.dmg",
+      "sha256": "b43b496d311f5ecc7ca80d4bc083fd2e38015116ee5bdf3faeb57ca814e48c02",
+      "version": "v0.11.1",
       "github": {
         "repo": "ZSeven-W/op-studio",
         "asset": "^OpenPencil-[0-9.]+-x64-mac\\.dmg$"

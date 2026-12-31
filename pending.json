@@ -1,52 +1,51 @@
 {
  "app.agenthud.AgentHUD": {
-  "version": "v0.7.23",
+  "version": "v0.7.25",
   "state": "waiting",
-  "ready": "2026-12-29T13:00:58Z"
+  "ready": "2026-12-31T15:49:38Z"
  },
- "dev.paperbat.pdf": {
-  "version": "v1.1.7",
+ "com.getartcraft.PhotoCraft": {
+  "version": "v0.25.0",
+  "state": "blocked"
+ },
+ "com.tailremote.TailRemote": {
+  "version": "v2.6.0",
   "state": "waiting",
-  "ready": "2026-12-29T21:06:11Z"
+  "ready": "2026-12-31T22:27:23Z"
  },
  "dev.rustyrar.app": {
-  "version": "v0.3.17",
+  "version": "v0.3.21",
   "state": "waiting",
-  "ready": "2026-12-29T19:19:09Z"
+  "ready": "2026-12-31T19:50:26Z"
  },
  "dev.senseiissei.caruspex": {
-  "version": "v0.37.0",
+  "version": "v0.40.0",
   "state": "waiting",
-  "ready": "2026-12-30T04:50:40Z"
- },
- "email.hyperbox.Hyperbox": {
-  "version": "v0.1.87",
-  "state": "waiting",
-  "ready": "2026-12-29T23:22:08Z"
+  "ready": "2026-12-31T17:27:25Z"
  },
  "io.github.TriptoAfsin.Plugged": {
-  "version": "v0.9.9",
+  "version": "v1.0.0",
   "state": "waiting",
-  "ready": "2026-12-29T16:01:43Z"
+  "ready": "2026-12-31T13:17:44Z"
  },
  "io.github.frame_rust.Manager": {
-  "version": "v3.6.0",
+  "version": "v3.8.0",
   "state": "waiting",
-  "ready": "2026-12-29T17:12:32Z"
+  "ready": "2026-12-31T16:24:23Z"
+ },
+ "io.github.juansebsol.repixel": {
+  "version": "v0.7.0",
+  "state": "waiting",
+  "ready": "2026-12-31T03:48:10Z"
  },
  "io.github.ramazankara.nightjar": {
-  "version": "v8.1.7",
+  "version": "v8.3.0",
   "state": "waiting",
-  "ready": "2026-12-30T02:32:07Z"
+  "ready": "2026-12-31T23:52:32Z"
  },
- "io.github.yashwanthkamireddi.Skykeep": {
-  "version": "v0.4.1",
+ "org.openlogi.openlogi": {
+  "version": "v0.9.1",
   "state": "waiting",
-  "ready": "2026-12-29T10:24:21Z"
- },
- "tech.zseven.OPStudio": {
-  "version": "v0.11.1",
-  "state": "waiting",
-  "ready": "2026-12-30T03:46:38Z"
+  "ready": "2026-12-31T12:59:43Z"
  }
 }

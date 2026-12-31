@@ -22,7 +22,7 @@
   ],
   "certified": {
     "level": "pinned",
-    "date": "2026-12-28"
+    "date": "2026-12-31"
   },
   "installers": [
     {
@@ -32,9 +32,9 @@
       ],
       "kind": "download",
       "format": "installer",
-      "url": "https://github.com/TargetZero1/paperbat/releases/download/v1.1.6/Paperbat_1.1.6_x64-setup.exe",
-      "sha256": "0a98ac5ea248e473e3e3b778ba5ea3a773063ebacd972511d6f9a60ca5556ee5",
-      "version": "v1.1.6",
+      "url": "https://github.com/TargetZero1/paperbat/releases/download/v1.1.7/Paperbat_1.1.7_x64-setup.exe",
+      "sha256": "18e5f81fe657347e9ea76c02236a0cde3d5c82d655ef585c0adc7385e69e476a",
+      "version": "v1.1.7",
       "github": {
         "repo": "TargetZero1/paperbat",
         "asset": "^Paperbat_[0-9.]+_x64-setup\\.exe$"
@@ -47,9 +47,9 @@
       ],
       "kind": "download",
       "format": "appimage",
-      "url": "https://github.com/TargetZero1/paperbat/releases/download/v1.1.6/Paperbat_1.1.6_amd64.AppImage",
-      "sha256": "77821e55c26a5525012a5296c46090cb6b7ee0b3708102d3ec81f9c69ac79d5b",
-      "version": "v1.1.6",
+      "url": "https://github.com/TargetZero1/paperbat/releases/download/v1.1.7/Paperbat_1.1.7_amd64.AppImage",
+      "sha256": "9633d2fe670042dcbc2b78d91adeb2896f9269d32b9090b1a5cc6548e357f4e2",
+      "version": "v1.1.7",
       "github": {
         "repo": "TargetZero1/paperbat",
         "asset": "^Paperbat_[0-9.]+_amd64\\.AppImage$"

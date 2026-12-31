@@ -1,26 +1,35 @@
 {
  "app.agenthud.AgentHUD": [
   {
+   "version": "v0.7.24",
+   "date": "2026-12-29",
+   "notes": "Keep the main conversation in view while you check a subagent’s work, ask a follow-up or open a link. This release also adds account-level pricing, improves the way the HUD attributes relay usage and brings experimental Codex Desktop sharing to macOS.\n中文更新说明 · Downloads and compatibility\nWork beside the main conversation\n• Ask a side question. Open a side chat in the right panel. It starts with the latest turn from the main conversation and the passages you explicitly quote. You can ask about one decision without sending the whole conversation along.\n• Follow a subagent or a link. Select a child task on the timeline to read it in a separate tab while the parent stays open. Open a link beside the conversation or in your usual browser. Each conversation keeps its own browsing history.\n• Point to the exact detail. Select words in a reply or draw a box around part of an image, then add a comment. You can collect several comments before sending. Select a sent reference to return to the original passage or image region, even on an earlier page.",
+   "truncated": true,
+   "url": "https://github.com/jazzenchen/agent-hud-open/releases/tag/v0.7.24"
+  },
+  {
+   "version": "v0.7.23",
+   "date": "2026-12-28",
+   "notes": "Changes\n• Switch between Settings and Sessions in one desktop window without losing your draft. Use Open workbench in the tray to choose the desktop app or a browser connection.\n• Collapse the entire session sidebar and restore it at its previous width. Search and filter next to the sidebar title. Web Remote keeps its navigation rail and lets you switch between Sessions and Dashboard.\n• Expand command-line tasks and results in the timeline and revisit their history.\n• Save multiple license keys and choose which one to use on this computer. Adding a key alone does not take a seat.\n• See the account and plan together in Statistics and the HUD. Plans with no published monthly price are distinguished from free plans.\n中文更新说明\n• 设置和会话共用一个桌面窗口，切换时保留会话草稿。托盘的「打开工作台」菜单可选择桌面版、本地网页、Tailscale 或远程链接。\n• 会话左栏可完全收起，再次展开时恢复原宽。搜索和筛选移到侧栏标题旁。Web Remote 保留独立竖栏，支持在会话和用量看板之间切换。\n• 时间线可以展开命令行任务和结果，查看历史记录。\n• 支持保存多把许可证，添加时不占用名额，可单独指定这台电脑使用哪一把。\n• 统计页和 HUD 同时展示账号与套餐，区分免费套餐与未公布月价的套餐。\nDownloads and compatibility\n• macOS 14 or later. Choose the arm64 DMG for Apple Silicon or the x86_64 DMG for Intel. Both are signed and notarized.",
+   "truncated": true,
+   "url": "https://github.com/jazzenchen/agent-hud-open/releases/tag/v0.7.23"
+  },
+  {
    "version": "v0.7.22",
    "date": "2026-12-26",
    "notes": "Changes\n• Keep long Settings menus at the position you scrolled to while the HUD refreshes. The API page now explains when another balance or quota takes priority on a saved icon.\n• Keep the balance visible on API cards with no spending data. Hide empty period and metric controls while preserving readings from longer periods.\n• Count a short quota cycle that crosses midnight only once in each weekly column on the Usage page.\n• Match the main folder of a DeepSeek Harness 0.4 workspace when starting a session, including Windows paths with different capitalization or separators.\n• Exclude calls to other vendors’ models from the value of a single-vendor subscription. Those calls still count toward the client’s total usage.\n中文更新说明\n• 设置中的长菜单在后台刷新时会保留滚动位置。若某个图标已被额度或其他余额占用，API 设置会提示改选图标。\n• API 余额卡片在没有消费数据时只显示余额，隐藏空白的周期和指标控件。如果最近一天没有消费，仍可查看有数据的较长周期。\n• 用量页按周展示额度时，同一周内跨过午夜的短周期只计一次。\n• 在 DeepSeek Harness 0.4 的工作区主目录启动会话时，会话会归入对应工作区。Windows 路径大小写和分隔符不同也能匹配。\n• 计算单一厂商的订阅价值时，排除其他厂商的模型调用。这些调用仍计入客户端总用量。\nDownloads and compatibility\n• macOS 14 or later — Choose the arm64 DMG for Apple Silicon or the x86_64 DMG for Intel. Both are signed and notarized.",
    "truncated": true,
    "url": "https://github.com/jazzenchen/agent-hud-open/releases/tag/v0.7.22"
-  },
-  {
-   "version": "v0.7.21",
-   "date": "2026-12-25",
-   "notes": "Compatibility\nRequires Agent HUD for iPhone 1.7.2 or later for iPhone and Apple Watch sync. Update the iPhone app before updating the Mac. Older iPhone versions cannot read this release's data.\nGet the iPhone app.\nRequires an Apple Silicon Mac running macOS 14 or later.\nChanges\n• Add Russian localization across Agent HUD and the browser extension, add localized READMEs for all 11 supported languages, and fix an out-of-bounds lookup in the extra localization catalog.\n• Price plans on the Usage page by the plan value rules: mark partial ranges with ≥, leave out relay and coding-plan calls, and credit cross-client usage such as Grok CLI under SuperGrok.\n• Add an autoReleaseMinutes setting for idle takeover hand-back, Workbench settings, a quiet session ownership indicator, and workspace timeline updates.\n• Let dropped account engines exit cleanly on EOF before killing them, preventing leftover .claude.json.tmp.* files on macOS.\n• Move license validation and support links from Lemon Squeezy to Agent HUD's own license service.",
-   "url": "https://github.com/jazzenchen/agent-hud-open/releases/tag/v0.7.21"
-  },
-  {
-   "version": "v0.7.20",
-   "date": "2026-12-25",
-   "notes": "Compatibility\nRequires Agent HUD for iPhone 1.7.2 or later for iPhone and Apple Watch sync. Update the iPhone app before updating the Mac. Older iPhone versions cannot read this release's data.\nGet the iPhone app.\nRequires an Apple Silicon Mac running macOS 14 or later.\nChanges\n• Fix the Settings window layout on Windows where window caption buttons shifted left and the setup tour squeezed the content column.\n• Keep Statistics window glass and transparency intact when no background picture is chosen, and blend the picture cleanly when glass is on.\n• Make Settings toggles, segments, colour-blind mode and setup tour steps respond immediately without waiting on background collection.",
-   "url": "https://github.com/jazzenchen/agent-hud-open/releases/tag/v0.7.20"
   }
  ],
  "app.rustgis.RustGIS": [
+  {
+   "version": "v0.14.0",
+   "date": "2026-12-29",
+   "notes": "RustGIS v0.14.0 works out how far people can travel on foot and by transit, lets Python work on the map you have open, and keeps heights and measures in more of your data. Streets come from an OpenStreetMap extract and timetables from local files, so nothing is sent to a routing service. Map themes save which layers are visible, layouts gain ground sections at any angle, and long jobs such as printing, warping and packaging now run in the background with Cancel. This release also fixes five security issues, so please update.\nHighlights\n• Travel times and transit: Transit Isochrones, Transit Travel Times and Transit Access measure door-to-door journeys by walking and scheduled transit, from an OpenStreetMap extract and a timetable. Service Area draws polygons, starts from any point, and follows speeds and one-way streets, as OD Cost Matrix does too. See Analysis.\n• Python and notebooks: rustgis.connect() works on the project open in the desktop app, from a notebook, a script or a prompt, and the map changes as you call it. RustGIS can open JupyterLab for you, and the Notebook pane shows Markdown, runs cells with Shift+Enter and moves them. See Python.",
+   "truncated": true,
+   "url": "https://github.com/opengeos/RustGIS/releases/tag/v0.14.0"
+  },
   {
    "version": "v0.13.0",
    "date": "2026-12-27",
@@ -34,13 +43,6 @@
    "notes": "RustGIS v0.12.0 connects to Google Earth Engine, makes georeferencing a point-and-click job, and moves crowded labels apart. Scripts, Python and MCP sessions sign in to Earth Engine and add an asset as live tiles or read a box of it as a raster. The Georeference pane picks control points on the image and the map, compares transformations and shows each point's residual. Labels that crowd each other move apart with callout lines, and styles now export to QGIS as .qml files. Kriging fits its own variogram, site plans in local engineering metres get maps of their own, and errors say what went wrong in plain words with a stable code. Large layers load in less memory and read faster on several threads, and opening and saving a project, drawing the tilted map and more long jobs no longer hold the window.\nHighlights\n• Google Earth Engine: sign in with your Google account or a service account's key, then add an image asset as tiles drawn by Earth Engine, or read a box of it as an ordinary raster layer, ready for clipping, zonal statistics or export. From scripts, the command line, Python and MCP on the desktop. See Data formats.",
    "truncated": true,
    "url": "https://github.com/opengeos/RustGIS/releases/tag/v0.12.0"
-  },
-  {
-   "version": "v0.11.0",
-   "date": "2026-12-14",
-   "notes": "RustGIS v0.11.0 gives coordinate systems a window of their own and fills out the map's symbology. The new Coordinate Systems window lists the whole catalog with each system's area of use, browsed by type or by place, with favourites, and sets the map's system. Nearby points draw as clusters or displaced apart, symbol levels order point and polygon symbols, and vector layers cast drop shadows. Labels that don't fit try smaller sizes, and Convert To Annotation keeps each label as it was drawn. Map frames take the shape of a layer's polygons and up to four grids. A new Contour tool joins Summarize Within for lines and polygons and a richer Band Math. Rasters now read from GeoPackage, File Geodatabase and GrADS, and in physical units. Edits recover from a command journal after a crash.\nHighlights\n• A Coordinate Systems window: the whole catalog with each system's area of use, browsed by type or by place, filtered, with favourites, recent systems and a full card for each one. Choose the map's coordinate system there, or open the window from the coordinate system boxes in menus. Calculate Geometry measures planar area, perimeter and length in a projected system you name. See Coordinates.",
-   "truncated": true,
-   "url": "https://github.com/opengeos/RustGIS/releases/tag/v0.11.0"
   }
  ],
  "app.sniffnet.Sniffnet": [
@@ -91,6 +93,13 @@
  ],
  "com.argustask.Argus": [
   {
+   "version": "v0.10.1",
+   "date": "2026-12-29",
+   "notes": "简体中文 · 繁體中文 · English · Español · Deutsch · 日本語 · 한국어 · Français · Русский · Türkçe · Português (Brasil) · Italiano · עברית · Українська · العربية\n简体中文\nv0.10.1 可以直接在预览上编排桌面监控和任务栏监控：拖动读数自由分组，单独更改图形、颜色与间距，并保存自己的样式。更多处理器、主板、内存和固态硬盘可查看风扇转速、温度、时序与健康读数。\n本版修复了首次启动引导的下拉列表无法选择、通知被对话框挡住，以及部分电脑无法安装或卸载特权服务的问题。查看新增的硬件读数前，请先阅读“升级提示”。\n新功能\n• 在预览上编辑监控：在监控编辑窗口中单击预览里的读数，即可改名、调整顺序或移除。设置分为六页，可用上方的标签直接切换。“撤销”和“重做”（Ctrl+Z、Ctrl+Y）可收回或恢复最近 60 步更改，“常用组合”可一次换成一组读数。\n• 读数分组：拖动读数可将其放入其他组或单独成组，不同设备的读数也可同组。磁盘的读写与网络的收发可拆成两项，分别排序。在“顺序与分组”页单击“按设备”或“按用途”，可重新排列全部读数。\n• 图形、颜色与我的样式：图形、背景、对齐与颜色可以单独更改，也可以只为一组或一项读数设定。桌面监控的磁贴新增“侧边曲线”和“圆环”。调整后的外观可存为“我的样式”，两个监控各最多 12 个。（#1056）\n• 字体与数值格式：桌面监控也可更换字体与数值格式。两个监控的数值格式均新增“等宽”，以三位有效数字显示速率，减少宽度变化。\n• 间距与分隔：两个监控的间距均可选择“紧凑”“标准”或“宽松”，也可逐项调整。任务栏监控的组之间可显示细线或圆点。（#986、#993、#1074）\n• 监控名称：清空名称后，监控上不再显示该名称，单击“恢复默认”可改回。任务栏监控中，网络的接收与发送、磁盘的读取与写入可分别命名。（#1054）\n• 反馈读数异常：某项硬件读数有误或缺失时，在“关于 → 硬件适配”中单击“反馈读数异常”，可为该项读数生成报告。硬件适配报告可选择“主问题”，单击“复制并打开表单”即可前往 GitHub 粘贴提交。\n设备适配\n• 双路至强：至强 E5-2600 v3、v4 和 Gold 6242R 等双路平台可按插槽查看封装温度和每核读数，还可查看两颗处理器的合计封装功耗。（#953、#1003、#1120）\n• 锐龙移动处理器：部分锐龙 7045HX、8040HX 系列处理器可查看功耗限制、供电、内存频率，以及每核温度、功耗和 C 状态驻留率。（#1023、#1033、#1077、#1086）",
+   "truncated": true,
+   "url": "https://github.com/Ray-lea/Argus/releases/tag/v0.10.1"
+  },
+  {
    "version": "v0.10.0",
    "date": "2026-12-28",
    "notes": "简体中文 · 繁體中文 · English · Español · Deutsch · 日本語 · 한국어 · Français · Русский · Türkçe · Português (Brasil) · Italiano · עברית · Українська · العربية\n简体中文\nv0.10.0 可以在核心图上为进程选择 CPU 核心，也可以用规则在程序启动时自动应用。进程、服务、启动与连接页新增按字段搜索。桌面监控新增“磁贴”与“矩阵”样式，任务栏监控新增紧凑布局，两个监控都可在独立窗口中边改边看。\n本版还支持查看进程的 NPU 利用率、试用社区语言插件和断点续传更新安装包。使用特权服务或从旧版升级时，请先阅读“破坏性变更”和“升级提示”。\n破坏性变更\n• 旧版升级：v0.8.0 及之后版本可直接升级。使用 v0.7.0 或更早版本时，即使收到新版提示，也请先手动下载并运行 v0.9.2。使用安装版时，先安装并启动一次 v0.9.2，再升级到本版。\n• 特权服务协议：通信协议从第 14 版升至第 15 版。服务同时核对授权账户和程序文件。更新服务前，依赖服务的读数暂时缺失，手动操作与规则按 Argus 自身的权限执行。\n新功能\n• 进程分组：“设置 → 语言与外观 → 按类型分组进程”新增“始终分组”和“不分组”。在“按应用”和“列表”视图中，选择“始终分组”后，按 CPU、内存等列排序也会保留“应用”“后台进程”和“Windows 进程”三组，分别在组内排序。“按应用”视图的表头和分类标题同时显示进程数与条目数。（@huxc573 #828、#437）\n• 按字段搜索：进程、服务、启动与连接页的搜索框可补全字段名和可选值。用空格组合条件，用 | 匹配任一组条件。例如，在进程页输入 user:system name:svchost，可查看由 SYSTEM 账户运行的 svchost 进程。（@kkkklooooo #862）\n• 进程列与资源值：在“选择列”中可显示“用户名”“CPU 核心”和读写速率合计的“磁盘”列。右键单击表头，打开“资源值”，可为各项资源分别选择“百分比”或“数值”。（#282、#286）\n• 复制进程信息：在进程详细信息面板顶部，可选中并复制窗口标题、进程名与公司名。（@Xiasts #923、#892）\n• 取消选择：在服务、启动、连接和历史页，再次单击选中的行即可取消选择。\n• CPU 核心与进程规则：在进程右键菜单的“优先级与核心”中，可在核心图上逐个选择逻辑处理器，用 CPU 集指定优先使用的核心，或用 CPU 相关性限制可用核心。“更多操作 → 进程规则”在独立窗口打开，可在程序启动时自动设置核心、I/O 优先级和内存优先级。",
@@ -103,13 +112,6 @@
    "notes": "简体中文 · 繁體中文 · English · Español · Deutsch · 日本語 · 한국어 · Français · Русский · Türkçe · Português (Brasil) · עברית · Українська · العربية\n简体中文\nv0.9.2 新增进程名称旁的标识、数字签名校验、进程页的“分布”视图与任务栏监控的“双排曲线”样式，并改善了滚轮与触控板的滚动手感。本版还降低了部分主板开启内核传感器后整机卡死的风险，并修复了多种任务栏布局下任务栏监控的位置。使用特权服务或 AI 访问时，请先阅读“升级提示”。\n新功能\n• 进程名称旁的标识：进程页在名称后标出“32 位”“未响应”“未签名”与“签名无效”，并用盾牌标出用户会话中以管理员身份运行的非系统进程；分组内任一进程符合时，整组显示对应标识，悬停可查看原因。可在“设置 → 语言与外观 → 名称旁的标识”中展开四个开关逐项关闭，默认全部开启，两种签名标识共用“数字签名”开关。\n• 历史与进程观察中的标识：历史页与进程观察页也显示 32 位与数字签名标识。查看过去的记录或观察的程序未运行时，标识取自 Argus 上次见到同名程序时的状态。\n• 数字签名校验：Argus 在后台离线校验程序文件的数字签名，不查询证书吊销状态；需要读取整个文件时，处理器繁忙则推迟校验。校验结果在本机最多缓存 30 天。进程页新增可选列“数字签名”，详细信息面板的“版本与签名”一节与 AI 访问的 get_process 可查看签名状态与经验证的签名者。\n• 分布视图：进程页新增“分布”视图，以矩形面积比较各程序的 CPU 或内存占用，也可左右或上下并列查看两项。分组、名称、搜索与筛选沿用“按应用”视图，较小的块合并为“其他”。单击程序所在的块即选中对应的行，悬停可查看名称、数值与进程数。（@Dynesshely #467）\n• 滚动与触控板手势：滚轮连续滚动时速度更均匀，停转后更快停稳。用触控板或触摸屏滑过进程、服务等列表以及设置页、组件页与关于页的两端时，内容会回弹；历史图表支持双指捏合缩放与左右滑动平移。关闭“界面动画”后，滚轮与翻页键直接滚到目标位置，不再滑行。（#582）\n• 历史页的键盘操作：历史页进程表支持用 ↑ ↓ 选择进程，按 Enter 与双击效果相同；屏幕阅读器可跟随当前选择。\n• 双排曲线样式：任务栏监控新增“双排曲线”样式：名称与数值排成两行，文字背后画出各项读数最近 40 次采样的曲线。曲线随阈值变色；任务栏较矮时按“标签”样式显示，垂直任务栏上按“曲线”样式显示。（@Nnnnn-xx #506、#505）",
    "truncated": true,
    "url": "https://github.com/Ray-lea/Argus/releases/tag/v0.9.2"
-  },
-  {
-   "version": "v0.9.1",
-   "date": "2026-12-17",
-   "notes": "简体中文 · 繁體中文 · English · Español · Deutsch · 日本語 · 한국어 · Français · Русский · Türkçe · Português (Brasil) · עברית · Українська · العربية\n修复\n• 任务栏监控与新版任务栏：较新的 Windows 11 把通知图标与时钟放进了任务栏按钮所在的区域。v0.9.0 因此误判“托盘旁”没有空余：按钮居中时退到“任务栏左侧”，按钮靠左或在垂直任务栏上时不显示。现在任务栏监控可正常显示在托盘旁。（#639、#640、#641）\n• 任务栏监控时有时无：尝试修复 Windows 11 任务栏按钮居中时（例如在其他显示器上），任务栏监控反复消失又出现、使用截图工具后消失的问题。开始按钮的位置改为以实际读到的按钮为准。\n• 管理员运行与免安装版：开启“允许以管理员身份运行”后，以普通权限运行另放的免安装版，打开的是该免安装版本身，不再转而打开已授权的安装版。需要管理员权限时，以管理员身份运行它即可。\n• 界面偏好保存：修复两次保存重叠时界面偏好文件末尾残留旧内容，此后每次保存都失败、偏好回到默认值的问题。这样损坏的文件在下次保存时自动修复，保留原有偏好与窗口位置，原文件另存为 preferences.json.bad。\nFixes\n• Taskbar monitor on the newer taskbar: Newer Windows 11 builds place the notification icons and the clock in the same area as the taskbar buttons. v0.9.0 therefore found no room at “Next to tray”: the monitor moved to the “Left side” on a taskbar with centered buttons, and did not show on a left-aligned or vertical taskbar. The taskbar monitor now shows next to the tray again.",
-   "truncated": true,
-   "url": "https://github.com/Ray-lea/Argus/releases/tag/v0.9.1"
   }
  ],
  "com.bcuninstaller.BCUninstaller": [
@@ -604,6 +606,13 @@
  ],
  "dev.paperbat.pdf": [
   {
+   "version": "v1.1.7",
+   "date": "2026-12-28",
+   "notes": "Paperbat v1.1.7 is a major update bringing Arabic-script offline OCR, localized RTL templates, Split by Bookmarks, Organize Pages upgrades, native macOS polish, a fix for the top Menu click bug from v1.1.6, and stronger PDF safety and performance.\nOffline OCR and Arabic-script support\n• Arabic-script PP-OCRv5 (Stages 1 to 3): Pure-Rust rten runner supporting Arabic, Persian, Urdu, and Kurdish Sorani, with DB line detection, optional 180-degree line orientation (--detect-orientation / MCP detect_orientation), column-aware RTL reading order, per-word CTC confidence, and in-app download of the SHA-256-verified ocr-models-v1 pack (~13.2 MB) into a per-user folder (#43, contributed by @ahmdze).\n• Searchable PDF layer overhaul: Compact shared Glyphless Type0 Identity-H /ToUnicode font (~560 bytes per PDF), /ActualText UTF-16BE spans for RTL words, built-in pure-Rust ocrs/rten enabled in Desktop Studio, single-parse hayro rendering with shared RenderCache, 400 DPI cap, stdin Tesseract piping, batched Windows OCR, and ocr --status per-engine language listing (#49).",
+   "truncated": true,
+   "url": "https://github.com/TargetZero1/paperbat/releases/tag/v1.1.7"
+  },
+  {
    "version": "v1.1.6",
    "date": "2026-12-27",
    "notes": "Paperbat v1.1.6 - Settings, Print Current View, Pinned Tools, Windows In-Place Updates, 21 Locales & Engine Fixes\nDownload the latest binaries below and verify them against SHA256SUMS.txt.\nWhat's New\n• In-place updates on Windows: \"Update & Restart\" upgrades the existing install without the setup wizard, keeps your install folder and shortcuts, releases the single-instance lock before launching the installer to prevent relaunch races, then restarts Paperbat and reopens your documents. Custom-folder and MSI installs update with their own package, and updates wait for unsaved documents to be saved.\n• Settings dialog and tray controls: New 4-tab Settings modal (General, Appearance & Home, Viewer & Print, Updates & Privacy) accessible from the gear icon, Menu, tray, and Ctrl+, / Cmd+,. Includes System/Dark/Light theme switching, a live-synced \"Close to system tray\" toggle, an option to hide the tray icon completely, and an unsaved-changes prompt when closing or quitting with dirty tabs.",
@@ -615,13 +624,6 @@
    "date": "2026-12-27",
    "notes": "Unmodified official PaddlePaddle Apache-2.0 ONNX exports hosted on TargetZero1/paperbat for single-origin SHA-256 verified offline OCR downloads.\nLatest app release remains v1.1.6:\nUpstream pinned sources and SHA-256 digests:\n• PP-OCRv5_mobile_det.onnx (4,826,518 bytes):\nSHA-256: a431985659dc921974177a95adcfbb90fd9e51989a5e04d70d0b75f597b6e61d\n• arabic_PP-OCRv5_mobile_rec.onnx (7,998,947 bytes):\nSHA-256: 799113ebf267fbe742deb99eb36e8d42c9ddc5291ceacf92add41b4d52a59110\n• PP-LCNet_x0_25_textline_ori.onnx (1,019,454 bytes):\nSHA-256: 94a6a0a0425f2b5f08b5df72086f2d72abe40f1d22f6d12d2cd83674f11f2ff3\nLicense: Apache-2.0 (PaddleOCR / PaddlePaddle).",
    "url": "https://github.com/TargetZero1/paperbat/releases/tag/ocr-models-v1"
-  },
-  {
-   "version": "v1.1.5",
-   "date": "2026-12-26",
-   "notes": "Paperbat v1.1.5 - Offline OCR, PKCS12 Certificate Signing, Image Signatures, Arabic/RTL Extraction, Comments Panel & Packaging\nDownload the latest binaries below and verify them against SHA256SUMS.txt.\nWhat's New\n• Triple-backend 100% offline OCR: Pure-Rust ocrs/rten backend in paperbat-cli (--models, --force, --engine ocrs, keeping the desktop installer compact), plus Tesseract CLI and native Windows OCR with an invisible 3 Tr searchable PDF text layer and encrypted PDF rejection. Available from Desktop UI, CLI (paperbat ocr), and MCP (pdf_ocr).\n• PKCS#12 certificate signing and appearance modes: Sign PDFs with .p12/.pfx digital IDs (RSA, P-256, P-384) or create a self-signed ID, verify RSA/ECDSA signatures, keep earlier signatures valid with incremental updates, lock documents, and choose Full, Signature-only, or Invisible appearance modes.",
-   "truncated": true,
-   "url": "https://github.com/TargetZero1/paperbat/releases/tag/v1.1.5"
   }
  ],
  "dev.rustyrar.app": [
@@ -656,23 +658,23 @@
  ],
  "email.hyperbox.Hyperbox": [
   {
+   "version": "v0.1.87",
+   "date": "2026-12-28",
+   "notes": "What's Changed\n• Choose Stable or Nightly in Settings\n• Keep the updates of the AppImage next to it, so an install is a rename\n• Update a real app to each build before the build is published\n• Do not count an end by the system as a crash",
+   "url": "https://github.com/daedlock/hyperbox/releases/tag/v0.1.87"
+  },
+  {
+   "version": "v0.1.85",
+   "date": "2026-12-28",
+   "notes": "What's Changed\n• Add a setting for when a thread is marked as read\n• Fix a slow first start on Windows after a reboot\n• Fix the sidebar button that says \"Expand\" while the sidebar is open\n• Fix a button that is on and hard to see on a card\n• Fix Send that runs past the edge of a narrow reply\n• Fix a swiped row that hides its open actions when the list changes width\n• Fix the title of a thread that is that of a draft\n• Fix an Outlook answer that goes out twice when the reply is lost\n• Clear needs-issue when an issue is accepted later\n• Fix tests that fail at random in held_moves\n• Fix an upload that is cut off after a minute\n• Fix text of an input method that loses Bold or joins the link before it\n• Fix a long address in the suggestions that stops in the middle of a letter\n• Fastmail: sign in with the browser and use JMAP\n• Make the usage data line of the first run quiet\n• Remove the usage data line from the first page\n• Add nightly builds beside the stable releases\n• Keep following the desktop theme on Linux\n• Wait 0.3 s before an opened thread is marked as read",
+   "url": "https://github.com/daedlock/hyperbox/releases/tag/v0.1.85"
+  },
+  {
    "version": "v0.1.84",
    "date": "2026-12-27",
    "notes": "What's Changed\n• Fix images in the text of a mail that disappear at another size\n• Fix a theme file that breaks when a save is cut off\n• Fix discarded drafts that still hide the reply bar in a thread\n• Fix a right click in the list of a full day that opens the menu of another event\n• Fix a booking calendar that looks unchecked but still counts\n• Fix the hours over the free times that run into each other\n• Hide the selected calendar when its checkbox is cleared\n• Fix the repeats of an Outlook series counted as unreadable events\n• Fix the freeze when you paste a screenshot\n• Fix attachments that do not open because their base64 is not exact\n• Fix the place of Send in a reply and a new message\n• Close an open draft when an agent deletes it\n• Fix clicks in a popup that also reach the mail behind it\n• IMAP: index messages by Message-ID to avoid repeated cross-folder searches\n• Account setup: the Gmail page always uses Google's servers\n• AI signature runs use web search and web fetch only\n• Fix Send later by key, which can send the reply at once\n• Fix Undo of a reply from the list, which leaves the focus outside the reply\n• Fix a discarded draft that opens again",
    "truncated": true,
    "url": "https://github.com/daedlock/hyperbox/releases/tag/v0.1.84"
-  },
-  {
-   "version": "v0.1.83",
-   "date": "2026-12-27",
-   "notes": "What's Changed\n• Attachments: one list of program file types for every system",
-   "url": "https://github.com/daedlock/hyperbox/releases/tag/v0.1.83"
-  },
-  {
-   "version": "v0.1.82",
-   "date": "2026-12-26",
-   "notes": "What's Changed\n• Own HTML signatures: show and send images from any https address\n• Fix Windows attachment downloads when the file name contains a colon or quotes",
-   "url": "https://github.com/daedlock/hyperbox/releases/tag/v0.1.82"
   }
  ],
  "fr.handbrake.ghb": [
@@ -719,23 +721,25 @@
  ],
  "io.github.TriptoAfsin.Plugged": [
   {
-   "version": "v0.9.6",
-   "date": "2026-12-27",
-   "notes": "Fixed\n• Graphics cards with 8 PCIe lanes shown as slow (issue #8): an RTX 5060 Ti at its full x8 was said to be capable of x16 and got a slow-link warning, because the card reports its chip's 16 lanes, not the 8 its board connects. Fixed for the RTX 3050, 4060, 4060 Ti, 5050, 5060 and 5060 Ti, and the laptop RTX 3050, 4060 and 5070. Fewer than 8 lanes is still reported.\nUnsigned builds\nThese downloads aren't code-signed yet. Check any download against the SHA-256 checksums at the end of these notes.\nWindows: if SmartScreen says \"Windows protected your PC\", choose More info, then Run anyway.\nmacOS: if the first launch says Plugged \"is damaged\" or \"cannot be verified\", it isn't damaged: macOS says this about any app that isn't notarised. After dragging Plugged to Applications, run this once in Terminal:\nOr on macOS 15 and later, try to open it once, then click Open Anyway in System Settings › Privacy & Security. The Homebrew cask (brew install --cask triptoafsin/tap/plugged) clears the flag for you.",
-   "url": "https://github.com/TriptoAfsin/plugged/releases/tag/v0.9.6"
-  },
-  {
-   "version": "v0.9.5",
-   "date": "2026-12-27",
-   "notes": "Fixed\n• 2.5 Gbps network adapters with \"2.5GbE\" in their name were said to do 5 Gbps, and got a note about a slow link even when running at their full 2.5 Gbps.\n• Windows: gaming mice that also have keyboard interfaces for macro buttons (Razer DeathAdder Essential) were listed as keyboards.\nUnsigned builds\nThese downloads aren't code-signed yet. Check any download against the SHA-256 checksums at the end of these notes.\nWindows: if SmartScreen says \"Windows protected your PC\", choose More info, then Run anyway.\nmacOS: if the first launch says Plugged \"is damaged\" or \"cannot be verified\", it isn't damaged: macOS says this about any app that isn't notarised. After dragging Plugged to Applications, run this once in Terminal:\nOr on macOS 15 and later, try to open it once, then click Open Anyway in System Settings › Privacy & Security. The Homebrew cask (brew install --cask triptoafsin/tap/plugged) clears the flag for you.",
-   "url": "https://github.com/TriptoAfsin/plugged/releases/tag/v0.9.5"
-  },
-  {
-   "version": "v0.9.4",
-   "date": "2026-12-27",
-   "notes": "Changed\n• Copying an issue (issue #3) now has two choices: Copy message copies just the sentence, for a search engine; Copy message and advice adds what to try and the hardware ID, for an AI chat.\nFixed\n• Memory wrongly shown as running below its rated speed on boards whose firmware reports the memory clock in MHz instead of the transfer rate (DDR4-2133 showed as running at 1067 MT/s). Plugged now shows the real speed, and the note about the base speed and memory profiles appears where it applies. Memory that really runs slower is still reported.\n• A long issue's tooltip could cover its right-click menu.\nUnsigned builds\nThese downloads aren't code-signed yet. Check any download against the SHA-256 checksums at the end of these notes.\nWindows: if SmartScreen says \"Windows protected your PC\", choose More info, then Run anyway.\nmacOS: if the first launch says Plugged \"is damaged\" or \"cannot be verified\", it isn't damaged: macOS says this about any app that isn't notarised. After dragging Plugged to Applications, run this once in Terminal:",
+   "version": "v0.9.10",
+   "date": "2026-12-29",
+   "notes": "Added\n• Vietnamese (vi) translation for the desktop app (F65). Thanks to @hoangdiep99 (PR #20).\n• plugged tui: devices, issues and ports in an interactive screen in the terminal, for servers and SSH. It has the same filters and advice as the app, updates by itself when something is plugged in or out, and only looks (F50, #19).\n• plugged watch: one line each time a device is connected or disconnected, a drive drops out, or a link changes speed; --json for scripts (F50).\n• A ready-made plugged command for Linux servers (x86_64 and aarch64): one file that needs no desktop, GPU or library. install.sh --cli now downloads it instead of building from source.\nChanged\n• Privacy Policy: security problems are now reported privately on GitHub (SECURITY.md), not by opening an issue first.\n• Added a code signing policy. The Windows downloads aren't signed yet; we're applying to the SignPath Foundation.\nFixed\n• Intel I210 and some Broadcom gigabit network adapters were said to do 10 or 5 Gbps, because the end of the model number was read as part of the speed (\"I210 Gigabit\"). They got a note about a slow link even when running at their full 1 Gbps.",
    "truncated": true,
-   "url": "https://github.com/TriptoAfsin/plugged/releases/tag/v0.9.4"
+   "url": "https://github.com/TriptoAfsin/plugged/releases/tag/v0.9.10"
+  },
+  {
+   "version": "v0.9.9",
+   "date": "2026-12-28",
+   "notes": "Added\n• Bluetooth devices on Linux: every paired device, connected or not, with its kind and battery where BlueZ reports it, under the Bluetooth radio, as on Windows and macOS. Read from BlueZ over D-Bus; Plugged never scans, pairs or connects. Thanks to @saxill (PR #16).\n• Include serial numbers in the Export menu, and --ids for plugged report --json: adds the system's device IDs and raw properties to that one JSON report (F51).\nFixed\n• JSON reports contained serial numbers. Reports saved from the Export menu, printed by plugged report --json or put in a Fleet folder included the system's device IDs, which can hold serial numbers and Bluetooth addresses. They're now left out unless you ask for them. Reports saved by earlier versions still have them: check before sharing one. In the Fleet folder, each computer's report is replaced the next time an updated Plugged writes it. If you have a script that reads instance_ids, raw or eject, add --ids.",
+   "truncated": true,
+   "url": "https://github.com/TriptoAfsin/plugged/releases/tag/v0.9.9"
+  },
+  {
+   "version": "v0.9.8",
+   "date": "2026-12-28",
+   "notes": "Added\n• Language in Settings › Appearance (F65). Plugged follows your system's display language unless you choose one from the list. English is the first built-in catalog and the fallback.\n• Twelve languages besides English: العربية, বাংলা, Deutsch, Español, Français, हिन्दी, Italiano, 日本語, Português (Brasil), اردو, 简体中文 and 繁體中文, the same as Kitab. Thanks to @alanhoff for the localisation and the Brazilian Portuguese (PRs #12 and #13). The others are first translations: if something reads wrong, please open an issue.\nChanged\n• Long field names in device details stay on one line and appear in full on hover.\n• Long texts in the device details and Settings are cut with \"…\" only when they really don't fit.\n• The tree groups ports by bus and USB controller instead of guessing from English port names.\nUnsigned builds\nThese downloads aren't code-signed yet. Check any download against the SHA-256 checksums at the end of these notes.\nWindows: if SmartScreen says \"Windows protected your PC\", choose More info, then Run anyway.",
+   "truncated": true,
+   "url": "https://github.com/TriptoAfsin/plugged/releases/tag/v0.9.8"
   }
  ],
  "io.github.frame_rust.Manager": [

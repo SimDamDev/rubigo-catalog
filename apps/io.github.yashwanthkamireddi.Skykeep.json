@@ -23,7 +23,7 @@
   ],
   "certified": {
     "level": "pinned",
-    "date": "2026-12-28"
+    "date": "2026-12-31"
   },
   "installers": [
     {
@@ -38,9 +38,9 @@
       ],
       "kind": "download",
       "format": "appimage",
-      "url": "https://github.com/YashwanthKamireddi/Skykeep/releases/download/v0.4.0/Skykeep_0.4.0_amd64.AppImage",
-      "sha256": "cbe8888303f2bb1cd0316a02d1bcd5e0171e2ea6b6ace70d8edb6f010b1f07b9",
-      "version": "v0.4.0",
+      "url": "https://github.com/YashwanthKamireddi/Skykeep/releases/download/v0.5.0/Skykeep_0.5.0_amd64.AppImage",
+      "sha256": "88f48f422229a58c8be14161b40bacd6d3419731764a64da1ccceb7ed4df134b",
+      "version": "v0.5.0",
       "github": {
         "repo": "YashwanthKamireddi/Skykeep",
         "asset": "^Skykeep_[0-9.]+_amd64\\.AppImage$"

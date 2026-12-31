@@ -1,1 +1,19 @@
-{}
+{
+ "app.rustgis.RustGIS": {
+  "version": "v0.14.0",
+  "flaws": [
+   "GHSA-hpjx-693m-74rg",
+   "GHSA-6wfw-c2m4-g7p3",
+   "GHSA-jpw6-93m5-8c96",
+   "GHSA-8f48-vvmv-72m3",
+   "GHSA-75q4-xqcg-8g62"
+  ]
+ },
+ "io.github.TriptoAfsin.Plugged": {
+  "version": "v0.9.10",
+  "flaws": [
+   "GHSA-w4mm-v86q-c56v",
+   "GHSA-2cxx-xmr4-5gm3"
+  ]
+ }
+}

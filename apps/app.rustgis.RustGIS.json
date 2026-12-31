@@ -24,7 +24,7 @@
   ],
   "certified": {
     "level": "pinned",
-    "date": "2026-12-29"
+    "date": "2026-12-31"
   },
   "installers": [
     {
@@ -34,9 +34,9 @@
       ],
       "kind": "download",
       "format": "appimage",
-      "url": "https://github.com/opengeos/RustGIS/releases/download/v0.13.0/RustGIS-0.13.0-linux-x86_64.AppImage",
-      "sha256": "4fb600bb90fa0712d8347bbcbeb2757955b9da7864ca43460d848c409eff9400",
-      "version": "v0.13.0",
+      "url": "https://github.com/opengeos/RustGIS/releases/download/v0.14.0/RustGIS-0.14.0-linux-x86_64.AppImage",
+      "sha256": "fc4c5741b40eb70de20c5491ac91b0269ecf4c316da427fecb9dbdf7ec1ef950",
+      "version": "v0.14.0",
       "github": {
         "repo": "opengeos/RustGIS",
         "asset": "^RustGIS-[0-9.]+-linux-x86_64\\.AppImage$"
@@ -49,9 +49,9 @@
       ],
       "kind": "download",
       "format": "appimage",
-      "url": "https://github.com/opengeos/RustGIS/releases/download/v0.13.0/RustGIS-0.13.0-linux-aarch64.AppImage",
-      "sha256": "498b22eb5a6fa9a7ca01f818f74111181e8f91ce74a12a61b7da36c37ae275f1",
-      "version": "v0.13.0",
+      "url": "https://github.com/opengeos/RustGIS/releases/download/v0.14.0/RustGIS-0.14.0-linux-aarch64.AppImage",
+      "sha256": "52803dd20bbbc9937ed212c45de17562884e7c6f804c815870d3ed0affb93e94",
+      "version": "v0.14.0",
       "github": {
         "repo": "opengeos/RustGIS",
         "asset": "^RustGIS-[0-9.]+-linux-aarch64\\.AppImage$"
@@ -64,9 +64,9 @@
       ],
       "kind": "download",
       "format": "archive",
-      "url": "https://github.com/opengeos/RustGIS/releases/download/v0.13.0/RustGIS-0.13.0-windows-x86_64-portable.zip",
-      "sha256": "c718824dc0a3bc8944b228b73c617c33de04068a04a2e8267c73b2d3df2ed6a7",
-      "version": "v0.13.0",
+      "url": "https://github.com/opengeos/RustGIS/releases/download/v0.14.0/RustGIS-0.14.0-windows-x86_64-portable.zip",
+      "sha256": "68c7577d94e5e12899b9fefd44eb752addc4cb58f1017718f0168f40cf6e9060",
+      "version": "v0.14.0",
       "github": {
         "repo": "opengeos/RustGIS",
         "asset": "^RustGIS-[0-9.]+-windows-x86_64-portable\\.zip$"
@@ -80,9 +80,9 @@
       ],
       "kind": "download",
       "format": "installer",
-      "url": "https://github.com/opengeos/RustGIS/releases/download/v0.13.0/RustGIS-0.13.0-windows-x86_64.msi",
-      "sha256": "e8049ac1f24d281a7c4bcdf62b0936f266005d0526ec605b39e8ff9621c63372",
-      "version": "v0.13.0",
+      "url": "https://github.com/opengeos/RustGIS/releases/download/v0.14.0/RustGIS-0.14.0-windows-x86_64.msi",
+      "sha256": "42768537afa034310850bd54b5c854298986ff6cb9d200176e67ac70d8fbdbfe",
+      "version": "v0.14.0",
       "github": {
         "repo": "opengeos/RustGIS",
         "asset": "^RustGIS-[0-9.]+-windows-x86_64\\.msi$"
@@ -106,9 +106,9 @@
       ],
       "kind": "download",
       "format": "installer",
-      "url": "https://github.com/opengeos/RustGIS/releases/download/v0.13.0/RustGIS-0.13.0-macos-aarch64.dmg",
-      "sha256": "375c9bc4ea18446db30a1805bfb96a333d08f18f59a38417727e39dc0e45a337",
-      "version": "v0.13.0",
+      "url": "https://github.com/opengeos/RustGIS/releases/download/v0.14.0/RustGIS-0.14.0-macos-aarch64.dmg",
+      "sha256": "bad86d123220d88ab5d1075d823707a05943554d3de226c98714d9c8372c5dd6",
+      "version": "v0.14.0",
       "github": {
         "repo": "opengeos/RustGIS",
         "asset": "^RustGIS-[0-9.]+-macos-aarch64\\.dmg$"
@@ -121,9 +121,9 @@
       ],
       "kind": "download",
       "format": "installer",
-      "url": "https://github.com/opengeos/RustGIS/releases/download/v0.13.0/RustGIS-0.13.0-macos-x86_64.dmg",
-      "sha256": "b6634be6140a5bb674446510954d949c2d5a5140f2db9329ff7aa07cd63a4972",
-      "version": "v0.13.0",
+      "url": "https://github.com/opengeos/RustGIS/releases/download/v0.14.0/RustGIS-0.14.0-macos-x86_64.dmg",
+      "sha256": "bcb065f36300878e579a72e884c53e92578a436823af5bd151d95f467774e3af",
+      "version": "v0.14.0",
       "github": {
         "repo": "opengeos/RustGIS",
         "asset": "^RustGIS-[0-9.]+-macos-x86_64\\.dmg$"
