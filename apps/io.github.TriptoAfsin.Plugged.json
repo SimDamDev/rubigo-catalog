@@ -32,9 +32,9 @@
       ],
       "kind": "download",
       "format": "archive",
-      "url": "https://github.com/TriptoAfsin/plugged/releases/download/v0.9.10/Plugged_0.9.10_x64_portable.zip",
-      "sha256": "42500184b0e3b965a7adb9708e80bc8c188790c5c269413a6ce3a821ba39e1ab",
-      "version": "v0.9.10",
+      "url": "https://github.com/TriptoAfsin/plugged/releases/download/v1.0.0/Plugged_1.0.0_x64_portable.zip",
+      "sha256": "227b0c37251b36426e328f91862be7e4897da41e6b09e982936d373d84f9153f",
+      "version": "v1.0.0",
       "github": {
         "repo": "TriptoAfsin/plugged",
         "asset": "^Plugged_[0-9.]+_x64_portable\\.zip$"
@@ -48,9 +48,9 @@
       ],
       "kind": "download",
       "format": "appimage",
-      "url": "https://github.com/TriptoAfsin/plugged/releases/download/v0.9.10/Plugged_0.9.10_x86_64.AppImage",
-      "sha256": "ecdbd72e5c8616c487268236921bb5192972d504366a5b1b1cfc264db51930e6",
-      "version": "v0.9.10",
+      "url": "https://github.com/TriptoAfsin/plugged/releases/download/v1.0.0/Plugged_1.0.0_x86_64.AppImage",
+      "sha256": "4e59a5c4e3032ea31debaaa272284c43b0001e8b35177a0e7509e96067d173db",
+      "version": "v1.0.0",
       "github": {
         "repo": "TriptoAfsin/plugged",
         "asset": "^Plugged_[0-9.]+_x86_64\\.AppImage$"
@@ -63,9 +63,9 @@
       ],
       "kind": "download",
       "format": "appimage",
-      "url": "https://github.com/TriptoAfsin/plugged/releases/download/v0.9.10/Plugged_0.9.10_aarch64.AppImage",
-      "sha256": "3fccae520a8b66d018f6c30e9b838547a740698c507f4aa2fd1a64d3b94b811c",
-      "version": "v0.9.10",
+      "url": "https://github.com/TriptoAfsin/plugged/releases/download/v1.0.0/Plugged_1.0.0_aarch64.AppImage",
+      "sha256": "2b13b43ad4e45c170f26a9aec7058411cfe00ee3374c099b13711f8782c18602",
+      "version": "v1.0.0",
       "github": {
         "repo": "TriptoAfsin/plugged",
         "asset": "^Plugged_[0-9.]+_aarch64\\.AppImage$"
@@ -78,9 +78,9 @@
       ],
       "kind": "download",
       "format": "installer",
-      "url": "https://github.com/TriptoAfsin/plugged/releases/download/v0.9.10/Plugged_0.9.10_aarch64.dmg",
-      "sha256": "9cea7148402765190ef6b1b9fac64fffe290479c12b6a7ee8122a0830e5cc15c",
-      "version": "v0.9.10",
+      "url": "https://github.com/TriptoAfsin/plugged/releases/download/v1.0.0/Plugged_1.0.0_aarch64.dmg",
+      "sha256": "97671c763a3e20d19957e34fc2b45e31ef66b5e71b06ccdfc5bd64f647845ed4",
+      "version": "v1.0.0",
       "github": {
         "repo": "TriptoAfsin/plugged",
         "asset": "^Plugged_[0-9.]+_aarch64\\.dmg$"
@@ -93,9 +93,9 @@
       ],
       "kind": "download",
       "format": "installer",
-      "url": "https://github.com/TriptoAfsin/plugged/releases/download/v0.9.10/Plugged_0.9.10_x86_64.dmg",
-      "sha256": "dfffca0c2f9e50b065757543dd2be9782bfa34dd3ae80e040f4f128b2fec3cdb",
-      "version": "v0.9.10",
+      "url": "https://github.com/TriptoAfsin/plugged/releases/download/v1.0.0/Plugged_1.0.0_x86_64.dmg",
+      "sha256": "fbeb10dffe32ffa717930e5abd5d979724d5458fc10469150c122b02eee61dc4",
+      "version": "v1.0.0",
       "github": {
         "repo": "TriptoAfsin/plugged",
         "asset": "^Plugged_[0-9.]+_x86_64\\.dmg$"

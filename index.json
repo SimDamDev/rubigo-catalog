@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated": "2026-12-31T11:42:00Z",
+ "generated": "2026-12-31T14:41:43Z",
  "topics": [
   {
    "id": "graphics",
@@ -3848,7 +3848,7 @@
    ],
    "certified": {
     "level": "pinned",
-    "date": "2026-12-29"
+    "date": "2026-12-31"
    },
    "installers": [
     {
@@ -3858,9 +3858,9 @@
      ],
      "kind": "download",
      "format": "installer",
-     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.0/OpenLogi-v0.9.0-windows-x86_64.msi",
-     "sha256": "f6ac399e7ab2935866f09dab16258a4a519ca32678d8e1b48ab8a259d6e366e8",
-     "version": "v0.9.0",
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.1/OpenLogi-v0.9.1-windows-x86_64.msi",
+     "sha256": "5be8dd69bb6004dadbab3c1ae0ce611d8ffea022e6a1fb282502e60fa39d476a",
+     "version": "v0.9.1",
      "github": {
       "repo": "AprilNEA/OpenLogi",
       "asset": "^OpenLogi-v[0-9.]+-windows-x86_64\\.msi$"
@@ -3873,9 +3873,9 @@
      ],
      "kind": "download",
      "format": "installer",
-     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.0/OpenLogi-v0.9.0-windows-arm64.msi",
-     "sha256": "3327a187e95e604c7eecec46513755b65dda453479551eeacd12e1998bfbd9cd",
-     "version": "v0.9.0",
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.1/OpenLogi-v0.9.1-windows-arm64.msi",
+     "sha256": "7fb3567c8b85b8e15e07d93a07a4d29fca90fc27b7d7912719a1e6004de659a4",
+     "version": "v0.9.1",
      "github": {
       "repo": "AprilNEA/OpenLogi",
       "asset": "^OpenLogi-v[0-9.]+-windows-arm64\\.msi$"
@@ -3887,6 +3887,13 @@
     "since": "2026-05"
    },
    "releases": [
+    {
+     "version": "v0.9.1",
+     "date": "2026-12-30",
+     "notes": "Highlights\n• Everyday settings in the macOS menu bar. The menu lists every device with its battery and changes DPI presets, wheel mode, Fn lock, backlight, disabled keys, headset sidetone and lights without opening the app. It also flags missing permissions, lists webcams, and opens Flow or the current app's profile.\n• More to bind.\n• Move a device to another Easy-Switch channel from a button or an Actions Ring slot, and pick the mice that follow a keyboard under Switch together.\n• Give each thumb-wheel direction its own action, and bind the thumb-wheel tap.\n• Bind G1–G5 and the M keys on G-series keyboards such as the G915, with three profiles you can name.\n• Use custom shortcuts on the function row and numpad keys in shortcuts.\n• Faster, more reliable Flow. Crossings no longer wait for unrelated device writes, both computers agree on which one holds a device, and Bolt devices arrive sooner. When an edge cannot switch, Flow says why.\n• A cleaner app. A neutral look and a rebuilt camera page, a Receivers page that shows every pairing slot, any color for keyboard lighting, and a main window that reopens where you left it.",
+     "truncated": true,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/tag/v0.9.1"
+    },
     {
      "version": "v0.9.0",
      "date": "2026-11-03",
@@ -3900,20 +3907,8 @@
      "notes": "What's Changed\n• fix(overlay): keep the macos actions ring from taking key focus\n• fix(windows): mark extended virtual keys with KEYEVENTF_EXTENDEDKEY\n• feat(hid): identify HID++ 1.0 devices behind a Unifying receiver\n• fix(device,agent): drop the linux kernel's echo of a diverted button\n• fix: various fixes and usability improvements\n• fix(device): deliver the click of a gesture source without raw xy\n• fix(hid): name Karabiner-Elements when a granted device open fails\n• fix(gui): fit new windows to the display work area\n• feat: add G502 LIGHTSPEED support (by @RisenID)\n• fix(gui): name Karabiner-Elements in the stalled Input Monitoring note\n• fix(windows): offer to launch openlogi when the msi finishes\n• fix(desktop): refuse shift with a symbol key when recording a shortcut\n• fix(device): keep a direct channel that answers its refresh ping\n• feat(cli): add diag mouse-buttons to read 0x8110 slots\n• fix(hidpp): decode unifying device kinds with the hid++ 1.0 type table\n• fix(device): skip a refused root row in the feature dump\n• feat: MX Creative Keypad support — LCD keys, binding pages, app profiles\n• fix(macos): press shortcut modifiers as keys on the CGEvent fallback",
      "truncated": true,
      "url": "https://github.com/AprilNEA/OpenLogi/releases/tag/v0.8.20"
-    },
-    {
-     "version": "v0.8.19",
-     "date": "2026-10-29",
-     "notes": "What's Changed\n• fix(desktop): mark the selected pill with the accent border\n• fix(overlay): keep the Windows Actions Ring from taking the foreground\n• fix(agent): recover mouse capture across Bluetooth and Bolt switches\n• fix(agent): keep the macOS relaunch successor out of the agent's process group\n• fix(macos): keep held modifiers on re-posted media keys\n• fix(cli): read 0x1001 battery voltage in diag battery\n• fix(linux): retry Hyprland desktop switches with the Lua dispatcher\n• fix(linux): stabilize actions ring placement during GNOME animations\n• fix(desktop): replace a sub-floor smartshift threshold before saving it\n• fix(hook): follow WM_CLASS rewrites on the focused X11 window\n• perf(hook): read the power epoch only while a callback is entered\n• fix(linux): require read/write access to /dev/uinput in the input access probe\n• fix(agent): apply the macOS menu-bar toggle without a restart\n• feat(core): accept Insert and keycap abbreviations in shortcuts\n• fix(gui): size the camera preview with the interface scale\n• fix(gui): restore native keyboard controls when clearing bindings\n• fix(cli): request Input Monitoring before direct fixture capture",
-     "truncated": true,
-     "url": "https://github.com/AprilNEA/OpenLogi/releases/tag/v0.8.19"
     }
-   ],
-   "pending": {
-    "version": "v0.9.1",
-    "state": "waiting",
-    "ready": "2026-12-31T12:59:43Z"
-   }
+   ]
   },
   {
    "schema_version": 1,
@@ -4375,9 +4370,9 @@
      ],
      "kind": "download",
      "format": "archive",
-     "url": "https://github.com/TriptoAfsin/plugged/releases/download/v0.9.10/Plugged_0.9.10_x64_portable.zip",
-     "sha256": "42500184b0e3b965a7adb9708e80bc8c188790c5c269413a6ce3a821ba39e1ab",
-     "version": "v0.9.10",
+     "url": "https://github.com/TriptoAfsin/plugged/releases/download/v1.0.0/Plugged_1.0.0_x64_portable.zip",
+     "sha256": "227b0c37251b36426e328f91862be7e4897da41e6b09e982936d373d84f9153f",
+     "version": "v1.0.0",
      "github": {
       "repo": "TriptoAfsin/plugged",
       "asset": "^Plugged_[0-9.]+_x64_portable\\.zip$"
@@ -4391,9 +4386,9 @@
      ],
      "kind": "download",
      "format": "appimage",
-     "url": "https://github.com/TriptoAfsin/plugged/releases/download/v0.9.10/Plugged_0.9.10_x86_64.AppImage",
-     "sha256": "ecdbd72e5c8616c487268236921bb5192972d504366a5b1b1cfc264db51930e6",
-     "version": "v0.9.10",
+     "url": "https://github.com/TriptoAfsin/plugged/releases/download/v1.0.0/Plugged_1.0.0_x86_64.AppImage",
+     "sha256": "4e59a5c4e3032ea31debaaa272284c43b0001e8b35177a0e7509e96067d173db",
+     "version": "v1.0.0",
      "github": {
       "repo": "TriptoAfsin/plugged",
       "asset": "^Plugged_[0-9.]+_x86_64\\.AppImage$"
@@ -4406,9 +4401,9 @@
      ],
      "kind": "download",
      "format": "appimage",
-     "url": "https://github.com/TriptoAfsin/plugged/releases/download/v0.9.10/Plugged_0.9.10_aarch64.AppImage",
-     "sha256": "3fccae520a8b66d018f6c30e9b838547a740698c507f4aa2fd1a64d3b94b811c",
-     "version": "v0.9.10",
+     "url": "https://github.com/TriptoAfsin/plugged/releases/download/v1.0.0/Plugged_1.0.0_aarch64.AppImage",
+     "sha256": "2b13b43ad4e45c170f26a9aec7058411cfe00ee3374c099b13711f8782c18602",
+     "version": "v1.0.0",
      "github": {
       "repo": "TriptoAfsin/plugged",
       "asset": "^Plugged_[0-9.]+_aarch64\\.AppImage$"
@@ -4421,9 +4416,9 @@
      ],
      "kind": "download",
      "format": "installer",
-     "url": "https://github.com/TriptoAfsin/plugged/releases/download/v0.9.10/Plugged_0.9.10_aarch64.dmg",
-     "sha256": "9cea7148402765190ef6b1b9fac64fffe290479c12b6a7ee8122a0830e5cc15c",
-     "version": "v0.9.10",
+     "url": "https://github.com/TriptoAfsin/plugged/releases/download/v1.0.0/Plugged_1.0.0_aarch64.dmg",
+     "sha256": "97671c763a3e20d19957e34fc2b45e31ef66b5e71b06ccdfc5bd64f647845ed4",
+     "version": "v1.0.0",
      "github": {
       "repo": "TriptoAfsin/plugged",
       "asset": "^Plugged_[0-9.]+_aarch64\\.dmg$"
@@ -4436,9 +4431,9 @@
      ],
      "kind": "download",
      "format": "installer",
-     "url": "https://github.com/TriptoAfsin/plugged/releases/download/v0.9.10/Plugged_0.9.10_x86_64.dmg",
-     "sha256": "dfffca0c2f9e50b065757543dd2be9782bfa34dd3ae80e040f4f128b2fec3cdb",
-     "version": "v0.9.10",
+     "url": "https://github.com/TriptoAfsin/plugged/releases/download/v1.0.0/Plugged_1.0.0_x86_64.dmg",
+     "sha256": "fbeb10dffe32ffa717930e5abd5d979724d5458fc10469150c122b02eee61dc4",
+     "version": "v1.0.0",
      "github": {
       "repo": "TriptoAfsin/plugged",
       "asset": "^Plugged_[0-9.]+_x86_64\\.dmg$"
@@ -4450,6 +4445,13 @@
     "since": "2026-11"
    },
    "releases": [
+    {
+     "version": "v1.0.0",
+     "date": "2026-12-30",
+     "notes": "Added\n• Scrollbars: the device list, table, tree, board, details panel, Settings and the command palette show one when there's more below. Drag it, or click the track to jump there.\n• Port names you can find: \"Rear USB · port 3\" instead of an ID, grouped by where they are (F03).\n• A faster free port: when a device is slow because of its port, the advice names a free one that's faster (F21).\n• \"Safe to unplug\" fills the details panel after Safe eject, and the tray menu lists the drives you can eject (F33).\n• Device history in the details panel: when it was connected, ejected or dropped out in the last 30 days. Kept only on this computer; turn it off in Settings › Log and data (F43).\n• Right-click menu on devices, and Copy details (Ctrl+C), without serial numbers.\n• Keyboard: Tab reaches every control, with a visible ring. ? lists the shortcuts.\n• Sort the table by clicking a column.\n• Start when I sign in, hidden in the tray. Off by default (F61). If you uninstall Plugged while it's on, the Windows uninstaller tells you how to remove the startup shortcut; the install scripts and Scoop remove it for you.",
+     "truncated": true,
+     "url": "https://github.com/TriptoAfsin/plugged/releases/tag/v1.0.0"
+    },
     {
      "version": "v0.9.10",
      "date": "2026-12-29",
@@ -4463,20 +4465,8 @@
      "notes": "Added\n• Bluetooth devices on Linux: every paired device, connected or not, with its kind and battery where BlueZ reports it, under the Bluetooth radio, as on Windows and macOS. Read from BlueZ over D-Bus; Plugged never scans, pairs or connects. Thanks to @saxill (PR #16).\n• Include serial numbers in the Export menu, and --ids for plugged report --json: adds the system's device IDs and raw properties to that one JSON report (F51).\nFixed\n• JSON reports contained serial numbers. Reports saved from the Export menu, printed by plugged report --json or put in a Fleet folder included the system's device IDs, which can hold serial numbers and Bluetooth addresses. They're now left out unless you ask for them. Reports saved by earlier versions still have them: check before sharing one. In the Fleet folder, each computer's report is replaced the next time an updated Plugged writes it. If you have a script that reads instance_ids, raw or eject, add --ids.",
      "truncated": true,
      "url": "https://github.com/TriptoAfsin/plugged/releases/tag/v0.9.9"
-    },
-    {
-     "version": "v0.9.8",
-     "date": "2026-12-28",
-     "notes": "Added\n• Language in Settings › Appearance (F65). Plugged follows your system's display language unless you choose one from the list. English is the first built-in catalog and the fallback.\n• Twelve languages besides English: العربية, বাংলা, Deutsch, Español, Français, हिन्दी, Italiano, 日本語, Português (Brasil), اردو, 简体中文 and 繁體中文, the same as Kitab. Thanks to @alanhoff for the localisation and the Brazilian Portuguese (PRs #12 and #13). The others are first translations: if something reads wrong, please open an issue.\nChanged\n• Long field names in device details stay on one line and appear in full on hover.\n• Long texts in the device details and Settings are cut with \"…\" only when they really don't fit.\n• The tree groups ports by bus and USB controller instead of guessing from English port names.\nUnsigned builds\nThese downloads aren't code-signed yet. Check any download against the SHA-256 checksums at the end of these notes.\nWindows: if SmartScreen says \"Windows protected your PC\", choose More info, then Run anyway.",
-     "truncated": true,
-     "url": "https://github.com/TriptoAfsin/plugged/releases/tag/v0.9.8"
     }
    ],
-   "pending": {
-    "version": "v1.0.0",
-    "state": "waiting",
-    "ready": "2026-12-31T13:17:44Z"
-   },
    "fix": {
     "version": "v0.9.10",
     "flaws": [
@@ -5196,7 +5186,7 @@
    ],
    "certified": {
     "level": "pinned",
-    "date": "2026-12-28"
+    "date": "2026-12-31"
    },
    "installers": [
     {
@@ -5206,9 +5196,9 @@
      ],
      "kind": "download",
      "format": "installer",
-     "url": "https://github.com/Sujalx77/Rustyrar/releases/download/v0.3.16/RustyRAR-v0.3.16-windows-x64-setup.exe",
-     "sha256": "dc1fbd90588eebaa516a32dc19d66948e63388ecff44bff71a6913817dc12172",
-     "version": "v0.3.16",
+     "url": "https://github.com/Sujalx77/Rustyrar/releases/download/v0.3.19/RustyRAR-v0.3.19-windows-x64-setup.exe",
+     "sha256": "d2020479ea30e71c025c2884be2c2a5ca7ba0fb33073a859c50c44476db19528",
+     "version": "v0.3.19",
      "github": {
       "repo": "Sujalx77/Rustyrar",
       "asset": "^RustyRAR-v[0-9.]+-windows-x64-setup\\.exe$"
@@ -5222,9 +5212,9 @@
      ],
      "kind": "download",
      "format": "installer",
-     "url": "https://github.com/Sujalx77/Rustyrar/releases/download/v0.3.16/RustyRAR-v0.3.16-macos-universal.dmg",
-     "sha256": "91d9f85cc5a6b82dcae9d49fa1cededa6021cdd40dea47d209dfc5df2b3a9ef8",
-     "version": "v0.3.16",
+     "url": "https://github.com/Sujalx77/Rustyrar/releases/download/v0.3.19/RustyRAR-v0.3.19-macos-universal.dmg",
+     "sha256": "5b47d93853d2a5cb29d02b3af0031f682186526024bbc6b9b695d96ae9acf29f",
+     "version": "v0.3.19",
      "github": {
       "repo": "Sujalx77/Rustyrar",
       "asset": "^RustyRAR-v[0-9.]+-macos-universal\\.dmg$"
@@ -5237,10 +5227,16 @@
    },
    "releases": [
     {
-     "version": "v0.3.13",
-     "date": "2026-12-25",
-     "notes": "The updater no longer looks like malware (46)\nThe old update flow was:\n• save the setup file in the Temp folder,\n• start a hidden PowerShell window,\n• run the setup with /S (no window),\n• delete the file and start the app again.\nAntivirus products block that pattern, and Bitdefender did.\nThe new flow is:\n• save the setup file in %LOCALAPPDATA%\\RustyRAR\\updates,\n• compare it with SHA256SUMS.txt from the same release; a file that does not match never runs,\n• start the setup with its normal window, so you see every step.\nEvery release now includes SHA256SUMS.txt. You can check any download with it.\nIf Bitdefender still blocks RustyRAR\nThe binaries are not code-signed yet. That is the main reason for the warnings.\n• Report the file to Bitdefender as a false positive.\n• Add an exclusion for the RustyRAR install folder.\n• Check the file hash against SHA256SUMS.txt.\nSECURITY.md now describes these steps.",
-     "url": "https://github.com/Sujalx77/Rustyrar/releases/tag/v0.3.13"
+     "version": "v0.3.18",
+     "date": "2026-12-29",
+     "notes": "What's Changed\n• fix(core): find the legacy ZIP name encoding when Windows uses UTF-8\n• fix(native): prevent title bar flicker when switching window focus",
+     "url": "https://github.com/Sujalx77/Rustyrar/releases/tag/v0.3.18"
+    },
+    {
+     "version": "v0.3.17",
+     "date": "2026-12-28",
+     "notes": "What's Changed\n• fix(core): keep the old archive when a create is cancelled\n• Localize Windows Explorer commands and add a two-level RustyRAR menu\n• fix(core): follow up on replacing archives\n• fix(core): keep all input files in split archives\n• Add Ukrainian localization\n• fix(core): detect legacy encodings of ZIP entry names\n• feat: keep the Mark of the Web and show disguised file names\n• Add drag & drop to add files to an open archive; Extract button opens destination dialog\n• feat: choose the ZIP name encoding and save names as UTF-8\n• fix(native): hide the pale window frame from Windows (issue #61)\n• feat(native): Ctrl+C copy and working drag-out for issue #67",
+     "url": "https://github.com/Sujalx77/Rustyrar/releases/tag/v0.3.17"
     }
    ],
    "pending": {

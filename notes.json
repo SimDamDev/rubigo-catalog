@@ -628,10 +628,16 @@
  ],
  "dev.rustyrar.app": [
   {
-   "version": "v0.3.13",
-   "date": "2026-12-25",
-   "notes": "The updater no longer looks like malware (46)\nThe old update flow was:\n• save the setup file in the Temp folder,\n• start a hidden PowerShell window,\n• run the setup with /S (no window),\n• delete the file and start the app again.\nAntivirus products block that pattern, and Bitdefender did.\nThe new flow is:\n• save the setup file in %LOCALAPPDATA%\\RustyRAR\\updates,\n• compare it with SHA256SUMS.txt from the same release; a file that does not match never runs,\n• start the setup with its normal window, so you see every step.\nEvery release now includes SHA256SUMS.txt. You can check any download with it.\nIf Bitdefender still blocks RustyRAR\nThe binaries are not code-signed yet. That is the main reason for the warnings.\n• Report the file to Bitdefender as a false positive.\n• Add an exclusion for the RustyRAR install folder.\n• Check the file hash against SHA256SUMS.txt.\nSECURITY.md now describes these steps.",
-   "url": "https://github.com/Sujalx77/Rustyrar/releases/tag/v0.3.13"
+   "version": "v0.3.18",
+   "date": "2026-12-29",
+   "notes": "What's Changed\n• fix(core): find the legacy ZIP name encoding when Windows uses UTF-8\n• fix(native): prevent title bar flicker when switching window focus",
+   "url": "https://github.com/Sujalx77/Rustyrar/releases/tag/v0.3.18"
+  },
+  {
+   "version": "v0.3.17",
+   "date": "2026-12-28",
+   "notes": "What's Changed\n• fix(core): keep the old archive when a create is cancelled\n• Localize Windows Explorer commands and add a two-level RustyRAR menu\n• fix(core): follow up on replacing archives\n• fix(core): keep all input files in split archives\n• Add Ukrainian localization\n• fix(core): detect legacy encodings of ZIP entry names\n• feat: keep the Mark of the Web and show disguised file names\n• Add drag & drop to add files to an open archive; Extract button opens destination dialog\n• feat: choose the ZIP name encoding and save names as UTF-8\n• fix(native): hide the pale window frame from Windows (issue #61)\n• feat(native): Ctrl+C copy and working drag-out for issue #67",
+   "url": "https://github.com/Sujalx77/Rustyrar/releases/tag/v0.3.17"
   }
  ],
  "dev.senseiissei.caruspex": [
@@ -721,6 +727,13 @@
  ],
  "io.github.TriptoAfsin.Plugged": [
   {
+   "version": "v1.0.0",
+   "date": "2026-12-30",
+   "notes": "Added\n• Scrollbars: the device list, table, tree, board, details panel, Settings and the command palette show one when there's more below. Drag it, or click the track to jump there.\n• Port names you can find: \"Rear USB · port 3\" instead of an ID, grouped by where they are (F03).\n• A faster free port: when a device is slow because of its port, the advice names a free one that's faster (F21).\n• \"Safe to unplug\" fills the details panel after Safe eject, and the tray menu lists the drives you can eject (F33).\n• Device history in the details panel: when it was connected, ejected or dropped out in the last 30 days. Kept only on this computer; turn it off in Settings › Log and data (F43).\n• Right-click menu on devices, and Copy details (Ctrl+C), without serial numbers.\n• Keyboard: Tab reaches every control, with a visible ring. ? lists the shortcuts.\n• Sort the table by clicking a column.\n• Start when I sign in, hidden in the tray. Off by default (F61). If you uninstall Plugged while it's on, the Windows uninstaller tells you how to remove the startup shortcut; the install scripts and Scoop remove it for you.",
+   "truncated": true,
+   "url": "https://github.com/TriptoAfsin/plugged/releases/tag/v1.0.0"
+  },
+  {
    "version": "v0.9.10",
    "date": "2026-12-29",
    "notes": "Added\n• Vietnamese (vi) translation for the desktop app (F65). Thanks to @hoangdiep99 (PR #20).\n• plugged tui: devices, issues and ports in an interactive screen in the terminal, for servers and SSH. It has the same filters and advice as the app, updates by itself when something is plugged in or out, and only looks (F50, #19).\n• plugged watch: one line each time a device is connected or disconnected, a drive drops out, or a link changes speed; --json for scripts (F50).\n• A ready-made plugged command for Linux servers (x86_64 and aarch64): one file that needs no desktop, GPU or library. install.sh --cli now downloads it instead of building from source.\nChanged\n• Privacy Policy: security problems are now reported privately on GitHub (SECURITY.md), not by opening an issue first.\n• Added a code signing policy. The Windows downloads aren't signed yet; we're applying to the SignPath Foundation.\nFixed\n• Intel I210 and some Broadcom gigabit network adapters were said to do 10 or 5 Gbps, because the end of the model number was read as part of the speed (\"I210 Gigabit\"). They got a note about a slow link even when running at their full 1 Gbps.",
@@ -733,13 +746,6 @@
    "notes": "Added\n• Bluetooth devices on Linux: every paired device, connected or not, with its kind and battery where BlueZ reports it, under the Bluetooth radio, as on Windows and macOS. Read from BlueZ over D-Bus; Plugged never scans, pairs or connects. Thanks to @saxill (PR #16).\n• Include serial numbers in the Export menu, and --ids for plugged report --json: adds the system's device IDs and raw properties to that one JSON report (F51).\nFixed\n• JSON reports contained serial numbers. Reports saved from the Export menu, printed by plugged report --json or put in a Fleet folder included the system's device IDs, which can hold serial numbers and Bluetooth addresses. They're now left out unless you ask for them. Reports saved by earlier versions still have them: check before sharing one. In the Fleet folder, each computer's report is replaced the next time an updated Plugged writes it. If you have a script that reads instance_ids, raw or eject, add --ids.",
    "truncated": true,
    "url": "https://github.com/TriptoAfsin/plugged/releases/tag/v0.9.9"
-  },
-  {
-   "version": "v0.9.8",
-   "date": "2026-12-28",
-   "notes": "Added\n• Language in Settings › Appearance (F65). Plugged follows your system's display language unless you choose one from the list. English is the first built-in catalog and the fallback.\n• Twelve languages besides English: العربية, বাংলা, Deutsch, Español, Français, हिन्दी, Italiano, 日本語, Português (Brasil), اردو, 简体中文 and 繁體中文, the same as Kitab. Thanks to @alanhoff for the localisation and the Brazilian Portuguese (PRs #12 and #13). The others are first translations: if something reads wrong, please open an issue.\nChanged\n• Long field names in device details stay on one line and appear in full on hover.\n• Long texts in the device details and Settings are cut with \"…\" only when they really don't fit.\n• The tree groups ports by bus and USB controller instead of guessing from English port names.\nUnsigned builds\nThese downloads aren't code-signed yet. Check any download against the SHA-256 checksums at the end of these notes.\nWindows: if SmartScreen says \"Windows protected your PC\", choose More info, then Run anyway.",
-   "truncated": true,
-   "url": "https://github.com/TriptoAfsin/plugged/releases/tag/v0.9.8"
   }
  ],
  "io.github.frame_rust.Manager": [
@@ -1105,6 +1111,13 @@
  ],
  "org.openlogi.openlogi": [
   {
+   "version": "v0.9.1",
+   "date": "2026-12-30",
+   "notes": "Highlights\n• Everyday settings in the macOS menu bar. The menu lists every device with its battery and changes DPI presets, wheel mode, Fn lock, backlight, disabled keys, headset sidetone and lights without opening the app. It also flags missing permissions, lists webcams, and opens Flow or the current app's profile.\n• More to bind.\n• Move a device to another Easy-Switch channel from a button or an Actions Ring slot, and pick the mice that follow a keyboard under Switch together.\n• Give each thumb-wheel direction its own action, and bind the thumb-wheel tap.\n• Bind G1–G5 and the M keys on G-series keyboards such as the G915, with three profiles you can name.\n• Use custom shortcuts on the function row and numpad keys in shortcuts.\n• Faster, more reliable Flow. Crossings no longer wait for unrelated device writes, both computers agree on which one holds a device, and Bolt devices arrive sooner. When an edge cannot switch, Flow says why.\n• A cleaner app. A neutral look and a rebuilt camera page, a Receivers page that shows every pairing slot, any color for keyboard lighting, and a main window that reopens where you left it.",
+   "truncated": true,
+   "url": "https://github.com/AprilNEA/OpenLogi/releases/tag/v0.9.1"
+  },
+  {
    "version": "v0.9.0",
    "date": "2026-11-03",
    "notes": "Highlights\n• Flow: move between computers. Pair two computers running OpenLogi and the pointer and keyboard follow you across the screen edge, with host switching handled for you. Set it up from the new Flow window: pairing, placing the other computer, per-device channels and removal. Idle Flow connections now stay alive instead of timing out.\n• A reworked Actions Ring. Aim by direction instead of hitting a slot exactly; hold the trigger and release to pick; choose a small, medium or large ring per device; slots now float translucently with tailed labels.\n• Magic Mouse–style momentum scrolling. Optional per-device glide for a free-spinning smoothed wheel, with adjustable distance per notch, glide shape, max speed, length and repeat speed-up.\n• New hardware. Headset sidetone on the G535 and support for the Spotlight receiver 046d:c53e.\n• Accessibility and GUI polish. Visible focus rings, named icon buttons, Escape closes dialogs, Ctrl shortcuts outside macOS, and better contrast throughout.\n• Platform fixes.\n• Linux: debounced mouse buttons and wheel.\n• Windows: wheel direction, vendor report routing, tray icon.\n• macOS: agent watchdog, camera reset.",
@@ -1117,13 +1130,6 @@
    "notes": "What's Changed\n• fix(overlay): keep the macos actions ring from taking key focus\n• fix(windows): mark extended virtual keys with KEYEVENTF_EXTENDEDKEY\n• feat(hid): identify HID++ 1.0 devices behind a Unifying receiver\n• fix(device,agent): drop the linux kernel's echo of a diverted button\n• fix: various fixes and usability improvements\n• fix(device): deliver the click of a gesture source without raw xy\n• fix(hid): name Karabiner-Elements when a granted device open fails\n• fix(gui): fit new windows to the display work area\n• feat: add G502 LIGHTSPEED support (by @RisenID)\n• fix(gui): name Karabiner-Elements in the stalled Input Monitoring note\n• fix(windows): offer to launch openlogi when the msi finishes\n• fix(desktop): refuse shift with a symbol key when recording a shortcut\n• fix(device): keep a direct channel that answers its refresh ping\n• feat(cli): add diag mouse-buttons to read 0x8110 slots\n• fix(hidpp): decode unifying device kinds with the hid++ 1.0 type table\n• fix(device): skip a refused root row in the feature dump\n• feat: MX Creative Keypad support — LCD keys, binding pages, app profiles\n• fix(macos): press shortcut modifiers as keys on the CGEvent fallback",
    "truncated": true,
    "url": "https://github.com/AprilNEA/OpenLogi/releases/tag/v0.8.20"
-  },
-  {
-   "version": "v0.8.19",
-   "date": "2026-10-29",
-   "notes": "What's Changed\n• fix(desktop): mark the selected pill with the accent border\n• fix(overlay): keep the Windows Actions Ring from taking the foreground\n• fix(agent): recover mouse capture across Bluetooth and Bolt switches\n• fix(agent): keep the macOS relaunch successor out of the agent's process group\n• fix(macos): keep held modifiers on re-posted media keys\n• fix(cli): read 0x1001 battery voltage in diag battery\n• fix(linux): retry Hyprland desktop switches with the Lua dispatcher\n• fix(linux): stabilize actions ring placement during GNOME animations\n• fix(desktop): replace a sub-floor smartshift threshold before saving it\n• fix(hook): follow WM_CLASS rewrites on the focused X11 window\n• perf(hook): read the power epoch only while a callback is entered\n• fix(linux): require read/write access to /dev/uinput in the input access probe\n• fix(agent): apply the macOS menu-bar toggle without a restart\n• feat(core): accept Insert and keycap abbreviations in shortcuts\n• fix(gui): size the camera preview with the interface scale\n• fix(gui): restore native keyboard controls when clearing bindings\n• fix(cli): request Input Monitoring before direct fixture capture",
-   "truncated": true,
-   "url": "https://github.com/AprilNEA/OpenLogi/releases/tag/v0.8.19"
   }
  ],
  "org.prismlauncher.PrismLauncher": [

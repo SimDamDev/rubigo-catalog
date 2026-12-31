@@ -28,11 +28,6 @@
   "state": "waiting",
   "ready": "2026-12-31T17:27:25Z"
  },
- "io.github.TriptoAfsin.Plugged": {
-  "version": "v1.0.0",
-  "state": "waiting",
-  "ready": "2026-12-31T13:17:44Z"
- },
  "io.github.frame_rust.Manager": {
   "version": "v3.8.0",
   "state": "waiting",
@@ -42,10 +37,5 @@
   "version": "v8.3.0",
   "state": "waiting",
   "ready": "2026-12-31T23:52:32Z"
- },
- "org.openlogi.openlogi": {
-  "version": "v0.9.1",
-  "state": "waiting",
-  "ready": "2026-12-31T12:59:43Z"
  }
 }

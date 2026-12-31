@@ -22,7 +22,7 @@
   ],
   "certified": {
     "level": "pinned",
-    "date": "2026-12-28"
+    "date": "2026-12-31"
   },
   "installers": [
     {
@@ -32,9 +32,9 @@
       ],
       "kind": "download",
       "format": "installer",
-      "url": "https://github.com/Sujalx77/Rustyrar/releases/download/v0.3.16/RustyRAR-v0.3.16-windows-x64-setup.exe",
-      "sha256": "dc1fbd90588eebaa516a32dc19d66948e63388ecff44bff71a6913817dc12172",
-      "version": "v0.3.16",
+      "url": "https://github.com/Sujalx77/Rustyrar/releases/download/v0.3.19/RustyRAR-v0.3.19-windows-x64-setup.exe",
+      "sha256": "d2020479ea30e71c025c2884be2c2a5ca7ba0fb33073a859c50c44476db19528",
+      "version": "v0.3.19",
       "github": {
         "repo": "Sujalx77/Rustyrar",
         "asset": "^RustyRAR-v[0-9.]+-windows-x64-setup\\.exe$"
@@ -48,9 +48,9 @@
       ],
       "kind": "download",
       "format": "installer",
-      "url": "https://github.com/Sujalx77/Rustyrar/releases/download/v0.3.16/RustyRAR-v0.3.16-macos-universal.dmg",
-      "sha256": "91d9f85cc5a6b82dcae9d49fa1cededa6021cdd40dea47d209dfc5df2b3a9ef8",
-      "version": "v0.3.16",
+      "url": "https://github.com/Sujalx77/Rustyrar/releases/download/v0.3.19/RustyRAR-v0.3.19-macos-universal.dmg",
+      "sha256": "5b47d93853d2a5cb29d02b3af0031f682186526024bbc6b9b695d96ae9acf29f",
+      "version": "v0.3.19",
       "github": {
         "repo": "Sujalx77/Rustyrar",
         "asset": "^RustyRAR-v[0-9.]+-macos-universal\\.dmg$"
