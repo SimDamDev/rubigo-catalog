@@ -34,9 +34,9 @@
       ],
       "kind": "download",
       "format": "archive",
-      "url": "https://github.com/RamazanKara/nightjar/releases/download/v8.2.0/nightjar-desktop-8.2.0-windows-x86_64.zip",
-      "sha256": "e4ba4ab279d4ac484f187a8f334128af51122a158490327f1225507324175154",
-      "version": "v8.2.0",
+      "url": "https://github.com/RamazanKara/nightjar/releases/download/v8.2.1/nightjar-desktop-8.2.1-windows-x86_64.zip",
+      "sha256": "41e617a774af53a6d0e17aabf3307a7ea2c57521103487a56b1da71bec602dbc",
+      "version": "v8.2.1",
       "github": {
         "repo": "RamazanKara/nightjar",
         "asset": "^nightjar-desktop-[0-9.]+-windows-x86_64\\.zip$"
@@ -50,9 +50,9 @@
       ],
       "kind": "download",
       "format": "archive",
-      "url": "https://github.com/RamazanKara/nightjar/releases/download/v8.2.0/nightjar-desktop-8.2.0-windows-arm64.zip",
-      "sha256": "9ad2050baf0cd27075466052bb8cbad8b29a6cb351b29400d4b9f79543911117",
-      "version": "v8.2.0",
+      "url": "https://github.com/RamazanKara/nightjar/releases/download/v8.2.1/nightjar-desktop-8.2.1-windows-arm64.zip",
+      "sha256": "d5c530e32979fffafc96da55cedd66d61222f784b1901b27d97d030b7a230ef7",
+      "version": "v8.2.1",
       "github": {
         "repo": "RamazanKara/nightjar",
         "asset": "^nightjar-desktop-[0-9.]+-windows-arm64\\.zip$"
@@ -66,9 +66,9 @@
       ],
       "kind": "download",
       "format": "appimage",
-      "url": "https://github.com/RamazanKara/nightjar/releases/download/v8.2.0/nightjar-desktop-8.2.0-x86_64.AppImage",
-      "sha256": "44b218ff27b90c648a99a3cc3cf76e617c98f9e722142ac2ec9319a834ff6cbc",
-      "version": "v8.2.0",
+      "url": "https://github.com/RamazanKara/nightjar/releases/download/v8.2.1/nightjar-desktop-8.2.1-x86_64.AppImage",
+      "sha256": "4b8687ccae76321dce329865d84ef35803cefeb0fa545ad2c00fd8bdd6f9cb1d",
+      "version": "v8.2.1",
       "github": {
         "repo": "RamazanKara/nightjar",
         "asset": "^nightjar-desktop-[0-9.]+-x86_64\\.AppImage$"
@@ -81,9 +81,9 @@
       ],
       "kind": "download",
       "format": "appimage",
-      "url": "https://github.com/RamazanKara/nightjar/releases/download/v8.2.0/nightjar-desktop-8.2.0-aarch64.AppImage",
-      "sha256": "520d9cf48b9f74e3e902d0177b0e51cad271cddc2c2d90f808abea4e96858c88",
-      "version": "v8.2.0",
+      "url": "https://github.com/RamazanKara/nightjar/releases/download/v8.2.1/nightjar-desktop-8.2.1-aarch64.AppImage",
+      "sha256": "930143ef2c10cbfea4223138b949cfdc7aa38d419eeb55ef89f8ce7f21d7e1f4",
+      "version": "v8.2.1",
       "github": {
         "repo": "RamazanKara/nightjar",
         "asset": "^nightjar-desktop-[0-9.]+-aarch64\\.AppImage$"
@@ -96,9 +96,9 @@
       ],
       "kind": "download",
       "format": "installer",
-      "url": "https://github.com/RamazanKara/nightjar/releases/download/v8.1.5/nightjar-desktop-8.1.5-macos-universal.dmg",
-      "sha256": "080584de68d86e9f93e2f696d9c4a390e311fe42913612b1be063d7eaa8a2f1e",
-      "version": "v8.1.5",
+      "url": "https://github.com/RamazanKara/nightjar/releases/download/v8.2.1/nightjar-desktop-8.2.1-macos-universal.dmg",
+      "sha256": "81a2e6a252241cac2ab68afc5c0aa2427ff711090eca35ee0e80f36f9e0d84df",
+      "version": "v8.2.1",
       "github": {
         "repo": "RamazanKara/nightjar",
         "asset": "^nightjar-desktop-[0-9.]+-macos-universal\\.dmg$"
@@ -111,9 +111,9 @@
       ],
       "kind": "download",
       "format": "installer",
-      "url": "https://github.com/RamazanKara/nightjar/releases/download/v8.1.5/nightjar-desktop-8.1.5-macos-universal.dmg",
-      "sha256": "080584de68d86e9f93e2f696d9c4a390e311fe42913612b1be063d7eaa8a2f1e",
-      "version": "v8.1.5",
+      "url": "https://github.com/RamazanKara/nightjar/releases/download/v8.2.1/nightjar-desktop-8.2.1-macos-universal.dmg",
+      "sha256": "81a2e6a252241cac2ab68afc5c0aa2427ff711090eca35ee0e80f36f9e0d84df",
+      "version": "v8.2.1",
       "github": {
         "repo": "RamazanKara/nightjar",
         "asset": "^nightjar-desktop-[0-9.]+-macos-universal\\.dmg$"

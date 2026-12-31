@@ -19,12 +19,5 @@
   "name": "Caruspex",
   "rule": "flaws",
   "why": "GHSA-vg79-3pq8-rvhf names this version"
- },
- "io.github.ramazankara.nightjar": {
-  "version": "v8.2.0",
-  "pinned": "v8.1.5",
-  "name": "Nightjar",
-  "rule": "people",
-  "why": "macos: published by RamazanKara, who did not publish the pinned release"
  }
 }

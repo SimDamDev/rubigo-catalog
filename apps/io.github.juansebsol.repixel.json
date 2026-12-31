@@ -22,7 +22,7 @@
   ],
   "certified": {
     "level": "pinned",
-    "date": "2026-12-29"
+    "date": "2026-12-31"
   },
   "installers": [
     {
@@ -32,9 +32,9 @@
       ],
       "kind": "download",
       "format": "archive",
-      "url": "https://github.com/juansebsol/re-pixel/releases/download/v0.6.0/RePixel-0.6.0-windows-x64-portable.zip",
-      "sha256": "14706ef7d6b3e4771e8abe286b84e4aad5ddf0b5069b88b462fafc42ae54c633",
-      "version": "v0.6.0",
+      "url": "https://github.com/juansebsol/re-pixel/releases/download/v0.7.0/RePixel-0.7.0-windows-x64-portable.zip",
+      "sha256": "3e644fb206a634fadc1bc29493460aad908ab3e1fa2fc4a207819666eed7fb6e",
+      "version": "v0.7.0",
       "github": {
         "repo": "juansebsol/re-pixel",
         "asset": "^RePixel-[0-9.]+-windows-x64-portable\\.zip$"
@@ -48,9 +48,9 @@
       ],
       "kind": "download",
       "format": "archive",
-      "url": "https://github.com/juansebsol/re-pixel/releases/download/v0.6.0/RePixel-0.6.0-windows-arm64-portable.zip",
-      "sha256": "8d1b6b2b34d92d7336412e1511eb46368b573451cb7c32134234e8c1ff5b5e40",
-      "version": "v0.6.0",
+      "url": "https://github.com/juansebsol/re-pixel/releases/download/v0.7.0/RePixel-0.7.0-windows-arm64-portable.zip",
+      "sha256": "d4a490908412c3efd901f0d449ceca714dcdb8da51b52da919dafe406c0fd7a1",
+      "version": "v0.7.0",
       "github": {
         "repo": "juansebsol/re-pixel",
         "asset": "^RePixel-[0-9.]+-windows-arm64-portable\\.zip$"
@@ -64,9 +64,9 @@
       ],
       "kind": "download",
       "format": "archive",
-      "url": "https://github.com/juansebsol/re-pixel/releases/download/v0.6.0/RePixel-0.6.0-linux-x86_64.tar.gz",
-      "sha256": "f6862a65407d9c6f77882bc556b177eed3c7e570aeae3af89bcbfaa640d41fbe",
-      "version": "v0.6.0",
+      "url": "https://github.com/juansebsol/re-pixel/releases/download/v0.7.0/RePixel-0.7.0-linux-x86_64.tar.gz",
+      "sha256": "b0852e4d6c94be768dca0878804ed6337ea02cc14dff338457d6ccdee7f6d850",
+      "version": "v0.7.0",
       "github": {
         "repo": "juansebsol/re-pixel",
         "asset": "^RePixel-[0-9.]+-linux-x86_64\\.tar\\.gz$"
@@ -80,9 +80,9 @@
       ],
       "kind": "download",
       "format": "archive",
-      "url": "https://github.com/juansebsol/re-pixel/releases/download/v0.6.0/RePixel-0.6.0-linux-aarch64.tar.gz",
-      "sha256": "a1f5f11a228f6c25b355fd8e36903cde0d2839d72970d6541ffc1ebd9ed13e69",
-      "version": "v0.6.0",
+      "url": "https://github.com/juansebsol/re-pixel/releases/download/v0.7.0/RePixel-0.7.0-linux-aarch64.tar.gz",
+      "sha256": "8b09c5c6b42b9aeac2e5a96cddcec149ab4ed3a0da16c96569d67518dc50a119",
+      "version": "v0.7.0",
       "github": {
         "repo": "juansebsol/re-pixel",
         "asset": "^RePixel-[0-9.]+-linux-aarch64\\.tar\\.gz$"
@@ -96,9 +96,9 @@
       ],
       "kind": "download",
       "format": "installer",
-      "url": "https://github.com/juansebsol/re-pixel/releases/download/v0.6.0/RePixel-0.6.0-arm64.dmg",
-      "sha256": "4b127b35145e53ed91d4b7c3efdaeec21cd10eaf92eea5f64ddf2cc515e2f445",
-      "version": "v0.6.0",
+      "url": "https://github.com/juansebsol/re-pixel/releases/download/v0.7.0/RePixel-0.7.0-arm64.dmg",
+      "sha256": "f89d47a470e49a53aa98ec02ad4ada3ae3c28d1e028bad856248bad9a449afd8",
+      "version": "v0.7.0",
       "github": {
         "repo": "juansebsol/re-pixel",
         "asset": "^RePixel-[0-9.]+-arm64\\.dmg$"

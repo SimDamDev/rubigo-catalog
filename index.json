@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated": "2026-12-31T05:46:58Z",
+ "generated": "2026-12-31T08:42:20Z",
  "topics": [
   {
    "id": "graphics",
@@ -2039,7 +2039,12 @@
      "truncated": true,
      "url": "https://github.com/jhd3197/Faro/releases/tag/v1.4.33"
     }
-   ]
+   ],
+   "pending": {
+    "version": "v1.4.36",
+    "state": "waiting",
+    "ready": "2027-01-01T07:01:31Z"
+   }
   },
   {
    "schema_version": 1,
@@ -3543,9 +3548,9 @@
      ],
      "kind": "download",
      "format": "archive",
-     "url": "https://github.com/RamazanKara/nightjar/releases/download/v8.2.0/nightjar-desktop-8.2.0-windows-x86_64.zip",
-     "sha256": "e4ba4ab279d4ac484f187a8f334128af51122a158490327f1225507324175154",
-     "version": "v8.2.0",
+     "url": "https://github.com/RamazanKara/nightjar/releases/download/v8.2.1/nightjar-desktop-8.2.1-windows-x86_64.zip",
+     "sha256": "41e617a774af53a6d0e17aabf3307a7ea2c57521103487a56b1da71bec602dbc",
+     "version": "v8.2.1",
      "github": {
       "repo": "RamazanKara/nightjar",
       "asset": "^nightjar-desktop-[0-9.]+-windows-x86_64\\.zip$"
@@ -3559,9 +3564,9 @@
      ],
      "kind": "download",
      "format": "archive",
-     "url": "https://github.com/RamazanKara/nightjar/releases/download/v8.2.0/nightjar-desktop-8.2.0-windows-arm64.zip",
-     "sha256": "9ad2050baf0cd27075466052bb8cbad8b29a6cb351b29400d4b9f79543911117",
-     "version": "v8.2.0",
+     "url": "https://github.com/RamazanKara/nightjar/releases/download/v8.2.1/nightjar-desktop-8.2.1-windows-arm64.zip",
+     "sha256": "d5c530e32979fffafc96da55cedd66d61222f784b1901b27d97d030b7a230ef7",
+     "version": "v8.2.1",
      "github": {
       "repo": "RamazanKara/nightjar",
       "asset": "^nightjar-desktop-[0-9.]+-windows-arm64\\.zip$"
@@ -3575,9 +3580,9 @@
      ],
      "kind": "download",
      "format": "appimage",
-     "url": "https://github.com/RamazanKara/nightjar/releases/download/v8.2.0/nightjar-desktop-8.2.0-x86_64.AppImage",
-     "sha256": "44b218ff27b90c648a99a3cc3cf76e617c98f9e722142ac2ec9319a834ff6cbc",
-     "version": "v8.2.0",
+     "url": "https://github.com/RamazanKara/nightjar/releases/download/v8.2.1/nightjar-desktop-8.2.1-x86_64.AppImage",
+     "sha256": "4b8687ccae76321dce329865d84ef35803cefeb0fa545ad2c00fd8bdd6f9cb1d",
+     "version": "v8.2.1",
      "github": {
       "repo": "RamazanKara/nightjar",
       "asset": "^nightjar-desktop-[0-9.]+-x86_64\\.AppImage$"
@@ -3590,9 +3595,9 @@
      ],
      "kind": "download",
      "format": "appimage",
-     "url": "https://github.com/RamazanKara/nightjar/releases/download/v8.2.0/nightjar-desktop-8.2.0-aarch64.AppImage",
-     "sha256": "520d9cf48b9f74e3e902d0177b0e51cad271cddc2c2d90f808abea4e96858c88",
-     "version": "v8.2.0",
+     "url": "https://github.com/RamazanKara/nightjar/releases/download/v8.2.1/nightjar-desktop-8.2.1-aarch64.AppImage",
+     "sha256": "930143ef2c10cbfea4223138b949cfdc7aa38d419eeb55ef89f8ce7f21d7e1f4",
+     "version": "v8.2.1",
      "github": {
       "repo": "RamazanKara/nightjar",
       "asset": "^nightjar-desktop-[0-9.]+-aarch64\\.AppImage$"
@@ -3605,9 +3610,9 @@
      ],
      "kind": "download",
      "format": "installer",
-     "url": "https://github.com/RamazanKara/nightjar/releases/download/v8.1.5/nightjar-desktop-8.1.5-macos-universal.dmg",
-     "sha256": "080584de68d86e9f93e2f696d9c4a390e311fe42913612b1be063d7eaa8a2f1e",
-     "version": "v8.1.5",
+     "url": "https://github.com/RamazanKara/nightjar/releases/download/v8.2.1/nightjar-desktop-8.2.1-macos-universal.dmg",
+     "sha256": "81a2e6a252241cac2ab68afc5c0aa2427ff711090eca35ee0e80f36f9e0d84df",
+     "version": "v8.2.1",
      "github": {
       "repo": "RamazanKara/nightjar",
       "asset": "^nightjar-desktop-[0-9.]+-macos-universal\\.dmg$"
@@ -3620,9 +3625,9 @@
      ],
      "kind": "download",
      "format": "installer",
-     "url": "https://github.com/RamazanKara/nightjar/releases/download/v8.1.5/nightjar-desktop-8.1.5-macos-universal.dmg",
-     "sha256": "080584de68d86e9f93e2f696d9c4a390e311fe42913612b1be063d7eaa8a2f1e",
-     "version": "v8.1.5",
+     "url": "https://github.com/RamazanKara/nightjar/releases/download/v8.2.1/nightjar-desktop-8.2.1-macos-universal.dmg",
+     "sha256": "81a2e6a252241cac2ab68afc5c0aa2427ff711090eca35ee0e80f36f9e0d84df",
+     "version": "v8.2.1",
      "github": {
       "repo": "RamazanKara/nightjar",
       "asset": "^nightjar-desktop-[0-9.]+-macos-universal\\.dmg$"
@@ -3635,25 +3640,25 @@
    },
    "releases": [
     {
-     "version": "v8.1.5",
-     "date": "2026-12-26",
-     "notes": "Nightjar can now fill the gaps between pictures right on your device, so a 60 fps stream can look smoother on a 120 Hz screen. Linux gets quicker, more even playback on variable refresh rate screens, and Android’s menus finally make a sound.\nThank you!\n• @luchoarielramirez reported that H.264 was missing on older Radeon cards and Remote Input couldn’t connect.\n• With Native decoders on Windows, streams can start sooner and avoid a green flash at startup. Thanks to Don (@donny110, Rubylight #376). Welcome, and thank you for your first two contributions!\n• @ZeroFox5866 asked for game search in split screen. Thanks to karsyboy (@karsyboy, Rubylight #369).\n• You can now aim without mouse acceleration on a Mac. Thanks to Lenny (@lennybakkalian, Rubylight #371).\n• @BalHaise tried a second device to help us find the missing Android sounds. @Nicodark284 sent the error that kept older LG TVs from starting.\n• @Crazycat7546 measured growing delay on Fire TV. Recordings from @VirtualGIT20 led us to extra work in the statistics overlay, and @MarcAlmirallBertran shared timing data we used to check Linux playback.",
+     "version": "v8.2.1",
+     "date": "2026-12-30",
+     "notes": "Nightjar 8.2.1 is a smaller release after 8.2.0's big one: sound that starts right on networks with short pauses, surround that comes back after the TV changes its mode, PCs you can hide, Wi-Fi-aware streaming on LG TVs, and many fixes for Android, Apple TV, iPhone, Mac and Linux.\nThank you!\nHide PCs you never stream from. Thanks to donny110 (@donny110,\nOn LG TVs, compatible PCs pace video for Wi-Fi or the wired connection, and large key frames can use stronger loss recovery on webOS 5 and later. Thanks to Kamil Postrożny (@KamilPostrozny,\nA DualSense on USB plays the controller speaker's sound from Vibepollo hosts on Android. Thanks to mightymietz (@mightymietz,\nChinese text shows on iPhone, iPad and Apple TV. Thanks to Cliwen21 (@cliwen21,\nOn Apple TV, the remote's focus stays in place in Settings. Thanks to Cliwen21 (@cliwen21,\nOn an open iPhone Duo, Settings follow a controller's or keyboard's focus. Thanks to Cliwen21 (@cliwen21,",
      "truncated": true,
-     "url": "https://github.com/RamazanKara/nightjar/releases/tag/v8.1.5"
+     "url": "https://github.com/RamazanKara/nightjar/releases/tag/v8.2.1"
     },
     {
-     "version": "v8.1.3",
-     "date": "2026-12-25",
-     "notes": "The smoothest Nightjar yet on Android: Balanced gives you wonderfully even motion from the first start, and the new Ultra low latency is there when every millisecond counts. And your next streaming PC can run Linux: Rubylight 8.1.3 makes it happen.\nThank you!\n• Lenny (@lennybakkalian) wrote the setting that keeps the mouse wheel vertical on a Mac while Shift is held (Rubylight #368). A first contribution. Welcome!\n• Karan Misra (@kidoman) brought PyroWave's Metal decoder to Nightjar for Mac (Rubylight #301, #314). Now it is the default on Apple silicon.\n• harleybong (@harleybong) measured Nightjar's decoder switches on the Exynos 1380 and found the one that helps.\n• @VirtualGIT20 looked closely at the TV app and sent the photos that made the focus frame easy to fix.\n• @what9000, @Dur-K (Rubylight #291) and @malcommoniz compared frame pacing on their own devices, over and over, and helped Balanced become as good as it is.\n• And one player had just switched from Moonlight and asked about a weak subwoofer. That question led us to the missing bass.",
+     "version": "v8.2.0",
+     "date": "2026-12-29",
+     "notes": "Nightjar 8.2.0 is a landmark release across every screen — introducing the redesigned Control Center across all platforms, live interactive Controller and Stream settings, 16-step timed macros, launch-time monitor picking, automatic HDMI display profiles, Siri & Shortcuts on iPhone and iPad, direct Tailscale pairing, major Apple and LG webOS performance upgrades, and much smaller Android downloads. Update both Nightjar and Rubylight together to keep direct internet punching and Remote wake relay working over OpenDHT; local network, IPv6, forwarded ports, Tailscale and ZeroTier keep working across versions.\nThank you!\nWelcome to JustAnotherPU for their first contributions and to Kamil Postrożny for his first code contributions!\nOn iPhone and iPad, Siri, Spotlight and the Shortcuts app can continue your last game, show your games or show your PCs — just say \"Continue my last game in Nightjar\". Thanks to JustAnotherPU (@JustAnotherPU,\nOn iPhone and iPad, lower HDR white level if HDR looks too dark while keeping the default at 203 nits. Thanks to JustAnotherPU (@JustAnotherPU,",
      "truncated": true,
-     "url": "https://github.com/RamazanKara/nightjar/releases/tag/v8.1.3"
+     "url": "https://github.com/RamazanKara/nightjar/releases/tag/v8.2.0"
     },
     {
-     "version": "v8.1.2",
-     "date": "2026-12-24",
-     "notes": "The performance overlay is much smaller, and you choose its size. On Android, Smoothest video repeats fewer pictures on a busy Wi-Fi, and split screen keeps every controller, bitrate and place. For games in the background, update your PC to Rubylight 8.1.2 too.\nWhat's new\n• A game in the background while somebody uses the PC (Rubylight #335): With Rubylight 8.1.2 on the PC and the switch turned on there, your game runs in a Windows session of its own. The PC keeps its screen and its sound for the person in front of it.\n• A smaller overlay, as large as you like: It is much smaller on Windows, Mac and Linux and a little smaller on phones and tablets. Overlay size changes it, and at 100% Overlay opacity nothing of the game shines through. On computers the Control Center is smaller too.\n• Alt+Tab here or on the PC, while you play: Ctrl+Alt+Shift+G, or System keys in the Control Center, switches where Alt+Tab, the Windows key and similar go. The choice holds until you switch again or the stream starts anew. On Android it needs a physical keyboard, and only some Android versions and devices hand these keys to an app.",
+     "version": "v8.1.7",
+     "date": "2026-12-28",
+     "notes": "Nightjar 8.1.7 is a major performance, smoothness and low-latency release across every platform. Headline upgrades include Direct to screen pacing on Android, last-moment Frame Warp camera turns, faster Frame generation (4–7× faster desktop motion reduction and smoother 120 fps on Android) working together with Smooth over lost frames, Windows VRR and V-Sync optimizations, automatic native hardware decoders on Linux, an adaptive Wi-Fi Sound buffer and a Detailed P99 frame-gap overlay — alongside built-in Tailscale and ZeroTier, new interface sounds, launcher shortcuts, touch sliders and two games on one TV.\nThank you!\nWelcome to Arshad, Schllek, eve-ai-dev and mightymietz for their first contributions!\nDualSense waveform haptics can start on Android TVs that can’t report USB speed. Thanks to mightymietz (@mightymietz, #421).\nPin a game from its page on Android. Thanks to Arshad (@nisegami, #408).\nExport just your favourites to a launcher. Thanks to Arshad (@nisegami, #409).\nRight-click with the red button on a webOS remote. Thanks to Schllek (@Schllek, #415).",
      "truncated": true,
-     "url": "https://github.com/RamazanKara/nightjar/releases/tag/v8.1.2"
+     "url": "https://github.com/RamazanKara/nightjar/releases/tag/v8.1.7"
     }
    ],
    "pending": {
@@ -4792,7 +4797,7 @@
    ],
    "certified": {
     "level": "pinned",
-    "date": "2026-12-29"
+    "date": "2026-12-31"
    },
    "installers": [
     {
@@ -4802,9 +4807,9 @@
      ],
      "kind": "download",
      "format": "archive",
-     "url": "https://github.com/juansebsol/re-pixel/releases/download/v0.6.0/RePixel-0.6.0-windows-x64-portable.zip",
-     "sha256": "14706ef7d6b3e4771e8abe286b84e4aad5ddf0b5069b88b462fafc42ae54c633",
-     "version": "v0.6.0",
+     "url": "https://github.com/juansebsol/re-pixel/releases/download/v0.7.0/RePixel-0.7.0-windows-x64-portable.zip",
+     "sha256": "3e644fb206a634fadc1bc29493460aad908ab3e1fa2fc4a207819666eed7fb6e",
+     "version": "v0.7.0",
      "github": {
       "repo": "juansebsol/re-pixel",
       "asset": "^RePixel-[0-9.]+-windows-x64-portable\\.zip$"
@@ -4818,9 +4823,9 @@
      ],
      "kind": "download",
      "format": "archive",
-     "url": "https://github.com/juansebsol/re-pixel/releases/download/v0.6.0/RePixel-0.6.0-windows-arm64-portable.zip",
-     "sha256": "8d1b6b2b34d92d7336412e1511eb46368b573451cb7c32134234e8c1ff5b5e40",
-     "version": "v0.6.0",
+     "url": "https://github.com/juansebsol/re-pixel/releases/download/v0.7.0/RePixel-0.7.0-windows-arm64-portable.zip",
+     "sha256": "d4a490908412c3efd901f0d449ceca714dcdb8da51b52da919dafe406c0fd7a1",
+     "version": "v0.7.0",
      "github": {
       "repo": "juansebsol/re-pixel",
       "asset": "^RePixel-[0-9.]+-windows-arm64-portable\\.zip$"
@@ -4834,9 +4839,9 @@
      ],
      "kind": "download",
      "format": "archive",
-     "url": "https://github.com/juansebsol/re-pixel/releases/download/v0.6.0/RePixel-0.6.0-linux-x86_64.tar.gz",
-     "sha256": "f6862a65407d9c6f77882bc556b177eed3c7e570aeae3af89bcbfaa640d41fbe",
-     "version": "v0.6.0",
+     "url": "https://github.com/juansebsol/re-pixel/releases/download/v0.7.0/RePixel-0.7.0-linux-x86_64.tar.gz",
+     "sha256": "b0852e4d6c94be768dca0878804ed6337ea02cc14dff338457d6ccdee7f6d850",
+     "version": "v0.7.0",
      "github": {
       "repo": "juansebsol/re-pixel",
       "asset": "^RePixel-[0-9.]+-linux-x86_64\\.tar\\.gz$"
@@ -4850,9 +4855,9 @@
      ],
      "kind": "download",
      "format": "archive",
-     "url": "https://github.com/juansebsol/re-pixel/releases/download/v0.6.0/RePixel-0.6.0-linux-aarch64.tar.gz",
-     "sha256": "a1f5f11a228f6c25b355fd8e36903cde0d2839d72970d6541ffc1ebd9ed13e69",
-     "version": "v0.6.0",
+     "url": "https://github.com/juansebsol/re-pixel/releases/download/v0.7.0/RePixel-0.7.0-linux-aarch64.tar.gz",
+     "sha256": "8b09c5c6b42b9aeac2e5a96cddcec149ab4ed3a0da16c96569d67518dc50a119",
+     "version": "v0.7.0",
      "github": {
       "repo": "juansebsol/re-pixel",
       "asset": "^RePixel-[0-9.]+-linux-aarch64\\.tar\\.gz$"
@@ -4866,9 +4871,9 @@
      ],
      "kind": "download",
      "format": "installer",
-     "url": "https://github.com/juansebsol/re-pixel/releases/download/v0.6.0/RePixel-0.6.0-arm64.dmg",
-     "sha256": "4b127b35145e53ed91d4b7c3efdaeec21cd10eaf92eea5f64ddf2cc515e2f445",
-     "version": "v0.6.0",
+     "url": "https://github.com/juansebsol/re-pixel/releases/download/v0.7.0/RePixel-0.7.0-arm64.dmg",
+     "sha256": "f89d47a470e49a53aa98ec02ad4ada3ae3c28d1e028bad856248bad9a449afd8",
+     "version": "v0.7.0",
      "github": {
       "repo": "juansebsol/re-pixel",
       "asset": "^RePixel-[0-9.]+-arm64\\.dmg$"
@@ -4880,6 +4885,13 @@
     "since": "2026-11"
    },
    "releases": [
+    {
+     "version": "v0.7.0",
+     "date": "2026-12-30",
+     "notes": "What's new since 0.6.0:\n• All models on Linux. Fine detail, Remove dust and scratches and Colorize now run on Linux too. They need what they need on Windows: a graphics card with 4 GB of VRAM and 16 GB of memory.\n• A lighter Fine detail. Its new light version runs on PCs with 8 GB of memory and is about half the download. RePixel recommends the version that fits your computer.\n• iPhone photos. HEIC photos open like any other picture, the right way up and with the right colors. You still export as PNG or JPEG.\n• Presets. Save all your settings under a name and use them again on any picture, in the app and with repixel-cli.\n• Choose your graphics card. If your computer has more than one, pick the one that runs the models in Preferences → Models.\n• RePixel in Simplified Chinese. Choose the language in Preferences → Interface. If your system is in Chinese, RePixel starts in Chinese.\n• Use your PC while Fine detail runs. On some Windows PCs the desktop became very slow, and Fine detail stopped with a graphics card error. The card now gets much shorter pieces of work, which should prevent both. If it still happens to you, please tell us in #15.",
+     "truncated": true,
+     "url": "https://github.com/juansebsol/re-pixel/releases/tag/v0.7.0"
+    },
     {
      "version": "v0.6.0",
      "date": "2026-12-26",
@@ -4893,20 +4905,8 @@
      "notes": "What's new since 0.4.0:\n• Remove dust and scratches. Cleans dust, hairs and scratches from scanned film and prints, and leaves the rest of the picture as it was. Use it on its own at the original size, or before enlarging. Turn it on under Dust and Scratches; the model is a 2.6 GB download. It needs a Mac with Apple silicon and 16 GB of memory, or a Windows PC with 16 GB of memory and a graphics card with 4 GB of VRAM.\n• Fine detail keeps the original colours. Smooth areas, such as a blurred background, no longer show large tinted rectangles.\n• Fine detail reaches the edges of small pictures. Small pictures no longer get a strip of repeated pixels along the right and bottom edges.\n• Failed downloads explain themselves. If a model can't be downloaded, RePixel now says why and what to do. You can also download the files in your browser and install them with Choose Files….\n• See what you're downloading. Every model now shows what it does, who made it, its size and its licence before the download starts.\n• On Windows and Linux, the model list said Fine detail needs an 8 GB graphics card. 4 GB has been enough since 0.4.0, and the list now says so.",
      "truncated": true,
      "url": "https://github.com/juansebsol/re-pixel/releases/tag/v0.5.0"
-    },
-    {
-     "version": "v0.4.0",
-     "date": "2026-12-16",
-     "notes": "What's new since 0.3.0:\n• Fine detail on graphics cards with 4 GB of VRAM. It needed 8 GB before. It's the same model at the same quality: it now sends itself to the graphics card one layer at a time, so it needs half the memory. On an RTX 3070 it runs at the same speed as before.\n• Choose where models are installed. In Preferences → Models (or repixel-cli models folder), you can put the models on another drive, which helps if your system drive is small. Fine detail alone needs about 13 GB free while it installs.\n• A clearer download window. Before Fine detail and the face model download, a checklist shows what the model needs and what your computer has, with the model's details on a second tab. If the disk is too full, Choose Folder… takes you straight to the models folder setting.\n• Fine detail is faster and more faithful on soft pictures. On a blurry picture it used to run twice, drawing new detail on top of its own. It now runs once, so it finishes sooner (one test on a Mac took half the time) and stays closer to the original. The time estimate now matches the run. To get the old, more heavily drawn look, set Real detail to ¼.",
-     "truncated": true,
-     "url": "https://github.com/juansebsol/re-pixel/releases/tag/v0.4.0"
     }
-   ],
-   "pending": {
-    "version": "v0.7.0",
-    "state": "waiting",
-    "ready": "2026-12-31T03:48:10Z"
-   }
+   ]
   },
   {
    "schema_version": 1,
