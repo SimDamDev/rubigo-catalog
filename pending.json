@@ -23,6 +23,11 @@
   "state": "waiting",
   "ready": "2027-01-01T09:19:29Z"
  },
+ "dev.senseiissei.caruspex": {
+  "version": "v0.41.0",
+  "state": "waiting",
+  "ready": "2027-01-01T21:40:49Z"
+ },
  "io.github.frame_rust.Manager": {
   "version": "v3.9.0",
   "state": "waiting",
@@ -32,5 +37,10 @@
   "version": "v8.3.0",
   "state": "waiting",
   "ready": "2026-12-31T23:52:32Z"
+ },
+ "net.rainmeter.Rainmeter": {
+  "version": "v5.0.4.5450",
+  "state": "waiting",
+  "ready": "2027-01-01T22:22:00Z"
  }
 }

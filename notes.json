@@ -563,6 +563,13 @@
  ],
  "com.tailremote.TailRemote": [
   {
+   "version": "v2.6.0",
+   "date": "2026-12-30",
+   "notes": "In 2.6, the sharpest image gets sharper. I introduce TailVision, a built-from-scratch image quality engine that keeps image crisp and scrolling smooth with less bandwidth and even lower latency on NVIDIA GPUs, even on weak connections. Behind the scenes: how TailVision works\nHighlights\n• TailVision image quality engine: Closed-loop content-aware quality control across macOS (VideoToolbox), Windows (NVENC / AMF / QuickSync), and Linux (VA-API / NVENC) that adapts every frame to screen activity, live bandwidth, and GPU load. For debugging only (not recommended for normal use), set TAILREMOTE_TAILVISION=0 before launching the host to fall back to legacy rate control; tailremote status reports TailVision: on or off, and the web HUD marks when it is disabled.\n• One-tap Direct Network approval & single-port TLS: Direct Network on port 7444 now serves pinned TLS 1.2 alongside plaintext HTTP on the same port, replaces legacy access-code cookies with random session cookies, and pops up native 3-choice approval prompts (Allow Once, Always Trust, Deny) in parallel with the 6-character code.",
+   "truncated": true,
+   "url": "https://github.com/LewisOrton/tailremote/releases/tag/v2.6.0"
+  },
+  {
    "version": "v2.5.1",
    "date": "2026-12-26",
    "notes": "Native apps for iPad, Android, Desktop & Steam Deck: tailremote.com/apps (feedback: #179).\nHighlights\n• Automatic HDR10 in Maxxing mode: HDR10 is now negotiated automatically when both host display and viewer browser support HEVC Main10, with a live H.265 HDR indicator in the Stats HUD (removing the manual HDR toggle).\n• Smoother LAN audio and lower input latency: Bounded LAN video keyframe bursts so Opus audio stays uninterrupted alongside 4K video, improved SCTP latency, and improved Windows timer precision.\n• Cleaner controls: Removed the Wake-on-LAN device list from the web stream settings panel, simplified desktop panel wake status to Waking up..., allowed dragging the Linux panel window from any empty background area, and kept the Diagnostics panel open when clicking the remote screen.\nFixes\n• Windows Intel QSV hardware encoding: Fixed async Media Foundation stream-change handling so Intel QSV hardware H.264 encoders no longer fail startup negotiation and fall back to software encoding.\n• iPhone paste reliability: Read plain text directly from clipboard items before falling back so dismissing the iOS paste prompt reliably syncs text to the remote host.",
@@ -575,13 +582,6 @@
    "notes": "Merry Christmas! Here is v2.5.0, my Christmas gift release 🎄\nNative apps for iPad, Android, Desktop & Steam Deck: tailremote.com/apps (feedback: #179).\nHighlights\n• 3-OS 10-bit HDR10 & wide-gamut streaming: Added 10-bit HEVC HDR10 streaming on macOS and Linux (PipeWire / VA-API / NVENC / Wayland) alongside Windows, with accurate CICP / VUI colorimetry and SDR/HDR capability negotiation.\n• Linux GPU scaling & lower host CPU: Offloaded Linux capture scaling and format conversion to GPU pipelines (VA-API / Vulkan / CUDA), significantly reducing host CPU usage during high-resolution sessions.\n• Redesigned access code card, QR reveal & unified Tailscale install prompt: Updated the Direct Network QR card with interactive tap/hover reveal, streamlined the 3-OS Hub panels with a unified inline Tailscale install link, and polished typography, hover bars, and light/dark mode contrast.\n• Smoother mobile mouse, scroll & keyboard feel: Refined iOS Safari mouse-dock drag precision, softened Android touch haptics, calibrated Linux Wayland/portal scroll sensitivity, and fixed Android Bluetooth keyboard input and Korean/CJK IME handling.",
    "truncated": true,
    "url": "https://github.com/LewisOrton/tailremote/releases/tag/v2.5.0"
-  },
-  {
-   "version": "v2.4.0",
-   "date": "2026-12-21",
-   "notes": "Native apps for iPad, Android, Desktop & Steam Deck: tailremote.com/apps (feedback: #179).\nHighlights\n• Ubuntu & Debian Linux support (.deb, amd64 / arm64) and broader Wayland desktop support: Added .deb packages with in-app update support, xdg-desktop-portal + PipeWire capture and RemoteDesktop/EIS input for GNOME and KDE Plasma 6, Sway headless virtual displays, native portal virtual displays with dynamic resolution resizing, and runtime software H.264 fallback.\n• Map-like mobile touch gestures: Added momentum pan and scroll inertia, rubber-band edge bounce, one-handed tap-and-drag thumb zoom with deferred single-tap clicks, velocity-based touch mouse-mode pointer acceleration, crisper click feedback, and faster PWA shell startup.\n• On-demand 120 Hz macOS virtual displays: Enabled native 120 Hz virtual display mode on macOS hosts with capped HEVC PTS stepping.\n• Direct Network default when Tailscale is absent & persistent auth: Automatically enables Direct Network on macOS, Windows, and Linux when Tailscale is not installed, persists Direct Network session cookies across restarts, and advertises _tailremote._tcp over mDNS for native apps.",
-   "truncated": true,
-   "url": "https://github.com/LewisOrton/tailremote/releases/tag/v2.4.0"
   }
  ],
  "com.vscodium.codium": [
