@@ -6,6 +6,13 @@
   "rule": "people",
   "why": "linux, macos, windows: published by dylanmtaylor, who did not publish the pinned release"
  },
+ "com.tailremote.TailRemote": {
+  "version": "v2.6.1",
+  "pinned": "v2.6.0",
+  "name": "TailRemote",
+  "rule": "files",
+  "why": "no file matches ^TailRemote-[0-9.]+-windows-x64\\.zip$"
+ },
  "dev.rustyrar.app": {
   "version": "v0.3.20",
   "pinned": "v0.3.19",

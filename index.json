@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated": "2027-01-01T08:41:38Z",
+ "generated": "2027-01-01T11:41:33Z",
  "topics": [
   {
    "id": "graphics",
@@ -140,7 +140,7 @@
    ],
    "certified": {
     "level": "pinned",
-    "date": "2026-12-31"
+    "date": "2027-01-01"
    },
    "installers": [
     {
@@ -150,9 +150,9 @@
      ],
      "kind": "download",
      "format": "installer",
-     "url": "https://github.com/jazzenchen/agent-hud-open/releases/download/v0.7.25/Agent-HUD-0.7.25-windows-x86_64-unsigned-setup.exe",
-     "sha256": "8c4895ef34fc1a9a345e4887faafa16996791e716205198532eea3230166f034",
-     "version": "v0.7.25",
+     "url": "https://github.com/jazzenchen/agent-hud-open/releases/download/v0.7.26/Agent-HUD-0.7.26-windows-x86_64-unsigned-setup.exe",
+     "sha256": "d7112b2768cce3bb3c75ab29f9d8d7caa621a7bbd9998444e5f8afbca009c84f",
+     "version": "v0.7.26",
      "github": {
       "repo": "jazzenchen/agent-hud-open",
       "asset": "^Agent-HUD-[0-9.]+-windows-x86_64-unsigned-setup\\.exe$"
@@ -165,9 +165,9 @@
      ],
      "kind": "download",
      "format": "appimage",
-     "url": "https://github.com/jazzenchen/agent-hud-open/releases/download/v0.7.25/Agent-HUD-0.7.25-linux-x86_64-unsigned.AppImage",
-     "sha256": "84ecab4a6fd044daef5eed63180db9493f645e3a9f1d792d3d670227eddcf4c7",
-     "version": "v0.7.25",
+     "url": "https://github.com/jazzenchen/agent-hud-open/releases/download/v0.7.26/Agent-HUD-0.7.26-linux-x86_64-unsigned.AppImage",
+     "sha256": "38b97d02286b27ef4e0f3961b384a64575e98b5687bf25a2b9b14afc63b1852e",
+     "version": "v0.7.26",
      "github": {
       "repo": "jazzenchen/agent-hud-open",
       "asset": "^Agent-HUD-[0-9.]+-linux-x86_64-unsigned\\.AppImage$"
@@ -180,9 +180,9 @@
      ],
      "kind": "download",
      "format": "installer",
-     "url": "https://github.com/jazzenchen/agent-hud-open/releases/download/v0.7.25/Agent-HUD-0.7.25-arm64.dmg",
-     "sha256": "eab90ecebe014f5ab3993f674ad0c7327ff59bd8500fa846b8fc21e1381c377c",
-     "version": "v0.7.25",
+     "url": "https://github.com/jazzenchen/agent-hud-open/releases/download/v0.7.26/Agent-HUD-0.7.26-arm64.dmg",
+     "sha256": "1eb3babb80e1596b462a645098c2d671eb9b3cff1ae8d904a691c164c45b6a50",
+     "version": "v0.7.26",
      "github": {
       "repo": "jazzenchen/agent-hud-open",
       "asset": "^Agent-HUD-[0-9.]+-arm64\\.dmg$"
@@ -195,9 +195,9 @@
      ],
      "kind": "download",
      "format": "installer",
-     "url": "https://github.com/jazzenchen/agent-hud-open/releases/download/v0.7.25/Agent-HUD-0.7.25-x86_64.dmg",
-     "sha256": "85626c9d44f6d2457cc1f8f352691bdf769ab3ab7d897f1d76b6fc43047710bd",
-     "version": "v0.7.25",
+     "url": "https://github.com/jazzenchen/agent-hud-open/releases/download/v0.7.26/Agent-HUD-0.7.26-x86_64.dmg",
+     "sha256": "fa9061a5851a508bbb3aa898737d2b76f2337a2f15d033eb17a75c5fbd0628a4",
+     "version": "v0.7.26",
      "github": {
       "repo": "jazzenchen/agent-hud-open",
       "asset": "^Agent-HUD-[0-9.]+-x86_64\\.dmg$"
@@ -209,6 +209,13 @@
     "since": "2026-10"
    },
    "releases": [
+    {
+     "version": "v0.7.26",
+     "date": "2026-12-31",
+     "notes": "Changes\n• Pick an agent project when starting a remote session. The Web Workbench keeps pinned folders in order and shows which computer a reply came from.\n• Answer agent questions in the Web Workbench, including questions with multiple parts. Transcript previews stay separate from requests waiting for your answer.\n• GLM and MiniMax now have their own switches in Settings → Agents. Their HUD icons appear only when there is a quota or balance to show.\n• On Windows, Agent HUD skips invalid Claude Code executables and shims when looking for a working installation.\n中文更新说明\n• 远程新建会话时可以选择智能体项目。网页工作台会保留置顶文件夹顺序，并标明回复来自哪台电脑。\n• 可以在网页工作台回答智能体提出的多项问题。记录里的问题预览与等待回答的请求分开显示，避免重复作答。\n• GLM 和 MiniMax 在「设置 → 智能体」里有了独立开关。读到额度或余额后，HUD 才会显示相应图标。\n• Windows 版查找 Claude Code 时会跳过失效的程序和启动脚本。\nDownloads and compatibility\n• macOS 14 or later. Choose the arm64 DMG for Apple Silicon or the x86_64 DMG for Intel. Both are signed and notarized.\n• Windows x86_64. The updater checks a signed installer payload. The installer has no Windows publisher signature, so SmartScreen may show a warning.\n• Linux x86_64. The AppImage and Debian package are unsigned test builds.",
+     "truncated": true,
+     "url": "https://github.com/jazzenchen/agent-hud-open/releases/tag/v0.7.26"
+    },
     {
      "version": "v0.7.25",
      "date": "2026-12-30",
@@ -222,13 +229,6 @@
      "notes": "Keep the main conversation in view while you check a subagent’s work, ask a follow-up or open a link. This release also adds account-level pricing, improves the way the HUD attributes relay usage and brings experimental Codex Desktop sharing to macOS.\n中文更新说明 · Downloads and compatibility\nWork beside the main conversation\n• Ask a side question. Open a side chat in the right panel. It starts with the latest turn from the main conversation and the passages you explicitly quote. You can ask about one decision without sending the whole conversation along.\n• Follow a subagent or a link. Select a child task on the timeline to read it in a separate tab while the parent stays open. Open a link beside the conversation or in your usual browser. Each conversation keeps its own browsing history.\n• Point to the exact detail. Select words in a reply or draw a box around part of an image, then add a comment. You can collect several comments before sending. Select a sent reference to return to the original passage or image region, even on an earlier page.",
      "truncated": true,
      "url": "https://github.com/jazzenchen/agent-hud-open/releases/tag/v0.7.24"
-    },
-    {
-     "version": "v0.7.23",
-     "date": "2026-12-28",
-     "notes": "Changes\n• Switch between Settings and Sessions in one desktop window without losing your draft. Use Open workbench in the tray to choose the desktop app or a browser connection.\n• Collapse the entire session sidebar and restore it at its previous width. Search and filter next to the sidebar title. Web Remote keeps its navigation rail and lets you switch between Sessions and Dashboard.\n• Expand command-line tasks and results in the timeline and revisit their history.\n• Save multiple license keys and choose which one to use on this computer. Adding a key alone does not take a seat.\n• See the account and plan together in Statistics and the HUD. Plans with no published monthly price are distinguished from free plans.\n中文更新说明\n• 设置和会话共用一个桌面窗口，切换时保留会话草稿。托盘的「打开工作台」菜单可选择桌面版、本地网页、Tailscale 或远程链接。\n• 会话左栏可完全收起，再次展开时恢复原宽。搜索和筛选移到侧栏标题旁。Web Remote 保留独立竖栏，支持在会话和用量看板之间切换。\n• 时间线可以展开命令行任务和结果，查看历史记录。\n• 支持保存多把许可证，添加时不占用名额，可单独指定这台电脑使用哪一把。\n• 统计页和 HUD 同时展示账号与套餐，区分免费套餐与未公布月价的套餐。\nDownloads and compatibility\n• macOS 14 or later. Choose the arm64 DMG for Apple Silicon or the x86_64 DMG for Intel. Both are signed and notarized.",
-     "truncated": true,
-     "url": "https://github.com/jazzenchen/agent-hud-open/releases/tag/v0.7.23"
     }
    ],
    "pending": {
@@ -5242,7 +5242,7 @@
    "pending": {
     "version": "v0.3.21",
     "state": "waiting",
-    "ready": "2027-01-01T09:19:29Z"
+    "ready": "2027-01-02T09:37:01Z"
    }
   },
   {
@@ -6021,8 +6021,7 @@
    ],
    "pending": {
     "version": "v2.6.1",
-    "state": "waiting",
-    "ready": "2027-01-01T10:35:35Z"
+    "state": "blocked"
    }
   },
   {
