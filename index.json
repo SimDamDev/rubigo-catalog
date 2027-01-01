@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated": "2027-01-01T20:41:33Z",
+ "generated": "2027-01-01T23:41:50Z",
  "topics": [
   {
    "id": "graphics",
@@ -1125,7 +1125,7 @@
    ],
    "certified": {
     "level": "pinned",
-    "date": "2026-12-31"
+    "date": "2027-01-01"
    },
    "installers": [
     {
@@ -1135,9 +1135,9 @@
      ],
      "kind": "download",
      "format": "installer",
-     "url": "https://github.com/SenseiIssei/Caruspex/releases/download/v0.40.0/Caruspex-0.40.0-windows-x64-setup.exe",
-     "sha256": "ce5dca823f5efebe9c4fc1c13da7b68fd5c681af75163373ab25c6c2a783dab5",
-     "version": "v0.40.0",
+     "url": "https://github.com/SenseiIssei/Caruspex/releases/download/v0.41.0/Caruspex-0.41.0-windows-x64-setup.exe",
+     "sha256": "2833a7f156bf5c40acdfee92e8ef8ecbafa1bf4d63f0d3dd1c5e7f3eecfc8846",
+     "version": "v0.41.0",
      "github": {
       "repo": "SenseiIssei/Caruspex",
       "asset": "^Caruspex-[0-9.]+-windows-x64-setup\\.exe$"
@@ -1150,9 +1150,9 @@
      ],
      "kind": "download",
      "format": "appimage",
-     "url": "https://github.com/SenseiIssei/Caruspex/releases/download/v0.40.0/Caruspex-0.40.0-linux-x86_64.AppImage",
-     "sha256": "07d77da51edffb9cfaf4aea597a31910d19fa211ec13d8ba27cd5e0516d8d498",
-     "version": "v0.40.0",
+     "url": "https://github.com/SenseiIssei/Caruspex/releases/download/v0.41.0/Caruspex-0.41.0-linux-x86_64.AppImage",
+     "sha256": "6cb6561ede860c2397dd98245f390cd97d572257ad7e54af230d24cb270647d7",
+     "version": "v0.41.0",
      "github": {
       "repo": "SenseiIssei/Caruspex",
       "asset": "^Caruspex-[0-9.]+-linux-x86_64\\.AppImage$"
@@ -1165,9 +1165,9 @@
      ],
      "kind": "download",
      "format": "installer",
-     "url": "https://github.com/SenseiIssei/Caruspex/releases/download/v0.40.0/Caruspex-0.40.0-macos.dmg",
-     "sha256": "fadf86a323f184e6613a1510b1f9a599d64a2db500b0e2b6f0f6389018ecc679",
-     "version": "v0.40.0",
+     "url": "https://github.com/SenseiIssei/Caruspex/releases/download/v0.41.0/Caruspex-0.41.0-macos.dmg",
+     "sha256": "375e66f1c525477707250175b0d2917484e2bf81a22aa3b0dccd4bd92c823a14",
+     "version": "v0.41.0",
      "github": {
       "repo": "SenseiIssei/Caruspex",
       "asset": "^Caruspex-[0-9.]+-macos\\.dmg$"
@@ -1179,6 +1179,13 @@
     "since": "2026-10"
    },
    "releases": [
+    {
+     "version": "v0.41.0",
+     "date": "2026-12-31",
+     "notes": "Deutsch\nIn dieser Version geht es um die Steuergeräte: Caruspex findet mehr davon, liest ältere VW und Audi ohne Umwege, und ein Problem lässt sich mit einer Datei melden.\nAlle Steuergeräte\n• Caruspex kennt jetzt 855 Adressen von Steuergeräten, bisher waren es 645. Neue gibt es bei fast allen großen Marken, von BMW, Ford und Toyota bis Volvo und Porsche\n• Viele Marken haben eine eigene Suche. Sie hört dort zu, wo die Steuergeräte dieser Marke wirklich antworten. Bisher blieben viele stumm, obwohl sie da waren\n• Bei Ford erreicht auch ein ELM327 mit Schalter „HS/MS“ die zweite Datenleitung. Dort hängen oft Airbag, Bremsen und Türen\n• Neue Seite „Funktionen“ im Profimodus: Sie zeigt für jedes Steuergerät, was es kann und was Caruspex damit schon kann\n• Tesla Model S und X bis 2020: elf Werte der Batterie, dafür braucht es ein Adapterkabel\nÄltere VW, Audi, Seat und Skoda\n• Ein OBDLink liest jetzt auch die Steuergeräte an der K-Leitung, ohne KKL-Kabel. An einem Audi A4 von 2007 getestet: neun von neun Steuergeräten, vorher war es eins",
+     "truncated": true,
+     "url": "https://github.com/SenseiIssei/Caruspex/releases/tag/v0.41.0"
+    },
     {
      "version": "v0.40.0",
      "date": "2026-12-30",
@@ -1192,20 +1199,8 @@
      "notes": "Deutsch\nLange Fehlerlisten kamen bisher nicht immer ganz an, zum Beispiel bei einem Ford F-150. Das ist behoben. Außerdem gehören Kraftstoff und Hubraum jetzt zum Auto und nicht mehr zur ganzen App.\nFehler lesen\n• Eine lange Antwort wird bis zum Ende gelesen. Bisher brach Caruspex nach zwei Sekunden ab, dann fehlten Codes und ganze Steuergeräte\n• Eine einzelne verlorene Antwort lässt ein Auto nicht mehr wie eines aussehen, das nur den neueren Standard UDS kann\n• Codes, deren Prüfung nur noch nicht gelaufen ist, stehen nicht mehr als Fehler da. Ford listet jeden bekannten Code so auf\n• Manche Motorsteuergeräte schweigen nach einer Anfrage an alle für rund fünf Sekunden, etwa im Fiat Doblo 1.6 Multijet. Sie werden danach noch einmal gefragt, in der App, auf der Befehlszeile und über MCP\nGarage\n• Kraftstoff und Hubraum für den Bordcomputer werden je Auto gespeichert und kommen mit in die Sicherung\n• Eigene Formeln können Angaben des Autos lesen, zum Beispiel car{TankCapacity}\n• Beim Laden einer Sicherung in ein vorhandenes Auto lassen sich geänderte Einstellungen zurückholen, mit Rückfrage",
      "truncated": true,
      "url": "https://github.com/SenseiIssei/Caruspex/releases/tag/v0.39.0"
-    },
-    {
-     "version": "v0.38.0",
-     "date": "2026-12-29",
-     "notes": "Deutsch\nMit manchen günstigen Bluetooth-Adaptern kam bisher kein einziger Live-Wert an. Das ist behoben. Außerdem bleiben Ergebnisse jetzt bei dem Auto, zu dem sie gehören, und die Garage sagt Bescheid, wenn sie nicht gespeichert werden konnte.\nVerbinden und Live-Werte\n• Manche Adapter mit ELM327 v1.5 antworten nicht, wenn sechs Werte auf einmal gefragt werden. Caruspex merkt das beim ersten Mal und fragt dann einen Wert nach dem anderen\n• Meldet das Auto seine Batteriespannung nicht, zeigt die Startseite die, die der Adapter misst, und sagt das dazu\n• Wer in den Einstellungen „CAN zuerst“ wählt, erreicht jetzt auch ältere Autos von General Motors (J1850 VPW)\nGarage und Ergebnisse\n• Nach dem Wechsel zu einem anderen Auto stehen bei Gesundheitscheck, Gebrauchtwagen-Check, Elektroauto-Seite und Steuergeräten nicht mehr die Ergebnisse des vorigen\n• Konnte die Garage nicht gespeichert werden, etwa weil die Festplatte voll ist, kommt ein Hinweis, und Caruspex versucht es noch einmal\n• Tankfüllungen und Wartungen landen nicht mehr beim falschen Auto, wenn die Verbindung zwischendurch abreißt",
-     "truncated": true,
-     "url": "https://github.com/SenseiIssei/Caruspex/releases/tag/v0.38.0"
     }
    ],
-   "pending": {
-    "version": "v0.41.0",
-    "state": "waiting",
-    "ready": "2027-01-01T21:40:49Z"
-   },
    "fix": {
     "version": "v0.40.0",
     "flaws": [
@@ -4715,7 +4710,7 @@
    ],
    "certified": {
     "level": "pinned",
-    "date": "2026-12-31"
+    "date": "2027-01-01"
    },
    "installers": [
     {
@@ -4725,9 +4720,9 @@
      ],
      "kind": "download",
      "format": "installer",
-     "url": "https://github.com/rainmeter/rainmeter/releases/download/v5.0.3.5430/Rainmeter-5.0.3.exe",
-     "sha256": "345e43af764ce81d743894d0e9f6e618810cf4cd4b3879ec44f77268e7b42a5f",
-     "version": "v5.0.3.5430",
+     "url": "https://github.com/rainmeter/rainmeter/releases/download/v5.0.4.5450/Rainmeter-5.0.4.exe",
+     "sha256": "6dcc250db7574573df73db71b90a003868b0ea9ece03cb70d803e1d7be19b012",
+     "version": "v5.0.4.5450",
      "github": {
       "repo": "rainmeter/rainmeter",
       "asset": "^Rainmeter-[0-9.]+\\.exe$"
@@ -4740,29 +4735,24 @@
    },
    "releases": [
     {
+     "version": "v5.0.4.5450",
+     "date": "2026-12-31",
+     "notes": "Version History · Release Notes · Manual\nRainmeter 5.0 requires Windows 11 or 64-bit Windows 10 version 1903+. For older versions of Windows or 32-bit Windows, download Rainmeter 4.5.28.",
+     "url": "https://github.com/rainmeter/rainmeter/releases/tag/v5.0.4.5450"
+    },
+    {
+     "version": "v5.0.3.5430",
+     "date": "2026-12-28",
+     "notes": "December 28, 2026 release of Rainmeter 5.0.3\nRelease Notes · Version History · Manual\nRainmeter 5.0 requires Windows 11 or 64-bit Windows 10 version 1903+. For older versions of Windows or 32-bit Windows, download Rainmeter 4.5.28.",
+     "url": "https://github.com/rainmeter/rainmeter/releases/tag/v5.0.3.5430"
+    },
+    {
      "version": "v5.0.2.5423",
      "date": "2026-12-23",
      "notes": "December 23, 2026 release of Rainmeter 5.0.2\nRelease Notes · Version History · Manual\nRainmeter 5.0 requires Windows 11 or 64-bit Windows 10 version 1903+. For older versions of Windows or 32-bit Windows, download Rainmeter 4.5.28.",
      "url": "https://github.com/rainmeter/rainmeter/releases/tag/v5.0.2.5423"
-    },
-    {
-     "version": "v5.0.1.5402",
-     "date": "2026-12-20",
-     "notes": "December 20, 2026 release of Rainmeter 5.0.1\nChangelog · Rainmeter manual\nRainmeter 5.0 requires Windows 11 or 64-bit Windows 10 version 1903+. For older versions of Windows or 32-bit Windows, download Rainmeter 4.5.28.",
-     "url": "https://github.com/rainmeter/rainmeter/releases/tag/v5.0.1.5402"
-    },
-    {
-     "version": "v4.5.28.3936",
-     "date": "2026-10-12",
-     "notes": "October 12, 2026 release of Rainmeter 4.5.28\nChangelog:",
-     "url": "https://github.com/rainmeter/rainmeter/releases/tag/v4.5.28.3936"
     }
-   ],
-   "pending": {
-    "version": "v5.0.4.5450",
-    "state": "waiting",
-    "ready": "2027-01-01T22:22:00Z"
-   }
+   ]
   },
   {
    "schema_version": 1,
@@ -6020,8 +6010,9 @@
     }
    ],
    "pending": {
-    "version": "v2.6.1",
-    "state": "blocked"
+    "version": "v2.6.2",
+    "state": "waiting",
+    "ready": "2027-01-02T21:44:13Z"
    }
   },
   {

@@ -642,6 +642,13 @@
  ],
  "dev.senseiissei.caruspex": [
   {
+   "version": "v0.41.0",
+   "date": "2026-12-31",
+   "notes": "Deutsch\nIn dieser Version geht es um die Steuergeräte: Caruspex findet mehr davon, liest ältere VW und Audi ohne Umwege, und ein Problem lässt sich mit einer Datei melden.\nAlle Steuergeräte\n• Caruspex kennt jetzt 855 Adressen von Steuergeräten, bisher waren es 645. Neue gibt es bei fast allen großen Marken, von BMW, Ford und Toyota bis Volvo und Porsche\n• Viele Marken haben eine eigene Suche. Sie hört dort zu, wo die Steuergeräte dieser Marke wirklich antworten. Bisher blieben viele stumm, obwohl sie da waren\n• Bei Ford erreicht auch ein ELM327 mit Schalter „HS/MS“ die zweite Datenleitung. Dort hängen oft Airbag, Bremsen und Türen\n• Neue Seite „Funktionen“ im Profimodus: Sie zeigt für jedes Steuergerät, was es kann und was Caruspex damit schon kann\n• Tesla Model S und X bis 2020: elf Werte der Batterie, dafür braucht es ein Adapterkabel\nÄltere VW, Audi, Seat und Skoda\n• Ein OBDLink liest jetzt auch die Steuergeräte an der K-Leitung, ohne KKL-Kabel. An einem Audi A4 von 2007 getestet: neun von neun Steuergeräten, vorher war es eins",
+   "truncated": true,
+   "url": "https://github.com/SenseiIssei/Caruspex/releases/tag/v0.41.0"
+  },
+  {
    "version": "v0.40.0",
    "date": "2026-12-30",
    "notes": "Deutsch\nDiese Version räumt auf: Viele Werte, die falsch waren oder fehlten, stimmen jetzt. Dazu kommen Traditionelles Chinesisch, 13 britische Marken und deutlich weniger Arbeitsspeicher.\nWerte und Prüfungen\n• 344 Werte bei 18 Modellen wurden am falschen Steuergerät gesucht, zum Beispiel beim VW ID.3, Audi A3, Kia Soul und Toyota RAV4 Hybrid. Sie werden jetzt dort gefragt, wo sie sind\n• Ladedruckregelung, Stickoxide, AdBlue-Stand und die Kennung der Motorsoftware werden richtig gelesen\n• Eine Prüfung, bei der die Verbindung abbricht, zählt nicht mehr als ganze. Bisher konnte sie ein Urteil aus der Hälfte der Daten geben\n• Ein Steuergerät gilt nicht mehr als „nicht verbaut“, nur weil unterwegs eine Antwort gestört war\n• Statistik und Bordcomputer rechnen gleich. Bisher zeigten sie für dieselbe Fahrt verschiedene Zahlen\n• Der Spritpreis im Bordcomputer kommt aus dem Tankbuch des Autos, auch wenn unterwegs getankt wird. Ohne eingegebenen Preis rechnet Caruspex nicht mehr mit 1,799 € je Liter\n• Der Gesundheitscheck warnt nicht mehr vor Selbsttests des Motors, die nur Nullen oder feste Werte melden. Gefunden an einem Changan",
@@ -654,13 +661,6 @@
    "notes": "Deutsch\nLange Fehlerlisten kamen bisher nicht immer ganz an, zum Beispiel bei einem Ford F-150. Das ist behoben. Außerdem gehören Kraftstoff und Hubraum jetzt zum Auto und nicht mehr zur ganzen App.\nFehler lesen\n• Eine lange Antwort wird bis zum Ende gelesen. Bisher brach Caruspex nach zwei Sekunden ab, dann fehlten Codes und ganze Steuergeräte\n• Eine einzelne verlorene Antwort lässt ein Auto nicht mehr wie eines aussehen, das nur den neueren Standard UDS kann\n• Codes, deren Prüfung nur noch nicht gelaufen ist, stehen nicht mehr als Fehler da. Ford listet jeden bekannten Code so auf\n• Manche Motorsteuergeräte schweigen nach einer Anfrage an alle für rund fünf Sekunden, etwa im Fiat Doblo 1.6 Multijet. Sie werden danach noch einmal gefragt, in der App, auf der Befehlszeile und über MCP\nGarage\n• Kraftstoff und Hubraum für den Bordcomputer werden je Auto gespeichert und kommen mit in die Sicherung\n• Eigene Formeln können Angaben des Autos lesen, zum Beispiel car{TankCapacity}\n• Beim Laden einer Sicherung in ein vorhandenes Auto lassen sich geänderte Einstellungen zurückholen, mit Rückfrage",
    "truncated": true,
    "url": "https://github.com/SenseiIssei/Caruspex/releases/tag/v0.39.0"
-  },
-  {
-   "version": "v0.38.0",
-   "date": "2026-12-29",
-   "notes": "Deutsch\nMit manchen günstigen Bluetooth-Adaptern kam bisher kein einziger Live-Wert an. Das ist behoben. Außerdem bleiben Ergebnisse jetzt bei dem Auto, zu dem sie gehören, und die Garage sagt Bescheid, wenn sie nicht gespeichert werden konnte.\nVerbinden und Live-Werte\n• Manche Adapter mit ELM327 v1.5 antworten nicht, wenn sechs Werte auf einmal gefragt werden. Caruspex merkt das beim ersten Mal und fragt dann einen Wert nach dem anderen\n• Meldet das Auto seine Batteriespannung nicht, zeigt die Startseite die, die der Adapter misst, und sagt das dazu\n• Wer in den Einstellungen „CAN zuerst“ wählt, erreicht jetzt auch ältere Autos von General Motors (J1850 VPW)\nGarage und Ergebnisse\n• Nach dem Wechsel zu einem anderen Auto stehen bei Gesundheitscheck, Gebrauchtwagen-Check, Elektroauto-Seite und Steuergeräten nicht mehr die Ergebnisse des vorigen\n• Konnte die Garage nicht gespeichert werden, etwa weil die Festplatte voll ist, kommt ein Hinweis, und Caruspex versucht es noch einmal\n• Tankfüllungen und Wartungen landen nicht mehr beim falschen Auto, wenn die Verbindung zwischendurch abreißt",
-   "truncated": true,
-   "url": "https://github.com/SenseiIssei/Caruspex/releases/tag/v0.38.0"
   }
  ],
  "email.hyperbox.Hyperbox": [
@@ -928,22 +928,22 @@
  ],
  "net.rainmeter.Rainmeter": [
   {
+   "version": "v5.0.4.5450",
+   "date": "2026-12-31",
+   "notes": "Version History · Release Notes · Manual\nRainmeter 5.0 requires Windows 11 or 64-bit Windows 10 version 1903+. For older versions of Windows or 32-bit Windows, download Rainmeter 4.5.28.",
+   "url": "https://github.com/rainmeter/rainmeter/releases/tag/v5.0.4.5450"
+  },
+  {
+   "version": "v5.0.3.5430",
+   "date": "2026-12-28",
+   "notes": "December 28, 2026 release of Rainmeter 5.0.3\nRelease Notes · Version History · Manual\nRainmeter 5.0 requires Windows 11 or 64-bit Windows 10 version 1903+. For older versions of Windows or 32-bit Windows, download Rainmeter 4.5.28.",
+   "url": "https://github.com/rainmeter/rainmeter/releases/tag/v5.0.3.5430"
+  },
+  {
    "version": "v5.0.2.5423",
    "date": "2026-12-23",
    "notes": "December 23, 2026 release of Rainmeter 5.0.2\nRelease Notes · Version History · Manual\nRainmeter 5.0 requires Windows 11 or 64-bit Windows 10 version 1903+. For older versions of Windows or 32-bit Windows, download Rainmeter 4.5.28.",
    "url": "https://github.com/rainmeter/rainmeter/releases/tag/v5.0.2.5423"
-  },
-  {
-   "version": "v5.0.1.5402",
-   "date": "2026-12-20",
-   "notes": "December 20, 2026 release of Rainmeter 5.0.1\nChangelog · Rainmeter manual\nRainmeter 5.0 requires Windows 11 or 64-bit Windows 10 version 1903+. For older versions of Windows or 32-bit Windows, download Rainmeter 4.5.28.",
-   "url": "https://github.com/rainmeter/rainmeter/releases/tag/v5.0.1.5402"
-  },
-  {
-   "version": "v4.5.28.3936",
-   "date": "2026-10-12",
-   "notes": "October 12, 2026 release of Rainmeter 4.5.28\nChangelog:",
-   "url": "https://github.com/rainmeter/rainmeter/releases/tag/v4.5.28.3936"
   }
  ],
  "org.7-zip.7-Zip": [
