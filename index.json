@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated": "2027-01-01T14:41:37Z",
+ "generated": "2027-01-01T20:41:33Z",
  "topics": [
   {
    "id": "graphics",
@@ -150,9 +150,9 @@
      ],
      "kind": "download",
      "format": "installer",
-     "url": "https://github.com/jazzenchen/agent-hud-open/releases/download/v0.7.26/Agent-HUD-0.7.26-windows-x86_64-unsigned-setup.exe",
-     "sha256": "d7112b2768cce3bb3c75ab29f9d8d7caa621a7bbd9998444e5f8afbca009c84f",
-     "version": "v0.7.26",
+     "url": "https://github.com/jazzenchen/agent-hud-open/releases/download/v0.7.27/Agent-HUD-0.7.27-windows-x86_64-unsigned-setup.exe",
+     "sha256": "b5f1780b4fa7f3a03a1979541d370babba01a0c42fef7a7b369c9f7e5bf61bd9",
+     "version": "v0.7.27",
      "github": {
       "repo": "jazzenchen/agent-hud-open",
       "asset": "^Agent-HUD-[0-9.]+-windows-x86_64-unsigned-setup\\.exe$"
@@ -165,9 +165,9 @@
      ],
      "kind": "download",
      "format": "appimage",
-     "url": "https://github.com/jazzenchen/agent-hud-open/releases/download/v0.7.26/Agent-HUD-0.7.26-linux-x86_64-unsigned.AppImage",
-     "sha256": "38b97d02286b27ef4e0f3961b384a64575e98b5687bf25a2b9b14afc63b1852e",
-     "version": "v0.7.26",
+     "url": "https://github.com/jazzenchen/agent-hud-open/releases/download/v0.7.27/Agent-HUD-0.7.27-linux-x86_64-unsigned.AppImage",
+     "sha256": "b5036fb9cc809e488985199d9adb25f39bba2b8559d3ced0dfecf1e0c2148e4e",
+     "version": "v0.7.27",
      "github": {
       "repo": "jazzenchen/agent-hud-open",
       "asset": "^Agent-HUD-[0-9.]+-linux-x86_64-unsigned\\.AppImage$"
@@ -180,9 +180,9 @@
      ],
      "kind": "download",
      "format": "installer",
-     "url": "https://github.com/jazzenchen/agent-hud-open/releases/download/v0.7.26/Agent-HUD-0.7.26-arm64.dmg",
-     "sha256": "1eb3babb80e1596b462a645098c2d671eb9b3cff1ae8d904a691c164c45b6a50",
-     "version": "v0.7.26",
+     "url": "https://github.com/jazzenchen/agent-hud-open/releases/download/v0.7.27/Agent-HUD-0.7.27-arm64.dmg",
+     "sha256": "25de9a1959dd4910594469921854dc678605da0db83cdca8d3d7dd25e3892a28",
+     "version": "v0.7.27",
      "github": {
       "repo": "jazzenchen/agent-hud-open",
       "asset": "^Agent-HUD-[0-9.]+-arm64\\.dmg$"
@@ -195,9 +195,9 @@
      ],
      "kind": "download",
      "format": "installer",
-     "url": "https://github.com/jazzenchen/agent-hud-open/releases/download/v0.7.26/Agent-HUD-0.7.26-x86_64.dmg",
-     "sha256": "fa9061a5851a508bbb3aa898737d2b76f2337a2f15d033eb17a75c5fbd0628a4",
-     "version": "v0.7.26",
+     "url": "https://github.com/jazzenchen/agent-hud-open/releases/download/v0.7.27/Agent-HUD-0.7.27-x86_64.dmg",
+     "sha256": "192cfa237e6cc6cbf0ba876fcf7cd978e67c0a44cd47de8ce6bdefef56c09ec3",
+     "version": "v0.7.27",
      "github": {
       "repo": "jazzenchen/agent-hud-open",
       "asset": "^Agent-HUD-[0-9.]+-x86_64\\.dmg$"
@@ -209,6 +209,13 @@
     "since": "2026-10"
    },
    "releases": [
+    {
+     "version": "v0.7.27",
+     "date": "2026-12-31",
+     "notes": "Changes\n• Switch between Sessions and Workspaces in the desktop sidebar. Change the workbench font size and color scheme at the bottom, or open Settings from More options.\n• Follow child sessions with branch lines in the sidebar. Codex badges now reflect the app currently holding the thread, and delivery labels stay out of session titles.\n• If you already collect Claude quota, you can select External local quota file in Settings. After you save, Agent HUD reads quota only from that file, even when the data expires.\n• Switching date ranges no longer leaves usage cards loading. Older panel requests can no longer replace newer results.\n• On Windows, TRAE CN can report prompts, tool use and completed turns through hooks. On macOS, Agent HUD distinguishes Antigravity IDE from the desktop app and does fewer process scans when checking for DeepSeek questions.\n• Fixed a timing issue that could lose a reply when a hook was about to time out.\n中文更新说明\n• 在桌面侧栏切换会话和工作区。底部可以调整工作台字号和配色，从「更多选项」回到设置。\n• 侧栏用树状连线标明子会话。Codex 徽标会跟随当前接管会话的应用，内部投递标签也不会再挤占会话标题。\n• 已有 Claude 额度采集程序时，可以在「设置 → 智能体 → Claude → 额度 → 来源」选择「外部本地额度文件」。保存成功后，即使数据过期，Agent HUD 也只从该文件读取额度。\n• 修复切换日期范围后用量卡片一直加载的问题。面板较早发出的请求也不会再覆盖新的结果。",
+     "truncated": true,
+     "url": "https://github.com/jazzenchen/agent-hud-open/releases/tag/v0.7.27"
+    },
     {
      "version": "v0.7.26",
      "date": "2026-12-31",
@@ -222,20 +229,8 @@
      "notes": "Ask an agent on your Mac to send a task to your Windows PC, then follow the reply from the original conversation. Paired computers can communicate directly over a local network or Tailscale without using a Remote seat. This release also adds local plugins for custom agents and experimental Codex Desktop sharing on Windows.\n中文更新说明 · Downloads and compatibility\nConnect two computers\n• On both computers, open Settings → Remote and turn on Allow local network access. Make sure they can reach each other over your LAN or Tailscale.\n• On the first computer, find Connect a computer and choose Copy link. Paste it into Join with a computer link on the other computer and choose Connect.\n• Try asking your agent to find the relevant session on the other computer, run the Windows tests there and send back the failures. If the project has no suitable session yet, ask it to start one in an offered folder.",
      "truncated": true,
      "url": "https://github.com/jazzenchen/agent-hud-open/releases/tag/v0.7.25"
-    },
-    {
-     "version": "v0.7.24",
-     "date": "2026-12-29",
-     "notes": "Keep the main conversation in view while you check a subagent’s work, ask a follow-up or open a link. This release also adds account-level pricing, improves the way the HUD attributes relay usage and brings experimental Codex Desktop sharing to macOS.\n中文更新说明 · Downloads and compatibility\nWork beside the main conversation\n• Ask a side question. Open a side chat in the right panel. It starts with the latest turn from the main conversation and the passages you explicitly quote. You can ask about one decision without sending the whole conversation along.\n• Follow a subagent or a link. Select a child task on the timeline to read it in a separate tab while the parent stays open. Open a link beside the conversation or in your usual browser. Each conversation keeps its own browsing history.\n• Point to the exact detail. Select words in a reply or draw a box around part of an image, then add a comment. You can collect several comments before sending. Select a sent reference to return to the original passage or image region, even on an earlier page.",
-     "truncated": true,
-     "url": "https://github.com/jazzenchen/agent-hud-open/releases/tag/v0.7.24"
     }
-   ],
-   "pending": {
-    "version": "v0.7.27",
-    "state": "waiting",
-    "ready": "2027-01-01T18:00:24Z"
-   }
+   ]
   },
   {
    "schema_version": 1,
@@ -2530,7 +2525,12 @@
      "truncated": true,
      "url": "https://github.com/aliumutidiz/frame-rust/releases/tag/v3.7.0"
     }
-   ]
+   ],
+   "pending": {
+    "version": "v3.9.1",
+    "state": "waiting",
+    "ready": "2027-01-02T17:48:11Z"
+   }
   },
   {
    "schema_version": 1,
@@ -5240,9 +5240,9 @@
     }
    ],
    "pending": {
-    "version": "v0.3.22",
+    "version": "v0.3.23",
     "state": "waiting",
-    "ready": "2027-01-02T14:37:41Z"
+    "ready": "2027-01-02T20:35:25Z"
    }
   },
   {
