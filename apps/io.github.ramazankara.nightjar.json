@@ -24,7 +24,7 @@
   ],
   "certified": {
     "level": "pinned",
-    "date": "2026-12-31"
+    "date": "2027-01-01"
   },
   "installers": [
     {
@@ -34,9 +34,9 @@
       ],
       "kind": "download",
       "format": "archive",
-      "url": "https://github.com/RamazanKara/nightjar/releases/download/v8.2.1/nightjar-desktop-8.2.1-windows-x86_64.zip",
-      "sha256": "41e617a774af53a6d0e17aabf3307a7ea2c57521103487a56b1da71bec602dbc",
-      "version": "v8.2.1",
+      "url": "https://github.com/RamazanKara/nightjar/releases/download/v8.3.0/nightjar-desktop-8.3.0-windows-x86_64.zip",
+      "sha256": "0213a41bd80e516d15523cb96d2e4fdb918591e0b3b93a2017222f977ada9b0a",
+      "version": "v8.3.0",
       "github": {
         "repo": "RamazanKara/nightjar",
         "asset": "^nightjar-desktop-[0-9.]+-windows-x86_64\\.zip$"
@@ -50,9 +50,9 @@
       ],
       "kind": "download",
       "format": "archive",
-      "url": "https://github.com/RamazanKara/nightjar/releases/download/v8.2.1/nightjar-desktop-8.2.1-windows-arm64.zip",
-      "sha256": "d5c530e32979fffafc96da55cedd66d61222f784b1901b27d97d030b7a230ef7",
-      "version": "v8.2.1",
+      "url": "https://github.com/RamazanKara/nightjar/releases/download/v8.3.0/nightjar-desktop-8.3.0-windows-arm64.zip",
+      "sha256": "2338eada29668d2c7098d17bcecac817938804643d351e8ac771fb19c81f56a8",
+      "version": "v8.3.0",
       "github": {
         "repo": "RamazanKara/nightjar",
         "asset": "^nightjar-desktop-[0-9.]+-windows-arm64\\.zip$"
@@ -66,9 +66,9 @@
       ],
       "kind": "download",
       "format": "appimage",
-      "url": "https://github.com/RamazanKara/nightjar/releases/download/v8.2.1/nightjar-desktop-8.2.1-x86_64.AppImage",
-      "sha256": "4b8687ccae76321dce329865d84ef35803cefeb0fa545ad2c00fd8bdd6f9cb1d",
-      "version": "v8.2.1",
+      "url": "https://github.com/RamazanKara/nightjar/releases/download/v8.3.0/nightjar-desktop-8.3.0-x86_64.AppImage",
+      "sha256": "2777a522a42484775d55c67604888565458d1d6e7816a4ac44613e899580dc90",
+      "version": "v8.3.0",
       "github": {
         "repo": "RamazanKara/nightjar",
         "asset": "^nightjar-desktop-[0-9.]+-x86_64\\.AppImage$"
@@ -81,9 +81,9 @@
       ],
       "kind": "download",
       "format": "appimage",
-      "url": "https://github.com/RamazanKara/nightjar/releases/download/v8.2.1/nightjar-desktop-8.2.1-aarch64.AppImage",
-      "sha256": "930143ef2c10cbfea4223138b949cfdc7aa38d419eeb55ef89f8ce7f21d7e1f4",
-      "version": "v8.2.1",
+      "url": "https://github.com/RamazanKara/nightjar/releases/download/v8.3.0/nightjar-desktop-8.3.0-aarch64.AppImage",
+      "sha256": "b680c59615c52e80d69514e01935ff2ec3dab40bcac99fec657057f61e97680b",
+      "version": "v8.3.0",
       "github": {
         "repo": "RamazanKara/nightjar",
         "asset": "^nightjar-desktop-[0-9.]+-aarch64\\.AppImage$"

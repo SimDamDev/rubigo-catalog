@@ -12,5 +12,12 @@
   "name": "RustyRAR",
   "rule": "files",
   "why": "no file matches ^RustyRAR-v[0-9.]+-macos-universal\\.dmg$"
+ },
+ "io.github.ramazankara.nightjar": {
+  "version": "v8.3.0",
+  "pinned": "v8.2.1",
+  "name": "Nightjar",
+  "rule": "people",
+  "why": "macos: published by RamazanKara, who did not publish the pinned release"
  }
 }

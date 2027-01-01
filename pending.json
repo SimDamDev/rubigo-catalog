@@ -34,13 +34,18 @@
   "ready": "2027-01-01T14:25:38Z"
  },
  "io.github.ramazankara.nightjar": {
-  "version": "v8.3.0",
+  "version": "v8.3.1",
   "state": "waiting",
-  "ready": "2026-12-31T23:52:32Z"
+  "ready": "2027-01-02T01:42:19Z"
  },
  "net.rainmeter.Rainmeter": {
   "version": "v5.0.4.5450",
   "state": "waiting",
   "ready": "2027-01-01T22:22:00Z"
+ },
+ "tech.zseven.OPStudio": {
+  "version": "v0.11.2",
+  "state": "waiting",
+  "ready": "2027-01-01T23:53:40Z"
  }
 }
