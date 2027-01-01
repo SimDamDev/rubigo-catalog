@@ -8,11 +8,6 @@
   "version": "v0.25.0",
   "state": "blocked"
  },
- "com.juandenis.faro": {
-  "version": "v1.4.36",
-  "state": "waiting",
-  "ready": "2027-01-01T07:01:31Z"
- },
  "com.tailremote.TailRemote": {
   "version": "v2.6.1",
   "state": "waiting",

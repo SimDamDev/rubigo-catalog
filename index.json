@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated": "2027-01-01T05:46:06Z",
+ "generated": "2027-01-01T08:41:38Z",
  "topics": [
   {
    "id": "graphics",
@@ -1989,7 +1989,7 @@
    ],
    "certified": {
     "level": "pinned",
-    "date": "2026-12-29"
+    "date": "2027-01-01"
    },
    "installers": [
     {
@@ -1999,9 +1999,9 @@
      ],
      "kind": "download",
      "format": "installer",
-     "url": "https://github.com/jhd3197/Faro/releases/download/v1.4.35/Faro_1.4.35_x64-setup.exe",
-     "sha256": "6f817652f13b908f3c223c4def42098dc88735df52708efcedcf82d68eab5a1e",
-     "version": "v1.4.35",
+     "url": "https://github.com/jhd3197/Faro/releases/download/v1.4.36/Faro_1.4.36_x64-setup.exe",
+     "sha256": "e324de64f108ab259f1bc8ef86fa5cf7385c91ba7d4657ac28179171c590d8c4",
+     "version": "v1.4.36",
      "github": {
       "repo": "jhd3197/Faro",
       "asset": "^Faro_[0-9.]+_x64-setup\\.exe$"
@@ -2013,6 +2013,13 @@
     "since": "2026-05"
    },
    "releases": [
+    {
+     "version": "v1.4.36",
+     "date": "2026-12-31",
+     "notes": "Keep saved passwords in the keychain, never in a plain file\n• Saved passwords, key passphrases, proxy passwords and Cloudflare token secrets are kept in your system's keychain. If an older version left any in a readable file, Faro moves them the first time it starts.\n• On a computer without a keychain, Faro keeps what you type until you close it, and no longer writes it to a file. If old passwords are still in the file, it asks you to remove them.\n• Encrypted backups now include long sign-in tokens, such as OneDrive's. Make a new backup after updating: older ones can miss them.\n• A pasted Google Cloud key can be saved on Windows. It used to be too long for the keychain.\n• Fixed deleted passwords that sometimes stayed in Windows Credential Manager.\n• Faro no longer shows \"Entry Point Not Found\" popups at launch when the installed faro-cli is broken. You only see Faro's own prompt to update it.\nCross-platform desktop client for SFTP · FTP · S3 · plus the Agent Bridge (hand a live SSH session to an AI agent). Grab the installer for your OS below.",
+     "truncated": true,
+     "url": "https://github.com/jhd3197/Faro/releases/tag/v1.4.36"
+    },
     {
      "version": "v1.4.35",
      "date": "2026-12-26",
@@ -2026,20 +2033,8 @@
      "notes": "Fix faro-cli on Windows and verify it before installing\n• faro-cli starts again on Windows. Downloads from 1.4.28 to 1.4.33 closed with an error right away.\n• If the installed faro-cli doesn't start, Settings says so and Faro offers to replace it.\n• Faro checks the signature on faro-cli before installing or updating it, and refuses a download that isn't signed or was changed.\n• Deleting a HubSpot, WordPress or Dynamics connection also removes its saved credentials from your computer.\nCross-platform desktop client for SFTP · FTP · S3 · plus the Agent Bridge (hand a live SSH session to an AI agent). Grab the installer for your OS below.\n🖥️ Desktop app\nmacOS (universal — Intel + Apple Silicon)\n⚠️ macOS Gatekeeper: these builds are not notarized by Apple, so the first launch is blocked (\"Faro is damaged / from an unidentified developer\"). Drag Faro.app into /Applications, then run this once in Terminal:\nThen open it normally. (You only need to do this once per install.)\nWindows (x64)\n⚠️ Windows SmartScreen: unsigned installer, so you'll see \"Windows protected your PC.\" Click More info → Run anyway. The -setup.exe is the NSIS installer; the .msi is for managed/MDM deployments.",
      "truncated": true,
      "url": "https://github.com/jhd3197/Faro/releases/tag/v1.4.34"
-    },
-    {
-     "version": "v1.4.33",
-     "date": "2026-12-23",
-     "notes": "Connect HubSpot with a personal access key and browse real design folders\n• HubSpot connections accept a personal access key (the one hs account auth asks for), not only a private-app token.\n• HubSpot design folders list their real files and subfolders instead of looking empty, and deleting or renaming one now takes effect.\n• Settings › CLIs recognizes accounts signed in with HubSpot CLI 8, and Sign in runs the current hs account auth command.\n• Renaming a HubSpot design folder copies every file before removing the old ones.\n• Pressing Escape just as a dialog opens closes that dialog, not the window underneath it.\nDetails and test notes: #133, #135\nCross-platform desktop client for SFTP · FTP · S3 · plus the Agent Bridge (hand a live SSH session to an AI agent). Grab the installer for your OS below.\n🖥️ Desktop app\nmacOS (universal — Intel + Apple Silicon)\n⚠️ macOS Gatekeeper: these builds are not notarized by Apple, so the first launch is blocked (\"Faro is damaged / from an unidentified developer\"). Drag Faro.app into /Applications, then run this once in Terminal:\nThen open it normally. (You only need to do this once per install.)",
-     "truncated": true,
-     "url": "https://github.com/jhd3197/Faro/releases/tag/v1.4.33"
     }
-   ],
-   "pending": {
-    "version": "v1.4.36",
-    "state": "waiting",
-    "ready": "2027-01-01T07:01:31Z"
-   }
+   ]
   },
   {
    "schema_version": 1,

@@ -24,7 +24,7 @@
   ],
   "certified": {
     "level": "pinned",
-    "date": "2026-12-29"
+    "date": "2027-01-01"
   },
   "installers": [
     {
@@ -34,9 +34,9 @@
       ],
       "kind": "download",
       "format": "installer",
-      "url": "https://github.com/jhd3197/Faro/releases/download/v1.4.35/Faro_1.4.35_x64-setup.exe",
-      "sha256": "6f817652f13b908f3c223c4def42098dc88735df52708efcedcf82d68eab5a1e",
-      "version": "v1.4.35",
+      "url": "https://github.com/jhd3197/Faro/releases/download/v1.4.36/Faro_1.4.36_x64-setup.exe",
+      "sha256": "e324de64f108ab259f1bc8ef86fa5cf7385c91ba7d4657ac28179171c590d8c4",
+      "version": "v1.4.36",
       "github": {
         "repo": "jhd3197/Faro",
         "asset": "^Faro_[0-9.]+_x64-setup\\.exe$"
