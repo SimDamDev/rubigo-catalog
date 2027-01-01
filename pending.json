@@ -13,19 +13,19 @@
   "state": "blocked"
  },
  "dev.rustyrar.app": {
-  "version": "v0.3.21",
+  "version": "v0.3.22",
   "state": "waiting",
-  "ready": "2027-01-02T09:37:01Z"
+  "ready": "2027-01-02T14:37:41Z"
  },
  "dev.senseiissei.caruspex": {
   "version": "v0.41.0",
   "state": "waiting",
   "ready": "2027-01-01T21:40:49Z"
  },
- "io.github.frame_rust.Manager": {
-  "version": "v3.9.0",
+ "io.github.TriptoAfsin.Plugged": {
+  "version": "v1.0.1",
   "state": "waiting",
-  "ready": "2027-01-01T14:25:38Z"
+  "ready": "2027-01-02T14:13:31Z"
  },
  "io.github.ramazankara.nightjar": {
   "version": "v8.3.1",

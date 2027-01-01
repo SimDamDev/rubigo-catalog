@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated": "2027-01-01T11:41:33Z",
+ "generated": "2027-01-01T14:41:37Z",
  "topics": [
   {
    "id": "graphics",
@@ -2484,7 +2484,7 @@
    ],
    "certified": {
     "level": "pinned",
-    "date": "2026-12-31"
+    "date": "2027-01-01"
    },
    "installers": [
     {
@@ -2494,9 +2494,9 @@
      ],
      "kind": "download",
      "format": "archive",
-     "url": "https://github.com/aliumutidiz/frame-rust/releases/download/v3.8.0/frame-rust-v3.8.0-win64-portable.zip",
-     "sha256": "f3257a6d3dde9f3928b15f4d985e4647d98e99cdb89f348742411fb5ba1f6df2",
-     "version": "v3.8.0",
+     "url": "https://github.com/aliumutidiz/frame-rust/releases/download/v3.9.0/frame-rust-v3.9.0-win64-portable.zip",
+     "sha256": "31b09373703be401c4b5111b7d9045f947a0f84a18c148a32492f97aa64c23f0",
+     "version": "v3.9.0",
      "github": {
       "repo": "aliumutidiz/frame-rust",
       "asset": "^frame-rust-v[0-9.]+-win64-portable\\.zip$"
@@ -2510,6 +2510,13 @@
    },
    "releases": [
     {
+     "version": "v3.9.0",
+     "date": "2026-12-31",
+     "notes": "A new tray panel, Lively wallpapers with their settings, and a pause that keeps your wallpaper on screen.\n• Right-click the tray icon: a panel with your wallpaper, playback and recents\n• Pausing keeps the picture on screen, and gives its memory back\n• Lively wallpapers can be imported, settings included\n• Paste an image with Ctrl+V\nNew\n• Tray panel in place of the old menu: a picture of the running wallpaper, buttons, speed, recent wallpapers, playlists and memory use (#315, from an idea and with code by @ExorTek). Windows only.\n• A paused wallpaper stays on screen. After ten seconds scenes and videos also free their memory, and go on where they were. On Linux this works on KDE Plasma (by @Kenraaliskuutteri), Hyprland and similar desktops (by @javid-guluzada).\n• Lively wallpapers: drop the zip on the window. Their settings are in the panel on the right, and they follow your music.\n• Paste an image from the clipboard into the library, with Ctrl+V or from the Import menu.\n• Favorites from Steam: paste the link to your public profile in Settings (#371, by @javid-guluzada).\n• Sharper album covers on the music screen, looked up at Apple. Off until you turn it on (by @turbo-neko).",
+     "truncated": true,
+     "url": "https://github.com/aliumutidiz/frame-rust/releases/tag/v3.9.0"
+    },
+    {
      "version": "v3.8.0",
      "date": "2026-12-30",
      "notes": "Scenes that look right, a quicker music screen, and three new languages.\n• Missing pictures, flashing boxes and snow stuck in the middle: fixed\n• The music screen follows your player at once\n• Volume and mute change without restarting the wallpaper\n• Brazilian Portuguese, Traditional Chinese and Vietnamese\nNew\n• Volume and mute change while the wallpaper plays on (by @javid-guluzada). Before, it started again.\n• With Sound, a filter in the library for wallpapers that have sound of their own (by @javid-guluzada).\n• Hide the wallpapers that come with Wallpaper Engine, in Settings (by @javid-guluzada).\n• VLC on the music screen, and a shuffle button for players that support it (#343, by @EyadEhab). Windows only.\n• Brazilian Portuguese (by @Matheuz1480), Traditional Chinese (by @aunight) and Vietnamese (by @dung997tb).\n• Linux: an experimental Flatpak (by @Kenraaliskuutteri).\nFixed\n• Scenes with a picture missing, because one side of its fade was set to 0.\n• Scenes with a flashing box over them, and smoke that never moved. It now follows the mouse.\n• Snow, rain and petals that stayed small and in the middle of the screen.",
@@ -2522,20 +2529,8 @@
      "notes": "Playlists made simple, web wallpapers that feel the mouse, and your favorite scene behind the music.\n• Playlists rebuilt: pick wallpapers, press Play\n• Playlists can follow the time of day, and folders can be played too\n• Web wallpapers react to hovering, their buttons work and their videos can seek\n• A Wallpaper Engine scene behind the music screen\n• French, and a package for Fedora\nNew\n• Playlists. The lists are on one side and their wallpapers on the other. Click wallpapers to add them, drag them into order, press Play, and the first one shows at once. A sentence says what is playing, or why nothing changes. Folders from your library can be played the same way.\n• By time of day. In the Playlists window, choose which playlist or folder plays from when.\n• A scene behind the music (#217, by @asphyxia000). Music, Appearance, Background: choose a Wallpaper Engine scene. It stays silent.\n• Shortcuts for pause and mute with keys of your own. Settings, Hotkeys. Windows only.\n• Two switches in Settings, Playback & Rules: scenes that do not follow the mouse, and wallpapers that do not react to sound.\n• Hide the taskbar when idle, together with the desktop icons. Windows only.",
      "truncated": true,
      "url": "https://github.com/aliumutidiz/frame-rust/releases/tag/v3.7.0"
-    },
-    {
-     "version": "v3.6.0",
-     "date": "2026-12-28",
-     "notes": "Desktop widgets: 119 of them, from pilot's watches to a till receipt, and you can make your own.\n• 119 desktop widgets for Windows: clocks, weather, music, calendars and system meters\n• OLED care, a rotation time of your own, and random Workshop wallpapers\n• Portable copies can update themselves\n• Wallpapers no longer turn black when they pause, and come back when a display returns\n• Pause while any app is in use, if you want that\nNew\n• Widgets (Windows only). Pick them from the Widgets tab, move them on a picture of your desktop, change colours, typefaces and size, or add a whole set at once. They sit above the wallpaper and below your windows. A widget is a folder with one JSON file, so you can copy one and change it: how to write one. While none is on the desktop, nothing runs for them.\n• OLED care: a longest time for one wallpaper on a display, in Playlists (by @SebaLz).\n• A rotation time of your own, from 1 minute to 24 hours, for all displays or one.\n• Random order for the Steam Workshop in Discover.\n• Portable updates: Download & Install now works for the portable zip too, starting with the update after this one (by @Nisrock).",
-     "truncated": true,
-     "url": "https://github.com/aliumutidiz/frame-rust/releases/tag/v3.6.0"
     }
-   ],
-   "pending": {
-    "version": "v3.9.0",
-    "state": "waiting",
-    "ready": "2027-01-01T14:25:38Z"
-   }
+   ]
   },
   {
    "schema_version": 1,
@@ -4462,6 +4457,11 @@
      "url": "https://github.com/TriptoAfsin/plugged/releases/tag/v0.9.9"
     }
    ],
+   "pending": {
+    "version": "v1.0.1",
+    "state": "waiting",
+    "ready": "2027-01-02T14:13:31Z"
+   },
    "fix": {
     "version": "v0.9.10",
     "flaws": [
@@ -5240,9 +5240,9 @@
     }
    ],
    "pending": {
-    "version": "v0.3.21",
+    "version": "v0.3.22",
     "state": "waiting",
-    "ready": "2027-01-02T09:37:01Z"
+    "ready": "2027-01-02T14:37:41Z"
    }
   },
   {
