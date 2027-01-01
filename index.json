@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated": "2027-01-01T02:45:07Z",
+ "generated": "2027-01-01T05:46:06Z",
  "topics": [
   {
    "id": "graphics",
@@ -1177,18 +1177,6 @@
       "repo": "SenseiIssei/Caruspex",
       "asset": "^Caruspex-[0-9.]+-macos\\.dmg$"
      }
-    }
-   ],
-   "flaws": [
-    {
-     "id": "GHSA-vg79-3pq8-rvhf",
-     "severity": "medium",
-     "date": "2026-12-30",
-     "url": "https://github.com/SenseiIssei/Caruspex/security/advisories/GHSA-vg79-3pq8-rvhf",
-     "versions": [
-      "v0.36.0"
-     ],
-     "fixed": "0.40.0"
     }
    ],
    "maturity": {
