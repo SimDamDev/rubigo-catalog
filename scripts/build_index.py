@@ -19,6 +19,7 @@ import pathlib
 import re
 import sys
 import urllib.error
+import urllib.parse
 import urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -103,6 +104,23 @@ def http_ok(url):
         return False, str(e).encode()
 
 
+def pin_checks(inst):
+    """A pinned file: look at its own release. The latest one may be of another product of the same repository."""
+    gh, tag, name = inst["github"], inst["version"], urllib.parse.unquote(inst["url"].rsplit("/", 1)[1])
+    ok, body = http_ok(f"https://api.github.com/repos/{gh['repo']}/releases/tags/{urllib.parse.quote(tag, safe='')}")
+    if not ok:
+        return [f"no release {tag} in {gh['repo']}"]
+    asset = next((a for a in json.loads(body).get("assets", []) if a["name"] == name), None)
+    if not asset:
+        return [f"{name} is not in the release {tag} of {gh['repo']}"]
+    errs = []
+    if asset.get("digest") and "sha256" in inst and asset["digest"] != f"sha256:{inst['sha256']}":
+        errs.append(f"{name} of {gh['repo']} {tag} is now another file than the pinned one")
+    if not re.search(gh["asset"], name):
+        errs.append(f"{name} does not match {gh['asset']}: newer releases would not be found")
+    return errs
+
+
 def remote_checks(app):
     errs = []
     for i, inst in enumerate(app["installers"]):
@@ -136,6 +154,9 @@ def remote_checks(app):
                 errs.append(f"{where}: homebrew {what} {inst['package']} not found")
         elif kind == "download" and "github" in inst:
             gh = inst["github"]
+            if "url" in inst and inst.get("version"):
+                errs += [f"{where}: {e}" for e in pin_checks(inst)]
+                continue
             ok, body = http_ok(f"https://api.github.com/repos/{gh['repo']}/releases/latest")
             if not ok:
                 errs.append(f"{where}: no latest release for {gh['repo']}")
