@@ -1,30 +1,9 @@
 {
- "com.getartcraft.PhotoCraft": {
-  "version": "v0.25.0",
-  "pinned": "v0.24.6",
-  "name": "PhotoCraft",
-  "rule": "people",
-  "why": "linux, macos, windows: published by dylanmtaylor, who did not publish the pinned release"
- },
  "com.tailremote.TailRemote": {
   "version": "v2.6.1",
   "pinned": "v2.6.0",
   "name": "TailRemote",
   "rule": "files",
   "why": "no file matches ^TailRemote-[0-9.]+-windows-x64\\.zip$"
- },
- "dev.rustyrar.app": {
-  "version": "v0.3.20",
-  "pinned": "v0.3.19",
-  "name": "RustyRAR",
-  "rule": "files",
-  "why": "no file matches ^RustyRAR-v[0-9.]+-macos-universal\\.dmg$"
- },
- "tech.zseven.OPStudio": {
-  "version": "v0.11.2",
-  "pinned": "v0.11.1",
-  "name": "OP Studio",
-  "rule": "people",
-  "why": "linux, macos, windows: published by Kayshen-X, who did not publish the pinned release"
  }
 }

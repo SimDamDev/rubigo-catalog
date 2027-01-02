@@ -628,16 +628,16 @@
  ],
  "dev.rustyrar.app": [
   {
-   "version": "v0.3.18",
-   "date": "2026-12-29",
-   "notes": "What's Changed\n• fix(core): find the legacy ZIP name encoding when Windows uses UTF-8\n• fix(native): prevent title bar flicker when switching window focus",
-   "url": "https://github.com/Sujalx77/Rustyrar/releases/tag/v0.3.18"
+   "version": "v0.3.21",
+   "date": "2026-12-30",
+   "notes": "New and completed translations\n• Polish UI language added (Polski, code pl).\n• Persian UI language added (فارسی, code fa). Persian text now gets a Persian-capable font, joined letter forms and right-to-left display order.\n• Traditional and Simplified Chinese translations completed (PR #85 by @zack709), including menus, dialogs and Explorer menu labels.\n• All new UI strings are translated in every language table.\nNative app UI changes (issue 88)\n• Address bar replaces the breadcrumbs. It shows the archive name and the folder inside the archive; the folder part is editable, and the Up button stays.\n• Attributes column added as the last column, with D for folders and E for encrypted entries.\n• Favourites menu added. It lists saved archives and has \"Add Current Archive\".\n• Toolbar order now follows WinRAR: Add, Extract To, Test, Find, Info, then Settings. Open moved to the File menu.\n• Create Archive dialog: new \"Test archive after creating\" checkbox, and custom split size is now a number plus a KB/MB/GB unit.\n• Deferred until the core supports them: dictionary size, \"put each file in a separate archive\", View/Delete toolbar buttons and the classic layout toggle.",
+   "url": "https://github.com/Sujalx77/Rustyrar/releases/tag/v0.3.21"
   },
   {
-   "version": "v0.3.17",
-   "date": "2026-12-28",
-   "notes": "What's Changed\n• fix(core): keep the old archive when a create is cancelled\n• Localize Windows Explorer commands and add a two-level RustyRAR menu\n• fix(core): follow up on replacing archives\n• fix(core): keep all input files in split archives\n• Add Ukrainian localization\n• fix(core): detect legacy encodings of ZIP entry names\n• feat: keep the Mark of the Web and show disguised file names\n• Add drag & drop to add files to an open archive; Extract button opens destination dialog\n• feat: choose the ZIP name encoding and save names as UTF-8\n• fix(native): hide the pale window frame from Windows (issue #61)\n• feat(native): Ctrl+C copy and working drag-out for issue #67",
-   "url": "https://github.com/Sujalx77/Rustyrar/releases/tag/v0.3.17"
+   "version": "v0.3.20",
+   "date": "2026-12-30",
+   "notes": "What's Changed\n• Complete Traditional and Simplified Chinese UI translations",
+   "url": "https://github.com/Sujalx77/Rustyrar/releases/tag/v0.3.20"
   }
  ],
  "dev.senseiissei.caruspex": [

@@ -1,8 +1,4 @@
 {
- "com.getartcraft.PhotoCraft": {
-  "version": "v0.25.0",
-  "state": "blocked"
- },
  "com.tailremote.TailRemote": {
   "version": "v2.6.2",
   "state": "waiting",
@@ -19,17 +15,18 @@
   "ready": "2027-01-03T00:49:22Z"
  },
  "io.github.TriptoAfsin.Plugged": {
-  "version": "v1.0.1",
+  "version": "v1.1.0",
   "state": "waiting",
-  "ready": "2027-01-02T14:13:31Z"
+  "ready": "2027-01-03T10:07:47Z"
  },
  "io.github.frame_rust.Manager": {
   "version": "v3.9.1",
   "state": "waiting",
   "ready": "2027-01-02T17:48:11Z"
  },
- "tech.zseven.OPStudio": {
-  "version": "v0.11.2",
-  "state": "blocked"
+ "io.github.juansebsol.repixel": {
+  "version": "v0.8.0",
+  "state": "waiting",
+  "ready": "2027-01-03T02:55:32Z"
  }
 }
