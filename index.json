@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated": "2027-01-01T23:41:50Z",
+ "generated": "2027-01-02T02:42:13Z",
  "topics": [
   {
    "id": "graphics",
@@ -1201,6 +1201,11 @@
      "url": "https://github.com/SenseiIssei/Caruspex/releases/tag/v0.39.0"
     }
    ],
+   "pending": {
+    "version": "v0.42.0",
+    "state": "waiting",
+    "ready": "2027-01-03T00:49:22Z"
+   },
    "fix": {
     "version": "v0.40.0",
     "flaws": [
@@ -3518,7 +3523,7 @@
    ],
    "certified": {
     "level": "pinned",
-    "date": "2027-01-01"
+    "date": "2027-01-02"
    },
    "installers": [
     {
@@ -3528,9 +3533,9 @@
      ],
      "kind": "download",
      "format": "archive",
-     "url": "https://github.com/RamazanKara/nightjar/releases/download/v8.3.0/nightjar-desktop-8.3.0-windows-x86_64.zip",
-     "sha256": "0213a41bd80e516d15523cb96d2e4fdb918591e0b3b93a2017222f977ada9b0a",
-     "version": "v8.3.0",
+     "url": "https://github.com/RamazanKara/nightjar/releases/download/v8.3.1/nightjar-desktop-8.3.1-windows-x86_64.zip",
+     "sha256": "cb1433f7c6bb8e7d0f5d5d37e3cc718dd12e8aed17a07632b2691c29ed4b4286",
+     "version": "v8.3.1",
      "github": {
       "repo": "RamazanKara/nightjar",
       "asset": "^nightjar-desktop-[0-9.]+-windows-x86_64\\.zip$"
@@ -3544,9 +3549,9 @@
      ],
      "kind": "download",
      "format": "archive",
-     "url": "https://github.com/RamazanKara/nightjar/releases/download/v8.3.0/nightjar-desktop-8.3.0-windows-arm64.zip",
-     "sha256": "2338eada29668d2c7098d17bcecac817938804643d351e8ac771fb19c81f56a8",
-     "version": "v8.3.0",
+     "url": "https://github.com/RamazanKara/nightjar/releases/download/v8.3.1/nightjar-desktop-8.3.1-windows-arm64.zip",
+     "sha256": "081e5cc1c8301624245f6f142338ff18957c3b8f2c8c5f01b600091ca088cd48",
+     "version": "v8.3.1",
      "github": {
       "repo": "RamazanKara/nightjar",
       "asset": "^nightjar-desktop-[0-9.]+-windows-arm64\\.zip$"
@@ -3560,9 +3565,9 @@
      ],
      "kind": "download",
      "format": "appimage",
-     "url": "https://github.com/RamazanKara/nightjar/releases/download/v8.3.0/nightjar-desktop-8.3.0-x86_64.AppImage",
-     "sha256": "2777a522a42484775d55c67604888565458d1d6e7816a4ac44613e899580dc90",
-     "version": "v8.3.0",
+     "url": "https://github.com/RamazanKara/nightjar/releases/download/v8.3.1/nightjar-desktop-8.3.1-x86_64.AppImage",
+     "sha256": "367b02feaa45c735faf998178ffe5e1e346d932137a920f1fd9e9895bff86e09",
+     "version": "v8.3.1",
      "github": {
       "repo": "RamazanKara/nightjar",
       "asset": "^nightjar-desktop-[0-9.]+-x86_64\\.AppImage$"
@@ -3575,9 +3580,9 @@
      ],
      "kind": "download",
      "format": "appimage",
-     "url": "https://github.com/RamazanKara/nightjar/releases/download/v8.3.0/nightjar-desktop-8.3.0-aarch64.AppImage",
-     "sha256": "b680c59615c52e80d69514e01935ff2ec3dab40bcac99fec657057f61e97680b",
-     "version": "v8.3.0",
+     "url": "https://github.com/RamazanKara/nightjar/releases/download/v8.3.1/nightjar-desktop-8.3.1-aarch64.AppImage",
+     "sha256": "09f226c2d852f9722fecce966e3e2017c78d7cb84ef8de80e55f4549b9355eca",
+     "version": "v8.3.1",
      "github": {
       "repo": "RamazanKara/nightjar",
       "asset": "^nightjar-desktop-[0-9.]+-aarch64\\.AppImage$"
@@ -3590,9 +3595,9 @@
      ],
      "kind": "download",
      "format": "installer",
-     "url": "https://github.com/RamazanKara/nightjar/releases/download/v8.2.1/nightjar-desktop-8.2.1-macos-universal.dmg",
-     "sha256": "81a2e6a252241cac2ab68afc5c0aa2427ff711090eca35ee0e80f36f9e0d84df",
-     "version": "v8.2.1",
+     "url": "https://github.com/RamazanKara/nightjar/releases/download/v8.3.1/nightjar-desktop-8.3.1-macos-universal.dmg",
+     "sha256": "292d41ee8831e03f2356ae61329d2f02998f70ca36f5253a0f39b2015a60e339",
+     "version": "v8.3.1",
      "github": {
       "repo": "RamazanKara/nightjar",
       "asset": "^nightjar-desktop-[0-9.]+-macos-universal\\.dmg$"
@@ -3605,9 +3610,9 @@
      ],
      "kind": "download",
      "format": "installer",
-     "url": "https://github.com/RamazanKara/nightjar/releases/download/v8.2.1/nightjar-desktop-8.2.1-macos-universal.dmg",
-     "sha256": "81a2e6a252241cac2ab68afc5c0aa2427ff711090eca35ee0e80f36f9e0d84df",
-     "version": "v8.2.1",
+     "url": "https://github.com/RamazanKara/nightjar/releases/download/v8.3.1/nightjar-desktop-8.3.1-macos-universal.dmg",
+     "sha256": "292d41ee8831e03f2356ae61329d2f02998f70ca36f5253a0f39b2015a60e339",
+     "version": "v8.3.1",
      "github": {
       "repo": "RamazanKara/nightjar",
       "asset": "^nightjar-desktop-[0-9.]+-macos-universal\\.dmg$"
@@ -3619,6 +3624,13 @@
     "since": "2026-10"
    },
    "releases": [
+    {
+     "version": "v8.3.1",
+     "date": "2027-01-01",
+     "notes": "Your first game in three steps, your own Steam controller layout for each game, and a PC you set up again is back with one press. Nightjar 8.3.1 has a small number and a lot inside, for phones, TVs, computers and everything from Apple.\n• Playing in three steps. The first page shows what your PC needs, pairing says where the PIN goes, and when no picture comes, you read why.\n• Pair again. A PC that was set up again comes back with one press and a new PIN, and keeps its settings.\n• Your Steam controller layouts can follow the game you stream, on a Steam Deck and on computers.\n• Your wheel on the PC, with one tap. Plug in a wheel, pedals or a flight stick and choose Use on PC. From then on it comes along by itself and is there before the game starts.\n• Five looks, one tidy grid: Almanac, High Score, Ledger, Pebble and Showcase line up on every screen and use both halves of a foldable. Showcase turns to the game you stop at, with sharp artwork up to 4K.\n• iPhone and iPad: the widget works, scrolling runs on after a flick, and the Control Center has buttons for the Home Screen and the settings.",
+     "truncated": true,
+     "url": "https://github.com/RamazanKara/nightjar/releases/tag/v8.3.1"
+    },
     {
      "version": "v8.3.0",
      "date": "2026-12-30",
@@ -3632,20 +3644,8 @@
      "notes": "Nightjar 8.2.1 is a smaller release after 8.2.0's big one: sound that starts right on networks with short pauses, surround that comes back after the TV changes its mode, PCs you can hide, Wi-Fi-aware streaming on LG TVs, and many fixes for Android, Apple TV, iPhone, Mac and Linux.\nThank you!\nHide PCs you never stream from. Thanks to donny110 (@donny110,\nOn LG TVs, compatible PCs pace video for Wi-Fi or the wired connection, and large key frames can use stronger loss recovery on webOS 5 and later. Thanks to Kamil Postrożny (@KamilPostrozny,\nA DualSense on USB plays the controller speaker's sound from Vibepollo hosts on Android. Thanks to mightymietz (@mightymietz,\nChinese text shows on iPhone, iPad and Apple TV. Thanks to Cliwen21 (@cliwen21,\nOn Apple TV, the remote's focus stays in place in Settings. Thanks to Cliwen21 (@cliwen21,\nOn an open iPhone Duo, Settings follow a controller's or keyboard's focus. Thanks to Cliwen21 (@cliwen21,",
      "truncated": true,
      "url": "https://github.com/RamazanKara/nightjar/releases/tag/v8.2.1"
-    },
-    {
-     "version": "v8.2.0",
-     "date": "2026-12-29",
-     "notes": "Nightjar 8.2.0 is a landmark release across every screen — introducing the redesigned Control Center across all platforms, live interactive Controller and Stream settings, 16-step timed macros, launch-time monitor picking, automatic HDMI display profiles, Siri & Shortcuts on iPhone and iPad, direct Tailscale pairing, major Apple and LG webOS performance upgrades, and much smaller Android downloads. Update both Nightjar and Rubylight together to keep direct internet punching and Remote wake relay working over OpenDHT; local network, IPv6, forwarded ports, Tailscale and ZeroTier keep working across versions.\nThank you!\nWelcome to JustAnotherPU for their first contributions and to Kamil Postrożny for his first code contributions!\nOn iPhone and iPad, Siri, Spotlight and the Shortcuts app can continue your last game, show your games or show your PCs — just say \"Continue my last game in Nightjar\". Thanks to JustAnotherPU (@JustAnotherPU,\nOn iPhone and iPad, lower HDR white level if HDR looks too dark while keeping the default at 203 nits. Thanks to JustAnotherPU (@JustAnotherPU,",
-     "truncated": true,
-     "url": "https://github.com/RamazanKara/nightjar/releases/tag/v8.2.0"
     }
-   ],
-   "pending": {
-    "version": "v8.3.1",
-    "state": "waiting",
-    "ready": "2027-01-02T01:42:19Z"
-   }
+   ]
   },
   {
    "schema_version": 1,
@@ -3796,8 +3796,7 @@
    ],
    "pending": {
     "version": "v0.11.2",
-    "state": "waiting",
-    "ready": "2027-01-01T23:53:40Z"
+    "state": "blocked"
    }
   },
   {

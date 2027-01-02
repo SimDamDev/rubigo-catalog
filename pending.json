@@ -13,6 +13,11 @@
   "state": "waiting",
   "ready": "2027-01-02T20:35:25Z"
  },
+ "dev.senseiissei.caruspex": {
+  "version": "v0.42.0",
+  "state": "waiting",
+  "ready": "2027-01-03T00:49:22Z"
+ },
  "io.github.TriptoAfsin.Plugged": {
   "version": "v1.0.1",
   "state": "waiting",
@@ -23,14 +28,8 @@
   "state": "waiting",
   "ready": "2027-01-02T17:48:11Z"
  },
- "io.github.ramazankara.nightjar": {
-  "version": "v8.3.1",
-  "state": "waiting",
-  "ready": "2027-01-02T01:42:19Z"
- },
  "tech.zseven.OPStudio": {
   "version": "v0.11.2",
-  "state": "waiting",
-  "ready": "2027-01-01T23:53:40Z"
+  "state": "blocked"
  }
 }
