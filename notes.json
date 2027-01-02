@@ -628,6 +628,13 @@
  ],
  "dev.rustyrar.app": [
   {
+   "version": "v0.3.22",
+   "date": "2027-01-01",
+   "notes": "Links, permissions and dates in new archives\n• New ZIP, 7Z and TAR archives keep symbolic links, file permissions and modification dates. Extraction restores them.\n• On macOS and Linux, links are stored as links. What a link points to is not packed, unless it is also selected.\n• A link is still stored when its target is absolute, leads out of the archive, or is missing. RustyRAR adds a note to the result, and \"Compress and delete\" keeps the original files in that case only.\n• A link that leads in a circle, or goes through too many links, gets its own note.\nArchive formats\n• 7Z archives are read and written with sevenz-rust2.\n• ZIP entries compressed with Deflate64 can now be read.\n• The Open dialog filter now includes .zst and .tzst.\nExtraction\n• All formats are extracted through one output layer. The result now lists what was left out or changed, in the app, the desktop app and the command line.\n• Read-only permissions are restored on extraction.\n• The command line tool can be stopped with Ctrl-C.\nSafety\n• The old archive stays until the new one is complete. This also applies to split archives.\n• \"Compress and delete\" deletes only the files that were packed.",
+   "truncated": true,
+   "url": "https://github.com/Sujalx77/Rustyrar/releases/tag/v0.3.22"
+  },
+  {
    "version": "v0.3.21",
    "date": "2026-12-30",
    "notes": "New and completed translations\n• Polish UI language added (Polski, code pl).\n• Persian UI language added (فارسی, code fa). Persian text now gets a Persian-capable font, joined letter forms and right-to-left display order.\n• Traditional and Simplified Chinese translations completed (PR #85 by @zack709), including menus, dialogs and Explorer menu labels.\n• All new UI strings are translated in every language table.\nNative app UI changes (issue 88)\n• Address bar replaces the breadcrumbs. It shows the archive name and the folder inside the archive; the folder part is editable, and the Up button stays.\n• Attributes column added as the last column, with D for folders and E for encrypted entries.\n• Favourites menu added. It lists saved archives and has \"Add Current Archive\".\n• Toolbar order now follows WinRAR: Add, Extract To, Test, Find, Info, then Settings. Open moved to the File menu.\n• Create Archive dialog: new \"Test archive after creating\" checkbox, and custom split size is now a number plus a KB/MB/GB unit.\n• Deferred until the core supports them: dictionary size, \"put each file in a separate archive\", View/Delete toolbar buttons and the classic layout toggle.",
@@ -728,6 +735,13 @@
  ],
  "io.github.TriptoAfsin.Plugged": [
   {
+   "version": "v1.0.1",
+   "date": "2027-01-01",
+   "notes": "Fixed\n• Graphics cards at rest on fewer PCIe lanes shown as slow: some drop from x16 to x8 as well as to an older PCIe generation when there's little to do, and go back up in a game. That's a note now, which says how to check. A card that isn't at rest, or in a slot known to have fewer lanes (Linux and macOS), is still reported. Thanks to StreetDogArg on Reddit.\n• Windows: a dock's network adapter and audio were missing when the dock reports them as one device with its USB hub, as the Surface Thunderbolt 4 Dock does. Each is listed on its own now (issue #30). Thanks to @justanormaluserguy.\n• Windows: a USB device that failed to start (Code 43) on a hub's port was hidden and not counted as a problem (issue #30).\n• Speakers and docks from Microsoft shown as microphones, because \"Microsoft\" contains \"mic\". On Linux and macOS, Elan fingerprint readers were listed as network adapters for the same reason (\"lan\"). Thanks to @juno-kyojin (PR #31).\nIssues and pull requests\nIn this release:\n• #30: a dock's network adapter and audio, and failed USB devices, missing on Windows, reported\n• #31: Microsoft speakers no longer shown as microphones,",
+   "truncated": true,
+   "url": "https://github.com/TriptoAfsin/plugged/releases/tag/v1.0.1"
+  },
+  {
    "version": "v1.0.0",
    "date": "2026-12-30",
    "notes": "Added\n• Scrollbars: the device list, table, tree, board, details panel, Settings and the command palette show one when there's more below. Drag it, or click the track to jump there.\n• Port names you can find: \"Rear USB · port 3\" instead of an ID, grouped by where they are (F03).\n• A faster free port: when a device is slow because of its port, the advice names a free one that's faster (F21).\n• \"Safe to unplug\" fills the details panel after Safe eject, and the tray menu lists the drives you can eject (F33).\n• Device history in the details panel: when it was connected, ejected or dropped out in the last 30 days. Kept only on this computer; turn it off in Settings › Log and data (F43).\n• Right-click menu on devices, and Copy details (Ctrl+C), without serial numbers.\n• Keyboard: Tab reaches every control, with a visible ring. ? lists the shortcuts.\n• Sort the table by clicking a column.\n• Start when I sign in, hidden in the tray. Off by default (F61). If you uninstall Plugged while it's on, the Windows uninstaller tells you how to remove the startup shortcut; the install scripts and Scoop remove it for you.",
@@ -740,13 +754,6 @@
    "notes": "Added\n• Vietnamese (vi) translation for the desktop app (F65). Thanks to @hoangdiep99 (PR #20).\n• plugged tui: devices, issues and ports in an interactive screen in the terminal, for servers and SSH. It has the same filters and advice as the app, updates by itself when something is plugged in or out, and only looks (F50, #19).\n• plugged watch: one line each time a device is connected or disconnected, a drive drops out, or a link changes speed; --json for scripts (F50).\n• A ready-made plugged command for Linux servers (x86_64 and aarch64): one file that needs no desktop, GPU or library. install.sh --cli now downloads it instead of building from source.\nChanged\n• Privacy Policy: security problems are now reported privately on GitHub (SECURITY.md), not by opening an issue first.\n• Added a code signing policy. The Windows downloads aren't signed yet; we're applying to the SignPath Foundation.\nFixed\n• Intel I210 and some Broadcom gigabit network adapters were said to do 10 or 5 Gbps, because the end of the model number was read as part of the speed (\"I210 Gigabit\"). They got a note about a slow link even when running at their full 1 Gbps.",
    "truncated": true,
    "url": "https://github.com/TriptoAfsin/plugged/releases/tag/v0.9.10"
-  },
-  {
-   "version": "v0.9.9",
-   "date": "2026-12-28",
-   "notes": "Added\n• Bluetooth devices on Linux: every paired device, connected or not, with its kind and battery where BlueZ reports it, under the Bluetooth radio, as on Windows and macOS. Read from BlueZ over D-Bus; Plugged never scans, pairs or connects. Thanks to @saxill (PR #16).\n• Include serial numbers in the Export menu, and --ids for plugged report --json: adds the system's device IDs and raw properties to that one JSON report (F51).\nFixed\n• JSON reports contained serial numbers. Reports saved from the Export menu, printed by plugged report --json or put in a Fleet folder included the system's device IDs, which can hold serial numbers and Bluetooth addresses. They're now left out unless you ask for them. Reports saved by earlier versions still have them: check before sharing one. In the Fleet folder, each computer's report is replaced the next time an updated Plugged writes it. If you have a script that reads instance_ids, raw or eject, add --ids.",
-   "truncated": true,
-   "url": "https://github.com/TriptoAfsin/plugged/releases/tag/v0.9.9"
   }
  ],
  "io.github.frame_rust.Manager": [

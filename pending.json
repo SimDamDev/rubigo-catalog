@@ -5,9 +5,9 @@
   "ready": "2027-01-02T21:44:13Z"
  },
  "dev.rustyrar.app": {
-  "version": "v0.3.23",
+  "version": "v0.3.24",
   "state": "waiting",
-  "ready": "2027-01-02T20:35:25Z"
+  "ready": "2027-01-03T14:18:01Z"
  },
  "dev.senseiissei.caruspex": {
   "version": "v0.42.0",
@@ -15,9 +15,9 @@
   "ready": "2027-01-03T00:49:22Z"
  },
  "io.github.TriptoAfsin.Plugged": {
-  "version": "v1.1.0",
+  "version": "v1.2.0",
   "state": "waiting",
-  "ready": "2027-01-03T10:07:47Z"
+  "ready": "2027-01-03T14:34:50Z"
  },
  "io.github.frame_rust.Manager": {
   "version": "v3.9.1",

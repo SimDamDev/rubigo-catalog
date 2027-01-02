@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated": "2027-01-02T11:41:24Z",
+ "generated": "2027-01-02T14:41:25Z",
  "topics": [
   {
    "id": "graphics",
@@ -4336,7 +4336,7 @@
    ],
    "certified": {
     "level": "pinned",
-    "date": "2026-12-31"
+    "date": "2027-01-02"
    },
    "installers": [
     {
@@ -4346,9 +4346,9 @@
      ],
      "kind": "download",
      "format": "archive",
-     "url": "https://github.com/TriptoAfsin/plugged/releases/download/v1.0.0/Plugged_1.0.0_x64_portable.zip",
-     "sha256": "227b0c37251b36426e328f91862be7e4897da41e6b09e982936d373d84f9153f",
-     "version": "v1.0.0",
+     "url": "https://github.com/TriptoAfsin/plugged/releases/download/v1.0.1/Plugged_1.0.1_x64_portable.zip",
+     "sha256": "912c9182110f275503ad7a1a647a903e85fc46609a7b163438bab34a54a51c83",
+     "version": "v1.0.1",
      "github": {
       "repo": "TriptoAfsin/plugged",
       "asset": "^Plugged_[0-9.]+_x64_portable\\.zip$"
@@ -4362,9 +4362,9 @@
      ],
      "kind": "download",
      "format": "appimage",
-     "url": "https://github.com/TriptoAfsin/plugged/releases/download/v1.0.0/Plugged_1.0.0_x86_64.AppImage",
-     "sha256": "4e59a5c4e3032ea31debaaa272284c43b0001e8b35177a0e7509e96067d173db",
-     "version": "v1.0.0",
+     "url": "https://github.com/TriptoAfsin/plugged/releases/download/v1.0.1/Plugged_1.0.1_x86_64.AppImage",
+     "sha256": "06c542ae0ec02af5b70895b7883b01307c13ff9a4035ffb71dc5bab06ad3255a",
+     "version": "v1.0.1",
      "github": {
       "repo": "TriptoAfsin/plugged",
       "asset": "^Plugged_[0-9.]+_x86_64\\.AppImage$"
@@ -4377,9 +4377,9 @@
      ],
      "kind": "download",
      "format": "appimage",
-     "url": "https://github.com/TriptoAfsin/plugged/releases/download/v1.0.0/Plugged_1.0.0_aarch64.AppImage",
-     "sha256": "2b13b43ad4e45c170f26a9aec7058411cfe00ee3374c099b13711f8782c18602",
-     "version": "v1.0.0",
+     "url": "https://github.com/TriptoAfsin/plugged/releases/download/v1.0.1/Plugged_1.0.1_aarch64.AppImage",
+     "sha256": "27e641ec0b9ea19d949d6176b65907e4f7ebbdef0f31ffa8fac47618da281a89",
+     "version": "v1.0.1",
      "github": {
       "repo": "TriptoAfsin/plugged",
       "asset": "^Plugged_[0-9.]+_aarch64\\.AppImage$"
@@ -4392,9 +4392,9 @@
      ],
      "kind": "download",
      "format": "installer",
-     "url": "https://github.com/TriptoAfsin/plugged/releases/download/v1.0.0/Plugged_1.0.0_aarch64.dmg",
-     "sha256": "97671c763a3e20d19957e34fc2b45e31ef66b5e71b06ccdfc5bd64f647845ed4",
-     "version": "v1.0.0",
+     "url": "https://github.com/TriptoAfsin/plugged/releases/download/v1.0.1/Plugged_1.0.1_aarch64.dmg",
+     "sha256": "3b5383ef64357847816279a7aa3f2259db7819894d4857c91800454d2f552e0f",
+     "version": "v1.0.1",
      "github": {
       "repo": "TriptoAfsin/plugged",
       "asset": "^Plugged_[0-9.]+_aarch64\\.dmg$"
@@ -4407,9 +4407,9 @@
      ],
      "kind": "download",
      "format": "installer",
-     "url": "https://github.com/TriptoAfsin/plugged/releases/download/v1.0.0/Plugged_1.0.0_x86_64.dmg",
-     "sha256": "fbeb10dffe32ffa717930e5abd5d979724d5458fc10469150c122b02eee61dc4",
-     "version": "v1.0.0",
+     "url": "https://github.com/TriptoAfsin/plugged/releases/download/v1.0.1/Plugged_1.0.1_x86_64.dmg",
+     "sha256": "5648e54d87f47abc4bd8dfefc7b09ece59ed8df1d12e6e1f5dff1bddc6391890",
+     "version": "v1.0.1",
      "github": {
       "repo": "TriptoAfsin/plugged",
       "asset": "^Plugged_[0-9.]+_x86_64\\.dmg$"
@@ -4421,6 +4421,13 @@
     "since": "2026-11"
    },
    "releases": [
+    {
+     "version": "v1.0.1",
+     "date": "2027-01-01",
+     "notes": "Fixed\n• Graphics cards at rest on fewer PCIe lanes shown as slow: some drop from x16 to x8 as well as to an older PCIe generation when there's little to do, and go back up in a game. That's a note now, which says how to check. A card that isn't at rest, or in a slot known to have fewer lanes (Linux and macOS), is still reported. Thanks to StreetDogArg on Reddit.\n• Windows: a dock's network adapter and audio were missing when the dock reports them as one device with its USB hub, as the Surface Thunderbolt 4 Dock does. Each is listed on its own now (issue #30). Thanks to @justanormaluserguy.\n• Windows: a USB device that failed to start (Code 43) on a hub's port was hidden and not counted as a problem (issue #30).\n• Speakers and docks from Microsoft shown as microphones, because \"Microsoft\" contains \"mic\". On Linux and macOS, Elan fingerprint readers were listed as network adapters for the same reason (\"lan\"). Thanks to @juno-kyojin (PR #31).\nIssues and pull requests\nIn this release:\n• #30: a dock's network adapter and audio, and failed USB devices, missing on Windows, reported\n• #31: Microsoft speakers no longer shown as microphones,",
+     "truncated": true,
+     "url": "https://github.com/TriptoAfsin/plugged/releases/tag/v1.0.1"
+    },
     {
      "version": "v1.0.0",
      "date": "2026-12-30",
@@ -4434,19 +4441,12 @@
      "notes": "Added\n• Vietnamese (vi) translation for the desktop app (F65). Thanks to @hoangdiep99 (PR #20).\n• plugged tui: devices, issues and ports in an interactive screen in the terminal, for servers and SSH. It has the same filters and advice as the app, updates by itself when something is plugged in or out, and only looks (F50, #19).\n• plugged watch: one line each time a device is connected or disconnected, a drive drops out, or a link changes speed; --json for scripts (F50).\n• A ready-made plugged command for Linux servers (x86_64 and aarch64): one file that needs no desktop, GPU or library. install.sh --cli now downloads it instead of building from source.\nChanged\n• Privacy Policy: security problems are now reported privately on GitHub (SECURITY.md), not by opening an issue first.\n• Added a code signing policy. The Windows downloads aren't signed yet; we're applying to the SignPath Foundation.\nFixed\n• Intel I210 and some Broadcom gigabit network adapters were said to do 10 or 5 Gbps, because the end of the model number was read as part of the speed (\"I210 Gigabit\"). They got a note about a slow link even when running at their full 1 Gbps.",
      "truncated": true,
      "url": "https://github.com/TriptoAfsin/plugged/releases/tag/v0.9.10"
-    },
-    {
-     "version": "v0.9.9",
-     "date": "2026-12-28",
-     "notes": "Added\n• Bluetooth devices on Linux: every paired device, connected or not, with its kind and battery where BlueZ reports it, under the Bluetooth radio, as on Windows and macOS. Read from BlueZ over D-Bus; Plugged never scans, pairs or connects. Thanks to @saxill (PR #16).\n• Include serial numbers in the Export menu, and --ids for plugged report --json: adds the system's device IDs and raw properties to that one JSON report (F51).\nFixed\n• JSON reports contained serial numbers. Reports saved from the Export menu, printed by plugged report --json or put in a Fleet folder included the system's device IDs, which can hold serial numbers and Bluetooth addresses. They're now left out unless you ask for them. Reports saved by earlier versions still have them: check before sharing one. In the Fleet folder, each computer's report is replaced the next time an updated Plugged writes it. If you have a script that reads instance_ids, raw or eject, add --ids.",
-     "truncated": true,
-     "url": "https://github.com/TriptoAfsin/plugged/releases/tag/v0.9.9"
     }
    ],
    "pending": {
-    "version": "v1.1.0",
+    "version": "v1.2.0",
     "state": "waiting",
-    "ready": "2027-01-03T10:07:47Z"
+    "ready": "2027-01-03T14:34:50Z"
    },
    "fix": {
     "version": "v0.9.10",
@@ -5182,9 +5182,9 @@
      ],
      "kind": "download",
      "format": "installer",
-     "url": "https://github.com/Sujalx77/Rustyrar/releases/download/v0.3.21/RustyRAR-v0.3.21-windows-x64-setup.exe",
-     "sha256": "948486d0d40c08ee7b921b452937c33ff64fd7cc632fbf4a51490123aa145bd4",
-     "version": "v0.3.21",
+     "url": "https://github.com/Sujalx77/Rustyrar/releases/download/v0.3.22/RustyRAR-v0.3.22-windows-x64-setup.exe",
+     "sha256": "21afc0def6f78c51dfdfb32ccf1ed0a6ffa914d2ae0b0fa1a12088abeb89b74f",
+     "version": "v0.3.22",
      "github": {
       "repo": "Sujalx77/Rustyrar",
       "asset": "^RustyRAR-v[0-9.]+-windows-x64-setup\\.exe$"
@@ -5198,9 +5198,9 @@
      ],
      "kind": "download",
      "format": "installer",
-     "url": "https://github.com/Sujalx77/Rustyrar/releases/download/v0.3.21/RustyRAR-v0.3.21-macos-universal.dmg",
-     "sha256": "45011fa6766d4ab338f85bfb9b06df9808c4c712cabd9fb77a41132bb9f06c3a",
-     "version": "v0.3.21",
+     "url": "https://github.com/Sujalx77/Rustyrar/releases/download/v0.3.22/RustyRAR-v0.3.22-macos-universal.dmg",
+     "sha256": "e423203edb578c2379f11fd929705f364b1c7da147299636267e97f9936cf4e7",
+     "version": "v0.3.22",
      "github": {
       "repo": "Sujalx77/Rustyrar",
       "asset": "^RustyRAR-v[0-9.]+-macos-universal\\.dmg$"
@@ -5212,6 +5212,13 @@
     "since": "2026-12"
    },
    "releases": [
+    {
+     "version": "v0.3.22",
+     "date": "2027-01-01",
+     "notes": "Links, permissions and dates in new archives\n• New ZIP, 7Z and TAR archives keep symbolic links, file permissions and modification dates. Extraction restores them.\n• On macOS and Linux, links are stored as links. What a link points to is not packed, unless it is also selected.\n• A link is still stored when its target is absolute, leads out of the archive, or is missing. RustyRAR adds a note to the result, and \"Compress and delete\" keeps the original files in that case only.\n• A link that leads in a circle, or goes through too many links, gets its own note.\nArchive formats\n• 7Z archives are read and written with sevenz-rust2.\n• ZIP entries compressed with Deflate64 can now be read.\n• The Open dialog filter now includes .zst and .tzst.\nExtraction\n• All formats are extracted through one output layer. The result now lists what was left out or changed, in the app, the desktop app and the command line.\n• Read-only permissions are restored on extraction.\n• The command line tool can be stopped with Ctrl-C.\nSafety\n• The old archive stays until the new one is complete. This also applies to split archives.\n• \"Compress and delete\" deletes only the files that were packed.",
+     "truncated": true,
+     "url": "https://github.com/Sujalx77/Rustyrar/releases/tag/v0.3.22"
+    },
     {
      "version": "v0.3.21",
      "date": "2026-12-30",
@@ -5226,9 +5233,9 @@
     }
    ],
    "pending": {
-    "version": "v0.3.23",
+    "version": "v0.3.24",
     "state": "waiting",
-    "ready": "2027-01-02T20:35:25Z"
+    "ready": "2027-01-03T14:18:01Z"
    }
   },
   {

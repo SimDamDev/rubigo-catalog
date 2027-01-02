@@ -32,9 +32,9 @@
       ],
       "kind": "download",
       "format": "installer",
-      "url": "https://github.com/Sujalx77/Rustyrar/releases/download/v0.3.21/RustyRAR-v0.3.21-windows-x64-setup.exe",
-      "sha256": "948486d0d40c08ee7b921b452937c33ff64fd7cc632fbf4a51490123aa145bd4",
-      "version": "v0.3.21",
+      "url": "https://github.com/Sujalx77/Rustyrar/releases/download/v0.3.22/RustyRAR-v0.3.22-windows-x64-setup.exe",
+      "sha256": "21afc0def6f78c51dfdfb32ccf1ed0a6ffa914d2ae0b0fa1a12088abeb89b74f",
+      "version": "v0.3.22",
       "github": {
         "repo": "Sujalx77/Rustyrar",
         "asset": "^RustyRAR-v[0-9.]+-windows-x64-setup\\.exe$"
@@ -48,9 +48,9 @@
       ],
       "kind": "download",
       "format": "installer",
-      "url": "https://github.com/Sujalx77/Rustyrar/releases/download/v0.3.21/RustyRAR-v0.3.21-macos-universal.dmg",
-      "sha256": "45011fa6766d4ab338f85bfb9b06df9808c4c712cabd9fb77a41132bb9f06c3a",
-      "version": "v0.3.21",
+      "url": "https://github.com/Sujalx77/Rustyrar/releases/download/v0.3.22/RustyRAR-v0.3.22-macos-universal.dmg",
+      "sha256": "e423203edb578c2379f11fd929705f364b1c7da147299636267e97f9936cf4e7",
+      "version": "v0.3.22",
       "github": {
         "repo": "Sujalx77/Rustyrar",
         "asset": "^RustyRAR-v[0-9.]+-macos-universal\\.dmg$"
