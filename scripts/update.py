@@ -65,8 +65,7 @@ class Refused(Exception):
         self.rule = rule
 
 
-class OutOfCalls(Exception):
-    """GitHub answers no more: stop here, the next run goes on."""
+OutOfCalls = advisories.OutOfCalls
 
 
 def api(path):

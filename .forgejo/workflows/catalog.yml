@@ -9,7 +9,7 @@ on:
   push:
     branches: [main]
   schedule:
-    - cron: "40 2-23/3 * * *"  # new releases of the apps; once a day, security flaws instead
+    - cron: "40 2-23/3 * * *"  # new releases of the apps, and security flaws from 05:00 UTC on
 
 concurrency:
   # ref_name: "main" for a push and for a scheduled run, which then never publish at the same time.
@@ -62,8 +62,9 @@ jobs:
           cd repo
           # A scheduled run may have waited behind another one: it starts from what main is now.
           [ "$GITHUB_EVENT_NAME" = schedule ] || git checkout --quiet --detach "$GITHUB_SHA"
-      # GitHub answers 60 calls an hour without a token: the two searches never share an hour.
-      - name: Look for new security flaws and sleeping projects, or for new releases
+      # GitHub answers 60 calls an hour without a token. The flaws come first: the first run of the day
+      # uses them up, the next one reads what is left and has the other calls for the new releases.
+      - name: Look for new security flaws, sleeping projects and new releases
         if: github.event_name == 'schedule'
         env:
           VT_API_KEY: ${{ secrets.VT_API_KEY }}   # optional
@@ -72,14 +73,11 @@ jobs:
           cd repo
           # The runner puts the token of this forge in GITHUB_TOKEN: the scripts would send it to GitHub.
           unset GITHUB_TOKEN
-          # The first run after 05:00 UTC looks for flaws. The date is in the repository, so a late or
-          # missed run changes nothing: the next one sees what is left to do.
-          today=$(date -u +%F)
-          if [ "$(date -u +%H)" -ge 5 ] && [ "$(cat flaws_checked)" != "$today" ]; then
-            python scripts/advisories.py
+          # flaws_read.json is in the repository, so a late or missed run changes nothing: the next one
+          # sees which apps were not read today.
+          if [ "$(date -u +%H)" -ge 5 ]; then
             python scripts/maturity.py
-            echo "$today" > flaws_checked
-            exit 0
+            python scripts/advisories.py
           fi
           python scripts/test_update.py
           python scripts/update.py
@@ -115,7 +113,7 @@ jobs:
         run: |
           set -eu
           cd repo
-          git add apps notes.json held.json pending.json fixes.json advisories.json maturity.json flaws_checked index.json index.json.minisig
+          git add apps notes.json held.json pending.json fixes.json advisories.json maturity.json flaws_read.json index.json index.json.minisig
           if git diff --cached --quiet; then echo "nothing to publish"; exit 0; fi
           git -c user.name="rubigo-catalog robot" -c user.email="noreply@users.noreply.github.com" \
             commit --quiet -m "Rebuild and sign index.json"
