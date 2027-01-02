@@ -83,7 +83,7 @@ directory of a `download` installer.
 
 It says nothing about the quality of an app. Stars do not count: they can be bought. The start is
 the creation of the GitHub repository, or a year from Wikidata for the projects that are older than
-their repository or live elsewhere (`STARTED` in the script). The daily run refreshes it.
+their repository or live elsewhere (`STARTED` in the script). The scheduled runs refresh it.
 
 ### Pinned releases and `certified`
 
@@ -103,7 +103,7 @@ downloads.
 
 ### New releases
 
-Every 3 hours (but for the daily check of flaws) the forge runs `scripts/update.py`. It moves a pin to a newer release only when that
+Every 3 hours the forge runs `scripts/update.py`. It moves a pin to a newer release only when that
 release looks like the ones before it: online and unchanged for 24 hours, same repository, published
 by the same accounts, files of a similar size with a digest, no new kind of script in the archive, a
 build attestation if there was one, no published flaw, and no VirusTotal alert when the forge has a
@@ -131,7 +131,8 @@ them into `index.json`, so the launcher shows them without asking GitHub. Run it
 
 `advisories.json` holds the published flaws of the versions on offer. Once a day the forge runs
 `scripts/advisories.py`, which reads the security advisories of each app's GitHub repository, and the
-NVD for the apps named in the script. A flaw is kept only when its affected range is readable and
+NVD for the apps named in the script. GitHub answers 60 calls an hour without a token, so the apps
+take turns over two or three runs; `flaws_read.json` says when each one was last read. A flaw is kept only when its affected range is readable and
 holds a version installed from here; the others are printed as "unclear", for a human to look at.
 The launcher shows the flaws above the description. No flaw listed does not mean an app is safe: the
 libraries inside the apps are not checked.

@@ -7,9 +7,13 @@ offer: the pinned release, or what Flathub, Homebrew and winget install today. T
 as "unclear" on stderr, for a human to look at. What a flaw is and how it works stays on the advisory page: people
 need to know what to do, not how to use it. An empty list does not mean an app is safe.
 
+GitHub answers 60 calls an hour without a token, fewer than there are apps. So the apps take turns:
+flaws_read.json says when each one was last read, and a run reads those that were not read today, the
+longest ago first, until GitHub stops answering. The next run goes on from there.
+
 Usage:
-  scripts/advisories.py               # every app
-  scripts/advisories.py <id> [<id>…]  # only these apps
+  scripts/advisories.py               # every app not read today
+  scripts/advisories.py <id> [<id>…]  # only these apps, even if they were read today
 
 Set GITHUB_TOKEN to avoid API rate limits. An app that cannot be read keeps its previous flaws.
 """
@@ -27,6 +31,7 @@ import urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "advisories.json"
+READ = ROOT / "flaws_read.json"
 SEVERITIES = ["critical", "high", "medium", "low"]
 KEEP = 20
 # app id -> CPE vendor:product
@@ -55,6 +60,14 @@ NVD = {
 _cache = {}
 
 
+class OutOfCalls(Exception):
+    """GitHub answers no more: stop here, the next run goes on."""
+
+
+def today():
+    return datetime.datetime.now(datetime.timezone.utc).date().isoformat()
+
+
 def get(url):
     if url not in _cache:
         headers = {"User-Agent": "rubigo-catalog"}
@@ -66,6 +79,9 @@ def get(url):
                     _cache[url] = json.load(r)
                 break
             except urllib.error.HTTPError as e:
+                if url.startswith("https://api.github.com/") and (
+                        e.code == 429 or e.code == 403 and e.headers.get("X-RateLimit-Remaining") == "0"):
+                    raise OutOfCalls from e
                 if e.code not in (429, 503) or not wait:
                     raise
                 time.sleep(wait)
@@ -225,29 +241,39 @@ def collect(app):
     return sorted(newest, key=lambda f: SEVERITIES.index(f["severity"]))[:KEEP]
 
 
+def load(path):
+    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
-    ap.add_argument("ids", nargs="*", help="app ids (default: all)")
+    ap.add_argument("ids", nargs="*", help="app ids (default: all those not read today)")
     args = ap.parse_args()
-    apps = [json.loads(p.read_text(encoding="utf-8")) for p in sorted((ROOT / "apps").glob("*.json"))]
-    old = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {}
-    flaws, failed = {}, 0
-    for app in apps:
-        i = app["id"]
-        if args.ids and i not in args.ids:
-            found = old.get(i)
-        else:
-            try:
-                found = collect(app)
-                print(f"{i}: {len(found)} flaw(s)")
-            except (urllib.error.URLError, TimeoutError, KeyError, ValueError) as e:
-                print(f"{i}: {e!r}, previous flaws kept", file=sys.stderr)
-                failed += 1
-                found = old.get(i)
+    apps = {app["id"]: app for app in map(load, sorted((ROOT / "apps").glob("*.json")))}
+    flaws = {i: f for i, f in load(OUT).items() if i in apps}
+    read = {i: day for i, day in load(READ).items() if i in apps}
+    due = [i for i in apps if (i in args.ids if args.ids else read.get(i) != today())]
+    failed = 0
+    for i in sorted(due, key=lambda i: read.get(i, "")):
+        try:
+            found = collect(apps[i])
+        except OutOfCalls:
+            print("GitHub answers no more calls for now: the other apps wait for the next run", file=sys.stderr)
+            break
+        except (urllib.error.URLError, TimeoutError, KeyError, ValueError) as e:
+            print(f"{i}: {e!r}, previous flaws kept", file=sys.stderr)
+            failed += 1
+            continue
+        print(f"{i}: {len(found)} flaw(s)")
+        read[i] = today()
+        flaws.pop(i, None)
         if found:
             flaws[i] = found
-    OUT.write_text(json.dumps(flaws, indent=1, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
-    print(f"{len(flaws)} apps with known flaws, {failed} not read, {datetime.date.today()}")
+    for path, what in (OUT, flaws), (READ, read):
+        what = {i: what[i] for i in apps if i in what}
+        path.write_text(json.dumps(what, indent=1, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
+    waiting = sum(read.get(i) != today() for i in apps)
+    print(f"{len(flaws)} apps with known flaws, {waiting} not read today, {today()}")
     sys.exit(1 if failed == len(apps) else 0)
 
 
