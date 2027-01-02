@@ -39,7 +39,7 @@ jobs:
           git fetch --quiet origin "$GITHUB_SHA"
           git checkout --quiet --detach "$GITHUB_SHA"
       - name: Validate the manifests and build the index
-        run: cd repo && python scripts/test_advisories.py && python scripts/test_maturity.py && python scripts/test_problems.py && python scripts/test_remote.py && python scripts/test_update.py && python scripts/build_index.py --enrich
+        run: cd repo && python scripts/test_advisories.py && python scripts/test_maturity.py && python scripts/test_problems.py && python scripts/test_remote.py && python scripts/test_turns.py && python scripts/test_update.py && python scripts/build_index.py --enrich
 
   publish:
     # This job holds the signing key: main only. Forgejo runs schedules on the default branch only, and
